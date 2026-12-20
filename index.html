@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub Corporativo Boutique Bogotá — Dossier de Arquitectura, Ingeniería y Factibilidad</title>
+  <meta name="description" content="Propuesta integral de arquitectura, ingeniería, planos piso a piso, video recorrido, presupuesto Modo Ahorro y factibilidad financiera para edificio boutique de 4 pisos + Rooftop en Bogotá." />
+  <meta property="og:title" content="Hub Corporativo Boutique Bogotá — Dossier Ejecutivo" />
+  <meta property="og:description" content="4 Pisos + Rooftop · Coworking · Suites Privadas · Sede HQ · Fundación · Parqueo con Duplicadores sin Sótano · Planos interactivos, renders y video." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/" />
+  <meta property="og:image" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/assets/01_fachada_exterior.jpg" />
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #efece4;
+      --ink: #16191f;
+      --ink-soft: #4e5663;
+      --ink-muted: #767f8c;
+      --dark: #12161d;
+      --dark-card: #1b212c;
+      --border: #dfd9ce;
+      --accent: #b8742a;
+      --accent-bright: #d89645;
+      --accent-soft: #f5ead8;
+      --brick: #9c4a32;
+      --green: #1f7a53;
+      --green-soft: #e4f4ec;
+      --red: #b83737;
+      --red-soft: #fbe9e9;
+      --blue: #275d8c;
+      --purple: #644b8e;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(18, 22, 29, 0.07);
+      --shadow-lg: 0 22px 55px rgba(18, 22, 29, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, video { max-width: 100%; display: block; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+
+    /* Sticky Navbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(18, 22, 29, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.09);
+      color: #fff;
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 62px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      font-size: 14px;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, var(--accent-bright), var(--brick));
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 900;
+      color: #fff;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.82);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 11px;
+      border-radius: 7px;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-links a:hover {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      text-decoration: none;
+    }
+    .btn-print {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.15s, background 0.15s;
+    }
+    .btn-print:hover { background: var(--accent-bright); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: var(--dark);
+      color: #fff;
+      overflow: hidden;
+      padding: 64px 0 56px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url("assets/01_fachada_exterior.jpg") center/cover no-repeat;
+      opacity: 0.34;
+      transform: scale(1.03);
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, rgba(14,17,23,0.95) 0%, rgba(14,17,23,0.8) 55%, rgba(14,17,23,0.48) 100%);
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-bright);
+      margin-bottom: 14px;
+    }
+    .kicker::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: var(--accent-bright);
+    }
+    .hero h1 {
+      font-size: clamp(30px, 4.2vw, 48px);
+      line-height: 1.08;
+      margin: 0 0 16px;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+    }
+    .hero-lead {
+      font-size: 16px;
+      color: rgba(255,255,255,0.84);
+      margin: 0 0 26px;
+      max-width: 600px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.18s;
+      text-decoration: none !important;
+    }
+    .btn-primary { background: var(--accent-bright); color: #12161d; }
+    .btn-primary:hover { background: #e8a756; transform: translateY(-1px); }
+    .btn-ghost { background: rgba(255,255,255,0.09); color: #fff; border-color: rgba(255,255,255,0.22); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.16); }
+
+    .hero-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(22, 27, 36, 0.85);
+      box-shadow: var(--shadow-lg);
+    }
+    .hero-card img {
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      cursor: pointer;
+    }
+    .hero-card-cap {
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      color: rgba(255,255,255,0.8);
+    }
+    .hero-stats {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 34px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255,255,255,0.13);
+    }
+    .hero-stat {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.11);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .hero-stat-val { font-size: 20px; font-weight: 800; color: #fff; letter-spacing: -0.01em; }
+    .hero-stat-lbl { font-size: 12px; color: rgba(255,255,255,0.72); margin-top: 3px; }
+
+    /* Sections */
+    section.block { padding: 62px 0; border-bottom: 1px solid var(--border); }
+    section.block-dark { background: var(--dark); color: #fff; border-bottom-color: rgba(255,255,255,0.08); }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .sec-head h2 {
+      font-size: clamp(23px, 3vw, 33px);
+      margin: 4px 0 6px;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .sec-head p { margin: 0; color: var(--ink-soft); max-width: 680px; font-size: 14.5px; }
+    .block-dark .sec-head p { color: rgba(255,255,255,0.74); }
+    .sec-tag {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .block-dark .sec-tag { color: var(--accent-bright); }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .card-dark {
+      background: var(--dark-card);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    /* Video Section */
+    .video-shell {
+      display: grid;
+      grid-template-columns: 1.55fr 0.75fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .video-frame {
+      background: #090b0f;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.14);
+      box-shadow: var(--shadow-lg);
+    }
+    .video-frame video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      background: #000;
+    }
+    .chapter-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .chapter-btn {
+      width: 100%;
+      text-align: left;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #fff;
+      border-radius: 10px;
+      padding: 10px 13px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.16s;
+      font-size: 12.5px;
+    }
+    .chapter-btn:hover, .chapter-btn.active {
+      background: rgba(216, 150, 69, 0.2);
+      border-color: var(--accent-bright);
+    }
+    .chapter-time {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      color: var(--accent-bright);
+      font-weight: 700;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .render-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .render-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .render-img-wrap { position: relative; overflow: hidden; aspect-ratio: 16/10; background: #141820; }
+    .render-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s; }
+    .render-card:hover .render-img-wrap img { transform: scale(1.04); }
+    .render-pill {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(18, 22, 29, 0.86);
+      color: #f6dcb4;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid rgba(216,150,69,0.45);
+    }
+    .render-body { padding: 14px 16px; flex: 1; }
+    .render-body h3 { margin: 0 0 5px; font-size: 15px; }
+    .render-body p { margin: 0; font-size: 12.8px; color: var(--ink-soft); }
+
+    /* Interactive Floor Plans */
+    .floor-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 18px;
+    }
+    .floor-tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s;
+    }
+    .floor-tab:hover { border-color: var(--accent); }
+    .floor-tab.active {
+      background: var(--dark);
+      color: #fff;
+      border-color: var(--dark);
+      box-shadow: 0 6px 18px rgba(18,22,29,0.18);
+    }
+    .floor-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 15px;
+    }
+    .kpi-box .lbl { font-size: 11.5px; color: var(--ink-muted); font-weight: 600; }
+    .kpi-box .val { font-size: 15px; font-weight: 800; color: var(--ink); margin-top: 2px; }
+
+    .plan-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .svg-wrap {
+      background: #fbfaf7;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      overflow-x: auto;
+    }
+    .zone-rect { transition: opacity 0.16s, stroke-width 0.16s; cursor: pointer; }
+    .zone-rect:hover { opacity: 0.9; }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+    .floor-render-thumb {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      cursor: pointer;
+      position: relative;
+    }
+    .floor-render-thumb img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+    .floor-render-thumb span {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(18,22,29,0.82);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+    }
+    .zone-list-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .zone-chip {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 12.5px;
+      cursor: pointer;
+      text-align: left;
+      color: var(--ink-soft);
+      transition: all 0.14s;
+    }
+    .zone-chip:hover { border-color: var(--accent); color: var(--ink); }
+    .zone-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Engineering & Tables */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 600px; }
+    th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-muted); background: var(--surface-alt); }
+    tr.highlight-row { background: #fbf5ea; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    /* Cost Simulator */
+    .sim-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 22px; align-items: start; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 5px; color: var(--ink); }
+    .field select, .field input[type="range"] { width: 100%; }
+    .field select {
+      padding: 10px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .big-price { font-size: clamp(28px, 3.6vw, 40px); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .badge-ok { background: var(--green-soft); color: var(--green); }
+    .badge-warn { background: var(--accent-soft); color: var(--accent); }
+    .badge-bad { background: var(--red-soft); color: var(--red); }
+
+    .bar-row { margin-bottom: 10px; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 4px; gap: 10px; }
+    .bar-track { height: 8px; background: var(--surface-alt); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+
+    /* Hacks Grid */
+    .hacks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .hack-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .hack-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--dark);
+      color: var(--accent-bright);
+      font-weight: 800;
+      font-size: 12.5px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .hack-item h4 { margin: 0 0 4px; font-size: 14px; }
+    .hack-item p { margin: 0; font-size: 12.8px; color: var(--ink-soft); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(10, 12, 16, 0.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lb-box {
+      max-width: 1060px;
+      width: 100%;
+      position: relative;
+      color: #fff;
+    }
+    .lb-box img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #000;
+    }
+    .lb-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 12px;
+      font-size: 13.5px;
+    }
+    .lb-close, .lb-nav {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #fff;
+      border-radius: 9px;
+      padding: 8px 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lb-close:hover, .lb-nav:hover { background: var(--accent); border-color: var(--accent); }
+
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.72);
+      padding: 36px 0;
+      font-size: 13px;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .video-shell, .plan-layout, .sim-grid, .two-col { grid-template-columns: 1fr; }
+      .hero-stats, .floor-kpis { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .three-col { grid-template-columns: 1fr; }
+      .hacks-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .gallery-grid { grid-template-columns: 1fr; }
+      .hero { padding: 40px 0 36px; }
+      section.block { padding: 44px 0; }
+      .btn-print { display: none; }
+    }
+    @media print {
+      .topbar, .hero-actions, .chapter-list, .floor-tabs, .lightbox, #btn-print-top { display: none !important; }
+      section.block { break-inside: avoid; padding: 24px 0; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">HC</span>
+        <span>HUB CORPORATIVO BOGOTÁ</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#video">Video HD</a>
+        <a href="#renders">6 Renders</a>
+        <a href="#planos">Planos 5 Pisos</a>
+        <a href="#ingenieria">Parqueo &amp; Ascensor</a>
+        <a href="#simulador">Costos Modo Ahorro</a>
+        <a href="#finanzas">Rentabilidad &amp; Zonas</a>
+        <a href="#operacion">Operación &amp; Bares</a>
+      </nav>
+      <button id="btn-print-top" class="btn-print" onclick="window.print()">Imprimir / PDF</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">Dossier de Arquitectura, Ingeniería y Factibilidad · Bogotá 2026</div>
+          <h1>Edificio Boutique de Oficinas, Coworking, Sede HQ &amp; Rooftop</h1>
+          <p class="hero-lead">
+            Propuesta integral desarrollada bajo criterios de <strong>Ingeniería de Valor</strong> para transformar un presupuesto de <strong>$2.000 millones COP (~US$580.435)</strong> en un edificio rentable en Bogotá: tu sede corporativa, tu Fundación, un café-bar piloto y 2 pisos de renta empresarial, <strong>sin excavar sótano</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#video" class="btn btn-primary">▶ Ver Video Recorrido HD</a>
+            <a href="#planos" class="btn btn-ghost">🗺️ Explorar Planos Piso a Piso</a>
+            <a href="#simulador" class="btn btn-ghost">💰 Simulador de Costos</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/02_corte_arquitectonico.jpg" alt="Corte Arquitectónico 3D del Edificio 5 Niveles" onclick="openLightbox(1)" />
+          <div class="hero-card-cap">
+            <span><strong>Corte 3D Isométrico:</strong> 4 pisos + Rooftop + 3 duplicadores sin sótano</span>
+            <span style="color:var(--accent-bright); font-weight:700; cursor:pointer;" onclick="openLightbox(1)">Ampliar ↗</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-val">528 m² + 110 m²</div>
+          <div class="hero-stat-lbl">4 pisos cubiertos + Terraza Rooftop (Planta 12×11 m)</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">6 Carros · 14 Bicis</div>
+          <div class="hero-stat-lbl">Plataforma P1 + 3 Duplicadores (Ahorro &gt;$500M vs. sótano)</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">$1.905M – $1.995M</div>
+          <div class="hero-stat-lbl">Ruta A: Compra en Bogotá + Remodelación Boutique</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">~$17,3M COP / mes</div>
+          <div class="hero-stat-lbl">NOI Neto (10,3% E.A.) + Tu Sede HQ y Fundación gratis</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: VIDEO RECORRIDO HD -->
+  <section id="video" class="block block-dark">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">01 · Presentación Audiovisual</div>
+          <h2>Video Recorrido Arquitectónico HD</h2>
+          <p>Recorrido de 36 segundos por la fachada, el corte técnico sin sótano, cada nivel interior y el cierre financiero. Haz clic en cualquier capítulo para saltar directo a esa escena.</p>
+        </div>
+        <a href="assets/recorrido_arquitectonico.mp4" download="Hub_Corporativo_Bogota_Recorrido_HD.mp4" class="btn btn-ghost">⬇ Descargar Video MP4</a>
+      </div>
+
+      <div class="video-shell">
+        <div class="video-frame">
+          <video id="tour-video" controls playsinline preload="metadata" poster="assets/01_fachada_exterior.jpg">
+            <source src="assets/recorrido_arquitectonico.mp4" type="video/mp4" />
+            Tu navegador no soporta video HTML5. Puedes descargar el archivo MP4 arriba.
+          </video>
+        </div>
+        <div class="card-dark">
+          <div style="font-size:12px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-bright); margin-bottom:10px;">
+            Capítulos del Recorrido
+          </div>
+          <div class="chapter-list" id="video-chapters">
+            <button class="chapter-btn active" data-t="0"><span>Portada Ejecutiva del Proyecto</span><span class="chapter-time">0:00</span></button>
+            <button class="chapter-btn" data-t="3.4"><span>01 · Fachada Urbana Bogotá</span><span class="chapter-time">0:03</span></button>
+            <button class="chapter-btn" data-t="7.6"><span>02 · Corte 3D + Duplicadores</span><span class="chapter-time">0:08</span></button>
+            <button class="chapter-btn" data-t="12.2"><span>03 · Nivel 1: Café, Lobby y Parqueo</span><span class="chapter-time">0:12</span></button>
+            <button class="chapter-btn" data-t="16.4"><span>04 · Niveles 2–3: Coworking y Suites</span><span class="chapter-time">0:16</span></button>
+            <button class="chapter-btn" data-t="20.6"><span>05 · Nivel 4: Tu HQ y Fundación</span><span class="chapter-time">0:21</span></button>
+            <button class="chapter-btn" data-t="24.8"><span>06 · Nivel 5: Rooftop Bar &amp; Eventos</span><span class="chapter-time">0:25</span></button>
+            <button class="chapter-btn" data-t="29.3"><span>07 · Resumen de Viabilidad</span><span class="chapter-time">0:29</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: 6 ARCHITECTURAL RENDERS -->
+  <section id="renders" class="block">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">02 · Visualización Arquitectónica 3D</div>
+          <h2>Galería Completa de Renders (6 Vistas)</h2>
+          <p>Estética contemporánea de Bogotá (ladrillo prensado, concreto a la vista, perfilería negra, vidrio acústico y madera cálida) diseñada específicamente para construirse en Modo Ahorro. Haz clic en cualquier imagen para verla en pantalla completa.</p>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: INTERACTIVE FLOOR PLANS -->
+  <section id="planos" class="block" style="background: var(--surface-alt);">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">03 · Planimetría Arquitectónica y Operación</div>
+          <h2>Diseño Completo Piso por Piso (Escala 12 × 11 m)</h2>
+          <p>Lote tipo de <strong>12 × 16 m (192 m²)</strong> con 1,5 m de antejardín y 3,5 m de patio posterior verde (ventilación cruzada natural sin aire acondicionado). Selecciona un nivel y haz clic en cualquier espacio del plano para inspeccionar medidas, funcionamiento diario y truco de ahorro.</p>
+        </div>
+      </div>
+
+      <div class="floor-tabs" id="floor-tabs">
+        <button class="floor-tab active" data-floor="1">Nivel 1 · Café, Lobby &amp; Parqueo</button>
+        <button class="floor-tab" data-floor="2">Nivel 2 · Coworking &amp; Salas</button>
+        <button class="floor-tab" data-floor="3">Nivel 3 · 4 Suites Privadas</button>
+        <button class="floor-tab" data-floor="4">Nivel 4 · Tu HQ &amp; Fundación</button>
+        <button class="floor-tab" data-floor="5">Nivel 5 · Rooftop Bar &amp; Eventos</button>
+      </div>
+
+      <div class="floor-kpis" id="floor-kpis"></div>
+
+      <div class="plan-layout">
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:12px; flex-wrap:wrap;">
+            <div>
+              <h3 id="floor-title" style="margin:0; font-size:17px;"></h3>
+              <p id="floor-subtitle" style="margin:3px 0 0; font-size:12.5px; color:var(--ink-soft);"></p>
+            </div>
+            <span class="mono" style="font-size:11.5px; background:var(--surface-alt); padding:5px 9px; border-radius:6px; border:1px solid var(--border);">Planta 12,0 × 11,0 m = 132 m²</span>
+          </div>
+
+          <div class="svg-wrap">
+            <svg id="blueprint-svg" viewBox="0 0 660 630" style="width:100%; min-width:310px; height:auto; display:block;" role="img" aria-label="Plano arquitectónico a escala"></svg>
+          </div>
+
+          <div class="legend">
+            <span><i style="background:#275d8c"></i>Renta / Negocio</span>
+            <span><i style="background:#1f7a53"></i>Parqueo / Movilidad</span>
+            <span><i style="background:#644b8e"></i>Tu HQ / Fundación</span>
+            <span><i style="background:#767f8c"></i>Núcleo Fijo Apilado (Ascensor/Escalera/Baños)</span>
+            <span><i style="background:#b8742a"></i>Café / Amenidades / Rooftop</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom:14px;">
+            <div class="floor-render-thumb" id="floor-render-box">
+              <img id="floor-render-img" src="assets/03_nivel1_cafe_lobby_parqueo.jpg" alt="Render del nivel seleccionado" />
+              <span>Ver render grande ↗</span>
+            </div>
+            <div id="zone-inspector"></div>
+          </div>
+
+          <div class="card">
+            <div style="font-size:11.5px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-muted);">
+              Espacios de este nivel (clic para inspeccionar)
+            </div>
+            <div class="zone-list-grid" id="zone-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: PARKING & ELEVATOR ENGINEERING -->
+  <section id="ingenieria" class="block">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">04 · Decisiones Críticas de Ingeniería</div>
+          <h2>Parqueadero Sin Sótano &amp; Guía Real de Ascensor</h2>
+          <p>Las dos decisiones que definen si el proyecto es rentable o se queda sin presupuesto antes de terminar obra gris.</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-bottom:24px;">
+        <div class="card" style="border-left:4px solid var(--red);">
+          <div class="badge badge-bad" style="margin-bottom:10px;">❌ Por qué NO hacer Sótano</div>
+          <h3 style="margin:0 0 8px;">Sótano Excavado en Bogotá / Funza</h3>
+          <p style="font-size:13.5px; color:var(--ink-soft); margin:0 0 12px;">
+            Excavación + pantallas/pilotes por suelos blandos y nivel freático alto + impermeabilización + extracción de monóxido + rampa vehicular cuesta <strong>$2,5M – $3,8M / m²</strong>. En un lote de 190–250 m², la sola rampa desperdicia ~35% de la planta: <strong>cada cupo sale costando $110M – $160M COP por carro</strong> (~$540M+ en total).
+          </p>
+        </div>
+        <div class="card" style="border-left:4px solid var(--green);">
+          <div class="badge badge-ok" style="margin-bottom:10px;">🏆 Solución Ganadora (POT Decreto 555)</div>
+          <h3 style="margin:0 0 8px;">Plataforma Piso 1 (3,80 m libres) + 3 Duplicadores</h3>
+          <p style="font-size:13.5px; color:var(--ink-soft); margin:0 0 12px;">
+            El POT de Bogotá eliminó mínimos excesivos de carros en zonas con transporte público y exige bicicleteros, cupo PMR y preinstalación EV. Con <strong>3 duplicadores hidráulicos de 2,7 t ($16M c/u instalados)</strong> parqueas <strong>6 carros + 5 motos + 14 bicis + 1 cargador EV</strong> por solo <strong>~$58M totales</strong>. ¡Ahorras más de <strong>$480M</strong>!
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+          <div>
+            <h3 style="margin:0;">¿Se pone Ascensor? Comparativa de Precios Reales en Colombia (2026)</h3>
+            <p style="margin:4px 0 0; font-size:13px; color:var(--ink-soft);"><strong>Respuesta: SÍ.</strong> Lo exige la accesibilidad (Ley 361/1997 + POT Bogotá) y es indispensable para cobrar bien las suites del Piso 3, tu HQ en Piso 4 y los eventos del Rooftop (P5).</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Alternativa de Transporte Vertical</th>
+                <th>Equipo + Montaje</th>
+                <th>Obra Civil / Foso</th>
+                <th>Capacidad y Velocidad</th>
+                <th>Mant. Mensual</th>
+                <th>Recomendación Técnica</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Plataforma Vertical PMR Cerrada</strong><br><span style="font-size:11.5px; color:var(--ink-muted);">4 paradas · Norma NTC 5926-4</span></td>
+                <td class="mono"><strong>$75M – $105M</strong></td>
+                <td>Foso mínimo 15–20 cm ($12M–$20M)</td>
+                <td>300–385 kg · 0,15 m/s (lenta)</td>
+                <td class="mono">$300K – $450K</td>
+                <td>Opción más económica que cumple ley. Ideal si remodelas casa de 3–4 pisos sin poder excavar foso.</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong style="color:var(--accent);">2. 🏆 Ascensor MRL Comercial Estándar (5 Paradas)</strong><br><span style="font-size:11.5px; color:var(--ink-soft);">Sin cuarto de máquinas · NTC 5926-1 · Hasta Rooftop</span></td>
+                <td class="mono"><strong style="color:var(--accent);">$145M – $175M</strong><br><span style="font-size:11px;">(4 paradas: $130M–$155M)</span></td>
+                <td>Foso 1,20 m + ducto 1,80×1,80 m ($25M obra nueva / $35M torre)</td>
+                <td>450 kg (6 pers.) · 0,63–1,0 m/s</td>
+                <td class="mono">$450K – $650K</td>
+                <td><strong>Mejor relación costo-valor.</strong> Subirlo al Rooftop solo agrega ~$18M y dispara el alquiler de eventos + valorización.</td>
+              </tr>
+              <tr>
+                <td><strong>3. Ascensor MRL Marca Premium</strong><br><span style="font-size:11.5px; color:var(--ink-muted);">Otis / Schindler / Kone · 5 paradas</span></td>
+                <td class="mono"><strong>$195M – $240M</strong></td>
+                <td>Foso 1,20 m + ducto estructural ($25M–$45M)</td>
+                <td>450–630 kg (6–8 pers.) · 1,0 m/s</td>
+                <td class="mono">$650K – $900K</td>
+                <td>Gran respaldo corporativo, pero encarece innecesariamente un edificio boutique de $2.000M.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin:12px 0 0; font-size:12.5px; color:var(--ink-soft);">
+          <strong>Extras obligatorios incluidos en el simulador:</strong> acometida trifásica RETIE (~$8M), certificación inicial ONAC NTC 5926 (~$2,5M) y lector biométrico/RFID en cabina para bloquear tu Piso 4 (~$3,5M).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: VALUE ENGINEERING COST SIMULATOR -->
+  <section id="simulador" class="block" style="background: var(--surface-alt);">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">05 · Presupuesto "Así de Bonito al Menor Costo Posible"</div>
+          <h2>Simulador Interactivo de Costos + 10 Hacks de Ahorro</h2>
+          <p>Ajusta cada variable para ver el costo mínimo real en Bogotá (COP y USD a TRM $3.445,69) sin sacrificar la estética arquitectónica de los renders.</p>
+        </div>
+      </div>
+
+      <div class="sim-grid">
+        <div class="card">
+          <h3 style="margin:0 0 14px; font-size:16px;">Configura tu Escenario</h3>
+
+          <div class="field">
+            <label for="cfg-mode">1. Modalidad de Inversión</label>
+            <select id="cfg-mode">
+              <option value="remodel" selected>🏆 Remodelación Boutique Bogotá (Compra casa/edif. 340 m² + obra)</option>
+              <option value="new_prog">🏗️ Obra Nueva Progresiva (3 Pisos + Rooftop, 396 m² — SIN lote)</option>
+              <option value="new_full">🏢 Obra Nueva Completa (4 Pisos + Rooftop, 528 m² + terraza — SIN lote)</option>
+              <option value="new_with_lot">📦 Obra Nueva Completa CON Lote Bogotá (~$950M) incluido</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="cfg-elevator">2. Transporte Vertical (Ascensor)</label>
+            <select id="cfg-elevator">
+              <option value="pmr">Plataforma Vertical PMR cerrada 4 paradas ($94M)</option>
+              <option value="mrl4">Ascensor MRL Comercial estándar 4 paradas ($156M–$168M)</option>
+              <option value="mrl5" selected>🏆 Ascensor MRL Comercial 5 paradas hasta Rooftop ($176M–$184M)</option>
+              <option value="premium5">Ascensor MRL Marca Premium 5 paradas — Otis/Schindler ($225M–$240M)</option>
+              <option value="duct_only">Solo dejar ducto previsto e instalar ascensor en Año 2 ($18M)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="cfg-finish">3. Estrategia Constructiva y Acabados</label>
+            <select id="cfg-finish">
+              <option value="value" selected>🏆 Modo Ahorro Inteligente (Los 10 Hacks de los Renders)</option>
+              <option value="standard">Acabado Corporativo Tradicional (Pañete, cielo raso, porcelanato, pérgola motorizada)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="cfg-parking">4. Solución de Parqueadero</label>
+            <select id="cfg-parking">
+              <option value="stackers3" selected>🏆 Plataforma P1 + 3 Duplicadores (6 carros + 5 motos + 14 bicis)</option>
+              <option value="stackers1">Plataforma P1 + 1 Duplicador inicial (4 carros; sumar otros 2 luego)</option>
+              <option value="basement">❌ Sótano Tradicional Excavado (comparación de sobrecosto)</option>
+            </select>
+          </div>
+
+          <div class="field" style="margin-bottom:0;">
+            <label for="cfg-mgmt">5. Esquema de Contratación de Obra</label>
+            <select id="cfg-mgmt">
+              <option value="delegated" selected>🏆 Administración Delegada + Compra Directa + Interventoría (-12%)</option>
+              <option value="turnkey">Constructora Llave en Mano (AIU 23%)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; padding-bottom:16px; border-bottom:1px solid var(--border);">
+            <div>
+              <div style="font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-muted);">Inversión Total Estimada</div>
+              <div id="calc-total-cop" class="big-price"></div>
+              <div id="calc-total-usd" class="mono" style="font-size:12.5px; color:var(--ink-soft); margin-top:4px;"></div>
+            </div>
+            <div id="calc-badge" class="badge badge-ok"></div>
+          </div>
+
+          <div class="three-col" style="margin:16px 0;">
+            <div style="background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:11px 13px;">
+              <div style="font-size:11.5px; color:var(--ink-muted);">Solo Obra + Equipos</div>
+              <div id="calc-obra-only" class="mono" style="font-size:15px; font-weight:800; margin-top:2px;"></div>
+            </div>
+            <div style="background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:11px 13px;">
+              <div style="font-size:11.5px; color:var(--ink-muted);">Costo Obra / m²</div>
+              <div id="calc-per-m2" class="mono" style="font-size:15px; font-weight:800; margin-top:2px;"></div>
+            </div>
+            <div style="background:var(--green-soft); border:1px solid rgba(31,122,83,0.22); border-radius:10px; padding:11px 13px;">
+              <div style="font-size:11.5px; color:var(--green); font-weight:700;">Ahorro vs. Tradicional</div>
+              <div id="calc-savings" class="mono" style="font-size:15px; font-weight:800; color:var(--green); margin-top:2px;"></div>
+            </div>
+          </div>
+
+          <div style="font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-muted); margin-bottom:10px;">
+            Desglose por Capítulos
+          </div>
+          <div id="calc-bars"></div>
+
+          <div id="calc-verdict" style="margin-top:14px; padding:12px 14px; border-radius:10px; background:var(--bg); border:1px solid var(--border); font-size:13px;"></div>
+        </div>
+      </div>
+
+      <!-- 10 Value Engineering Hacks -->
+      <div style="margin-top:34px;">
+        <h3 style="margin:0 0 6px; font-size:20px;">Los 10 Hacks de Ingeniería de Valor (Mismo Look de Revista, 30%–40% Menos Costo)</h3>
+        <p style="margin:0; font-size:13.5px; color:var(--ink-soft);">Cómo se construye exactamente lo que muestran los 6 renders sin desperdiciar un solo peso:</p>
+        <div class="hacks-grid">
+          <div class="hack-item"><div class="hack-num">01</div><div><h4>Concreto Reforzado con Formaleta Limpia</h4><p>Más económico que acero + steel deck en Bogotá ($700K–$1M/m² en estructura) y deja los techos en concreto a la vista: <strong>$0 en pañete, estuco y pintura de techo</strong>.</p></div></div>
+          <div class="hack-item"><div class="hack-num">02</div><div><h4>Tubería Eléctrica EMT Negra a la Vista</h4><p>Cero regatas en placas ni muros; estética loft moderna y ahorro de ~25% en instalación eléctrica más mantenimiento inmediato.</p></div></div>
+          <div class="hack-item"><div class="hack-num">03</div><div><h4>Ladrillo Prensado a la Vista + Hidrofugante</h4><p>Estética icónica de Bogotá sin volver a pintar fachadas cada 3 años. Cero mantenimiento pesado y alta durabilidad.</p></div></div>
+          <div class="hack-item"><div class="hack-num">04</div><div><h4>Drywall Doble Acústico con Lana Mineral</h4><p>Entre suites y salas: aísla más ruido que ladrillo simple, pesa 30% menos (ahorra acero en cimentación) y permite unir oficinas en 1 día.</p></div></div>
+          <div class="hack-item"><div class="hack-num">05</div><div><h4>Aluminio Arquitectónico Negro Mate Nacional</h4><p>Simula ventanería industrial de hierro a mitad de precio. Vidrio laminado acústico 5+5 solo donde hay ruido (fachada y frentes de suites).</p></div></div>
+          <div class="hack-item"><div class="hack-num">06</div><div><h4>Concreto Afinado Sellado + Piso SPC Roble</h4><p>Concreto sellado con poliuretano mate ($65K/m²) en café/pasillos y SPC tráfico comercial ($110K/m²) en oficinas en vez de microcemento o madera maciza ($250K–$350K/m²).</p></div></div>
+          <div class="hack-item"><div class="hack-num">07</div><div><h4>Bafles de Madera Solo en el 30% del Techo</h4><p>Listones en pino inmunizado/MDF enchapado solo sobre mesas principales y dirección; el 70% restante luce concreto visto. Ahorro del 60%.</p></div></div>
+          <div class="hack-item"><div class="hack-num">08</div><div><h4>Pérgola Fija en Tubo Negro + WPC + Policarbonato</h4><p>Cuesta $28M–$36M vs. $90M+ de una pérgola bioclimática motorizada importada, protege igual de la lluvia bogotana y luce idéntica al render.</p></div></div>
+          <div class="hack-item"><div class="hack-num">09</div><div><h4>Phone Booths y Mesas con Proveedor Local</h4><p>2 cabinas acústicas construidas en obra ($6M vs. $28M importadas) y mesas largas locales en tubo negro + melamina 30 mm ($1,2M c/u).</p></div></div>
+          <div class="hack-item"><div class="hack-num">10</div><div><h4>Administración Delegada + Compra Directa</h4><p>Residente de obra + interventoría externa (3%–4%) + compra directa de concreto, acero, ladrillo y equipos: ahorra 12%–16% vs. llave en mano.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: FINANCIAL ROI & LOCATION ANALYSIS -->
+  <section id="finanzas" class="block">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">06 · Factibilidad Financiera &amp; Selección de Predio</div>
+          <h2>Rentabilidad Mensual y Diagnóstico: Funza vs. Bogotá</h2>
+          <p>Mueve el deslizador de ocupación para hacer pruebas de estrés al flujo de caja mensual y compara por qué Bogotá duplica la rentabilidad frente al lote de Funza.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Cashflow Stress Test -->
+      <div class="card" style="margin-bottom:24px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:16px;">
+          <div>
+            <h3 style="margin:0;">Modelo de Flujo de Caja Mensual (Ruta A: Remodelación Boutique $1.995M en Bogotá)</h3>
+            <p style="margin:3px 0 0; font-size:12.5px; color:var(--ink-soft);">Ajusta la ocupación promedio del Coworking y las Suites Privadas:</p>
+          </div>
+          <div style="min-width:240px;">
+            <div style="display:flex; justify-content:space-between; font-size:12.5px; font-weight:700; margin-bottom:4px;">
+              <span>Nivel de Ocupación</span>
+              <span id="occ-label" class="mono" style="color:var(--accent);">80% (Base Realista)</span>
+            </div>
+            <input id="occ-slider" type="range" min="55" max="95" step="5" value="80" style="width:100%; accent-color:var(--accent);" />
+          </div>
+        </div>
+
+        <div class="two-col" style="align-items:center;">
+          <div class="table-wrap">
+            <table style="min-width:400px;">
+              <thead>
+                <tr><th>Unidad de Ingreso</th><th>Base de Cálculo</th><th style="text-align:right;">Mensual (COP)</th></tr>
+              </thead>
+              <tbody id="fin-table-body"></tbody>
+            </table>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+            <div style="background:var(--dark); color:#fff; border-radius:12px; padding:16px;">
+              <div style="font-size:11.5px; color:rgba(255,255,255,0.7);">Utilidad Neta Mensual (NOI)</div>
+              <div id="fin-noi-mes" class="mono" style="font-size:22px; font-weight:800; color:var(--accent-bright); margin-top:4px;"></div>
+              <div id="fin-noi-ano" style="font-size:12px; color:rgba(255,255,255,0.72); margin-top:4px;"></div>
+            </div>
+            <div style="background:var(--green-soft); border:1px solid rgba(31,122,83,0.22); border-radius:12px; padding:16px;">
+              <div style="font-size:11.5px; color:var(--green); font-weight:700;">Cap Rate Neto (Efectivo)</div>
+              <div id="fin-cap" class="mono" style="font-size:22px; font-weight:800; color:var(--green); margin-top:4px;"></div>
+              <div id="fin-total-ret" style="font-size:12px; color:var(--ink-soft); margin-top:4px;"></div>
+            </div>
+            <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:14px; grid-column:1 / -1;">
+              <div style="font-size:12.5px; color:var(--ink-soft);">
+                <strong>Beneficio adicional no contado arriba:</strong> Tu oficina HQ + Fundación en el Piso 4 te ahorran <strong>~$4,5M/mes ($54M/año)</strong> en arriendo externo, más una valorización histórica del activo en Bogotá de <strong>+6% a +8% E.A.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location Verdict: Funza vs Bogota -->
+      <div class="two-col">
+        <div class="card" style="border-top:4px solid var(--red);">
+          <div class="badge badge-bad" style="margin-bottom:10px;">Diagnóstico del Lote Evaluado</div>
+          <h3 style="margin:0 0 8px;">Lote en Funza — Fincaraíz #194496126 ($800M)</h3>
+          <p style="font-size:13px; color:var(--ink-soft); margin:0 0 10px;">
+            <strong>Barrio México, Funza · 470 m² (10 × 50 m) · Estrato 2 · Casa 158 m² + Aljibe · Hasta 4 pisos.</strong>
+          </p>
+          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--ink-soft); space-y:6px;">
+            <li><strong>Mercado corporativo bajo:</strong> Estrato 2 residencial no soporta tarifas de coworking ni suites B2B de Bogotá.</li>
+            <li><strong>Lote "chorizo" (10 m frente):</strong> Mala geometría para parqueo e iluminación en oficinas profundas.</li>
+            <li><strong>Aljibe = nivel freático altísimo:</strong> Hacer sótano ahí sería financieramente inviable.</li>
+            <li><strong>Desbalance de caja:</strong> Te consume ~$870M antes de construir; solo alcanzaría caja para ~255 m² dejando medio lote vacío.</li>
+          </ul>
+          <p style="margin:12px 0 0; font-size:12.5px; background:var(--bg); padding:10px; border-radius:8px;">
+            <em>*Nota:* Ese lote sí serviría para apartaestudios universitarios (U. de Cundinamarca) + locales de comida en P1, pero <strong>NO</strong> para tu edificio de oficinas/coworking.</em>
+          </p>
+        </div>
+
+        <div class="card" style="border-top:4px solid var(--green);">
+          <div class="badge badge-ok" style="margin-bottom:10px;">Ubicaciones Ganadoras en Bogotá</div>
+          <h3 style="margin:0 0 8px;">Top 4 Zonas para Buscar Predio Hoy</h3>
+          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--ink-soft);">
+            <li style="margin-bottom:8px;"><strong>🥇 Distrito Creativo San Felipe (Barrios Unidos):</strong> Máxima valorización, epicentro de agencias, startups y gastronomía. Casas/bodegas remodelables: <strong>$1.250M – $1.600M</strong>.</li>
+            <li style="margin-bottom:8px;"><strong>🥈 Teusaquillo (La Soledad, Palermo, Parkway, Galerías):</strong> Casas comerciales y edificios de 3–4 pisos en <strong>$1.250M – $1.700M</strong> con conectividad brutal (NQS, Cll 26, Cll 45, Cll 53).</li>
+            <li style="margin-bottom:8px;"><strong>🥉 Barrios Unidos (Alcázares, San Fernando, Colombia):</strong> Mejor precio de lote en Bogotá ($4,5M–$6,5M/m²) si eliges Ruta B (Obra Nueva).</li>
+            <li style="margin-bottom:8px;"><strong>4. Quinta Camacho / Chapinero Central:</strong> Máximo prestigio corporativo (verificar que NO sea Bien de Interés Cultural rígido).</li>
+          </ul>
+          <div style="margin-top:12px; padding:10px 12px; border-radius:8px; background:var(--green-soft); font-size:12.5px; color:var(--ink);">
+            <strong>Paso obligatorio antes de ofertar:</strong> Verifica el uso de suelo del predio por CHIP o dirección en el visor oficial <a href="https://sinu.sdp.gov.co/visor/" target="_blank" rel="noopener" style="font-weight:800; color:var(--green);">SINUPOT Bogotá ↗</a>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: DAILY OPERATION, LEGAL & HOLDING ROADMAP -->
+  <section id="operacion" class="block" style="background: var(--surface-alt);">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">07 · Operación, Estructura Legal &amp; Visión de Holding</div>
+          <h2>Cómo Opera Día a Día y Conecta con tus Bares y Fundación</h2>
+          <p>Un edificio pensado para funcionar como reloj suizo y convertirse en la plataforma que financia tus tabernas en Bogotá y Neiva y respalda tu Fundación.</p>
+        </div>
+      </div>
+
+      <div class="three-col" style="margin-bottom:24px;">
+        <div class="card">
+          <div class="sec-tag">06:30 – 12:30</div>
+          <h4 style="margin:6px 0;">Mañana Corporativa &amp; Café</h4>
+          <p style="font-size:13px; color:var(--ink-soft); margin:0;">El Café P1 abre a la calle sin cruzar la recepción. Tu equipo estaciona en Duplicador #3 y sube por biometría a P4. Coworking (P2) y Suites (P3) trabajan con fibra dual y VLANs independientes.</p>
+        </div>
+        <div class="card">
+          <div class="sec-tag">12:30 – 17:30</div>
+          <h4 style="margin:6px 0;">Almuerzo, Juntas &amp; Fundación</h4>
+          <p style="font-size:13px; color:var(--ink-soft); margin:0;">Miembros almuerzan en el Café o el Rooftop P5. En tu Piso 4 recibes socios, proveedores de bares y aliados de tu Fundación con total confidencialidad (acceso remoto desde recepción o celular).</p>
+        </div>
+        <div class="card">
+          <div class="sec-tag">17:30 – 22:00</div>
+          <h4 style="margin:6px 0;">After-Office &amp; Eventos Rooftop</h4>
+          <p style="font-size:13px; color:var(--ink-soft); margin:0;">A las 6 p.m. se bloquean accesos a P2, P3 y P4. El Café P1 opera en modo barra-taberna y los asistentes de eventos suben directo del Lobby al Nivel 5 en ascensor sin pisar ninguna oficina.</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Estructura Jurídica &amp; Trámites (Sin Perder Dinero)</h3>
+          <ul style="margin:0; padding-left:18px; font-size:13px; color:var(--ink-soft);">
+            <li style="margin-bottom:7px;"><strong>NO hagas Propiedad Horizontal (PH):</strong> Al ser un solo dueño arrendando espacios, evitas gastos notariales, reglamentos de copropiedad y matrículas separadas.</li>
+            <li style="margin-bottom:7px;"><strong>Contratos de Membresía / Servicios Integrados:</strong> Operas vía S.A.S. Operadora facturando espacio + internet + aseo + salas. Mayor rentabilidad y sin riesgo de "prima comercial".</li>
+            <li style="margin-bottom:7px;"><strong>Licencia Curaduría Urbana:</strong> En Remodelación (Ruta A) trámite de Modificación/Adecuación (2–3 meses); en Obra Nueva (Ruta B) licencia NSR-10 + delineación urbana (3–5 meses).</li>
+            <li><strong>Certificaciones al abrir:</strong> RETIE (eléctrico), ONAC / NTC 5926 (ascensor), Bomberos/Sanidad y Sayco &amp; Acinpro para música en Café y Rooftop.</li>
+          </ul>
+        </div>
+
+        <div class="card" style="background:var(--dark); color:#fff; border-color:rgba(255,255,255,0.12);">
+          <div class="sec-tag" style="color:var(--accent-bright);">Hoja de Ruta de tus Metas (3 Fases)</div>
+          <h3 style="margin:6px 0 12px;">Del Edificio Hub a tu Grupo Empresarial</h3>
+          <div style="font-size:13px; color:rgba(255,255,255,0.82); display:flex; flex-direction:column; gap:10px;">
+            <div style="padding:10px 12px; border-radius:9px; background:rgba(255,255,255,0.06); border-left:3px solid var(--accent-bright);">
+              <strong>Fase 1 (Año 1): Hub Corporativo Bogotá</strong> — Compras/remodelas en Bogotá, estabilizas ~$17M/mes netos y pruebas tu concepto de barra en Piso 1 y Rooftop <strong>sin pagar arriendo a terceros</strong>.
+            </div>
+            <div style="padding:10px 12px; border-radius:9px; background:rgba(255,255,255,0.06); border-left:3px solid var(--accent-bright);">
+              <strong>Fase 2 (Año 2–3): Tabernas / Bares en Bogotá y Neiva</strong> — Con la receta validada y el flujo fijo del edificio, abres tabernas propias en zonas clave de Bogotá (Chapinero/Parkway) y <strong>Neiva</strong> (El Altico / Av. La Toma / Malecón, donde el montaje es mucho más accesible: $180M–$300M).
+            </div>
+            <div style="padding:10px 12px; border-radius:9px; background:rgba(255,255,255,0.06); border-left:3px solid var(--accent-bright);">
+              <strong>Fase 3 (Año 3+): Consolidación Holding &amp; Fundación</strong> — Tu Piso 4 dirige todas las unidades de negocio y tu Fundación (ESAL / RTE) opera desde una sede corporativa real que atrae aliados y donantes.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <div>
+        <strong style="color:#fff;">HUB CORPORATIVO BOUTIQUE BOGOTÁ</strong> · Dossier de Pre-Factibilidad Arquitectónica, Ingeniería y Financiera (COP 2026 · TRM $3.445,69).
+      </div>
+      <div style="font-size:12px;">Documento conceptual para evaluación de inversión, búsqueda de predio y diseño definitivo con curaduría e ingeniería NSR-10.</div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-box">
+      <img id="lb-img" src="" alt="Render ampliado" />
+      <div class="lb-bar">
+        <div>
+          <strong id="lb-title" style="color:#fff;"></strong>
+          <div id="lb-desc" style="font-size:12.5px; color:rgba(255,255,255,0.75);"></div>
+        </div>
+        <div style="display:flex; gap:8px; flex-shrink:0;">
+          <button class="lb-nav" onclick="stepLightbox(-1)">← Anterior</button>
+          <button class="lb-nav" onclick="stepLightbox(1)">Siguiente →</button>
+          <button class="lb-close" onclick="closeLightbox()">✕ Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ================= 6 RENDERS DATA =================
+    const RENDERS = [
+      {
+        src: "assets/01_fachada_exterior.jpg",
+        tag: "01 · EXTERIOR",
+        title: "Fachada Urbana Boutique (Lote 12 m Frente)",
+        desc: "Ladrillo prensado, concreto a la vista, perfilería negra, jardineras colgantes, café-bar abierto en Piso 1 y portón vehicular minimalista."
+      },
+      {
+        src: "assets/02_corte_arquitectonico.jpg",
+        tag: "02 · CORTE 3D",
+        title: "Sección Isométrica — 5 Niveles + Duplicadores",
+        desc: "Visualización completa de la separación vertical: P1 Café/Lobby/3 Duplicadores (6 carros), P2 Coworking, P3 Suites, P4 HQ/Fundación y P5 Rooftop."
+      },
+      {
+        src: "assets/03_nivel1_cafe_lobby_parqueo.jpg",
+        tag: "03 · NIVEL 1",
+        title: "Planta Baja: Café-Bar, Biometría y Duplicadores",
+        desc: "Altura libre de 3,80 m, barra de café/after-office a la calle, recepción con torniquete biométrico, ascensor panorámico y bahía con elevador de carros, bicis y cargador EV."
+      },
+      {
+        src: "assets/04_nivel2_3_coworking_suites.jpg",
+        tag: "04 · NIVELES 2–3",
+        title: "Interior Coworking y Suites Privadas Acústicas",
+        desc: "Mesas colaborativas en roble, techo en concreto visto con tubería EMT negra y bafles de madera, y suites separadas por vidrio laminado acústico."
+      },
+      {
+        src: "assets/05_nivel4_hq_fundacion.jpg",
+        tag: "05 · NIVEL 4",
+        title: "Tu Sede Corporativa (HQ) y Ala Fundación",
+        desc: "Acceso restringido exclusivo: despacho de dirección en madera nogal, sala de estar ejecutiva y sala de juntas en vidrio mirando a los Cerros Orientales."
+      },
+      {
+        src: "assets/06_nivel5_rooftop_lounge.jpg",
+        tag: "06 · NIVEL 5",
+        title: "Rooftop Lounge, Barra Bar y Eventos",
+        desc: "Terraza de 110 m² con pérgola metálica + WPC, chimenea a gas, barra retroiluminada y vista panorámica a los Cerros Orientales de Bogotá."
+      }
+    ];
+
+    // Render Gallery Grid
+    document.getElementById("gallery-grid").innerHTML = RENDERS.map((r, i) => `
+      <article class="render-card" onclick="openLightbox(${i})">
+        <div class="render-img-wrap">
+          <img src="${r.src}" alt="${r.title}" loading="lazy" />
+          <span class="render-pill">${r.tag}</span>
+        </div>
+        <div class="render-body">
+          <h3>${r.title}</h3>
+          <p>${r.desc}</p>
+        </div>
+      </article>
+    `).join("");
+
+    // Lightbox logic
+    let lbIndex = 0;
+    function openLightbox(idx) {
+      lbIndex = idx;
+      const r = RENDERS[lbIndex];
+      document.getElementById("lb-img").src = r.src;
+      document.getElementById("lb-title").textContent = r.tag + " — " + r.title;
+      document.getElementById("lb-desc").textContent = r.desc;
+      document.getElementById("lightbox").classList.add("open");
+    }
+    function closeLightbox() { document.getElementById("lightbox").classList.remove("open"); }
+    function stepLightbox(dir) { openLightbox((lbIndex + dir + RENDERS.length) % RENDERS.length); }
+    document.addEventListener("keydown", e => {
+      if (!document.getElementById("lightbox").classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") stepLightbox(1);
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+    });
+
+    // Video chapter controls
+    const videoEl = document.getElementById("tour-video");
+    document.querySelectorAll(".chapter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".chapter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        videoEl.currentTime = parseFloat(btn.dataset.t);
+        videoEl.play().catch(() => {});
+      });
+    });
+
+    // ================= INTERACTIVE FLOOR PLANS =================
+    const PX = 45, OX = 60, OY = 70;
+    const CAT = {
+      rent: { fill: "#275d8c", badge: "Renta / Negocio" },
+      park: { fill: "#1f7a53", badge: "Parqueo / Movilidad" },
+      hq:   { fill: "#644b8e", badge: "Tu HQ / Fundación" },
+      core: { fill: "#767f8c", badge: "Núcleo Fijo Vertical" },
+      hosp: { fill: "#b8742a", badge: "Hospitalidad / Amenidad" }
+    };
+
+    const FLOORS = {
+      1: {
+        renderIdx: 2,
+        title: "Nivel 1 (Planta Baja · Cota ±0,00 m)",
+        subtitle: "Altura libre 3,80 m para duplicadores · Sin sótano · Fachada viva a la calle",
+        kpis: [
+          { lbl: "Área Cubierta", val: "132 m²" },
+          { lbl: "Altura Libre", val: "3,80 m" },
+          { lbl: "Parqueo Total", val: "6 Carros + 5 Motos + 14 Bicis" },
+          { lbl: "Ingreso Estimado", val: "$3,8M – $4,5M/mes (Café)" }
+        ],
+        zones: [
+          { id: "p1-bano", x: 0, y: 0, w: 2.8, h: 4.0, cat: "core", name: "Baño PMR + Bodega + Basuras", area: "11 m²", dims: "2,8 × 4,0 m", role: "Soporte sanitario y técnico apilado", how: "Baño universal PMR para el café, cuarto de basuras ventilado al patio posterior, bodega y cuarto técnico (tanque reserva, bomba y tableros RETIE).", saving: "Apilar todos los baños del P1 al P5 en esta misma columna ahorra hasta 40% en red hidrosanitaria." },
+          { id: "p1-core", x: 2.8, y: 0, w: 4.2, h: 4.0, cat: "core", name: "Ascensor + Escalera", area: "17 m²", dims: "4,2 × 4,0 m", role: "Núcleo vertical fijo (pisos 1 a 5)", how: "Ascensor MRL de 6 personas con foso 1,20 m y control RFID por piso + escalera NSR-10 en U.", saving: "Escalera en concreto a la vista con baranda en tubo negro mate; cero enchapes costosos." },
+          { id: "p1-cafe", x: 0, y: 4.0, w: 4.6, h: 7.0, cat: "hosp", name: "Café / Mini-Taberna After-Office", area: "32 m² (+15 m²)", dims: "4,6 × 7,0 m", role: "Fachada viva + laboratorio piloto para tus bares", how: "De 7 a.m. a 5 p.m. café de especialidad para oficinistas y barrio; jueves a sábado (5–10 p.m.) modo bar after-office. Puerta directa a calle sin acceso libre a oficinas.", saving: "Concreto afinado sellado, barra en ladrillo/madera y ventanales plegables en aluminio negro mate." },
+          { id: "p1-lobby", x: 4.6, y: 4.0, w: 2.4, h: 7.0, cat: "hosp", name: "Lobby & Control Biométrico", area: "17 m²", dims: "2,4 × 7,0 m", role: "Recepción peatonal independiente y segura", how: "Escritorio Community Manager/Recepción y torniquete biométrico/RFID que filtra exactamente a qué piso puede subir cada persona.", saving: "Un solo punto humano diurno + CCTV + cerraduras inteligentes ahorran nómina de vigilancia 24/7." },
+          { id: "p1-park-front", x: 7.0, y: 5.5, w: 5.0, h: 5.5, cat: "park", name: "2 Duplicadores Frontales (4 Carros)", area: "27,5 m²", dims: "5,0 × 5,5 m", role: "Parqueo directo desde la calle sin rampas", how: "Portón automático microperforado negro. Dos duplicadores hidráulicos de 2,7 t lado a lado parquean 4 SUVs/carros con entrada frontal directa.", saving: "~$32M instalados vs. $540M+ de excavar un sótano en Bogotá." },
+          { id: "p1-park-rear", x: 7.0, y: 0, w: 5.0, h: 5.5, cat: "park", name: "Duplicador #3 (2 Carros) + Motos + Bicis + EV", area: "27,5 m²", dims: "5,0 × 5,5 m", role: "Cupos HQ + Movilidad sostenible POT 555", how: "Izquierda: 3er duplicador (2 carros más para tu equipo HQ = 6 carros). Derecha: 14 bicis verticales con lockers/ducha, 5 motos y cargador EV 220V.", saving: "Ventilación natural cruzada al patio y fachada microperforada: $0 en extractores de monóxido." }
+        ]
+      },
+      2: {
+        renderIdx: 3,
+        title: "Nivel 2 (Cota +4,00 m · Coworking & Salas de Juntas)",
+        subtitle: "Altura libre 2,85 m · 18 puestos colaborativos + 2 salas rentables por hora",
+        kpis: [
+          { lbl: "Área Cubierta", val: "132 m²" },
+          { lbl: "Capacidad", val: "18 Puestos + 2 Salas (18 pers.)" },
+          { lbl: "Acceso & Red", val: "RFID Nivel 2 · VLAN Cowork" },
+          { lbl: "Ingreso Base", val: "$9,3M/mes (al 75–80%)" }
+        ],
+        zones: [
+          { id: "p2-bano", x: 0, y: 0, w: 2.8, h: 3.6, cat: "core", name: "Baños H / M / PMR", area: "10 m²", dims: "2,8 × 3,6 m", role: "Batería sanitaria con ventilación natural", how: "2 cabinas + 1 baño PMR universal ventilados al patio verde posterior.", saving: "Enchape solo en zonas húmedas; resto en ladrillo o cemento sellado." },
+          { id: "p2-kitchen", x: 0, y: 3.6, w: 2.8, h: 1.6, cat: "hosp", name: "Coffee Station / Kitchenette", area: "4,5 m²", dims: "2,8 × 1,6 m", role: "Estación de café ilimitado y microondas", how: "Pegada al mismo ducto hidráulico de los baños. Agua filtrada, café de especialidad y nevera compartida.", saving: "Melamina RH roble + mesón granito negro económico." },
+          { id: "p2-core", x: 2.8, y: 0, w: 4.2, h: 5.2, cat: "core", name: "Ascensor + Escalera + Hall", area: "22 m²", dims: "4,2 × 5,2 m", role: "Llegada directa al área colaborativa", how: "Vestíbulo luminoso con puerta de vidrio que controla ruido de escaleras y conecta directo a coworking y salas.", saving: "Sensores de movimiento en iluminación de hall y escaleras." },
+          { id: "p2-open", x: 0, y: 5.2, w: 7.0, h: 5.8, cat: "rent", name: "Open Coworking (18 Puestos)", area: "41 m²", dims: "7,0 × 5,8 m", role: "Membresías flexibles y escritorios dedicados", how: "3 mesas largas de 6 puestos con canaleta eléctrica central (110V + USB + red) frente a ventanales a la calle.", saving: "Mesas fabricadas localmente ($1,2M c/u) + piso SPC roble + techo concreto visto con bafles parciales." },
+          { id: "p2-sala1", x: 7.0, y: 6.5, w: 5.0, h: 4.5, cat: "rent", name: "Sala de Juntas Grande (10–12 pers.)", area: "22,5 m²", dims: "5,0 × 4,5 m", role: "Sala insignia reservable por app y externos", how: "Vidrio acústico negro con franja esmerilada, TV 75\", cámara videoconferencia. Se alquila a externos a $90K–$120K/h.", saving: "Perfilería aluminio negro nacional + vidrio laminado 4+4." },
+          { id: "p2-sala2", x: 7.0, y: 2.8, w: 5.0, h: 3.7, cat: "rent", name: "Sala de Juntas Mediana (6 pers.)", area: "18,5 m²", dims: "5,0 × 3,7 m", role: "Entrevistas, clientes y reuniones rápidas", how: "Compartida por miembros de P2 y suites de P3 mediante reservas digitales.", saving: "Muro compartido con Sala Grande en Drywall doble con lana de roca (más silencioso y económico que vidrio)." },
+          { id: "p2-booths", x: 7.0, y: 0, w: 5.0, h: 2.8, cat: "hosp", name: "2 Phone Booths + Lockers + Impresión", area: "14 m²", dims: "5,0 × 2,8 m", role: "Cabinas de llamadas privadas y apoyo", how: "2 cabinas insonorizadas para Zoom + impresora en red + lockers con vista al patio verde.", saving: "Construir las 2 cabinas en obra cuesta $6M vs. $28M de cabinas importadas." }
+        ]
+      },
+      3: {
+        renderIdx: 3,
+        title: "Nivel 3 (Cota +7,10 m · 4 Suites Corporativas Privadas)",
+        subtitle: "Altura libre 2,85 m · Privacidad de marca, silencio acústico y contratos B2B estables",
+        kpis: [
+          { lbl: "Área Cubierta", val: "132 m²" },
+          { lbl: "Unidades", val: "4 Suites (20–25 m² · 22 puestos)" },
+          { lbl: "Aislamiento", val: "Vidrio 5+5 + Cerradura PIN/NFC" },
+          { lbl: "Ingreso Base", val: "$12,2M/mes (all-inclusive)" }
+        ],
+        zones: [
+          { id: "p3-bano", x: 0, y: 0, w: 2.8, h: 4.0, cat: "core", name: "Baños P3 + Cuarto Rack/Datos", area: "11 m²", dims: "2,8 × 4,0 m", role: "Sanitarios + cerebro tecnológico del edificio", how: "2 baños completos + gabinete Rack con switches administrables, 2 fibras redundantes y VLANs separadas por empresa.", saving: "Ubicación central en P3 reduce metros de cableado estructurado hacia P2 y P4." },
+          { id: "p3-core", x: 2.8, y: 0, w: 4.2, h: 4.0, cat: "core", name: "Ascensor + Escalera", area: "17 m²", dims: "4,2 × 4,0 m", role: "Ingreso corporativo controlado", how: "Puerta en vidrio con lector RFID da paso a un ambiente silencioso y ejecutivo.", saving: "Columnas de ladrillo/concreto visto con iluminación cálida LED." },
+          { id: "p3-corridor", x: 0, y: 4.0, w: 12.0, h: 1.5, cat: "hosp", name: "Corredor Corporativo + Coffee Nook", area: "18 m²", dims: "12,0 × 1,5 m", role: "Distribución compacta a las 4 suites", how: "Pasillo eficiente de 1,50 m donde cada empresa exhibe su logo en vinilo esmerilado sobre su frente de vidrio.", saving: "Solo 13% de área de circulación: 87% del piso útil/técnico aprovechado." },
+          { id: "p3-s301", x: 0, y: 5.5, w: 4.5, h: 5.5, cat: "rent", name: "Suite 301 — Esquina Izq. (6–8 pers.)", area: "25 m²", dims: "4,5 × 5,5 m", role: "Suite insignia para agencia o firma", how: "Amoblada llave en mano con cerradura inteligente, VLAN propia y 10h/mes de salas en P2. Renta ref.: $4,0M–$4,5M/mes.", saving: "Muro entre suites en Drywall acústico doble con lana mineral." },
+          { id: "p3-s302", x: 4.5, y: 5.5, w: 3.7, h: 5.5, cat: "rent", name: "Suite 302 — Centro Frente (4–5 pers.)", area: "20 m²", dims: "3,7 × 5,5 m", role: "Oficina boutique muy iluminada", how: "Gran ventanal frontal hacia la calle, lista para ocupar desde el día 1. Renta ref.: $3,2M–$3,6M/mes.", saving: "Se puede unir con Suite 303 en 1 día retirando el tabique de Drywall." },
+          { id: "p3-s303", x: 8.2, y: 5.5, w: 3.8, h: 5.5, cat: "rent", name: "Suite 303 — Esquina Der. (5–6 pers.)", area: "21 m²", dims: "3,8 × 5,5 m", role: "Suite ejecutiva con doble vista", how: "Ideal para consultoras o equipos comerciales. Renta ref.: $3,4M–$3,8M/mes all-inclusive.", saving: "Modalidad servicio todo incluido evita líos de servicios y prima comercial." },
+          { id: "p3-s304", x: 7.0, y: 0, w: 5.0, h: 4.0, cat: "rent", name: "Suite 304 — Patio Silencioso (5 pers.)", area: "20 m²", dims: "5,0 × 4,0 m", role: "Oficina ultra-tranquila vista al patio verde", how: "Sin ruido de calle; favorita de tecnología, contabilidad o derecho. Renta ref.: $3,1M–$3,5M/mes.", saving: "Ventilación natural cruzada al patio posterior = $0 en aire acondicionado." }
+        ]
+      },
+      4: {
+        renderIdx: 4,
+        title: "Nivel 4 (Cota +10,20 m · Tu Sede Corporativa HQ & Fundación)",
+        subtitle: "Altura libre 2,95 m · Piso 100% exclusivo propietario, equipo Holding y Fundación",
+        kpis: [
+          { lbl: "Área Cubierta", val: "132 m²" },
+          { lbl: "Privacidad", val: "Ascensor Bloqueado RFID/Huella" },
+          { lbl: "Espacios", val: "Dirección + Juntas + Holding + Fundación" },
+          { lbl: "Ahorro Propio", val: "$4,5M – $5,5M/mes" }
+        ],
+        zones: [
+          { id: "p4-bano", x: 0, y: 0, w: 2.8, h: 4.0, cat: "core", name: "Baño Privado Dirección + Baño Equipo", area: "11 m²", dims: "2,8 × 4,0 m", role: "Sanitarios privados Nivel 4", how: "1 baño privado (con ducha incluida) conectado a tu despacho + 1 baño completo para tu equipo y visitantes.", saving: "Misma bajante vertical; grifería negra mate da look boutique económico." },
+          { id: "p4-core", x: 2.8, y: 0, w: 4.2, h: 4.0, cat: "core", name: "Ascensor Exclusivo + Escalera", area: "17 m²", dims: "4,2 × 4,0 m", role: "Blindaje de privacidad de tu HQ", how: "El botón P4 del ascensor solo responde a tu tarjeta/huella o apertura remota. Ningún inquilino de P2/P3 sube aquí.", saving: "Lector RFID integrado en cabina cuesta solo ~$3,5M." },
+          { id: "p4-hall", x: 0, y: 4.0, w: 7.0, h: 1.5, cat: "hq", name: "Lobby Privado HQ + Cocineta", area: "10,5 m²", dims: "7,0 × 1,5 m", role: "Bienvenida de tu grupo empresarial", how: "Muro de marca con logo del Holding y Fundación + estación privada de café/bebidas.", saving: "Ladrillo visto + tira LED cálida + logo acrílico: <$2,5M y aspecto ejecutivo top." },
+          { id: "p4-dir", x: 0, y: 5.5, w: 5.0, h: 5.5, cat: "hq", name: "Tu Oficina Principal / Presidencia", area: "27,5 m²", dims: "5,0 × 5,5 m", role: "Despacho personal con vista a los Cerros", how: "Escritorio ejecutivo amplio, sala de estar con 2 poltronas para charlas privadas y acceso directo a tu baño y a la sala de juntas.", saving: "Piso SPC roble cálido + listones decorativos en un solo muro focal." },
+          { id: "p4-board", x: 5.0, y: 5.5, w: 3.6, h: 5.5, cat: "hq", name: "Sala de Juntas Ejecutiva (10 pers.)", area: "20 m²", dims: "3,6 × 5,5 m", role: "Socios de bares, junta directiva e inversionistas", how: "Mesa ejecutiva madera, pantalla 75\", vidrio acústico con cortina roller para máxima confidencialidad.", saving: "Bafles de madera únicamente en el techo de esta sala y dirección." },
+          { id: "p4-fund", x: 8.6, y: 5.5, w: 3.4, h: 5.5, cat: "hq", name: "Ala Fundación (ESAL / RTE)", area: "18,5 m²", dims: "3,4 × 5,5 m", role: "Sede formal de tu Fundación en Bogotá", how: "3–4 puestos de coordinación de impacto social, atención a donantes/aliados y archivo legal.", saving: "Proyecta seriedad inmediata para convenios sin pagar un arriendo extra." },
+          { id: "p4-ops", x: 7.0, y: 0, w: 5.0, h: 5.5, cat: "hq", name: "Equipo Operativo Holding (6–8 puestos)", area: "27 m²", dims: "5,0 × 5,5 m", role: "Centro de mando de bares Bogotá/Neiva y negocios", how: "Espacio para contabilidad, compras, mercadeo y gestión operativa de tus empresas con luz natural al patio verde.", saving: "Distribución abierta flexible que crece contigo." }
+        ]
+      },
+      5: {
+        renderIdx: 5,
+        title: "Nivel 5 (Cota +13,40 m · Rooftop Lounge, Bar & Eventos)",
+        subtitle: "110 m² útiles de terraza + 22 m² de remate · Vistas panorámicas a los Cerros Orientales",
+        kpis: [
+          { lbl: "Terraza Útil", val: "110 m²" },
+          { lbl: "Aforo Eventos", val: "45 – 60 personas" },
+          { lbl: "Acceso Directo", val: "5ta Parada Ascensor (Lobby → P5)" },
+          { lbl: "Ingreso Extra", val: "$2,5M – $4,5M/mes" }
+        ],
+        zones: [
+          { id: "p5-bano", x: 0, y: 0, w: 2.8, h: 2.0, cat: "core", name: "Baño Social Rooftop + Depósito", area: "6 m²", dims: "2,8 × 2,0 m", role: "Autonomía total en eventos nocturnos", how: "Evita que asistentes a eventos bajen a los pisos de oficinas. Depósito para sillas, sonido y menaje.", saving: "Conectado directo a la misma bajante vertical del P1 al P4." },
+          { id: "p5-core", x: 2.8, y: 0, w: 4.2, h: 5.0, cat: "core", name: "Remate Ascensor (5ta Parada) + Escalera + Tanques", area: "21 m²", dims: "4,2 × 5,0 m", role: "Subida directa sin cruzar oficinas", how: "Visitantes, catering y personas PMR suben del Lobby P1 al Nivel 5 directo. Aloja tanques elevados ocultos.", saving: "La 5ta parada cuesta solo ~$18M extra y multiplica el precio de alquiler por evento." },
+          { id: "p5-bar", x: 0, y: 2.0, w: 2.8, h: 3.0, cat: "hosp", name: "Barra-Bar Boutique Cubierta", area: "8,5 m²", dims: "2,8 × 3,0 m", role: "Bar para eventos corporativos y catas", how: "Barra con lavaplatos, nevera bajo mostrador, estantería retroiluminada y punto de coctelería/cerveza.", saving: "Ladrillo visto + concreto pulido + LED cálido: look de bar de lujo por ~$14M." },
+          { id: "p5-pergola", x: 0, y: 5.0, w: 7.0, h: 6.0, cat: "hosp", name: "Pérgola Cubierta + Lounge + Fogata a Gas", area: "42 m²", dims: "7,0 × 6,0 m", role: "Protegido de lluvia y frío bogotano", how: "Pérgola en acero negro con listones WPC y techo en policarbonato transparente + sofás exteriores + fogata/calefactor a gas.", saving: "Pérgola fija acero+WPC+policarbonato cuesta $32M vs. $90M+ de una motorizada importada." },
+          { id: "p5-open", x: 7.0, y: 0, w: 5.0, h: 11.0, cat: "hosp", name: "Terraza Mirador + Mesas Altas + Jardineras", area: "55 m²", dims: "5,0 × 11,0 m", role: "Networking, almuerzos y atardeceres", how: "Barandas en vidrio templado hacia los Cerros, deck exterior y jardineras perimetrales de ladrillo que amortiguan sonido.", saving: "Impermeabilización en manto + deck WPC sobre pedestales (fácil mantenimiento y cero goteras a tu HQ)." }
+        ]
+      }
+    };
+
+    let currentFloor = 1;
+    let selectedZoneId = null;
+
+    function renderFloor(floorNum) {
+      currentFloor = floorNum;
+      const data = FLOORS[floorNum];
+      if (!selectedZoneId || !data.zones.some(z => z.id === selectedZoneId)) {
+        selectedZoneId = data.zones.find(z => z.cat !== "core")?.id || data.zones[0].id;
+      }
+
+      document.querySelectorAll(".floor-tab").forEach(b => b.classList.toggle("active", Number(b.dataset.floor) === floorNum));
+      document.getElementById("floor-title").textContent = data.title;
+      document.getElementById("floor-subtitle").textContent = data.subtitle;
+      document.getElementById("floor-kpis").innerHTML = data.kpis.map(k => `
+        <div class="kpi-box"><div class="lbl">${k.lbl}</div><div class="val">${k.val}</div></div>
+      `).join("");
+
+      const r = RENDERS[data.renderIdx];
+      document.getElementById("floor-render-img").src = r.src;
+      document.getElementById("floor-render-box").onclick = () => openLightbox(data.renderIdx);
+
+      let svg = `
+        <rect x="${OX}" y="14" width="${12*PX}" height="44" rx="6" fill="#1f7a53" fill-opacity="0.12" stroke="#b9c6bc" stroke-dasharray="5 4" />
+        <text x="${OX + 6*PX}" y="41" text-anchor="middle" font-size="12" font-weight="700" fill="#1f7a53">PATIO POSTERIOR VERDE (3,5 m aislamiento · Luz y ventilación cruzada)</text>
+        <rect x="${OX}" y="${OY + 11*PX + 12}" width="${12*PX}" height="42" rx="6" fill="#16191f" />
+        <text x="${OX + 6*PX}" y="${OY + 11*PX + 37}" text-anchor="middle" font-size="12" font-weight="700" fill="#f3d8ad">▲ FACHADA PRINCIPAL — CALLE BOGOTÁ (12,0 m frente + 1,5 m antejardín) ▲</text>
+        <line x1="26" y1="${OY}" x2="26" y2="${OY + 11*PX}" stroke="#767f8c" stroke-width="1.2" />
+        <text x="18" y="${OY + 5.5*PX}" text-anchor="middle" font-size="12" font-weight="600" fill="#4e5663" transform="rotate(-90 18 ${OY + 5.5*PX})">11,0 m fondo construido</text>
+        <rect x="${OX}" y="${OY}" width="${12*PX}" height="${11*PX}" fill="#fff" stroke="#16191f" stroke-width="2.5" rx="2" />
+      `;
+
+      data.zones.forEach(z => {
+        const rx = OX + z.x * PX, ry = OY + z.y * PX, rw = z.w * PX, rh = z.h * PX;
+        const col = CAT[z.cat].fill;
+        const active = z.id === selectedZoneId;
+        const label = z.name.length > 26 ? z.name.slice(0, 24) + "…" : z.name;
+        let detail = "";
+        if (z.id.endsWith("-core")) {
+          const ew = 1.8 * PX - 8, eh = 2.0 * PX - 8;
+          detail += `<rect x="${rx+6}" y="${ry+6}" width="${ew}" height="${eh}" fill="none" stroke="#16191f" stroke-opacity="0.35" />`;
+          detail += `<line x1="${rx+6}" y1="${ry+6}" x2="${rx+6+ew}" y2="${ry+6+eh}" stroke="#16191f" stroke-opacity="0.22" />`;
+          detail += `<line x1="${rx+6+ew}" y1="${ry+6}" x2="${rx+6}" y2="${ry+6+eh}" stroke="#16191f" stroke-opacity="0.22" />`;
+          for (let i = 0; i < 8; i++) {
+            const sy = ry + 12 + i * 16;
+            if (sy < ry + rh - 10) detail += `<line x1="${rx + 1.8*PX + 6}" y1="${sy}" x2="${rx + rw - 8}" y2="${sy}" stroke="#16191f" stroke-opacity="0.25" />`;
+          }
+        }
+        if (z.id === "p1-park-front" || z.id === "p1-park-rear") {
+          const bw = (rw - 18) / 2;
+          detail += `<rect x="${rx+6}" y="${ry+10}" width="${bw}" height="${rh-20}" rx="4" fill="none" stroke="#16191f" stroke-opacity="0.32" stroke-dasharray="4 3" />`;
+          if (z.id === "p1-park-front") {
+            detail += `<rect x="${rx+12+bw}" y="${ry+10}" width="${bw}" height="${rh-20}" rx="4" fill="none" stroke="#16191f" stroke-opacity="0.32" stroke-dasharray="4 3" />`;
+          }
+        }
+        svg += `
+          <g class="zone-g" data-zone="${z.id}">
+            <rect x="${rx+2}" y="${ry+2}" width="${rw-4}" height="${rh-4}" rx="4"
+              fill="${col}" fill-opacity="${active ? 0.30 : 0.14}"
+              stroke="${col}" stroke-width="${active ? 3.2 : 1.5}" class="zone-rect" />
+            ${detail}
+            <text x="${rx + rw/2}" y="${ry + rh/2 - 4}" text-anchor="middle" font-size="12" font-weight="700" fill="#16191f" style="pointer-events:none;">${label}</text>
+            <text x="${rx + rw/2}" y="${ry + rh/2 + 14}" text-anchor="middle" font-size="12" font-weight="600" fill="#4e5663" style="pointer-events:none;">${z.area}</text>
+          </g>
+        `;
+      });
+
+      document.getElementById("blueprint-svg").innerHTML = svg;
+      document.querySelectorAll(".zone-g").forEach(el => {
+        el.addEventListener("click", () => { selectedZoneId = el.dataset.zone; renderFloor(currentFloor); });
+      });
+
+      const z = data.zones.find(item => item.id === selectedZoneId) || data.zones[0];
+      const cat = CAT[z.cat];
+      document.getElementById("zone-inspector").innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; padding-bottom:10px; border-bottom:1px solid var(--border); margin-bottom:10px;">
+          <div>
+            <span style="display:inline-block; font-size:11px; font-weight:800; padding:3px 9px; border-radius:999px; background:${cat.fill}20; color:${cat.fill}; margin-bottom:5px;">${cat.badge}</span>
+            <h3 style="margin:0; font-size:16px;">${z.name}</h3>
+            <div style="font-size:12.5px; color:var(--ink-soft);">${z.role}</div>
+          </div>
+          <div style="text-align:right; flex-shrink:0;">
+            <div class="mono" style="font-size:16px; font-weight:800; color:var(--accent);">${z.area}</div>
+            <div class="mono" style="font-size:11.5px; color:var(--ink-muted);">${z.dims}</div>
+          </div>
+        </div>
+        <div style="font-size:13px; color:var(--ink-soft); margin-bottom:10px;">
+          <strong style="color:var(--ink);">⚙️ Cómo funciona día a día:</strong> ${z.how}
+        </div>
+        <div style="font-size:12.8px; background:var(--green-soft); color:var(--ink); padding:10px 12px; border-radius:9px; border:1px solid rgba(31,122,83,0.2);">
+          <strong style="color:var(--green);">💡 Hack Modo Ahorro:</strong> ${z.saving}
+        </div>
+      `;
+
+      document.getElementById("zone-list").innerHTML = data.zones.map(item => `
+        <button class="zone-chip ${item.id === z.id ? 'active' : ''}" data-pick="${item.id}">
+          <span>${item.name}</span>
+          <span class="mono" style="font-size:12px;">${item.area}</span>
+        </button>
+      `).join("");
+
+      document.querySelectorAll(".zone-chip").forEach(b => {
+        b.addEventListener("click", () => { selectedZoneId = b.dataset.pick; renderFloor(currentFloor); });
+      });
+    }
+
+    document.querySelectorAll(".floor-tab").forEach(tab => {
+      tab.addEventListener("click", () => { selectedZoneId = null; renderFloor(Number(tab.dataset.floor)); });
+    });
+
+    // ================= COST SIMULATOR =================
+    const TRM = 3445.69;
+    const fmtM = m => "$" + Math.round(m).toLocaleString("es-CO") + "M COP";
+
+    function updateSimulator() {
+      const mode = document.getElementById("cfg-mode").value;
+      const elev = document.getElementById("cfg-elevator").value;
+      const finish = document.getElementById("cfg-finish").value;
+      const park = document.getElementById("cfg-parking").value;
+      const mgmt = document.getElementById("cfg-mgmt").value;
+
+      let propertyCost = 0, m2Base = 340, structAndObra = 0, designsLicenses = 0, rooftopCost = 0, furnitureTech = 0;
+
+      if (mode === "remodel") {
+        propertyCost = 1300; m2Base = 340;
+        structAndObra = finish === "value" ? 265 : 385;
+        designsLicenses = 42;
+        rooftopCost = finish === "value" ? 38 : 82;
+        furnitureTech = 68;
+      } else if (mode === "new_prog") {
+        propertyCost = 0; m2Base = 396;
+        structAndObra = finish === "value" ? 840 : 1110;
+        designsLicenses = 118;
+        rooftopCost = finish === "value" ? 64 : 116;
+        furnitureTech = 70;
+      } else if (mode === "new_full") {
+        propertyCost = 0; m2Base = 528;
+        structAndObra = finish === "value" ? 1095 : 1460;
+        designsLicenses = 142;
+        rooftopCost = finish === "value" ? 64 : 116;
+        furnitureTech = 80;
+      } else {
+        propertyCost = 985; m2Base = 528;
+        structAndObra = finish === "value" ? 1095 : 1460;
+        designsLicenses = 142;
+        rooftopCost = finish === "value" ? 64 : 116;
+        furnitureTech = 80;
+      }
+
+      const elevMap = {
+        pmr:       { cost: mode === "remodel" ? 94 : 92, label: "Plataforma Vertical PMR (4 paradas)" },
+        mrl4:      { cost: mode === "remodel" ? 168 : 156, label: "Ascensor MRL Estándar (4 paradas)" },
+        mrl5:      { cost: mode === "remodel" ? 184 : 176, label: "Ascensor MRL Estándar (5 paradas + Rooftop)" },
+        premium5:  { cost: mode === "remodel" ? 240 : 225, label: "Ascensor MRL Marca Premium (5 paradas)" },
+        duct_only: { cost: 18, label: "Solo Ducto Previsto (Ascensor en Año 2)" }
+      };
+      const elevCost = elevMap[elev].cost;
+
+      let parkCost = park === "stackers3" ? 58 : (park === "stackers1" ? 28 : (mode === "remodel" ? 420 : 540));
+      const directWork = structAndObra + rooftopCost + parkCost;
+      const mgmtCost = Math.round(directWork * (mgmt === "delegated" ? 0.11 : 0.23));
+
+      const obraTotal = structAndObra + rooftopCost + parkCost + elevCost + designsLicenses + furnitureTech + mgmtCost;
+      const grandTotal = propertyCost + obraTotal;
+
+      const tradDirect = mode === "remodel" ? (385 + 82 + 420) : (mode === "new_prog" ? (1110 + 116 + 540) : (1460 + 116 + 540));
+      const tradTotal = propertyCost + tradDirect + Math.round(tradDirect * 0.23) + (mode === "remodel" ? 184 : 176) + designsLicenses + furnitureTech;
+      const savings = Math.max(0, tradTotal - grandTotal);
+
+      document.getElementById("calc-total-cop").textContent = fmtM(grandTotal);
+      document.getElementById("calc-total-usd").textContent = "≈ US$" + Math.round((grandTotal * 1e6) / TRM).toLocaleString("es-CO") + " USD (TRM $3.445,69)";
+      document.getElementById("calc-obra-only").textContent = fmtM(obraTotal);
+      document.getElementById("calc-per-m2").textContent = "$" + (obraTotal / m2Base).toFixed(2).replace(".", ",") + "M / m²";
+      document.getElementById("calc-savings").textContent = savings > 0 ? "−" + fmtM(savings) : "$0";
+
+      const badge = document.getElementById("calc-badge");
+      if (grandTotal <= 2000) {
+        badge.className = "badge badge-ok";
+        badge.textContent = "✅ CABE EN TU META DE $2.000M";
+      } else if (grandTotal <= 2200) {
+        badge.className = "badge badge-warn";
+        badge.textContent = "⚠️ CERCA (+$" + (grandTotal - 2000) + "M)";
+      } else {
+        badge.className = "badge badge-bad";
+        badge.textContent = "🔴 EXCEDE $2.000M (+$" + (grandTotal - 2000) + "M)";
+      }
+
+      const items = [
+        ...(propertyCost > 0 ? [{ name: mode === "remodel" ? "Compra Casa/Edificio Bogotá + Escrituras" : "Compra Lote Bogotá + Escrituras", val: propertyCost, col: "#644b8e" }] : []),
+        { name: "Obra Civil, Estructura y Acabados de Render", val: structAndObra, col: "#275d8c" },
+        { name: elevMap[elev].label, val: elevCost, col: "#767f8c" },
+        { name: "Parqueadero (" + (park === "basement" ? "Sótano Excavado" : "Plataforma + Duplicadores") + ")", val: parkCost, col: "#1f7a53" },
+        { name: "Nivel 5 Rooftop (Pérgola, Barra, Impermeab.)", val: rooftopCost, col: "#b8742a" },
+        { name: "Diseños, Licencias, Interventoría/AIU e Imprevistos", val: designsLicenses + mgmtCost, col: "#9c4a32" },
+        { name: "Dotación Coworking, Tecnología, Biometría y CCTV", val: furnitureTech, col: "#16191f" }
+      ];
+
+      document.getElementById("calc-bars").innerHTML = items.map(it => {
+        const pct = Math.max(2, Math.round((it.val / grandTotal) * 100));
+        return `
+          <div class="bar-row">
+            <div class="bar-meta"><span>${it.name}</span><span class="mono"><strong>${fmtM(it.val)}</strong> (${pct}%)</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${pct}%; background:${it.col};"></div></div>
+          </div>
+        `;
+      }).join("");
+
+      const v = document.getElementById("calc-verdict");
+      if (park === "basement") {
+        v.innerHTML = `<strong style="color:var(--red);">Alerta de Sótano:</strong> Excavar un sótano agrega más de <strong>$480M</strong> sin sumar 1 m² rentable. Cambia a <em>Plataforma P1 + Duplicadores</em>.`;
+      } else if (mode === "remodel" && grandTotal <= 2000) {
+        v.innerHTML = `<strong style="color:var(--green);">Ruta Ganadora:</strong> Cumple tu meta de $2.000M <strong>con inmueble en Bogotá incluido</strong>, logrando exactamente el estilo de los renders y generando renta en 6 meses.`;
+      } else if (mode === "new_full" && grandTotal <= 1850) {
+        v.innerHTML = `<strong style="color:var(--green);">Obra Nueva Optimizada:</strong> Si el lote se financia aparte, por <strong>${fmtM(grandTotal)}</strong> construyes el edificio completo de 4 pisos + Rooftop (528 + 110 m²) con ascensor hasta el Nivel 5.`;
+      } else if (mode === "new_prog") {
+        v.innerHTML = `<strong style="color:var(--blue);">Estrategia Progresiva:</strong> Construyes 3 pisos + Rooftop hoy (~${fmtM(grandTotal)} sin lote) dejando estructura lista para levantar el 4to piso en el Año 3 con las propias utilidades.`;
+      } else {
+        v.innerHTML = `<strong style="color:var(--accent);">Sugerencia:</strong> Para ajustar a $2.000M totales, selecciona <em>Remodelación Boutique Bogotá</em> o inicia con <em>Plataforma PMR / Ducto previsto</em>.`;
+      }
+    }
+
+    ["cfg-mode", "cfg-elevator", "cfg-finish", "cfg-parking", "cfg-mgmt"].forEach(id => {
+      document.getElementById(id).addEventListener("change", updateSimulator);
+    });
+
+    // ================= CASHFLOW STRESS TEST =================
+    function updateCashflow() {
+      const occ = Number(document.getElementById("occ-slider").value);
+      const tag = occ <= 65 ? "Conservador" : (occ >= 90 ? "Optimista" : "Base Realista");
+      document.getElementById("occ-label").textContent = occ + "% (" + tag + ")";
+
+      const cafe = 3.8;
+      const cowork = +(16 * 0.65 * (occ / 100) + 1.5).toFixed(2);
+      const suites = +(4 * 3.6 * (occ / 100)).toFixed(2);
+      const rooftop = +(3 * 0.85 * Math.min(1.15, occ / 80)).toFixed(2);
+      const gross = cafe + cowork + suites + rooftop;
+      const opex = +(gross * 0.38).toFixed(2);
+      const noi = +(gross - opex).toFixed(2);
+      const noiYear = noi * 12;
+      const cap = (noiYear / 1995) * 100;
+      const totalRet = ((noiYear + 54) / 1995) * 100;
+
+      const f = n => "$" + n.toFixed(1).replace(".", ",") + "M";
+      document.getElementById("fin-table-body").innerHTML = `
+        <tr><td><strong>Piso 1 · Café / After-Office</strong></td><td>Local 32 m² (aliado o utilidad base)</td><td class="mono" style="text-align:right;">${f(cafe)}</td></tr>
+        <tr><td><strong>Piso 2 · Coworking + Salas</strong></td><td>16 puestos @ $650K (${occ}%) + salas/h</td><td class="mono" style="text-align:right;">${f(cowork)}</td></tr>
+        <tr><td><strong>Piso 3 · 4 Suites Privadas</strong></td><td>4 suites @ $3,6M all-inclusive (${occ}%)</td><td class="mono" style="text-align:right;">${f(suites)}</td></tr>
+        <tr><td><strong>Nivel 5 · Rooftop Eventos</strong></td><td>~3 eventos/catas corporativas al mes</td><td class="mono" style="text-align:right;">${f(rooftop)}</td></tr>
+        <tr style="background:var(--surface-alt);"><td><strong>Ingresos Brutos</strong></td><td>Sin contar tu sede HQ</td><td class="mono" style="text-align:right;"><strong>${f(gross)}</strong></td></tr>
+        <tr><td style="color:var(--red);">(-) Gastos Operativos (OpEx ~38%)</td><td>Recepción, aseo, servicios, fibra, predial</td><td class="mono" style="text-align:right; color:var(--red);">−${f(opex)}</td></tr>
+      `;
+      document.getElementById("fin-noi-mes").textContent = f(noi) + " / mes";
+      document.getElementById("fin-noi-ano").textContent = "≈ $" + Math.round(noiYear) + "M COP al año libres";
+      document.getElementById("fin-cap").textContent = cap.toFixed(1).replace(".", ",") + "% E.A.";
+      document.getElementById("fin-total-ret").textContent = "Con ahorro HQ + Fundación: " + totalRet.toFixed(1).replace(".", ",") + "% E.A. + valorización";
+    }
+    document.getElementById("occ-slider").addEventListener("input", updateCashflow);
+
+    // Init all modules
+    renderFloor(1);
+    updateSimulator();
+    updateCashflow();
+  </script>
+</body>
+</html>
