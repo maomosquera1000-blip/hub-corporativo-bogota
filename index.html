@@ -210,6 +210,14 @@
       color: var(--ink);
     }
     .audit-stamp strong { color: var(--accent); font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .pending-render-box {
+      border: 1px dashed var(--accent);
+      background: var(--white);
+      padding: 18px 18px 16px;
+      margin-bottom: 20px;
+    }
+    .pending-render-box .micro { color: var(--accent); margin-bottom: 6px; }
+    .pending-render-box p { margin: 6px 0 0; font-size: 13px; color: var(--ink-2); }
     .figure-img {
       width: 100%;
       aspect-ratio: 16/9;
@@ -724,9 +732,9 @@
               <tbody>
                 <tr><td><strong>Edificio · Nivel 1</strong></td><td>Render FIG. 02 mostraba un 3er duplicador rojo/gris atrapado al fondo del garaje; cuarto basuras atrapado detrás del baño Cafeto; puerta bici perforaba lateral del foso ascensor.</td><td><strong>Plano CAD V11 corregido:</strong> 2 bahías frontales 100% conducibles (ver <strong>FIG. 04 verificada</strong>), basuras independientes (0,95×3,40 m) paralelas al baño PMR (1,55 m NTC 6047), puerta RFID bicis entra a Recepción (y=4,4) y Ascensor alineado recto tras torniquetes. <em>Render FIG. 02 marcado para edición fotorrealista.</em></td></tr>
                 <tr><td><strong>Edificio · Nivel 2 (Clínica)</strong></td><td>Render FIG. 05 incumplía <strong>Res. 3100/2019</strong> (muro de vidrio transparente sin privacidad hacia Cons. 201, cortinas de tela, sillas textiles y piso con juntas) y Cons. 204 quedaba sin pasillo propio.</td><td><strong>Plano CAD V11 corregido:</strong> Nuevo <strong>Corredor Clínico 1,50 m</strong> con puertas sólidas 0,95 m independientes a Cons. 201–204, PGIRASA paralelo al Baño PMR (cero cruce por escalera/baño), muros sólidos epóxicos, persianas PVC y vinilo termosoldado con media caña 10 cm. <em>Render FIG. 05 marcado para regeneración clínica Res. 3100.</em></td></tr>
-                <tr><td><strong>Edificio · Nivel 3</strong></td><td>Baño hombres/mujeres con acceso estrecho y puertas de cabinas chocando con el foso del ascensor.</td><td><strong>Corregido:</strong> <strong>Hall distribuidor continuo de 1,40 m</strong> da puertas a nivel de piso a Baño Mujeres/PMR (1,50 m), Baño Hombres, 3 Cabinas PC con luz de patio y Rack VLAN; 3 Cabinas Zoom acústicas en costado este.</td></tr>
+                <tr><td><strong>Edificio · Nivel 3</strong></td><td>Las 6 cabinas no coincidían con FIG. 07 y algunos accesos chocaban con el foso del ascensor.</td><td><strong>Corregido (V11.1):</strong> <strong>Las 6 cabinas (3 PC + 3 Zoom) van en un solo bloque lineal sobre el muro derecho</strong> mirando al Open Coworking de 74,5 m² (100% igual a FIG. 07), más Coffee Point/Lockers abierto al patio y Baños H/M (PMR 1,50 m) directos a nivel de piso.</td></tr>
                 <tr><td><strong>Edificio · Nivel 4</strong></td><td>Oficinas 401–402 obligaban a cruzar la Gran Sala; puerta HQ perforaba pared lateral del foso ascensor.</td><td><strong>Corregido:</strong> <strong>Pasillo Ejecutivo 1,20 m</strong> sirve OF. 401–404 sin tocar salas; <strong>Gran Sala 16p (17,7 m²)</strong> y <strong>HQ Biométrica (13,4 m²)</strong> abren directo al Mini-Cowork/Hall sin perforar el foso.</td></tr>
-                <tr><td><strong>Edificio · Nivel 5</strong></td><td>Baño P5 y depósito obligaban a clientes del rooftop a cruzar frente/detrás de la Barra.</td><td><strong>Corregido:</strong> <strong>Hall Rooftop 1,80 m</strong> conecta Ascensor Lanzadera, Baño PMR P5 (1,50 m) y Depósito DSP; <strong>Barra Cubierta (14,6 m²)</strong> reubicada en esquina norte mirando al Mirador.</td></tr>
+                <tr><td><strong>Edificio · Nivel 5 (Rooftop)</strong></td><td>Render FIG. 10 NO tiene el letrero <strong>LA GUARIDA ROOFTOP</strong>, usa sofás de tela beige, vidrio bajo (~1,10 m) y barra mal ubicada; baño P5 cruzaba la barra.</td><td><strong>Plano CAD V11 corregido:</strong> <strong>Hall 1,80 m</strong> separa Ascensor, Baño PMR P5 (1,50 m) y Depósito de la <strong>Barra Cubierta Norte (14,6 m²)</strong>. <em>Render FIG. 10 marcado como RECHAZADO para regeneración total con letrero LA GUARIDA ROOFTOP, vinilo verde botella, mesas bajas y vidrio 2,10 m + jardinera 1 m.</em></td></tr>
                 <tr><td><strong>Fundación P1 &amp; P2</strong></td><td>Niños del CDI cruzaban la cocina para ir a aulas; escalera de P2 no coincidía verticalmente con P1 y caía dentro de la bodega.</td><td><strong>Corregido:</strong> <strong>Corredor Central Seguro 1,50 m</strong> en P1 (acceso independiente a Rehabilitación, Cons. 1–2, Aulas 1–2, Baños, Cocina BPM abastecida desde Bahía y Patio 48 m²) + <strong>Escalera P1→P2 explícita y 100% alineada verticalmente</strong> abriendo a Corredor P2 de 1,50 m.</td></tr>
                 <tr><td><strong>Bares La Guarida</strong></td><td>Los 3 baños quedaban detrás de la barra (clientes cruzando zona del bartender), Keg Room lejos de torres Bavaria y baño PMR estrecho (1,20 m).</td><td><strong>Corregido:</strong> <strong>Keg Room + CO₂</strong> pegado detrás de la Barra (&lt;2 m de línea fría); <strong>Baños H, M y PMR (1,60 m NTC 6047)</strong> abren directo al Salón con señalética ámbar; doble puerta acústica Ley 2450 en fachada.</td></tr>
               </tbody>
@@ -756,7 +764,7 @@
         <div class="plan-toolbar" id="edif-level-bar">
           <button class="lvl-btn active" data-lvl="1">NIVEL 1 (9 esp.) · Cafeto · PMR · Basuras · Recepción · Parqueo</button>
           <button class="lvl-btn" data-lvl="2">NIVEL 2 (9 esp.) · Clínica · Corredor 1,50 m · Cons. 201–204 · PGIRASA</button>
-          <button class="lvl-btn" data-lvl="3">NIVEL 3 (8 esp.) · Open Cowork · Hall 1,40 m · Cabinas PC/Zoom · H/M</button>
+          <button class="lvl-btn" data-lvl="3">NIVEL 3 (8 esp.) · Open Cowork 74,5 m² · 6 Cabinas en Línea · H/M</button>
           <button class="lvl-btn" data-lvl="4">NIVEL 4 (11 esp.) · Of. 401–404 · Pasillo 1,20 m · Gran Sala · HQ · Baños</button>
           <button class="lvl-btn" data-lvl="5">NIVEL 5 (7 esp.) · La Guarida Rooftop · Hall 1,80 m · Barra · Baño P5</button>
         </div>
@@ -784,13 +792,15 @@
               <svg id="edif-detail-svg" viewBox="0 0 420 230" style="width:100%; height:auto; display:block;"></svg>
             </div>
 
-            <figure class="figure" style="margin-bottom:20px;">
-              <img id="edif-room-img" src="assets/p1_02_cafeto.jpg?v=4" alt="Vista fotorrealista del espacio" class="figure-img" />
-              <figcaption>
-                <span id="edif-room-cap"></span>
-                <span class="mono" style="cursor:pointer;" id="edif-room-zoom">AMPLIAR</span>
-              </figcaption>
-            </figure>
+            <div id="edif-room-media">
+              <figure class="figure" style="margin-bottom:20px;">
+                <img id="edif-room-img" src="assets/p1_02_cafeto.jpg?v=4" alt="Vista fotorrealista del espacio" class="figure-img" />
+                <figcaption>
+                  <span id="edif-room-cap"></span>
+                  <span class="mono" style="cursor:pointer;" id="edif-room-zoom">AMPLIAR</span>
+                </figcaption>
+              </figure>
+            </div>
 
             <div class="spec-sheet" id="edif-spec-sheet"></div>
 
@@ -1080,13 +1090,15 @@
               <svg id="fund-detail-svg" viewBox="0 0 420 230" style="width:100%; height:auto; display:block;"></svg>
             </div>
 
-            <figure class="figure" style="margin-bottom:20px;">
-              <img id="fund-room-img" src="assets/p2_03_rehabilitacion_gym.jpg?v=4" alt="Vista fotorrealista Fundación" class="figure-img" />
-              <figcaption>
-                <span id="fund-room-cap"></span>
-                <span class="mono" style="cursor:pointer;" id="fund-room-zoom">AMPLIAR</span>
-              </figcaption>
-            </figure>
+            <div id="fund-room-media">
+              <figure class="figure" style="margin-bottom:20px;">
+                <img id="fund-room-img" src="assets/p2_03_rehabilitacion_gym.jpg?v=4" alt="Vista fotorrealista Fundación" class="figure-img" />
+                <figcaption>
+                  <span id="fund-room-cap"></span>
+                  <span class="mono" style="cursor:pointer;" id="fund-room-zoom">AMPLIAR</span>
+                </figcaption>
+              </figure>
+            </div>
 
             <div class="spec-sheet" id="fund-spec-sheet"></div>
 
@@ -1293,6 +1305,7 @@
               </div>
               <svg id="bar-detail-svg" viewBox="0 0 420 230" style="width:100%; height:auto; display:block;"></svg>
             </div>
+            <div id="bar-room-media"></div>
             <div class="spec-sheet" id="bar-spec-sheet"></div>
             <div style="margin-top:22px;">
               <div class="micro" style="margin-bottom:8px;">Las 9 Zonas y 3 Baños Blindados del Local</div>
@@ -1506,7 +1519,7 @@
   <footer>
     <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px;">
       <div><strong>PLAN MAESTRO HOLDING BOGOTÁ · NEIVA</strong> — Arquitectura, Interiorismo, Ingeniería NSR-10/Res. 3100/ICBF e Identidad de Marca (TRM ref. $3.445,69 COP).</div>
-      <div class="mono" style="font-size:11px;">EDICIÓN V11 · AUDITORÍA FORENSE DE OBRA · 73 ESPACIOS EN PLANOS 1:50 Y 1:25 CON PUERTAS ACOTADAS</div>
+      <div class="mono" style="font-size:11px;">EDICIÓN V11.1 · AUDITORÍA FORENSE DE OBRA · 73 ESPACIOS CON PUERTAS ACOTADAS + MAPEO HONESTO DE RENDERS</div>
     </div>
   </footer>
 
@@ -1529,7 +1542,7 @@
     </div>
   </div>
 
-  <script src="assets/plans_data.js?v=11"></script>
+  <script src="assets/plans_data.js?v=11.1"></script>
   <script>
     // ================= MASTER 15-IMAGE PHOTOREALISTIC ARCHIVE (WITH HONEST AUDIT FLAGS) =================
     const IMAGES = [
@@ -1542,7 +1555,7 @@
       { src: "assets/p1_06_nivel3_cabinas_pc.jpg?v=4", tag: "FIG. 07 · NIVEL 3 · CABINAS DE SILENCIO Y PC · VERIFICADA", title: "3 Cabinas de Reuniones + 3 Cabinas Individuales con PC", desc: "Cabinas acústicas de vidrio y madera para videollamadas en silencio total junto a cabinas cerradas individuales equipadas con PC/monitor." },
       { src: "assets/p1_07_nivel4_oficinas_sala.jpg?v=4", tag: "FIG. 08 · NIVEL 4 · 4 OFICINAS Y GRAN SALA · VERIFICADA", title: "Mini-Coworking, Fila de 4 Oficinas Privadas y Gran Sala (16 pers.)", desc: "Fila lineal de oficinas privadas con pasillo independiente de 1,20 m (OF. 401–404), coworking ejecutivo al centro y la Gran Sala de juntas de 17,7 m²." },
       { src: "assets/p1_07b_hq_oficina.jpg?v=10", tag: "FIG. 09 · NIVEL 4 · NUESTRA SEDE PRIVADA HQ · VERIFICADA", title: "Nuestra Oficina Privada HQ (Holding) + Sala Anexa", desc: "Despacho privado con acceso biométrico, madera nogal, ladrillo visto, vista a los Cerros Orientales y acceso directo junto a la Gran Sala directiva." },
-      { src: "assets/p1_08_nivel5_rooftop.jpg?v=4", tag: "FIG. 10 · NIVEL 5 · LA GUARIDA ROOFTOP · VERIFICADA", title: "La Guarida Rooftop — Club After-Office con Carnet Empresarial", desc: "Terraza de 110 m² con pérgola fija acero+WPC, doble barrera anti-caídas (jardinera 1 m + vidrio 2,10 m), fogata a gas, acceso por carnet corporativo (+3 invitados) y ascensor lanzadera P1 ↔ P5." },
+      { src: "assets/p1_08_nivel5_rooftop.jpg?v=4", tag: "FIG. 10 · NIVEL 5 · ROOFTOP · RECHAZADA (EN REGENERACIÓN)", title: "Referencia Previa Rooftop — Rechazada en Auditoría de Marca y Seguridad", desc: "OBSERVACIÓN DE AUDITORÍA: Esta foto previa NO lleva el letrero retroiluminado 'LA GUARIDA ROOFTOP', usa muebles de tela beige (en vez de vinilo náutico verde botella), vidrio bajo de ~1,10 m (en vez de 2,10 m + jardinera 1 m) y no refleja la nueva distribución V11 (barra norte cubierta + hall 1,80 m + baño P5 independiente).", auditFlag: "RECHAZADA EN AUDITORÍA (REGENERACIÓN FOTORREALISTA PROGRAMADA): Falta el letrero luminoso 'LA GUARIDA ROOFTOP', usa sofás de tela beige, vidrio bajito (~1,10 m) y barra desubicada. Se regenerará fiel al Plano V11 (identidad La Guarida, vinilo verde botella, mesas bajas 75 cm, vidrio 2,10 m + jardinera 1 m y Planta 3D completa)." },
       { src: "assets/p2_01_fachada_fundacion.jpg?v=5", tag: "FIG. 11 · FUNDACIÓN ALAS Y RAÍCES · VERIFICADA", title: "Fundación Alas y Raíces — Fachada Oficial Sede Bosa", desc: "Letrero arquitectónico en relieve sobre ladrillo y fascia principal; rampa PMR 8% central y bahía cubierta para ruta escolar o ambulancia." },
       { src: "assets/p2_02_jardin_icbf.jpg?v=4", tag: "FIG. 12 · FUNDACIÓN · JARDÍN CDI ICBF · VERIFICADA", title: "Hogar Infantil Diurno (CDI) y Patio Seguro", desc: "Aulas luminosas a escala infantil, esquinas protegidas, piso amortiguado fácil de desinfectar y patio posterior protegido de juegos." },
       { src: "assets/p2_03_rehabilitacion_gym.jpg?v=4", tag: "FIG. 13 · FUNDACIÓN · REHABILITACIÓN · VERIFICADA", title: "Sala de Rehabilitación Infantil (Piso 1 sin Escaleras)", desc: "Barras paralelas pediátricas con espejo postural, rampa y escalera de marcha, colchonetas Bobath, espaldera, columpio sensorial en viga y consultorio al fondo." },
@@ -1601,24 +1614,29 @@
       });
     });
 
-    // ================= MONOCHROME CAD PLAN ENGINE (V11: EXPLICIT DOORS & CORRIDORS) =================
+    // ================= MONOCHROME CAD PLAN ENGINE (V11.1: EXPLICIT DOORS, AUTO-FIT LABELS, ZERO OVERFLOW) =================
     function drawMonochromeCAD(svgId, cfg, zones, activeId, onPick) {
       const { ox, oy, px, wM, hM, topLabel, botLabel, botSub, wallLines, doors } = cfg;
+      const boxWAll = wM * px;
+      const fitSz = (txt, maxW, base, min) => Math.max(min, Math.min(base, (maxW - 16) / (Math.max(1, txt.length) * 0.62)));
+      const topSz = fitSz(topLabel, boxWAll, 10.5, 7.2);
+      const botSz = fitSz(botLabel, boxWAll, 11.0, 7.8);
+      const subSz = fitSz(botSub, boxWAll, 9.6, 6.8);
       let s = `
-        <rect x="${ox}" y="12" width="${wM*px}" height="40" fill="#efece4" stroke="#b8b0a2" stroke-dasharray="4 3" />
-        <text x="${ox + (wM*px)/2}" y="36" text-anchor="middle" font-size="11.5" font-family="ui-monospace, monospace" fill="#524e48">${topLabel}</text>
-        <rect x="${ox}" y="${oy + hM*px + 12}" width="${wM*px}" height="44" fill="#151412" />
-        <text x="${ox + (wM*px)/2}" y="${oy + hM*px + 31}" text-anchor="middle" font-size="11.5" font-family="ui-monospace, monospace" fill="#f7f5f0">${botLabel}</text>
-        <text x="${ox + (wM*px)/2}" y="${oy + hM*px + 48}" text-anchor="middle" font-size="10.5" font-family="ui-monospace, monospace" fill="#dbaf7e">${botSub}</text>
+        <rect x="${ox}" y="12" width="${boxWAll}" height="40" fill="#efece4" stroke="#b8b0a2" stroke-dasharray="4 3" />
+        <text x="${ox + boxWAll/2}" y="36" text-anchor="middle" font-size="${topSz.toFixed(1)}" font-family="ui-monospace, monospace" fill="#524e48">${topLabel}</text>
+        <rect x="${ox}" y="${oy + hM*px + 12}" width="${boxWAll}" height="44" fill="#151412" />
+        <text x="${ox + boxWAll/2}" y="${oy + hM*px + 30}" text-anchor="middle" font-size="${botSz.toFixed(1)}" font-family="ui-monospace, monospace" fill="#f7f5f0">${botLabel}</text>
+        <text x="${ox + boxWAll/2}" y="${oy + hM*px + 47}" text-anchor="middle" font-size="${subSz.toFixed(1)}" font-family="ui-monospace, monospace" fill="#dbaf7e">${botSub}</text>
         <line x1="${ox - 24}" y1="${oy}" x2="${ox - 24}" y2="${oy + hM*px}" stroke="#837d73" stroke-width="1" />
         <text x="${ox - 32}" y="${oy + (hM*px)/2}" text-anchor="middle" font-size="11" font-family="ui-monospace, monospace" fill="#524e48" transform="rotate(-90 ${ox-32} ${oy+(hM*px)/2})">${hM.toFixed(1).replace('.',',')} m</text>
-        <rect x="${ox}" y="${oy}" width="${wM*px}" height="${hM*px}" fill="#fcfbf8" stroke="#151412" stroke-width="2.2" />
+        <rect x="${ox}" y="${oy}" width="${boxWAll}" height="${hM*px}" fill="#fcfbf8" stroke="#151412" stroke-width="2.2" />
       `;
 
       zones.forEach(z => {
         const rx = ox + z.x * px, ry = oy + z.y * px, rw = z.w * px, rh = z.h * px;
         const active = z.id === activeId;
-        const isCorr = z.kind === "corridor" || z.id === "e3-hall";
+        const isCorr = z.kind === "corridor";
         const fill = active ? "#8b3d24" : (isCorr ? "#233b2e" : (z.tone === "core" ? "#837d73" : "#151412"));
         const op = active ? 0.17 : (isCorr ? 0.08 : (z.tone === "core" ? 0.08 : 0.03));
         const stroke = active ? "#8b3d24" : "#3a3733";
@@ -1701,7 +1719,7 @@
         }
         return g;
       }
-      if (id.includes("-corr") || id === "e3-hall" || id === "e5-hall") {
+      if (id.includes("-corr") || id === "e5-hall") {
         if (w >= h) {
           g += `<line x1="${x+10}" y1="${y+h/2}" x2="${x+w-10}" y2="${y+h/2}" stroke="#233b2e" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4" />`;
         } else {
@@ -1790,8 +1808,8 @@
         }
         return g;
       }
-      if (id === "e3-pods") {
-        // 3 vertically stacked acoustic glass Zoom pods along east wall (doors opening west)
+      if (id === "e3-pods" || id === "e3-pc") {
+        // 3 vertically stacked acoustic booths along east wall (6 total side-by-side matching FIG. 07!)
         const ph = (h - 24) / 3;
         for (let i = 0; i < 3; i++) {
           const py0 = y + 6 + i * (ph + 6);
@@ -1801,14 +1819,10 @@
         }
         return g;
       }
-      if (id === "e3-pc") {
-        const pw = (w - 22) / 3;
-        for (let i = 0; i < 3; i++) {
-          const px0 = x + 6 + i * (pw + 5);
-          g += `<rect x="${px0}" y="${y+8}" width="${pw}" height="${h-16}" ${st} />`;
-          g += `<rect x="${px0+5}" y="${y+14}" width="${pw-10}" height="16" ${fl} />`;
-          g += `<circle cx="${px0+pw/2}" cy="${y+h-26}" r="6" ${st} />`;
-        }
+      if (id === "e3-hall") {
+        // Coffee counter north + lockers east
+        g += `<rect x="${x+10}" y="${y+10}" width="${w-20}" height="18" ${fl} />`;
+        g += `<rect x="${x+10}" y="${y+36}" width="16" height="${Math.max(24, h-50)}" ${st} />`;
         return g;
       }
       if (id.startsWith("e4-of") || id === "f2-coord") {
@@ -1924,7 +1938,7 @@
         <!-- Clean architectural door swing cue -->
         <path d="M${rx + 8} ${ry + rh} A22 22 0 0 1 ${rx + 30} ${ry + rh - 22}" stroke="#8b3d24" stroke-width="1.2" fill="none" stroke-dasharray="3 2" />
         <line x1="${rx + 8}" y1="${ry + rh}" x2="${rx + 8}" y2="${ry + rh - 22}" stroke="#8b3d24" stroke-width="1.6" />
-        <text x="210" y="220" text-anchor="middle" font-size="9.5" font-family="ui-monospace, monospace" fill="#524e48">${z.name} · Escala Ampliada 1:25 (100% fiel a la planta)</text>
+        <text x="210" y="220" text-anchor="middle" font-size="8.6" font-family="ui-monospace, monospace" fill="#524e48">${(z.short + " · " + z.dims + " · Plano Ampliado 1:25 (100% fiel)").slice(0, 62)}</text>
       `;
     }
 
@@ -1936,20 +1950,98 @@
       return '';
     }
 
-    function photoIdxForZone(z) {
-      if (z.id === "e1-cafe" || z.id === "e1-bano" || z.id === "e1-bas") return 2;
-      if (z.id.startsWith("e1-")) return 3; // Verified FIG. 04 (no trapped rear car!)
-      if (z.id.startsWith("e2-")) return 4;
-      if (z.id === "e3-pods" || z.id === "e3-pc") return 6;
-      if (z.id.startsWith("e3-")) return 5;
-      if (z.id === "e4-hq") return 8;
-      if (z.id.startsWith("e4-")) return 7;
-      if (z.id.startsWith("e5-")) return 9;
-      if (z.id === "f1-rec" || z.id === "f1-esc" || z.id === "f1-park" || z.id.startsWith("f2-coord") || z.id.startsWith("f2-psico") || z.id.startsWith("f2-bod") || z.id.startsWith("f2-banos") || z.id.startsWith("f2-esc") || z.id === "f2-corr") return 10;
-      if (z.id === "f1-aul1" || z.id === "f1-aul2" || z.id === "f1-coc" || z.id === "f1-binf" || z.id === "f2-tall" || z.id === "f2-ludo") return 11;
-      if (z.id.startsWith("f1-")) return 12;
-      if (z.id === "b-acc") return 14;
-      return 13;
+    // HONEST PER-SPACE PHOTO MAPPING: Only return an existing photo when it genuinely depicts THAT space!
+    // Spaces without their own unique photo yet show a transparent "Render Dedicado en Cola (Oleada 1)" card
+    // instead of falsely recycling the same unrelated photo!
+    function roomMediaSpec(z) {
+      const direct = {
+        "e1-cafe": 2, "e1-rec": 3, "e1-p1": 3, "e1-core": 3,
+        "e2-rec": 4, "e2-c1": 4,
+        "e3-open": 5, "e3-pods": 6, "e3-pc": 6,
+        "e4-mini": 7, "e4-sala": 7, "e4-of1": 7, "e4-of2": 7, "e4-of3": 7, "e4-of4": 7, "e4-hq": 8,
+        "e5-perg": 9, "e5-mir": 9, "e5-bar": 9,
+        "f1-rec": 10, "f1-park": 10, "f1-aul1": 11, "f1-aul2": 11, "f1-rehab": 12,
+        "b-barra": 13, "b-fut": 13, "b-bancas": 13, "b-dj": 13, "b-acc": 14
+      };
+      if (direct[z.id] !== undefined) return { idx: direct[z.id] };
+
+      const queueNotes = {
+        "e1-bano": "Render dedicado de Baño PMR Cafeto (1,55×3,40 m NTC 6047): puerta 0,95 m, barras inox, lavamanos manos libres y porcelanato lavable.",
+        "e1-bas": "Render técnico de Cuarto Basuras Ventilado + Cuarto Aseo independiente con sifón central y puerta trasera al patio.",
+        "e1-p2": "Render dedicado del Fondo del Parqueadero: 20 ganchos verticales de bicicletas, 6–8 cupos de motos y cargador EV 220V (CERO carros atrás).",
+        "e1-duch": "Render dedicado de 2 Duchas Ciclistas en vidrio templado + 12 lockers metálicos ventilados.",
+        "e1-tec": "Render técnico de Cuarto Técnico RETIE (hidroneumático, UPS, fibra y gabinete RCI).",
+        "e2-corr": "Render dedicado del nuevo Corredor Clínico de 1,50 m (Res. 3100): piso vinílico termosoldado continuo con media caña 10 cm y puertas sólidas 0,95 m.",
+        "e2-c2": "Render propio del Consultorio 202 (Especialistas): escritorio médico, camilla exploración, lámpara cialítica, lavamanos sensor y muro sólido Res. 3100.",
+        "e2-c3": "Render propio del Consultorio 203 llave en mano (12,2 m²): acceso al corredor 1,50 m, lavamanos sensor, camilla y media caña.",
+        "e2-c4": "Render propio del Consultorio 204 vista patio + estación de esterilización limpia.",
+        "e2-bpmr": "Render propio del Baño PMR Clínico (1,55 m Res. 3100): puerta abriendo afuera, barras abatibles, lavamanos sensor y cordón de emergencia.",
+        "e2-pgir": "Render propio del Cuarto PGIRASA + Aseo Clínico: canecas roja/verde/negra, guardián cortopunzantes, poceta y piso epóxico.",
+        "e2-core": "Vista dedicada de llegada Ascensor PMR + puerta de vidrio clínica Piso 2.",
+        "e3-hall": "Render propio del nicho abierto Coffee Point + 16 Lockers + Estación Impresión frente al patio.",
+        "e3-rack": "Render técnico del Cuarto Rack Doble Fibra + switches PoE VLAN.",
+        "e3-bm": "Render propio de Baño Mujeres / PMR Piso 3 (1,50×3,40 m): piedra oscura, espejo LED y barras de apoyo.",
+        "e3-bh": "Render propio de Baño Hombres Piso 3 (1,00×3,40 m): orinal sensor, sanitario ahorrador y lavamanos piedra.",
+        "e3-core": "Vista dedicada del núcleo vertical Piso 3 (Ascensor MRL + Escalera U).",
+        "e4-corr": "Render propio del Pasillo Ejecutivo 1,20 m frente a las 4 oficinas privadas OF. 401–404.",
+        "e4-bh": "Render propio del Baño Ejecutivo 1 + Ducha Privada (1,50×3,40 m): porcelanato piedra, grifería negro mate y ducha vidrio.",
+        "e4-bm": "Render propio del Baño Ejecutivo 2 (visitas de Gran Sala): acabado piedra + espejo LED.",
+        "e4-core": "Vista dedicada del núcleo vertical ejecutivo Piso 4.",
+        "e5-hall": "Render propio del Hall Rooftop 1,80 m conectando Ascensor Lanzadera, Baño P5 y Barra Norte.",
+        "e5-bano": "Render propio del Baño Antivandálico P5 (1,50 m): fluxómetro, pulsador temporizado, enchape total y sifón lavable.",
+        "e5-dep": "Render técnico del Depósito de Mobiliario y Rack Limitador DSP P5.",
+        "e5-core": "Vista dedicada de la 5ta parada del Ascensor Lanzadera P1 ↔ P5.",
+        "f1-corr": "Render propio del Corredor Central Seguro 1,50 m separando Rehabilitación (izq.) de Jardín CDI ICBF (der.) hasta el patio.",
+        "f1-esc": "Render de la Escalera Segura P1→P2 con reja infantil alineada verticalmente.",
+        "f1-c1": "Render propio del Consultorio 1 (Fisioterapia Infantil): camilla pediátrica, lavamanos clínico y equipamiento terapéutico.",
+        "f1-c2": "Render propio del Consultorio 2 (Psicología y Fonoaudiología Infantil): mesa didáctica con espejo y aislamiento acústico.",
+        "f1-bpmr": "Render propio del Baño PMR Pediátrico con barras doble altura y camilla cambiador.",
+        "f1-binf": "Render propio de Baños Infantiles a Escala ICBF (sanitarios 28 cm, divisiones media altura, lavamanos a 50 cm).",
+        "f1-coc": "Render propio de la Cocina Nutricional BPM cerrada con puerta holandesa + Comedor Infantil.",
+        "f2-corr": "Render del Corredor Piso 2 (1,50 m) distribuyendo a Talleres, Ludoteca y Oficinas.",
+        "f2-tall": "Render propio del Salón Polivalente de Talleres & Escuela de Padres (52,3 m²).",
+        "f2-ludo": "Render propio de la Ludoteca y Sala de Tareas con 6 PCs y biblioteca infantil.",
+        "f2-bod": "Render de la Bodega de Donaciones y Mercados con estantería pesada.",
+        "f2-esc": "Render de la llegada de Escalera P1→P2 con puerta de seguridad infantil.",
+        "f2-coord": "Render propio de la Oficina Coordinadora de Sede + Archivo ICBF.",
+        "f2-psico": "Render propio de la Oficina Psicosocial, Nutrición y Contabilidad (4 puestos).",
+        "f2-banos": "Render propio de los Baños de Adultos Piso 2 (Hombres + Mujeres).",
+        "b-bod": "Render propio del Cuarto Frío de Barriles (Keg Room + CO₂) pegado detrás de la Barra Bavaria.",
+        "b-bh": "Render propio del Baño Hombres Antivandálico La Guarida (2 orinales + fluxómetro + pulsador + sifón lavado a manguera).",
+        "b-bm": "Render propio del Baño Mujeres Antivandálico La Guarida (2 cabinas + espejo retroiluminado ámbar + enchape total).",
+        "b-bpmr": "Render propio del Baño PMR Bar (1,60×2,50 m NTC 6047) con señalética ámbar y cuarto de manguera."
+      };
+      return {
+        idx: null,
+        queueNote: queueNotes[z.id] || ("Render fotorrealista individual de " + z.name + " programado en el próximo lote de imágenes.")
+      };
+    }
+
+    function renderRoomMedia(containerId, z) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      const spec = roomMediaSpec(z);
+      if (spec.idx !== null) {
+        const im = IMAGES[spec.idx];
+        el.innerHTML = `
+          <figure class="figure" style="margin-bottom:20px;">
+            <img src="${im.src}" alt="${im.title}" class="figure-img" onclick="openLB(${spec.idx})" />
+            <figcaption>
+              <span><strong>${im.tag}</strong> — ${im.title}${im.auditFlag ? '<br><span style="color:var(--accent); font-size:11.5px;">⚠ ' + im.auditFlag + '</span>' : ''}</span>
+              <span class="mono" style="cursor:pointer;" onclick="openLB(${spec.idx})">AMPLIAR</span>
+            </figcaption>
+          </figure>
+        `;
+      } else {
+        el.innerHTML = `
+          <div class="pending-render-box">
+            <div class="micro">FOTO INDIVIDUAL PROPIA EN COLA FOTORREALISTA (NO SE RECICLA OTRA FOTO)</div>
+            <h4 style="font-size:17px; margin:2px 0 4px;">${z.name} — ${z.dims} (${z.area})</h4>
+            <p>${spec.queueNote}</p>
+            <p style="font-size:11.5px; color:var(--ink-3); margin-top:8px;">Por honestidad de auditoría, ya no mostramos aquí la foto repetida de otro recinto. El plano ampliado 1:25 arriba y la ficha técnica abajo son 100% exclusivos de este espacio; su render fotorrealista propio entra en el lote al reiniciarse la cuota (~3:00 a.m.).</p>
+          </div>
+        `;
+      }
     }
 
     function renderSpecSheet(targetId, z) {
@@ -1994,12 +2086,7 @@
 
       const z = d.zones.find(x => x.id === curEdifRoom);
       drawRoomDetailCAD("edif-detail-svg", "edif-det-title", "edif-det-dims", z);
-      const pIdx = photoIdxForZone(z);
-      const im = IMAGES[pIdx];
-      document.getElementById("edif-room-img").src = im.src;
-      document.getElementById("edif-room-img").onclick = () => openLB(pIdx);
-      document.getElementById("edif-room-cap").innerHTML = `<strong>${im.tag}</strong> — ${im.title}${im.auditFlag ? '<br><span style="color:var(--accent); font-size:11.5px;">⚠ ' + im.auditFlag + '</span>' : ''}`;
-      document.getElementById("edif-room-zoom").onclick = () => openLB(pIdx);
+      renderRoomMedia("edif-room-media", z);
       renderSpecSheet("edif-spec-sheet", z);
 
       document.getElementById("edif-room-list").innerHTML = d.zones.map(item => `
@@ -2034,12 +2121,7 @@
 
       const z = d.zones.find(x => x.id === curFundRoom);
       drawRoomDetailCAD("fund-detail-svg", "fund-det-title", "fund-det-dims", z);
-      const pIdx = photoIdxForZone(z);
-      const im = IMAGES[pIdx];
-      document.getElementById("fund-room-img").src = im.src;
-      document.getElementById("fund-room-img").onclick = () => openLB(pIdx);
-      document.getElementById("fund-room-cap").innerHTML = `<strong>${im.tag}</strong> — ${im.title}`;
-      document.getElementById("fund-room-zoom").onclick = () => openLB(pIdx);
+      renderRoomMedia("fund-room-media", z);
       renderSpecSheet("fund-spec-sheet", z);
 
       document.getElementById("fund-room-list").innerHTML = d.zones.map(item => `
@@ -2067,6 +2149,7 @@
 
       const z = d.zones.find(x => x.id === curBarRoom);
       drawRoomDetailCAD("bar-detail-svg", "bar-det-title", "bar-det-dims", z);
+      renderRoomMedia("bar-room-media", z);
       renderSpecSheet("bar-spec-sheet", z);
       document.getElementById("bar-room-list").innerHTML = d.zones.map(item => `
         <button class="room-link ${item.id === curBarRoom ? 'active' : ''}" data-r="${item.id}">

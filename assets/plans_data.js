@@ -205,58 +205,59 @@ window.BIM_DATA = {
         ]
       },
       3: {
-        title: "Nivel 3 · Coworking Abierto + Hall 1,40 m + 3 Cabinas PC + 3 Cabinas Zoom + Baños H/M (8 Espacios)",
-        sub: "Auditoría aplicada: Hall distribuidor de 1,40 m conecta a nivel de piso Ascensor, Escalera, Baños H/M (PMR 1,50 m), 3 Cabinas PC con luz de patio, Rack VLAN, Open Cowork y 3 Cabinas Zoom (CERO puertas al foso)",
-        botSub: "OPEN COWORKING 26–28 PUESTOS · 3 CABINAS ZOOM · 3 CABINAS PC PATIO · RACK FIBRA · BAÑOS H/M",
-        walls: [[0.0, 3.4, 12.0, 3.4], [9.8, 4.8, 9.8, 11.0]],
+        title: "Nivel 3 · Open Coworking 74,5 m² + 6 Cabinas en Línea (3 PC + 3 Zoom) + Baños H/M (8 Espacios)",
+        sub: "Auditoría aplicada: Las 6 cabinas (3 PC + 3 Zoom) van alineadas en un solo bloque acústico continuo sobre el muro derecho mirando al Open Cowork (100% fiel a FIG. 07) · Baños H/M y Coffee Point directos al núcleo",
+        botSub: "OPEN COWORKING 28P · 6 CABINAS EN LÍNEA (3 PC + 3 ZOOM) · COFFEE + LOCKERS · BAÑOS H/M",
+        walls: [[0.0, 3.4, 6.8, 3.4], [9.8, 0.0, 9.8, 11.0]],
         doors: [
           [0.75, 3.4, "h"], [2.0, 3.4, "h"], [3.55, 3.4, "h"], [5.7, 3.4, "h"],
-          [7.45, 3.4, "h"], [8.75, 3.4, "h"], [10.05, 3.4, "h"], [11.35, 3.4, "h"],
-          [9.8, 5.8, "v"], [9.8, 7.9, "v"], [9.8, 10.0, "v"]
+          [9.8, 0.7, "v"],
+          [9.8, 2.2, "v"], [9.8, 3.8, "v"], [9.8, 5.4, "v"],
+          [9.8, 7.0, "v"], [9.8, 8.6, "v"], [9.8, 10.2, "v"]
         ],
         zones: [
           {
-            id: "e3-open", x: 0.0, y: 4.8, w: 9.8, h: 6.2, kind: "cowork_open",
+            id: "e3-open", x: 0.0, y: 3.4, w: 9.8, h: 7.6, kind: "cowork_open",
             kicker: "NIVEL 3 · PLANTA ABIERTA PRINCIPAL",
-            name: "Zona Open Coworking — Equipos Grandes (24–28 Puestos)",
-            short: "Open Coworking (26p)", area: "60,8 m²", dims: "9,80 × 6,20 m",
-            yes: "4 mesas largas colaborativas (6–7 puestos c/u) en roble/acero con canaleta eléctrica + USB-C + Ethernet, sillas ergonómicas tráfico pesado, bafles acústicos y ventanal continuo de 9,80 m.",
+            name: "Zona Open Coworking — Equipos Grandes (28 Puestos)",
+            short: "Open Coworking (28p)", area: "74,5 m²", dims: "9,80 × 7,60 m",
+            yes: "4 mesas largas colaborativas (7 puestos c/u) en roble/acero con canaleta eléctrica + USB-C + Ethernet, 28 sillas ergonómicas tráfico pesado, bafles acústicos, ventanal sur de 9,80 m y acceso directo frente a la línea continua de las 6 cabinas (igual a FIG. 07).",
             no: "Cero muros ni oficinas tradicionales aquí: 100% flexible para equipos grandes.",
             ops: "Venta por puestos flexibles, dedicados o mesa completa."
           },
           {
-            id: "e3-pods", x: 9.8, y: 4.8, w: 2.2, h: 6.2, kind: "zoom_pods",
-            kicker: "NIVEL 3 · REUNIONES EN SILENCIO",
+            id: "e3-pc", x: 9.8, y: 1.4, w: 2.2, h: 4.8, kind: "pc_cubicles",
+            kicker: "NIVEL 3 · BLOQUE CABINAS EN LÍNEA (NORTE)",
+            name: "3 Cabinas Individuales Cerradas con PC / Monitor 27\"",
+            short: "3 Cabinas con PC", area: "10,6 m²", dims: "3 × (2,20 × 1,60 m)",
+            yes: "Alineadas en un solo muro continuo con las Cabinas Zoom (100% coherente con FIG. 07): 3 cubículos amplios cerrados en vidrio con franja esmerilada, puertas PIN independientes al oeste, escritorio, PC/monitor 27\" USB-C y silla ergonómica.",
+            no: "Sin pasillos muertos ni cabinas escondidas atrás.",
+            ops: "Tarifa premium por día o mes dedicado."
+          },
+          {
+            id: "e3-pods", x: 9.8, y: 6.2, w: 2.2, h: 4.8, kind: "zoom_pods",
+            kicker: "NIVEL 3 · BLOQUE CABINAS EN LÍNEA (SUR)",
             name: "3 Cabinas Acústicas de Vidrio (Zoom / Llamadas)",
-            short: "3 Cabinas Zoom", area: "13,6 m²", dims: "3 × (2,20 × 2,06 m)",
-            yes: "3 cabinas individuales insonorizadas amplias (vidrio laminado 5+5 + panel madera acústica STC ≥42 dB), puertas independientes directas hacia Open Cowork, repisa laptop, luz LED cámara y extractor silencioso.",
+            short: "3 Cabinas Zoom", area: "10,6 m²", dims: "3 × (2,20 × 1,60 m)",
+            yes: "Continuación exacta de la fila de cabinas PC (igual a FIG. 07): 3 cabinas individuales insonorizadas (vidrio laminado 5+5 + panel madera acústica STC ≥42 dB), puertas independientes al Open Cowork, repisa laptop, luz LED cámara y extractor silencioso.",
             no: "Fabricación local con vidriero (~$11M las 3 vs. $54M importadas).",
             ops: "Turnos libres de 30–60 min para llamadas confidenciales."
           },
           {
-            id: "e3-hall", x: 0.0, y: 3.4, w: 12.0, h: 1.4, kind: "coffee_point", tone: "core",
-            kicker: "NIVEL 3 · EJE DISTRIBUIDOR 1,40 m + APOYO",
-            name: "Hall Acceso RFID (1,40 m) + Coffee Point + Lockers",
-            short: "Hall + Coffee 1,40 m", area: "16,8 m²", dims: "12,00 × 1,40 m",
-            yes: "Auditoría aplicada: pasillo distribuidor continuo de 1,40 m que da puerta directa a nivel de piso a Baños H/M, Ascensor, Escalera, las 3 Cabinas PC y el Rack VLAN sin perforar jamás el foso del ascensor; incluye Coffee Point y lockers.",
+            id: "e3-hall", x: 6.8, y: 0.0, w: 3.0, h: 3.4, kind: "coffee_point",
+            kicker: "NIVEL 3 · APOYO & CONECTIVIDAD PATIO",
+            name: "Coffee Point + 16 Lockers + Estación Impresión",
+            short: "Coffee + Lockers", area: "10,2 m²", dims: "3,00 × 3,40 m",
+            yes: "Nicho abierto al costado del ascensor con luz natural del patio verde: estación de agua/café, 16 lockers metálicos con llave, impresora multifuncional en red y acceso limpio al Rack VLAN.",
             no: "Cero cocción de alimentos (comidas en Cafeto abajo).",
-            ops: "Circulación 100% limpia y accesible PMR."
+            ops: "Mantiene el ruido de cafetería/impresora separado de las mesas de trabajo."
           },
           {
-            id: "e3-pc", x: 6.8, y: 0.0, w: 3.9, h: 3.4, kind: "pc_cubicles",
-            kicker: "NIVEL 3 · ENFOQUE INDIVIDUAL CON PC Y LUZ NATURAL",
-            name: "3 Cabinas Individuales Cerradas con PC / Monitor 27\"",
-            short: "3 Cabinas con PC", area: "13,3 m²", dims: "3 × (1,30 × 3,40 m)",
-            yes: "3 estudios individuales cerrados en vidrio esmerilado con vista tranquila al patio verde posterior, puertas PIN independientes al Hall 1,40 m, escritorio, PC/monitor 27\" USB-C y silla ergonómica.",
-            no: "Sin ruido del salón abierto y sin desperdiciar área de oficina grande.",
-            ops: "Tarifa premium por día o mes dedicado."
-          },
-          {
-            id: "e3-rack", x: 10.7, y: 0.0, w: 1.3, h: 3.4, kind: "rack_room", tone: "core",
-            kicker: "NIVEL 3 · CONECTIVIDAD + IMPRESIÓN",
-            name: "Cuarto Rack Doble Fibra, VLANs e Impresión",
-            short: "Rack Fibra + Print", area: "4,4 m²", dims: "1,30 × 3,40 m",
-            yes: "Puerta propia directa al Hall 1,40 m (sin interferir con escalera ni ascensor), 2 fibras ópticas redundantes, switches PoE, VLAN aislada por empresa y nicho de impresora multifuncional.",
+            id: "e3-rack", x: 9.8, y: 0.0, w: 2.2, h: 1.4, kind: "rack_room", tone: "core",
+            kicker: "NIVEL 3 · CONECTIVIDAD",
+            name: "Cuarto Rack Doble Fibra & VLANs",
+            short: "Rack Fibra", area: "3,1 m²", dims: "2,20 × 1,40 m",
+            yes: "Puerta técnica con llave desde Coffee Point (sin interferir con escalera ni foso ascensor), 2 fibras ópticas redundantes, switches PoE y VLAN aislada por empresa.",
             no: "Cero cableado visible.",
             ops: "99,9% disponibilidad para todo el edificio."
           },
@@ -265,7 +266,7 @@ window.BIM_DATA = {
             kicker: "NIVEL 3 · SANITARIO MUJERES / PMR NTC 6047",
             name: "Baño Mujeres / PMR Piso 3",
             short: "Baño Mujeres/PMR P3", area: "5,1 m²", dims: "1,50 × 3,40 m",
-            yes: "Puerta 0,95 m directa al Hall 1,40 m, ancho libre 1,50 m (cumple giro silla de ruedas NTC 6047), sanitario con barras de apoyo, lavamanos piedra con espejo LED amplio y ventilación al patio.",
+            yes: "Puerta 0,95 m directa a nivel de piso, ancho libre 1,50 m (cumple giro silla de ruedas NTC 6047), sanitario con barras de apoyo, lavamanos piedra con espejo LED amplio y ventilación natural al patio.",
             no: "Cero materiales porosos.",
             ops: "Alineado sobre columna sanitaria vertical P1→P5."
           },
@@ -274,7 +275,7 @@ window.BIM_DATA = {
             kicker: "NIVEL 3 · SANITARIO HOMBRES",
             name: "Baño Hombres Piso 3",
             short: "Baño Hombres P3", area: "3,4 m²", dims: "1,00 × 3,40 m",
-            yes: "Puerta independiente directa al Hall 1,40 m, sanitario ahorrador, orinal con sensor, lavamanos piedra, espejo LED y ventilación natural al patio.",
+            yes: "Puerta independiente a nivel de piso, sanitario ahorrador, orinal con sensor, lavamanos piedra, espejo LED y ventilación natural al patio.",
             no: "Sin cruce con Baño Mujeres ni escalera.",
             ops: "Servicio exclusivo Nivel 3."
           },
