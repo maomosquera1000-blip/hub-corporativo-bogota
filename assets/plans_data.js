@@ -57,12 +57,12 @@ window.BIM_DATA = {
           },
           {
             id: "e1-rec", x: 4.6, y: 3.4, w: 2.2, h: 7.6, kind: "reception",
-            kicker: "NIVEL 1 · ACCESO CORPORATIVO",
-            name: "Recepción Pequeña + 2 Torniquetes",
-            short: "Recepción + Torn.", area: "16,7 m²", dims: "2,20 × 7,60 m",
-            yes: "Puerta vidrio propia desde calle, counter compacto piedra/roble, 2 torniquetes ópticos biométricos/QR (1 estándar 0,60 m + 1 ancho PMR 0,90 m) alineados EN LÍNEA RECTA con el Ascensor MRL atrás.",
-            no: "Cero cruce con público de La Guarida Café; cero pasillos serpenteantes para silla de ruedas.",
-            ops: "1 recepcionista controla P2–P4 en el día; 1 host valida carnet/QR de La Guarida Rooftop en P5 (Jue–Sáb 5–11:30 p.m.)."
+            kicker: "NIVEL 1 · LOBBY BOUTIQUE CORPORATIVO (PRIMERA IMPRESIÓN)",
+            name: "Lobby Boutique & Recepción Escultural + 2 Torniquetes",
+            short: "Lobby Boutique + Torn.", area: "16,7 m²", dims: "2,20 × 7,60 m",
+            yes: "Rediseño V13.3 ('todo entra por los ojos' por solo +$18M): pórtico en vidrio piso-techo con marco negro mate y manija en latón cepillado, piso en piedra travertino/porcelanato gran formato mate, muro focal en listones verticales de nogal acústico con directorio arquitectónico en latón ('P1 LA GUARIDA CAFÉ · P2 CLÍNICA · P3–P4 OFICINAS · P5 LA GUARIDA ROOFTOP'), counter monolítico curvo en piedra oscura con zócalo LED cálido 2700K, cielo raso con luz lineal guía hacia el Ascensor MRL iluminado y 2 torniquetes ópticos slim en acero negro y cristal (1 estándar + 1 PMR).",
+            no: "Cero concreto gris frío sin diseño, cero cables visibles ni cruce con público de La Guarida Café.",
+            ops: "Eleva de inmediato el precio percibido de consultorios P2 y oficinas P3–P4; 1 recepcionista diurna + 1 host en horario Rooftop."
           },
           {
             id: "e1-core", x: 2.5, y: 0.0, w: 4.3, h: 3.4, kind: "core", tone: "core",
