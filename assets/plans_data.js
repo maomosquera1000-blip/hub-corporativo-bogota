@@ -19,9 +19,9 @@ window.BIM_DATA = {
     botLabel: "FACHADA PRINCIPAL BOGOTÁ · 12,00 m FRENTE + 1,5 m ANTEJARDÍN",
     levels: {
       1: {
-        title: "Nivel 1 · Cafeto, Recepción Alineada al Ascensor y Parqueo 100% Conducible (9 Espacios)",
-        sub: "Auditoría aplicada: Ascensor alineado en línea recta con Recepción · Basuras independientes del baño · Cero carro bloqueado atrás (solo 2 bahías frontales + 20 bicis/motos/duchas)",
-        botSub: "4,60 m CAFETO PÚBLICO  |  2,20 m RECEPCIÓN → ASCENSOR  |  5,20 m 2 BAHÍAS CARROS + FONDO BICIS/MOTOS",
+        title: "Nivel 1 · La Guarida Café, Recepción Alineada al Ascensor y Parqueo 100% Conducible (9 Espacios)",
+        sub: "Auditoría aplicada: Marca unificada 'La Guarida Café' · Ascensor alineado recto con Recepción · Basuras independientes del baño · Cero carro bloqueado atrás (solo 2 bahías frontales + 20 bicis/motos/duchas)",
+        botSub: "4,60 m LA GUARIDA CAFÉ  |  2,20 m RECEPCIÓN → ASCENSOR  |  5,20 m 2 BAHÍAS CARROS + BICIS/MOTOS",
         walls: [[4.6, 3.4, 4.6, 11.0], [6.8, 0.0, 6.8, 11.0]],
         doors: [
           [2.3, 11.0, "h"], [5.7, 11.0, "h"], [0.8, 3.4, "h"], [2.0, 3.4, "h"], [2.0, 0.0, "h"],
@@ -30,20 +30,20 @@ window.BIM_DATA = {
         zones: [
           {
             id: "e1-cafe", x: 0.0, y: 3.4, w: 4.6, h: 7.6, kind: "cafeto",
-            kicker: "NIVEL 1 · LOCAL PROPIO A LA CALLE",
-            name: "Cafetería Cafeto (Salón + Barra)",
-            short: "CAFETO (Público)", area: "35,0 m²", dims: "4,60 × 7,60 m",
-            yes: "Barra 3,40 m concreto sellado + listones pino, espresso 2 grupos, vitrina pastelería, horno convector eléctrico, 5 mesas + banca vinilo coñac (18 internos + 8 terraza), muro ladrillo retroiluminado 'CAFETO' y acceso directo al Baño PMR Cafeto al fondo.",
+            kicker: "NIVEL 1 · MARCA UNIFICADA LA GUARIDA",
+            name: "La Guarida Café (Local Público a la Calle)",
+            short: "LA GUARIDA CAFÉ", area: "35,0 m²", dims: "4,60 × 7,60 m",
+            yes: "Barra 3,40 m concreto sellado + listones pino, espresso 2 grupos, vitrina pastelería, horno convector eléctrico, 5 mesas + banca vinilo coñac/verde botella (18 internos + 8 terraza), muro ladrillo retroiluminado 'LA GUARIDA CAFÉ' y acceso directo al Baño PMR exclusivo atrás.",
             no: "Cero cocina pesada de gas, cero freidora industrial ni campana hasta cubierta (evita >$45M y olores hacia clínica P2).",
-            ops: "Abierta 100% a peatones de la calle + puerta RFID interna al edificio. Separada de Recepción por vidrio acústico 5+5 piso-techo."
+            ops: "Abierta 100% a peatones de la calle + puerta RFID interna al edificio (10% dcto miembros). Misma familia de marca que La Guarida Bar y La Guarida Rooftop."
           },
           {
             id: "e1-bano", x: 0.0, y: 0.0, w: 1.55, h: 3.4, kind: "wc_pmr_corp", tone: "core",
-            kicker: "NIVEL 1 · BAÑO CAFETO (PMR NTC 6047)",
-            name: "Baño PMR Exclusivo Cafeto",
-            short: "Baño PMR Cafeto", area: "5,3 m²", dims: "1,55 × 3,40 m",
-            yes: "Puerta 0,95 m directa desde Cafeto (nunca comparte paso con basuras), ancho real 1,55 m (cumple giro libre 1,50 m NTC 6047 silla de ruedas), sanitario PMR con barras abatibles inox, lavamanos manos libres y ventilación natural al patio.",
-            no: "Los clientes públicos de Cafeto nunca suben a baños de clínica P2 ni oficinas P3–P4.",
+            kicker: "NIVEL 1 · BAÑO LA GUARIDA CAFÉ (PMR NTC 6047)",
+            name: "Baño PMR Exclusivo La Guarida Café",
+            short: "Baño PMR Café", area: "5,3 m²", dims: "1,55 × 3,40 m",
+            yes: "Puerta 0,95 m directa desde La Guarida Café (nunca comparte paso con basuras), ancho real 1,55 m (cumple giro libre 1,50 m NTC 6047 silla de ruedas), sanitario PMR con barras abatibles inox, lavamanos manos libres y ventilación natural al patio.",
+            no: "Los clientes públicos del café nunca suben a baños de clínica P2 ni oficinas P3–P4.",
             ops: "Alineado 100% sobre la columna sanitaria vertical P1→P5 (x: 0..2,5 m)."
           },
           {
@@ -51,7 +51,7 @@ window.BIM_DATA = {
             kicker: "NIVEL 1 · SERVICIO INDEPENDIENTE",
             name: "Cuarto Basuras Ventilado + Aseo",
             short: "Basuras + Aseo", area: "3,2 m²", dims: "0,95 × 3,40 m",
-            yes: "Auditoría aplicada: cuarto independiente paralelo al baño (CERO cruce por baño y CERO choque con descanso de escalera), doble puerta sellada (servicio atrás a patio exterior + servicio Cafeto), piso lavable con sifón central y ventilación directa al patio.",
+            yes: "Auditoría aplicada: cuarto independiente paralelo al baño (CERO cruce por baño y CERO choque con descanso de escalera), doble puerta sellada (servicio atrás a patio exterior + servicio café), piso lavable con sifón central y ventilación directa al patio.",
             no: "Prohibido sacar basuras por el baño o por la recepción principal en horario pico.",
             ops: "Recolección sanitaria nocturna controlada."
           },
@@ -61,7 +61,7 @@ window.BIM_DATA = {
             name: "Recepción Pequeña + 2 Torniquetes",
             short: "Recepción + Torn.", area: "16,7 m²", dims: "2,20 × 7,60 m",
             yes: "Puerta vidrio propia desde calle, counter compacto piedra/roble, 2 torniquetes ópticos biométricos/QR (1 estándar 0,60 m + 1 ancho PMR 0,90 m) alineados EN LÍNEA RECTA con el Ascensor MRL atrás.",
-            no: "Cero cruce con público de Cafeto; cero pasillos serpenteantes para silla de ruedas.",
+            no: "Cero cruce con público de La Guarida Café; cero pasillos serpenteantes para silla de ruedas.",
             ops: "1 recepcionista controla P2–P4 en el día; 1 host valida carnet/QR de La Guarida Rooftop en P5 (Jue–Sáb 5–11:30 p.m.)."
           },
           {
@@ -240,7 +240,7 @@ window.BIM_DATA = {
             name: "Coffee Point + 16 Lockers + Impresión + Rack Fibra",
             short: "Coffee + Lockers + Rack", area: "5,4 m²", dims: "1,60 × 3,40 m",
             yes: "Nicho abierto al costado del ascensor con luz natural al patio: estación de agua/café, 16 lockers metálicos (para política clear-desk), impresora en red y gabinete cerrado de pared 19\" con doble fibra óptica redundante y switches PoE VLAN.",
-            no: "Cero cocción de alimentos (comidas y café de especialidad en Cafeto P1).",
+            no: "Cero cocción de alimentos (comidas y café de especialidad en La Guarida Café P1).",
             ops: "Centraliza red, impresión y guardado diario sin robar espacio al coworking ni a la sala."
           },
           {
@@ -371,7 +371,7 @@ window.BIM_DATA = {
             short: "Nuestra HQ", area: "13,4 m²", dims: "4,20 × 3,20 m",
             yes: "Puerta biométrica exclusiva desde el Hall Ejecutivo (x = 7,8) justo al lado de la Gran Sala: despacho de dirección en nogal, 2 puestos administrativos, archivo con caja fuerte y vidrio acústico con privacidad inteligente.",
             no: "Ningún inquilino ni visitante entra sin tu huella.",
-            ops: "Centro de mando privado de Cafeto, Clínica, Fundación y Bares."
+            ops: "Centro de mando privado de La Guarida Café, Clínica, Fundación y La Guarida Bar/Rooftop."
           },
           {
             id: "e4-bh", x: 0.0, y: 0.0, w: 1.5, h: 3.4, kind: "wc_exec_shower", tone: "core",
@@ -484,9 +484,9 @@ window.BIM_DATA = {
         hM: 18.0,
         topLabel: "PATIO POSTERIOR TERAPÉUTICO DE MARCHA & ACTIVACIÓN (48 m² · piso EPDM antideslizante · salida desde Rehabilitación y Corredor)",
         botLabel: "FACHADA FUNDACIÓN ALAS Y RAÍCES · BOSA / SUR (12,00 m FRENTE)",
-        title: "Piso 1 Fundación · Centro Integral de Rehabilitación Multi-Etaria (12 Espacios · 100% Plano)",
-        sub: "V13 (Bajo Riesgo Legal + Habilitable IPS Res. 3100): Rehabilitación Pediátrica CON acudiente (Izq.) + Rehabilitación Jóvenes/Adultos Mayores & Terapia Ocupacional (Der.) · 1ra Cita Gratis",
-        botSub: "ESCALERA P2 (IZQ) | RAMPA PMR + CITA GRATIS | CORREDOR 1,50 M | BAHÍA AMBULANCIA (DER)",
+        title: "Piso 1 Fundación · Rehabilitación Multi-Etaria + La Guarida Café Interno (12 Espacios · 100% Plano)",
+        sub: "V13.2: Rehabilitación Pediátrica con acudiente (Izq.) + Adulto Mayor/Jóvenes (Der.) + Mini La Guarida Café Interno (bebidas sin alcohol, snacks saludables económicos, copias para jóvenes y sillas de espera)",
+        botSub: "ESCALERA P2 | RAMPA PMR + CITA GRATIS | LA GUARIDA CAFÉ INTERNO + COPIAS | BAHÍA AMBULANCIA",
         walls: [[5.25, 0.0, 5.25, 14.0], [6.75, 0.0, 6.75, 14.0], [2.5, 14.0, 2.5, 18.0]],
         doors: [
           [4.6, 18.0, "h"], [2.5, 16.0, "v"], [6.0, 14.0, "h"], [6.0, 0.0, "h"], [6.75, 15.2, "v"], [9.4, 14.0, "h"],
@@ -568,12 +568,12 @@ window.BIM_DATA = {
           },
           {
             id: "f1-coc", x: 6.75, y: 10.8, w: 5.25, h: 3.2, kind: "kitchen_bpm",
-            kicker: "PISO 1 DER. · FAMILIAS & AYUDAS TÉCNICAS",
-            name: "Sala Espera Familias + Banco Ayudas Técnicas + Cafetín",
-            short: "Espera + Sillas Ruedas", area: "16,8 m²", dims: "5,25 × 3,20 m",
-            yes: "Sala de espera cómoda y luminosa para acompañantes/adultos mayores, estación de agua/aromática y Banco Solidario de Ayudas Técnicas (sillas de ruedas, caminadores y muletas en préstamo gratuito/solidario), con puerta directa a la Bahía Cubierta.",
-            no: "Cero cocina industrial costosa ni merma de alimentos diaria.",
-            ops: "Alto impacto social visible y muy fácil de patrocinar por empresas donantes (Art. 257 E.T.)."
+            kicker: "PISO 1 DER. · SOLO CONSUMO INTERNO (CERO CALLE · CERO COCINA)",
+            name: "La Guarida Café Interno (Saludable + Copias + Espera + Ayudas)",
+            short: "La Guarida Café + Copias", area: "16,8 m²", dims: "5,25 × 3,20 m",
+            yes: "Mini-cafetería 100% INTERNA (no abre a la calle) de la misma familia La Guarida: barra compacta con cafetera + vitrina fría de productos YA LISTOS (bebidas no alcohólicas, jugos, agua, gaseosas, frutas y snacks saludables económicos — CERO preparación/cocina), 3–4 mesitas cómodas (10–12 sillas) para papás acompañantes, adultos mayores esperando cita, empleados y jóvenes que bajan de P2, impresora/fotocopiadora económica de hojas de vida y nicho cerrado para el Banco de Sillas de Ruedas (conectado a la Bahía Cubierta).",
+            no: "CERO venta a la calle, CERO alcohol, CERO estufa/cocina caliente ni merma de preparación diaria.",
+            ops: "Atendido por 1 persona (o madre cabeza de hogar/practicante SENA); las ventas a precios populares ayudan a cubrir servicios/aseo de la sede."
           },
           {
             id: "f1-esc", x: 0.0, y: 14.0, w: 2.5, h: 4.0, kind: "stair_only", tone: "core",
