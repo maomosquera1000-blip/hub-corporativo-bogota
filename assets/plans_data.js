@@ -1,5 +1,5 @@
 // ============================================================================
-// MASTER DATA — V14-RC (86 ESPACIOS EN 8 PLANTAS) · Anteproyecto Técnico en Revisión
+// MASTER DATA — V15 (Proyecto 04 Casa-Renta 4P) · Anteproyecto Técnico en Revisión
 // Esquema de anteproyecto: medidas y normativa sujetas a validación con arquitecto,
 // ingeniero estructural y asesor de habilitación (SINUPOT / NSR-10 / Res. 3100).
 // Revisión 21-dic-2026:
@@ -643,6 +643,12 @@ window.BIM_DATA = {
             6,
             12,
             6
+          ],
+          [
+            9.8,
+            8.4,
+            12,
+            8.4
           ]
         ],
         "doors": [
@@ -1255,7 +1261,7 @@ window.BIM_DATA = {
             "dims": "6,00 × 5,00 m",
             "yes": "Doble barrera continua: jardinera pesada de ladrillo de 1,00 × 0,90 m + vidrio templado laminado 10+10 mm de 2,10 m, mesas bajas (75 cm) con sillas cómodas y deck WPC.",
             "no": "Sin butacos altos pegados al borde ni parlantes apuntando hacia vecinos (DSP direccionado adentro).",
-            "ops": "Aforo autorizado máx. 75 personas en TODO el rooftop (≈53 m² útiles tras jardineras: 75 de pie o ≈45 sentados). Con ≤ 100 basta 1 salida (NSR-10 Tabla K.3.4-1); conteo en puerta por el host."
+            "ops": "Aforo autorizado máx. 75 personas en TODO el rooftop (≈53 m² útiles tras jardineras: 75 de pie o ≈45 sentados). La tabla general K.3.4-1 permite 1 salida hasta 100 personas, pero para lugares de reunión la K.3.15.1.3 pide salidas adicionales alejadas de la principal: validar con Bomberos y curaduría; si no aceptan la escalera única, aforo ≤ 49 o escalera exterior de emergencia; conteo en puerta por el host."
           },
           {
             "id": "e5-hall",
@@ -1430,6 +1436,48 @@ window.BIM_DATA = {
             14,
             4.2,
             15.6
+          ],
+          [
+            0,
+            2,
+            5.25,
+            2
+          ],
+          [
+            0,
+            4.8,
+            5.25,
+            4.8
+          ],
+          [
+            0,
+            7.6,
+            5.25,
+            7.6
+          ],
+          [
+            6.75,
+            1.5,
+            12,
+            1.5
+          ],
+          [
+            6.75,
+            5.4,
+            12,
+            5.4
+          ],
+          [
+            6.75,
+            8.8,
+            12,
+            8.8
+          ],
+          [
+            6.75,
+            10.8,
+            12,
+            10.8
           ]
         ],
         "doors": [
@@ -1818,6 +1866,36 @@ window.BIM_DATA = {
             11,
             10.25,
             15
+          ],
+          [
+            5.5,
+            0,
+            5.5,
+            9.5
+          ],
+          [
+            9.5,
+            0,
+            9.5,
+            9.5
+          ],
+          [
+            2.5,
+            11,
+            2.5,
+            15
+          ],
+          [
+            6,
+            11,
+            6,
+            15
+          ],
+          [
+            2.5,
+            11,
+            6,
+            11
           ]
         ],
         "doors": [
@@ -1864,6 +1942,11 @@ window.BIM_DATA = {
           [
             10.75,
             9.5,
+            "h"
+          ],
+          [
+            5.1,
+            11,
             "h"
           ]
         ],
@@ -2063,7 +2146,7 @@ window.BIM_DATA = {
         "topLabel": "MURO POSTERIOR DE SERVICIOS (KEG ROOM TRAS BARRA · 3 BAÑOS INDEPENDIENTES AL SALÓN)",
         "botLabel": "FACHADA CALLE · ACCESO PLANO SIN ESCALONES (10,00 m)",
         "title": "Prototipo Local Bar La Guarida — Planta Optimizada (11 Espacios · 140 m² · Aforo ≤ 85)",
-        "sub": "V14-RC: Esclusa acústica reducida de 28,0 m² a 8,4 m² (+19,6 m² ganados para mesas frontales) · Cabina DJ modular fija/ocultable (6,0 m²) en muro acústico derecho · 3 baños amplios (H 2,10 m · M 2,90 m · PMR 1,80 m) y Keg Room tras la barra",
+        "sub": "V14-RC: Esclusa acústica reducida de 28,0 m² a 8,4 m² (+19,6 m² ganados para mesas frontales) · Cabina DJ modular fija/ocultable (6,0 m²) en muro acústico derecho · 3 baños amplios (H 2,10 m · M 2,90 m · PMR 1,80 m) y Keg Room tras la barra · 2 salidas de emergencia en fachada (esquinas izquierda y derecha, separadas 8,8 m ≥ ½ diagonal del local) con barra antipánico, además de la esclusa: la NSR-10 K.3.15.1.3 pide para lugares de reunión, además de la salida principal, salidas alejadas de ella para 2/3 del aforo",
         "botSub": "MESAS VENTANAL IZQ. (9,8 m²)  |  ESCLUSA ACÚSTICA 8,4 m² (RES. 0627/2006)  |  MESAS VENTANAL DER. (9,8 m²)",
         "walls": [
           [
@@ -2138,6 +2221,16 @@ window.BIM_DATA = {
           [
             9.1,
             2.5,
+            "h"
+          ],
+          [
+            0.6,
+            14,
+            "h"
+          ],
+          [
+            9.4,
+            14,
             "h"
           ]
         ],
@@ -2236,8 +2329,8 @@ window.BIM_DATA = {
             "area": "9,8 m²",
             "dims": "3,50 × 2,80 m",
             "yes": "3 mesas bajas con sillas cómodas detrás de ventanal fijo en vidrio laminado acústico, integradas a la barra principal (ganadas al compactar la esclusa de 28 a 8,4 m²).",
-            "no": "El ventanal permanece cerrado desde las 9 p.m. para cumplir la Res. 0627 de 2006.",
-            "ops": "Aporta 10–12 puestos adicionales con excelente visibilidad desde la calle."
+            "no": "El ventanal permanece cerrado desde las 9 p.m. para cumplir la Res. 0627 de 2006. La puerta de emergencia no se bloquea con mesas ni se cierra con llave en horario de atención.",
+            "ops": "Aporta 10–12 puestos adicionales con excelente visibilidad desde la calle. Puerta de emergencia de 0,90 m con barra antipánico que abre hacia afuera, señalizada e iluminada (NSR-10 K.3.15)."
           },
           {
             "id": "b-acc",
@@ -2268,8 +2361,8 @@ window.BIM_DATA = {
             "area": "9,8 m²",
             "dims": "3,50 × 2,80 m",
             "yes": "Banca baja y 3 mesas para parejas/grupos pequeños detrás de vidrio laminado acústico, conectadas al salón lounge.",
-            "no": "Sin parlantes apuntando hacia el vidrio frontal.",
-            "ops": "Junto con el costado izquierdo recupera 19,6 m² productivos para clientes."
+            "no": "Sin parlantes apuntando hacia el vidrio frontal. La puerta de emergencia no se bloquea con mesas ni se cierra con llave en horario de atención.",
+            "ops": "Junto con el costado izquierdo recupera 19,6 m² productivos para clientes. Puerta de emergencia de 0,90 m con barra antipánico que abre hacia afuera, señalizada e iluminada (NSR-10 K.3.15)."
           },
           {
             "id": "b-bh",
@@ -2328,498 +2421,1358 @@ window.BIM_DATA = {
   },
   "res": {
     "wM": 12,
-    "hM": 11,
-    "topLabel": "PATIO POSTERIOR VERDE (3,5 m aislamiento · silencio para alcobas y ventilación natural)",
-    "botLabel": "FACHADA MIXTA BOGOTÁ · 12,00 m FRENTE + 1,5 m ANTEJARDÍN",
+    "hM": 13,
+    "topLabel": "PATIO POSTERIOR 12,00 × 3,90 m (aislamiento obligatorio · luz y ventilación de alcobas · tanque y equipos)",
+    "botLabel": "FACHADA · LOTE 12,00 × 20,40 m (245 m²) · ANTEJARDÍN 3,5 m SIN PARQUEAR",
     "levels": {
       "1": {
-        "title": "Nivel 1 · 2 Negocios a la Calle (La Guarida Café + Local 2) + Lobby Digital y Bicis (11 Espacios)",
-        "sub": "Sin sótano ni parqueadero masivo (POT Decreto 555 no exige cupos): 2 locales independientes de alto valor en P1 financian el OpEx del edificio · Lobby Digital 2,20 m con conserje diurno + monitoreo 24/7 nocturno · Opción de sacrificar 3 m del Local 2 si deseas 1 garaje privado",
-        "botSub": "4,90 m LOCAL 1 LA GUARIDA CAFÉ  |  2,20 m LOBBY DIGITAL  |  4,90 m LOCAL 2 ARRENDABLE (O 1 GARAJE + LOCAL 3 m)",
+        "title": "Nivel 1 · La Guarida Café + Entrada con Control + Paso Propio de Motos y Bicis + Garaje de 4 Carros (12 Espacios)",
+        "sub": "4 puertas a la calle, cada una con su uso: La Guarida Café (puerta propia, sin conexión con el edificio) · entrada peatonal con citófono de pantalla, buzones y casilleros · paso de motos y bicicletas de 1,10 m con su propia reja, separado del garaje por un muro (nunca pasan junto a los carros) · garaje de 5,50 m con 2 plataformas de foso para 4 carros · Atrás: cuarto de 2 motos y 8 bicicletas, 6 depósitos, basuras y bombas · Todo el piso está construido",
+        "botSub": "3,50 m CAFÉ  |  1,90 m ENTRADA PEATONAL  |  1,10 m MOTOS Y BICIS  |  5,50 m GARAJE 4 CARROS",
         "walls": [
-          [0, 4.6, 12, 4.6],
-          [1.75, 0, 1.75, 4.6],
-          [3, 0, 3, 6],
-          [7.3, 0, 7.3, 4.6],
-          [10.25, 0, 10.25, 4.6],
-          [9.4, 4.6, 9.4, 6],
-          [0, 6, 12, 6],
-          [4.9, 6, 4.9, 11],
-          [7.1, 6, 7.1, 11]
+          [
+            0,
+            4.6,
+            5.4,
+            4.6
+          ],
+          [
+            4.3,
+            0,
+            4.3,
+            4.6
+          ],
+          [
+            5.4,
+            0,
+            5.4,
+            13
+          ],
+          [
+            5.4,
+            2.6,
+            12,
+            2.6
+          ],
+          [
+            6.5,
+            2.6,
+            6.5,
+            13
+          ],
+          [
+            6.5,
+            7,
+            12,
+            7
+          ],
+          [
+            0,
+            6,
+            5.4,
+            6
+          ],
+          [
+            3.5,
+            6,
+            3.5,
+            13
+          ],
+          [
+            0,
+            8.4,
+            3.5,
+            8.4
+          ],
+          [
+            1.75,
+            6,
+            1.75,
+            8.4
+          ],
+          [
+            3.5,
+            11.2,
+            5.4,
+            11.2
+          ]
         ],
         "doors": [
-          [2.45, 11, "h"],
-          [6, 11, "h"],
-          [9.55, 11, "h"],
-          [1.5, 6, "h"],
-          [0.875, 4.6, "h"],
-          [2.375, 4.6, "h"],
-          [2.375, 0, "h"],
-          [6, 6, "h"],
-          [4.25, 4.6, "h"],
-          [6.4, 4.6, "h"],
-          [8.35, 4.6, "h"],
-          [10.7, 6, "h"],
-          [11.125, 4.6, "h"]
+          [
+            1.75,
+            13,
+            "h"
+          ],
+          [
+            0.85,
+            8.4,
+            "h"
+          ],
+          [
+            2.6,
+            8.4,
+            "h"
+          ],
+          [
+            4.45,
+            13,
+            "h"
+          ],
+          [
+            4.45,
+            11.2,
+            "h"
+          ],
+          [
+            4.45,
+            6,
+            "h"
+          ],
+          [
+            1.25,
+            4.6,
+            "h"
+          ],
+          [
+            3.4,
+            4.6,
+            "h"
+          ],
+          [
+            4.85,
+            4.6,
+            "h"
+          ],
+          [
+            5.4,
+            5.3,
+            "v"
+          ],
+          [
+            5.95,
+            13,
+            "h"
+          ],
+          [
+            5.95,
+            2.6,
+            "h"
+          ],
+          [
+            6.5,
+            4.8,
+            "v"
+          ],
+          [
+            6.5,
+            12.55,
+            "v"
+          ]
         ],
         "zones": [
           {
             "id": "r1-cafe",
-            "x": 0, "y": 6, "w": 4.9, "h": 5,
+            "x": 0,
+            "y": 8.4,
+            "w": 3.5,
+            "h": 4.6,
             "kind": "cafeto",
-            "kicker": "NIVEL 1 · LOCAL COMERCIAL 1 (~37 M² CON TRASTIENDA/WC)",
-            "name": "Local 1 · La Guarida Café (Abierto a la Calle)",
-            "short": "LOCAL 1 · CAFÉ",
-            "area": "24,5 m²",
-            "dims": "4,90 × 5,00 m",
-            "yes": "Puerta propia a calle, barra concreto/madera, espresso 2 grupos, vitrina fría/neutra, horno convector eléctrico, 16–20 puestos y acceso privado por trastienda a su Baño PMR y basuras. Cero cruce con el Lobby de apartamentos.",
-            "no": "Sin cocina pesada de gas, sin frituras ni bar nocturno debajo de las viviendas (evita olores y malas reseñas en Airbnb).",
-            "ops": "Operación propia (~$5,0M/mes neto) o arriendo a tercero (~$4,8M/mes). Verificar uso de suelo comercial en SINUPOT."
+            "kicker": "NIVEL 1 · LOCAL A LA CALLE",
+            "name": "La Guarida Café · Salón y Barra (Puerta Propia a la Calle)",
+            "short": "LA GUARIDA CAFÉ",
+            "area": "16,1 m²",
+            "dims": "3,50 × 4,60 m",
+            "yes": "Barra de espresso con vitrina, 8 puestos (barra a la ventana + 2 mesas) y 2 mesas afuera en el antejardín; puerta de vidrio propia a la calle. Con baño y trastienda propios, el local completo mide 24,5 m².",
+            "no": "Sin puerta hacia el lobby ni el garaje: los clientes nunca entran al edificio. Sin cocina de gas, frituras ni licor nocturno (olores y ruido bajo los apartamentos).",
+            "ops": "Operación propia o arriendo a tercero (≈ $2,5M/mes). Verificar en SINUPOT que el predio permita comercio en primer piso."
           },
           {
-            "id": "r1-serv1",
-            "x": 0, "y": 4.6, "w": 3, "h": 1.4,
-            "kind": "corridor",
-            "tone": "core",
-            "kicker": "NIVEL 1 · SERVICIO LOCAL 1",
-            "name": "Trastienda Café (Paso a Baño PMR y Basuras)",
-            "short": "Trastienda Café",
-            "area": "4,2 m²",
-            "dims": "3,00 × 1,40 m",
-            "yes": "Paso higiénico privado del Café hacia su Baño PMR (1,75 m) y hacia el cuarto de basuras ventilado.",
-            "no": "Sin acceso al vestíbulo residencial del edificio.",
-            "ops": "Separa clientes del café de los residentes y huéspedes de P2–P5."
-          },
-          {
-            "id": "r1-bano1",
-            "x": 0, "y": 0, "w": 1.75, "h": 4.6,
+            "id": "r1-cafe-b",
+            "x": 0,
+            "y": 6,
+            "w": 1.75,
+            "h": 2.4,
             "kind": "wc_pmr",
             "tone": "core",
-            "kicker": "NIVEL 1 · BAÑO ACCESIBLE LOCAL 1",
-            "name": "Baño PMR Exclusivo Local 1 (NTC 6047)",
-            "short": "Baño PMR Café",
-            "area": "8,1 m²",
-            "dims": "1,75 × 4,60 m",
-            "yes": "Giro libre Ø 1,50 m, barras abatibles inox, lavamanos suspendido y nicho de aseo propio del Café.",
-            "no": "Sin paso hacia las viviendas.",
-            "ops": "Cumple accesibilidad de local comercial al público."
+            "kicker": "NIVEL 1 · CAFÉ",
+            "name": "Baño Accesible del Café",
+            "short": "BAÑO CAFÉ",
+            "area": "4,2 m²",
+            "dims": "1,75 × 2,40 m",
+            "yes": "Inodoro, lavamanos y barras de apoyo, giro de silla de 1,50 m, puerta corrediza o que abre hacia afuera. Sirve a clientes y empleados.",
+            "no": "No se comparte con el edificio.",
+            "ops": "Ventilación mecánica al patio."
           },
           {
-            "id": "r1-bas",
-            "x": 1.75, "y": 0, "w": 1.25, "h": 4.6,
-            "kind": "trash",
+            "id": "r1-cafe-t",
+            "x": 1.75,
+            "y": 6,
+            "w": 1.75,
+            "h": 2.4,
+            "kind": "storage",
             "tone": "core",
-            "kicker": "NIVEL 1 · SHUT / BASURAS + MEDIDORES",
-            "name": "Cuarto de Basuras Ventilado + 11 Medidores",
-            "short": "Basuras + Med.",
-            "area": "5,8 m²",
-            "dims": "1,25 × 4,60 m",
-            "yes": "Separación orgánicos/reciclables con desagüe, ventilación al patio trasero y tablero de 11 medidores independientes (2 locales + 8 aptos + Penthouse + zonas comunes).",
-            "no": "Sin acumulación en corredor ni frente de fachada.",
-            "ops": "Permite facturación exacta de servicios por apartamento y local."
+            "kicker": "NIVEL 1 · CAFÉ",
+            "name": "Trastienda del Café (Insumos + Lavado)",
+            "short": "TRASTIENDA",
+            "area": "4,2 m²",
+            "dims": "1,75 × 2,40 m",
+            "yes": "Poceta, nevera vertical, estantería de insumos y casillero del personal.",
+            "no": "Sin salida al hall del ascensor: la basura del café sale por la calle en el horario de recolección.",
+            "ops": "Res. 2674/2013 (manipulación de alimentos)."
+          },
+          {
+            "id": "r1-calle",
+            "x": 3.5,
+            "y": 11.2,
+            "w": 1.9,
+            "h": 1.8,
+            "kind": "lobby",
+            "kicker": "NIVEL 1 · PRIMERA PUERTA",
+            "name": "Vestíbulo de Entrada · Citófono con Pantalla, Buzones y Casilleros",
+            "short": "VESTÍBULO",
+            "area": "3,4 m²",
+            "dims": "1,90 × 1,80 m",
+            "yes": "Pantalla táctil de videoportero: el visitante toca el apartamento, suena en el monitor de arriba y en el celular, y le abren sin bajar. Buzones para los 6 apartamentos y casilleros inteligentes para paquetes (Rappi, mensajería).",
+            "no": "Desde aquí no se pasa sin llavero ni autorización: mensajeros y domiciliarios se quedan en esta zona.",
+            "ops": "La puerta de la calle abre con llavero, clave o desde el apartamento; queda grabada por cámara."
           },
           {
             "id": "r1-lobby",
-            "x": 4.9, "y": 6, "w": 2.2, "h": 5,
+            "x": 3.5,
+            "y": 6,
+            "w": 1.9,
+            "h": 5.2,
             "kind": "lobby",
-            "kicker": "NIVEL 1 · ACCESO RESIDENCIAL & AIRBNB",
-            "name": "Lobby Digital + Conserjería Diurna + Lockers Paquetes",
-            "short": "Lobby Digital",
-            "area": "11,0 m²",
-            "dims": "2,20 × 5,00 m",
-            "yes": "Puerta de vidrio blindado con cerradura facial/PIN (auto check-in Airbnb 24h), escritorio compacto para 1 Conserje/Anfitrión diurno (42h/sem L–S, ~$2,8M/mes), casilleros inteligentes de domicilios y citófono IP ligado a monitoreo remoto 24/7.",
-            "no": "Sin puesto 24h de empresa de vigilancia ($20M/mes rompería la rentabilidad del edificio).",
-            "ops": "Conserje diurno apoya paquetes, aseo liviano y visibilidad frente a los locales; de noche opera completamente digital con alarma y reacción."
+            "kicker": "NIVEL 1 · SEGUNDA PUERTA",
+            "name": "Lobby de Vivienda (Solo Residentes y Visitas Autorizadas)",
+            "short": "LOBBY",
+            "area": "9,9 m²",
+            "dims": "1,90 × 5,20 m",
+            "yes": "Segunda puerta con lector de llavero o reconocimiento facial. Banca, espejo, iluminación cálida y cámara.",
+            "no": "Sin recepción ni portero fijo: no hace falta para 6 apartamentos y te ahorra la nómina.",
+            "ops": "Monitoreo remoto 24/7 de cámaras y puertas (≈ $1,2M/mes)."
           },
           {
             "id": "r1-vest",
-            "x": 3, "y": 4.6, "w": 6.4, "h": 1.4,
+            "x": 0,
+            "y": 4.6,
+            "w": 5.4,
+            "h": 1.4,
             "kind": "corridor",
             "tone": "core",
-            "kicker": "NIVEL 1 · EVACUACIÓN & ACCESO INTERNO",
-            "name": "Vestíbulo Evacuación + Paso a Bicicletas/Bodega",
-            "short": "Vestíbulo P1",
-            "area": "9,0 m²",
-            "dims": "6,40 × 1,40 m",
-            "yes": "Recibe descarga directa de escalera cerrada NSR-10 y ascensor MRL 5 paradas hacia el Lobby/calle, más puerta controlada hacia el bicicletero y bodega de ropa blanca Airbnb.",
-            "no": "Sin obstáculos ni puertas bloqueadas hacia la calle.",
-            "ops": "Evacuación limpia independiente de los 2 locales comerciales."
+            "kicker": "NIVEL 1 · CIRCULACIÓN",
+            "name": "Hall del Ascensor (Lobby ↔ Escalera ↔ Basuras ↔ Paso de Servicio)",
+            "short": "HALL ASC.",
+            "area": "7,6 m²",
+            "dims": "5,40 × 1,40 m",
+            "yes": "Une el lobby con el ascensor, la escalera, el cuarto de basuras y la puerta al paso de servicio (garaje, depósitos y motos).",
+            "no": "Sin conexión con el café.",
+            "ops": "La puerta al paso de servicio abre solo con llavero."
           },
           {
             "id": "r1-core",
-            "x": 3, "y": 0, "w": 4.3, "h": 4.6,
+            "x": 0,
+            "y": 0,
+            "w": 4.3,
+            "h": 4.6,
             "kind": "core_stairs",
             "tone": "core",
-            "kicker": "NÚCLEO VERTICAL P1 → P5",
-            "name": "Escalera U Cerrada (2,50 m) + Ascensor MRL 5 Paradas",
-            "short": "Esc. + Ascensor",
+            "kicker": "NIVEL 1 · PUNTO FIJO",
+            "name": "Escalera U Cerrada 2,50 m + Ascensor 4 Paradas",
+            "short": "ESC. + ASC.",
             "area": "19,8 m²",
             "dims": "4,30 × 4,60 m",
-            "yes": "1 solo ascensor MRL (6–8 pers.) suficiente para 5 pisos y 9 unidades, con lectura de PIN/tag que bloquea el acceso al Piso 5 (solo propietario). Escalera U con dos tramos de 1,20 m.",
-            "no": "Sin segundo ascensor innecesario ni escaleras sin descanso.",
-            "ops": "Mantenimiento mensual compartido en el OpEx común."
+            "yes": "Escalera en U de 2 tramos de 1,20 m con descanso, cerrada y con puerta cortafuego; ascensor sin cuarto de máquinas (MRL) para 6 personas, cabina 1,10 × 1,40 m apta silla de ruedas. ",
+            "no": "La escalera no se usa como bodega ni se deja abierta al garaje; ningún equipo dentro del foso.",
+            "ops": "El ascensor solo marca el piso de cada llavero o tarjeta. Mantenimiento ≈ $0,7M/mes."
+          },
+          {
+            "id": "r1-bas",
+            "x": 4.3,
+            "y": 0,
+            "w": 1.1,
+            "h": 4.6,
+            "kind": "trash",
+            "tone": "core",
+            "kicker": "NIVEL 1 · SERVICIOS",
+            "name": "Cuarto de Basuras + Medidores",
+            "short": "BASURAS",
+            "area": "5,1 m²",
+            "dims": "1,10 × 4,60 m",
+            "yes": "4 canecas de reciclaje en fila y, encima, los medidores de luz y agua de los 6 apartamentos y el café; ventila al patio.",
+            "no": "Sin depósito de muebles ni trasteos.",
+            "ops": "Los días de recolección las canecas salen por el paso de servicio y su reja a la calle, sin pasar por el lobby ni por el garaje."
+          },
+          {
+            "id": "r1-garaje",
+            "x": 6.5,
+            "y": 7,
+            "w": 5.5,
+            "h": 6,
+            "kind": "garage",
+            "kicker": "NIVEL 1 · GARAJE CUBIERTO (SOLO CARROS)",
+            "name": "Garaje: 2 Plataformas de Foso (4 Carros, Ninguno Bloquea a Otro)",
+            "short": "GARAJE 4",
+            "area": "33,0 m²",
+            "dims": "5,50 × 6,00 m",
+            "yes": "Dos plataformas de foso de 2,60 m de ancho, cada una con 2 bandejas: la de arriba a nivel de la calle y la de abajo en un foso de ≈ 2 m. Para sacar el carro de abajo se gira la llave del tablero, el marco sube ≈ 2 m (el de arriba sube con él, quieto) y el de abajo sale. Plataforma izquierda: 301 arriba y 302 abajo. Derecha: tus 2 carros. Portón motorizado de 4,80 m con control y cámara de placas; la entrada de carros cruza el antejardín.",
+            "no": "Aquí solo entran carros: motos y bicicletas tienen su propio paso con muro de por medio. Carros de hasta 1,90 m de ancho sin espejos (compactos y SUV medianos). No se parquea en el antejardín.",
+            "ops": "Entre los 2 carros quedan ≈ 0,75 m para abrir puertas. Costo ≈ $200M–$270M con el foso; mantenimiento ≈ $0,3M/mes. Necesita ≈ 3,50 m de altura libre y foso con desagüe y bomba. Cotizar con 2 proveedores."
+          },
+          {
+            "id": "r1-paso",
+            "x": 5.4,
+            "y": 2.6,
+            "w": 1.1,
+            "h": 10.4,
+            "kind": "corridor",
+            "tone": "core",
+            "kicker": "NIVEL 1 · PASO DE SERVICIO",
+            "name": "Paso de Motos, Bicicletas y Servicio (Reja Propia a la Calle)",
+            "short": "PASO",
+            "area": "11,4 m²",
+            "dims": "1,10 × 10,40 m",
+            "yes": "Pasillo de 1,10 m con reja propia a la calle que abre con llavero: las motos entran empujadas con el motor apagado y las bicicletas rodando hasta su cuarto al fondo, sin cruzar el garaje. También lo usan los residentes para ir del ascensor al garaje y a los depósitos, y salen por aquí las canecas.",
+            "no": "Muro completo hacia el garaje: ninguna moto ni bicicleta pasa junto a los carros. Sin parquear nada en el pasillo.",
+            "ops": "Piso antideslizante, luz con sensor y cámara."
+          },
+          {
+            "id": "r1-dep",
+            "x": 6.5,
+            "y": 2.6,
+            "w": 5.5,
+            "h": 4.4,
+            "kind": "storage",
+            "tone": "core",
+            "kicker": "NIVEL 1 · SERVICIOS",
+            "name": "6 Depósitos + Cuarto de Bombas",
+            "short": "DEPÓSITOS",
+            "area": "24,2 m²",
+            "dims": "5,50 × 4,40 m",
+            "yes": "Un depósito con llave por unidad (≈ 3,3 m² c/u: 3 apartaestudios, 2 apartamentos y tu casa) y el cuarto de bombas del agua.",
+            "no": "—",
+            "ops": "—"
           },
           {
             "id": "r1-bici",
-            "x": 7.3, "y": 0, "w": 2.95, "h": 4.6,
+            "x": 5.4,
+            "y": 0,
+            "w": 6.6,
+            "h": 2.6,
             "kind": "bikes_motos",
             "tone": "core",
-            "kicker": "NIVEL 1 · MOVILIDAD + LOGÍSTICA AIRBNB",
-            "name": "Cuarto 14 Bicicletas + Bodega Lencería y Aseo",
-            "short": "14 Bicis + Bod.",
-            "area": "13,6 m²",
-            "dims": "2,95 × 4,60 m",
-            "yes": "Ganchos verticales para 14 bicicletas/scooters eléctricos (con tomas 110V) + estantería cerrada con llave para insumos de limpieza, toallas y maletero temporal de huéspedes Airbnb.",
-            "no": "Sin almacenamiento de químicos inflamables.",
-            "ops": "Clave para ofrecer guarda-equipaje a huéspedes antes del check-in."
-          },
-          {
-            "id": "r1-loc2",
-            "x": 7.1, "y": 6, "w": 4.9, "h": 5,
-            "kind": "local_comercial",
-            "kicker": "NIVEL 1 · LOCAL COMERCIAL 2 (~36 M² CON TRASTIENDA/WC)",
-            "name": "Local 2 Arrendable (Droguería / Óptica / Minimarket)",
-            "short": "LOCAL 2 · RENTA",
-            "area": "24,5 m²",
-            "dims": "4,90 × 5,00 m",
-            "yes": "Vitrina completa de 4,90 m a la calle, punto hidráulico, acometida trifásica independiente, acceso por trastienda a su Baño PMR privado. Alternativa opcional: destinar 2,90 m a 1 garaje privado tuyo y arrendar un local más compacto (~15 m²).",
-            "no": "Sin venta de licor nocturna ni restaurantes de fritura debajo de las viviendas.",
-            "ops": "Arriendo estimado $5,0M–$6,0M/mes en corredor comercial-mixto (o ~$3,8M si reduces frente por 1 garaje propio)."
-          },
-          {
-            "id": "r1-serv2",
-            "x": 9.4, "y": 4.6, "w": 2.6, "h": 1.4,
-            "kind": "corridor",
-            "tone": "core",
-            "kicker": "NIVEL 1 · SERVICIO LOCAL 2",
-            "name": "Trastienda Local 2 (Depósito + Paso a Baño PMR)",
-            "short": "Trastienda L2",
-            "area": "3,6 m²",
-            "dims": "2,60 × 1,40 m",
-            "yes": "Pequeña bodega de inventario y acceso privado al Baño PMR del Local 2.",
-            "no": "Sin conexión con el área residencial.",
-            "ops": "Independencia total para el arrendatario del Local 2."
-          },
-          {
-            "id": "r1-bano2",
-            "x": 10.25, "y": 0, "w": 1.75, "h": 4.6,
-            "kind": "wc_pmr",
-            "tone": "core",
-            "kicker": "NIVEL 1 · BAÑO ACCESIBLE LOCAL 2",
-            "name": "Baño PMR Privado Local 2 (NTC 6047)",
-            "short": "Baño PMR Loc.2",
-            "area": "8,1 m²",
-            "dims": "1,75 × 4,60 m",
-            "yes": "Baño accesible independiente para empleados y clientes del Local 2 + cuarto de aseo.",
-            "no": "Sin compartir sanitario entre los 2 locales.",
-            "ops": "Maximiza el valor de arriendo comercial del Local 2."
+            "kicker": "NIVEL 1 · SERVICIOS",
+            "name": "Cuarto de 2 Motos + 8 Bicicletas (al Fondo del Paso)",
+            "short": "MOTOS + BICIS",
+            "area": "17,2 m²",
+            "dims": "6,60 × 2,60 m",
+            "yes": "8 bicicletas colgadas en el muro del patio y 2 cupos de moto de 1,0 × 2,0 m al fondo, con pasillo de 1,40 m por delante para maniobrar. Sirve sobre todo a los apartaestudios, que no tienen carro.",
+            "no": "Sin gasolina guardada ni carga de baterías sin tomacorriente protegido.",
+            "ops": "Ventila al patio."
           }
         ]
       },
       "2": {
-        "title": "Niveles 2 y 3 (Planta Tipo) · 3 Apartaestudios Airbnb / Estancia Media por Piso = 6 Unidades (5 Espacios)",
-        "sub": "Eficiencia arquitectónica del 80,5% (106,2 m² rentables por piso, solo 6,0 m² de hall): 1 Loft doble fachada (33 m²) + 1 Suite 1 alcoba a la calle (45 m²) + 1 Estudio silencioso al patio verde (28,2 m²) · Todas las unidades con luz natural directa y cerraduras PIN",
-        "botSub": "PLANTA TIPO PISOS 2 Y 3 (6 UNIDADES TOTAL) · CERO PASILLOS PERDIDOS · RNT + PÓLIZA + USO MIXTO SINUPOT",
+        "title": "Nivel 2 · 3 Apartaestudios en Arriendo (11 Espacios)",
+        "sub": "Para una persona o pareja, arriendo ≈ $1,6M–$1,7M sin parqueadero · 201 y 202 (≈ 40 m²) a la calle; 203 (≈ 44 m²) al patio · Cada uno con cocineta, baño con ducha y un espacio de estar-dormir con ventana grande · Lavadora en la cocineta",
+        "botSub": "6,00 m APARTAESTUDIO 201  |  6,00 m APARTAESTUDIO 202  ·  APARTAESTUDIO 203 AL PATIO",
         "walls": [
-          [3, 0, 3, 11],
-          [3, 4.6, 7.3, 4.6],
-          [7.3, 0, 7.3, 6],
-          [3, 6, 12, 6]
+          [
+            0,
+            4.6,
+            12,
+            4.6
+          ],
+          [
+            4.3,
+            0,
+            4.3,
+            4.6
+          ],
+          [
+            0,
+            6.4,
+            12,
+            6.4
+          ],
+          [
+            7,
+            4.6,
+            7,
+            6.4
+          ],
+          [
+            10,
+            4.6,
+            10,
+            6.4
+          ],
+          [
+            6,
+            6.4,
+            6,
+            13
+          ],
+          [
+            2,
+            6.4,
+            2,
+            8.6
+          ],
+          [
+            10,
+            6.4,
+            10,
+            8.6
+          ],
+          [
+            0,
+            8.6,
+            2,
+            8.6
+          ],
+          [
+            10,
+            8.6,
+            12,
+            8.6
+          ]
         ],
         "doors": [
-          [4.25, 4.6, "h"],
-          [6.4, 4.6, "h"],
-          [3, 5.3, "v"],
-          [5.15, 6, "h"],
-          [7.3, 5.3, "v"]
+          [
+            1.25,
+            4.6,
+            "h"
+          ],
+          [
+            3.4,
+            4.6,
+            "h"
+          ],
+          [
+            4.8,
+            6.4,
+            "h"
+          ],
+          [
+            6.5,
+            6.4,
+            "h"
+          ],
+          [
+            7,
+            5.5,
+            "v"
+          ],
+          [
+            2,
+            8.05,
+            "v"
+          ],
+          [
+            10,
+            8.05,
+            "v"
+          ],
+          [
+            11,
+            4.6,
+            "h"
+          ],
+          [
+            8.5,
+            4.6,
+            "h"
+          ]
         ],
         "zones": [
           {
-            "id": "r2-e1",
-            "x": 0, "y": 0, "w": 3, "h": 11,
-            "kind": "apt_studio",
-            "kicker": "PISOS 2 Y 3 · AIRBNB / ESTANCIA MEDIA (201 y 301)",
-            "name": "Loft Apartaestudio 201 / 301 (Doble Fachada Calle + Patio)",
-            "short": "Loft 201 / 301",
-            "area": "33,0 m²",
-            "dims": "3,00 × 11,00 m",
-            "yes": "Doble ventilación natural: cama Queen hacia el patio verde silencioso, baño completo + cocina lineal eléctrica (inducción 2 puestos + microondas + nevera) en la franja central y sala/escritorio con ventanal a la calle. Cerradura PIN TTLock.",
-            "no": "Sin red de gas en los estudios Airbnb (inducción + calentador eléctrico reducen riesgo y mantenimiento).",
-            "ops": "Tarifa proyectada: ~$2,8M netos/mes en Airbnb (~65% ocup.) o $1,9M/mes tradicional."
-          },
-          {
             "id": "r2-core",
-            "x": 3, "y": 0, "w": 4.3, "h": 4.6,
+            "x": 0,
+            "y": 0,
+            "w": 4.3,
+            "h": 4.6,
             "kind": "core_stairs",
             "tone": "core",
-            "kicker": "NÚCLEO VERTICAL P2–P3",
-            "name": "Escalera U Cerrada + Ascensor MRL",
-            "short": "Esc. + Ascensor",
+            "kicker": "NIVEL 2 · PUNTO FIJO",
+            "name": "Escalera U Cerrada 2,50 m + Ascensor 4 Paradas",
+            "short": "ESC. + ASC.",
             "area": "19,8 m²",
             "dims": "4,30 × 4,60 m",
-            "yes": "Acceso controlado con cámara HD en hall de ascensor y puerta cortafuego hacia la escalera.",
-            "no": "Sin bloqueo de salida hacia P1.",
-            "ops": "Flujo silencioso hacia las 3 unidades de cada piso."
+            "yes": "Escalera en U de 2 tramos de 1,20 m con descanso, cerrada y con puerta cortafuego; ascensor sin cuarto de máquinas (MRL) para 6 personas, cabina 1,10 × 1,40 m apta silla de ruedas. ",
+            "no": "La escalera no se usa como bodega ni se deja abierta al garaje; ningún equipo dentro del foso.",
+            "ops": "El ascensor solo marca el piso de cada llavero o tarjeta. Mantenimiento ≈ $0,7M/mes."
           },
           {
             "id": "r2-hall",
-            "x": 3, "y": 4.6, "w": 4.3, "h": 1.4,
+            "x": 0,
+            "y": 4.6,
+            "w": 7,
+            "h": 1.8,
             "kind": "corridor",
             "tone": "core",
-            "kicker": "PISOS 2 Y 3 · DISTRIBUIDOR SIN DESPERDICIO",
-            "name": "Hall Distribuidor Silencioso (Puertas Acústicas + PIN)",
-            "short": "Hall P2 / P3",
-            "area": "6,0 m²",
-            "dims": "4,30 × 1,40 m",
-            "yes": "Solo 6,0 m² conectan directamente los 3 apartamentos con puertas acústicas de cierre suave, piso antiruido y señalización minimalista.",
-            "no": "Sin pasillos largos que desperdicien área arrendable.",
-            "ops": "Permite auto check-in 24/7 con código temporal que vence al checkout."
+            "kicker": "NIVEL 2 · ZONA COMÚN",
+            "name": "Hall del Piso (Ascensor, Escalera y 3 Puertas)",
+            "short": "HALL",
+            "area": "12,6 m²",
+            "dims": "7,00 × 1,80 m",
+            "yes": "Llegan el ascensor y la escalera; desde aquí entra cada apartaestudio por su puerta de seguridad con cerradura digital.",
+            "no": "Sin muebles ni materas que estorben la evacuación.",
+            "ops": "Luz con sensor y cámara en el monitoreo remoto."
           },
           {
-            "id": "r2-e3",
-            "x": 7.3, "y": 0, "w": 4.7, "h": 6,
+            "id": "r2-a-coc",
+            "x": 2,
+            "y": 6.4,
+            "w": 4,
+            "h": 2.2,
+            "kind": "kitchen_home",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 201 (≈ 40 m²)",
+            "name": "Apartaestudio 201 · Entrada + Cocineta",
+            "short": "COCINETA",
+            "area": "8,8 m²",
+            "dims": "4,00 × 2,20 m",
+            "yes": "Se entra por aquí. Mesón de 2,2 m con lavaplatos, 2 puestos de inducción, horno microondas, nevera bajo mesón y lavadora-secadora; abierta al estar.",
+            "no": "Sin gas.",
+            "ops": "Arriendo ≈ $1,6M/mes, sin parqueadero."
+          },
+          {
+            "id": "r2-a-bano",
+            "x": 0,
+            "y": 6.4,
+            "w": 2,
+            "h": 2.2,
+            "kind": "wc_home",
+            "tone": "core",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 201",
+            "name": "Apartaestudio 201 · Baño",
+            "short": "BAÑO",
+            "area": "4,4 m²",
+            "dims": "2,00 × 2,20 m",
+            "yes": "Ducha, sanitario y lavamanos; extractor de aire.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r2-a-estar",
+            "x": 0,
+            "y": 8.6,
+            "w": 6,
+            "h": 4.4,
             "kind": "apt_studio",
-            "kicker": "PISOS 2 Y 3 · AIRBNB EJECUTIVO (203 y 303)",
-            "name": "Estudio Ejecutivo 203 / 303 (Vista al Patio Verde)",
-            "short": "Estudio 203/303",
-            "area": "28,2 m²",
-            "dims": "4,70 × 6,00 m",
-            "yes": "Planta cuadrada súper aprovechable: cama Queen, escritorio para trabajo remoto, cocina compacta de inducción, baño completo con ducha de vidrio y ventanal de 4,70 m hacia el patio verde tranquilo.",
-            "no": "Sin parqueadero asignado (público viajero corporativo / nómada digital).",
-            "ops": "La unidad con mayor rotación y mejores reseñas por silencio nocturno."
+            "kicker": "NIVEL 2 · APARTAESTUDIO 201",
+            "name": "Apartaestudio 201 · Estar-Dormir (Ventana a la Calle)",
+            "short": "ESTAR-DORMIR",
+            "area": "26,4 m²",
+            "dims": "6,00 × 4,40 m",
+            "yes": "Cama doble y clóset de 2 m de un lado; sofá, mesa para 2 y escritorio del otro, con ventana de 6 m a la calle.",
+            "no": "—",
+            "ops": "—"
           },
           {
-            "id": "r2-e2",
-            "x": 3, "y": 6, "w": 9, "h": 5,
-            "kind": "apt_suite",
-            "kicker": "PISOS 2 Y 3 · SUITE 1 ALCOBA FRENTE CALLE (202 y 302)",
-            "name": "Suite 1 Alcoba Independiente 202 / 302 (Con Balcón)",
-            "short": "Suite 202 / 302",
-            "area": "45,0 m²",
-            "dims": "9,00 × 5,00 m",
-            "yes": "Alcoba independiente cerrada con vestier y baño, sala-comedor con sofá-cama, cocina abierta con barra, zona de estudio y ventanal/balcón de 9,00 m con vidrio termoacústico hacia la calle.",
-            "no": "Sin ventanería sencilla que deje entrar ruido de tráfico.",
-            "ops": "Ideal parejas o ejecutivos de estancia media (1–6 meses): ~$3,1M netos/mes Airbnb o $2,4M tradicional."
+            "id": "r2-b-coc",
+            "x": 6,
+            "y": 6.4,
+            "w": 4,
+            "h": 2.2,
+            "kind": "kitchen_home",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 202 (≈ 40 m²)",
+            "name": "Apartaestudio 202 · Entrada + Cocineta",
+            "short": "COCINETA",
+            "area": "8,8 m²",
+            "dims": "4,00 × 2,20 m",
+            "yes": "Se entra por aquí. Mesón de 2,9 m con lavaplatos, 2 puestos de inducción, horno microondas, nevera bajo mesón y lavadora-secadora; abierta al estar.",
+            "no": "Sin gas.",
+            "ops": "Arriendo ≈ $1,6M/mes, sin parqueadero."
+          },
+          {
+            "id": "r2-b-bano",
+            "x": 10,
+            "y": 6.4,
+            "w": 2,
+            "h": 2.2,
+            "kind": "wc_home",
+            "tone": "core",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 202",
+            "name": "Apartaestudio 202 · Baño",
+            "short": "BAÑO",
+            "area": "4,4 m²",
+            "dims": "2,00 × 2,20 m",
+            "yes": "Ducha, sanitario y lavamanos; extractor de aire.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r2-b-estar",
+            "x": 6,
+            "y": 8.6,
+            "w": 6,
+            "h": 4.4,
+            "kind": "apt_studio",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 202",
+            "name": "Apartaestudio 202 · Estar-Dormir (Ventana a la Calle)",
+            "short": "ESTAR-DORMIR",
+            "area": "26,4 m²",
+            "dims": "6,00 × 4,40 m",
+            "yes": "Cama doble y clóset de 2 m de un lado; sofá, mesa para 2 y escritorio del otro, con ventana de 6 m a la calle.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r2-c-coc",
+            "x": 7,
+            "y": 4.6,
+            "w": 3,
+            "h": 1.8,
+            "kind": "kitchen_home",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 203 (≈ 44 m²)",
+            "name": "Apartaestudio 203 · Entrada + Cocineta",
+            "short": "COCINETA",
+            "area": "5,4 m²",
+            "dims": "3,00 × 1,80 m",
+            "yes": "Se entra por aquí. Mesón de 2,0 m contra el muro con lavaplatos, 2 puestos de inducción, nevera bajo mesón y lavadora-secadora.",
+            "no": "Sin gas.",
+            "ops": "Arriendo ≈ $1,7M/mes, sin parqueadero (es el más silencioso)."
+          },
+          {
+            "id": "r2-c-bano",
+            "x": 10,
+            "y": 4.6,
+            "w": 2,
+            "h": 1.8,
+            "kind": "wc_home",
+            "tone": "core",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 203",
+            "name": "Apartaestudio 203 · Baño",
+            "short": "BAÑO",
+            "area": "3,6 m²",
+            "dims": "2,00 × 1,80 m",
+            "yes": "Ducha, sanitario y lavamanos; extractor de aire. Se entra desde el estar-dormir.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r2-c-estar",
+            "x": 4.3,
+            "y": 0,
+            "w": 7.7,
+            "h": 4.6,
+            "kind": "apt_studio",
+            "kicker": "NIVEL 2 · APARTAESTUDIO 203",
+            "name": "Apartaestudio 203 · Estar-Dormir (Ventanal al Patio)",
+            "short": "ESTAR-DORMIR",
+            "area": "35,4 m²",
+            "dims": "7,70 × 4,60 m",
+            "yes": "Cama doble, clóset, sofá, mesa para 2 y escritorio, con ventanal de 7,7 m al patio verde: el más silencioso del edificio.",
+            "no": "—",
+            "ops": "—"
+          }
+        ]
+      },
+      "3": {
+        "title": "Nivel 3 · 2 Apartamentos de 2 Habitaciones en Arriendo con Parqueadero (14 Espacios)",
+        "sub": "Apto 301 (≈ 59 m²) adelante: cocina abierta, sala-comedor y 2 alcobas a la calle · Apto 302 (≈ 69 m²) atrás y a la derecha: cocina con barra, sala al patio, 1 alcoba al patio y 1 a la calle · Cada uno con 1 baño, todas las alcobas con ventana y 1 parqueadero propio",
+        "botSub": "3,20 m SALA 301  |  2,90 m ALCOBA 301  |  2,90 m ALCOBA 301  |  3,00 m ALCOBA 302  ·  SALA Y ALCOBA 302 AL PATIO",
+        "walls": [
+          [
+            0,
+            4.6,
+            12,
+            4.6
+          ],
+          [
+            4.3,
+            0,
+            4.3,
+            6.4
+          ],
+          [
+            7.3,
+            0,
+            7.3,
+            4.6
+          ],
+          [
+            0,
+            6.4,
+            12,
+            6.4
+          ],
+          [
+            10,
+            4.6,
+            10,
+            6.4
+          ],
+          [
+            3.2,
+            6.4,
+            3.2,
+            13
+          ],
+          [
+            3.2,
+            8.4,
+            9,
+            8.4
+          ],
+          [
+            6.1,
+            8.4,
+            6.1,
+            13
+          ],
+          [
+            7,
+            6.4,
+            7,
+            8.4
+          ],
+          [
+            9,
+            6.4,
+            9,
+            13
+          ]
+        ],
+        "doors": [
+          [
+            1.25,
+            4.6,
+            "h"
+          ],
+          [
+            3.4,
+            4.6,
+            "h"
+          ],
+          [
+            2.65,
+            6.4,
+            "h"
+          ],
+          [
+            4.3,
+            5.5,
+            "v"
+          ],
+          [
+            3.2,
+            7.4,
+            "v"
+          ],
+          [
+            4.6,
+            8.4,
+            "h"
+          ],
+          [
+            6.55,
+            8.4,
+            "h"
+          ],
+          [
+            7,
+            7.4,
+            "v"
+          ],
+          [
+            5.8,
+            4.6,
+            "h"
+          ],
+          [
+            7.75,
+            4.6,
+            "h"
+          ],
+          [
+            10,
+            5.5,
+            "v"
+          ],
+          [
+            9.5,
+            6.4,
+            "h"
+          ]
+        ],
+        "zones": [
+          {
+            "id": "r3-core",
+            "x": 0,
+            "y": 0,
+            "w": 4.3,
+            "h": 4.6,
+            "kind": "core_stairs",
+            "tone": "core",
+            "kicker": "NIVEL 3 · PUNTO FIJO",
+            "name": "Escalera U Cerrada 2,50 m + Ascensor 4 Paradas",
+            "short": "ESC. + ASC.",
+            "area": "19,8 m²",
+            "dims": "4,30 × 4,60 m",
+            "yes": "Escalera en U de 2 tramos de 1,20 m con descanso, cerrada y con puerta cortafuego; ascensor sin cuarto de máquinas (MRL) para 6 personas, cabina 1,10 × 1,40 m apta silla de ruedas. ",
+            "no": "La escalera no se usa como bodega ni se deja abierta al garaje; ningún equipo dentro del foso.",
+            "ops": "El ascensor solo marca el piso de cada llavero o tarjeta. Mantenimiento ≈ $0,7M/mes."
+          },
+          {
+            "id": "r3-hall",
+            "x": 0,
+            "y": 4.6,
+            "w": 4.3,
+            "h": 1.8,
+            "kind": "corridor",
+            "tone": "core",
+            "kicker": "NIVEL 3 · ZONA COMÚN",
+            "name": "Hall del Piso (Ascensor, Escalera y 2 Puertas)",
+            "short": "HALL",
+            "area": "7,7 m²",
+            "dims": "4,30 × 1,80 m",
+            "yes": "Llegan el ascensor y la escalera; desde aquí entra cada apartamento por su puerta de seguridad con cerradura digital.",
+            "no": "Sin muebles ni materas que estorben la evacuación.",
+            "ops": "Luz con sensor y cámara en el monitoreo remoto."
+          },
+          {
+            "id": "r3-a-coc",
+            "x": 0,
+            "y": 6.4,
+            "w": 3.2,
+            "h": 2.2,
+            "kind": "kitchen_home",
+            "kicker": "NIVEL 3 · APTO 301 (≈ 59 m²)",
+            "name": "Apto 301 · Cocina Abierta (Entrada del Apartamento)",
+            "short": "COCINA",
+            "area": "7,0 m²",
+            "dims": "3,20 × 2,20 m",
+            "yes": "Se entra al apartamento por aquí. Nevera y mesón en L (1,4 m contra el muro del hall + 1,5 m contra el muro lateral) con lavaplatos, estufa de inducción de 4 puestos, horno y alacenas altas. Abierta hacia la sala-comedor.",
+            "no": "Sin gas pesado; extractor con ducto a cubierta.",
+            "ops": "Arriendo del apartamento completo ≈ $2,6M/mes con su parqueadero."
+          },
+          {
+            "id": "r3-a-sala",
+            "x": 0,
+            "y": 8.6,
+            "w": 3.2,
+            "h": 4.4,
+            "kind": "apt_social",
+            "kicker": "NIVEL 3 · APTO 301",
+            "name": "Apto 301 · Sala-Comedor (Ventana a la Calle)",
+            "short": "SALA 301",
+            "area": "14,1 m²",
+            "dims": "3,20 × 4,40 m",
+            "yes": "Comedor para 4 junto a la cocina y sala con ventana de 3,2 m a la calle.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-a-pas",
+            "x": 3.2,
+            "y": 6.4,
+            "w": 3.8,
+            "h": 2,
+            "kind": "corridor",
+            "tone": "core",
+            "kicker": "NIVEL 3 · APTO 301",
+            "name": "Apto 301 · Pasillo de Alcobas + Zona de Ropas",
+            "short": "PASILLO",
+            "area": "7,6 m²",
+            "dims": "3,80 × 2,00 m",
+            "yes": "Une la sala con las 2 alcobas y el baño; clóset de lavadora-secadora apilada.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-a-bano",
+            "x": 7,
+            "y": 6.4,
+            "w": 2,
+            "h": 2,
+            "kind": "wc_home",
+            "tone": "core",
+            "kicker": "NIVEL 3 · APTO 301",
+            "name": "Apto 301 · Baño",
+            "short": "BAÑO",
+            "area": "4,0 m²",
+            "dims": "2,00 × 2,00 m",
+            "yes": "Ducha, sanitario y lavamanos; extractor de aire.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-a-alc1",
+            "x": 3.2,
+            "y": 8.4,
+            "w": 2.9,
+            "h": 4.6,
+            "kind": "apt_studio",
+            "kicker": "NIVEL 3 · APTO 301",
+            "name": "Apto 301 · Alcoba 1 (Calle)",
+            "short": "ALCOBA 1",
+            "area": "13,3 m²",
+            "dims": "2,90 × 4,60 m",
+            "yes": "Cama doble, clóset y ventana a la calle con vidrio acústico.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-a-alc2",
+            "x": 6.1,
+            "y": 8.4,
+            "w": 2.9,
+            "h": 4.6,
+            "kind": "apt_studio",
+            "kicker": "NIVEL 3 · APTO 301",
+            "name": "Apto 301 · Alcoba 2 (Calle)",
+            "short": "ALCOBA 2",
+            "area": "13,3 m²",
+            "dims": "2,90 × 4,60 m",
+            "yes": "Cama sencilla o doble, clóset y ventana a la calle.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-b-pas",
+            "x": 4.3,
+            "y": 4.6,
+            "w": 5.7,
+            "h": 1.8,
+            "kind": "corridor",
+            "tone": "core",
+            "kicker": "NIVEL 3 · APTO 302 (≈ 69 m²)",
+            "name": "Apto 302 · Recibidor y Pasillo",
+            "short": "RECIBIDOR",
+            "area": "10,3 m²",
+            "dims": "5,70 × 1,80 m",
+            "yes": "Entrada del apartamento desde el hall; reparte a la sala, las 2 alcobas y el baño. Clóset de abrigos y de lavadora-secadora.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-b-bano",
+            "x": 10,
+            "y": 4.6,
+            "w": 2,
+            "h": 1.8,
+            "kind": "wc_home",
+            "tone": "core",
+            "kicker": "NIVEL 3 · APTO 302",
+            "name": "Apto 302 · Baño",
+            "short": "BAÑO",
+            "area": "3,6 m²",
+            "dims": "2,00 × 1,80 m",
+            "yes": "Ducha, sanitario y lavamanos; extractor de aire.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-b-alc1",
+            "x": 4.3,
+            "y": 0,
+            "w": 3,
+            "h": 4.6,
+            "kind": "apt_studio",
+            "kicker": "NIVEL 3 · APTO 302",
+            "name": "Apto 302 · Alcoba 1 (Patio)",
+            "short": "ALCOBA 1",
+            "area": "13,8 m²",
+            "dims": "3,00 × 4,60 m",
+            "yes": "Cama doble, clóset y ventana al patio: la alcoba más silenciosa del piso.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-b-coc",
+            "x": 7.3,
+            "y": 2.6,
+            "w": 4.7,
+            "h": 2,
+            "kind": "kitchen_home",
+            "kicker": "NIVEL 3 · APTO 302",
+            "name": "Apto 302 · Cocina con Barra (Abierta a la Sala)",
+            "short": "COCINA",
+            "area": "9,4 m²",
+            "dims": "4,70 × 2,00 m",
+            "yes": "Se entra desde el recibidor. Mesón de 3,0 m contra el muro del recibidor con lavaplatos, estufa de inducción y horno, nevera al final y barra para 3 hacia la sala.",
+            "no": "Sin gas pesado; extractor con ducto a cubierta.",
+            "ops": "Arriendo del apartamento completo ≈ $2,8M/mes con su parqueadero."
+          },
+          {
+            "id": "r3-b-sala",
+            "x": 7.3,
+            "y": 0,
+            "w": 4.7,
+            "h": 2.6,
+            "kind": "apt_social",
+            "kicker": "NIVEL 3 · APTO 302",
+            "name": "Apto 302 · Sala-Comedor (Ventanal al Patio)",
+            "short": "SALA 302",
+            "area": "12,2 m²",
+            "dims": "4,70 × 2,60 m",
+            "yes": "Sala y comedor para 4 con ventanal de 4,7 m al patio verde: el lado más silencioso.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r3-b-alc2",
+            "x": 9,
+            "y": 6.4,
+            "w": 3,
+            "h": 6.6,
+            "kind": "apt_studio",
+            "kicker": "NIVEL 3 · APTO 302",
+            "name": "Apto 302 · Alcoba 2 (Calle)",
+            "short": "ALCOBA 2",
+            "area": "19,8 m²",
+            "dims": "3,00 × 6,60 m",
+            "yes": "Alcoba amplia a la calle con clóset y escritorio; se llega por el pasillo del 302.",
+            "no": "—",
+            "ops": "—"
           }
         ]
       },
       "4": {
-        "title": "Nivel 4 · 2 Apartamentos Arriendo Tradicional (Colchón Acústico) + Lavandería Operativa (6 Espacios)",
-        "sub": "Estrategia de calidad de vida: inquilinos fijos a 12 meses justo debajo de tu Penthouse P5 (cero rotación de maletas nocturnas) + Lavandería interna de 13,8 m² para procesar la ropa blanca de los 6 Airbnb en sitio",
-        "botSub": "APTO 401 (36,5 m² · 1 ALCOBA + ESTUDIO)  |  APTO 402 (51,7 m² · 2 ALCOBAS DOBLE FACHADA)  |  LAVANDERÍA PROPIA",
+        "title": "Nivel 4 · Tu Casa: Suite Principal con Vestier y Baño + 2 Alcobas + Terraza (13 Espacios)",
+        "sub": "≈ 138 m² cubiertos + 17,5 m² de terraza · Recibidor privado (el ascensor abre en tu casa) → zona social con cocina de isla, comedor para 6 y sala que abre a la terraza · Ala privada cerrada con puerta: suite principal al patio con vestier de paso y baño con doble lavamanos y ducha de 1,20 m; alcoba 2 a la calle y alcoba 3 / estudio al patio con baño compartido · Pisos de madera, ventanería de piso a techo y techo de 2,70 m · 2 parqueaderos tuyos",
+        "botSub": "7,30 m TERRAZA + COCINA + SALA-COMEDOR  |  4,70 m ALCOBA 2  ·  SUITE PRINCIPAL Y ALCOBA 3 AL PATIO",
         "walls": [
-          [0, 4.6, 7.3, 4.6],
-          [3, 0, 3, 6],
-          [7.3, 0, 7.3, 11],
-          [0, 6, 7.3, 6]
+          [
+            0,
+            4.6,
+            12,
+            4.6
+          ],
+          [
+            4.3,
+            0,
+            4.3,
+            4.6
+          ],
+          [
+            7.3,
+            0,
+            7.3,
+            4.6
+          ],
+          [
+            4.3,
+            4.6,
+            4.3,
+            6.2
+          ],
+          [
+            4.3,
+            6.2,
+            7.3,
+            6.2
+          ],
+          [
+            7.3,
+            4.6,
+            7.3,
+            13
+          ],
+          [
+            8.5,
+            4.6,
+            8.5,
+            10.2
+          ],
+          [
+            8.5,
+            6.6,
+            12,
+            6.6
+          ],
+          [
+            8.5,
+            8.6,
+            12,
+            8.6
+          ],
+          [
+            7.3,
+            10.2,
+            12,
+            10.2
+          ],
+          [
+            0,
+            10.6,
+            7.3,
+            10.6
+          ]
         ],
         "doors": [
-          [4.25, 4.6, "h"],
-          [6.4, 4.6, "h"],
-          [3, 5.3, "v"],
-          [1.5, 4.6, "h"],
-          [5.15, 6, "h"],
-          [7.3, 5.3, "v"]
+          [
+            1.25,
+            4.6,
+            "h"
+          ],
+          [
+            3.4,
+            4.6,
+            "h"
+          ],
+          [
+            4.3,
+            5.4,
+            "v"
+          ],
+          [
+            5.8,
+            4.6,
+            "h"
+          ],
+          [
+            7.3,
+            5.4,
+            "v"
+          ],
+          [
+            7.9,
+            4.6,
+            "h"
+          ],
+          [
+            10.25,
+            4.6,
+            "h"
+          ],
+          [
+            10.25,
+            6.6,
+            "h"
+          ],
+          [
+            8.5,
+            9.4,
+            "v"
+          ],
+          [
+            7.9,
+            10.2,
+            "h"
+          ],
+          [
+            3.9,
+            10.6,
+            "h"
+          ]
         ],
         "zones": [
           {
-            "id": "r4-a1",
-            "x": 0, "y": 6, "w": 7.3, "h": 5,
-            "kind": "apt_suite",
-            "kicker": "NIVEL 4 · ARRIENDO TRADICIONAL 12 MESES",
-            "name": "Apartamento 401 · 1 Alcoba + Estudio (Frente Calle)",
-            "short": "Apto 401 (1H+E)",
-            "area": "36,5 m²",
-            "dims": "7,30 × 5,00 m",
-            "yes": "Alcoba independiente, espacio de estudio/home office, cocina abierta con estufa y barra, baño completo con ducha, zona de ropas compacta y ventanería termoacústica a la calle.",
-            "no": "Sin subarriendo por días (contrato residencial tradicional para mantener silencio bajo el P5).",
-            "ops": "Arriendo tradicional estimado: $2,3M–$2,6M/mes."
-          },
-          {
-            "id": "r4-a2",
-            "x": 7.3, "y": 0, "w": 4.7, "h": 11,
-            "kind": "apt_2bed",
-            "kicker": "NIVEL 4 · ARRIENDO TRADICIONAL 12 MESES",
-            "name": "Apartamento 402 · 2 Habitaciones Doble Fachada",
-            "short": "Apto 402 (2 Hab)",
-            "area": "51,7 m²",
-            "dims": "4,70 × 11,00 m",
-            "yes": "Alcoba principal con baño privado hacia el patio verde, segunda alcoba/estudio hacia la calle, sala-comedor central iluminada, cocina abierta integral, baño social completo y zona de ropas.",
-            "no": "Sin rotación turística (inquilino estable de largo plazo).",
-            "ops": "Arriendo tradicional estimado: $3,1M–$3,5M/mes."
-          },
-          {
-            "id": "r4-lav",
-            "x": 0, "y": 0, "w": 3, "h": 4.6,
-            "kind": "laundry",
-            "tone": "core",
-            "kicker": "NIVEL 4 · OPERACIÓN INTERNA AIRBNB + RESIDENTES",
-            "name": "Lavandería Central Operativa (3 Torres Lavado/Secado)",
-            "short": "Lavandería",
-            "area": "13,8 m²",
-            "dims": "3,00 × 4,60 m",
-            "yes": "3 torres de lavadora/secadora de carga comercial (gas o eléctricas con ventilación directa al patio verde), mesón de doblado y almacenamiento de sábanas/toallas para rotación rápida de los 6 Airbnb.",
-            "no": "Sin operación después de las 7 p.m. (protege silencio de P4 y P5).",
-            "ops": "Ahorra >$1,2M/mes en lavandería externa y acelera entregas de Airbnb."
-          },
-          {
-            "id": "r4-bod",
-            "x": 0, "y": 4.6, "w": 3, "h": 1.4,
-            "kind": "corridor",
-            "tone": "core",
-            "kicker": "NIVEL 4 · ANTESALA SERVICIO",
-            "name": "Paso Lavandería + Rack CCTV / Internet Edificio",
-            "short": "Paso + Rack",
-            "area": "4,2 m²",
-            "dims": "3,00 × 1,40 m",
-            "yes": "Acceso con llave exclusiva de personal de aseo hacia la lavandería + gabinete ventilado de fibra óptica y NVR de cámaras.",
-            "no": "Sin acceso de huéspedes Airbnb.",
-            "ops": "Centraliza toda la infraestructura tecnológica del edificio."
-          },
-          {
             "id": "r4-core",
-            "x": 3, "y": 0, "w": 4.3, "h": 4.6,
+            "x": 0,
+            "y": 0,
+            "w": 4.3,
+            "h": 4.6,
             "kind": "core_stairs",
             "tone": "core",
-            "kicker": "NÚCLEO VERTICAL P4",
-            "name": "Escalera U Cerrada + Ascensor MRL",
-            "short": "Esc. + Ascensor",
+            "kicker": "NIVEL 4 · PUNTO FIJO",
+            "name": "Escalera + Ascensor (llave exclusiva de tu piso)",
+            "short": "ESC. + ASC.",
             "area": "19,8 m²",
             "dims": "4,30 × 4,60 m",
-            "yes": "Misma columna estructural P1→P5; aislamiento acústico en puerta del ascensor.",
-            "no": "Sin cambios de eje estructural.",
-            "ops": "Circulación tranquila solo para 2 apartamentos + personal de aseo diurno."
+            "yes": "Escalera en U de 2 tramos de 1,20 m con descanso, cerrada y con puerta cortafuego; ascensor sin cuarto de máquinas (MRL) para 6 personas, cabina 1,10 × 1,40 m apta silla de ruedas. ",
+            "no": "La escalera no se usa como bodega ni se deja abierta al garaje; ningún equipo dentro del foso.",
+            "ops": "El ascensor solo marca el piso de cada llavero o tarjeta. Mantenimiento ≈ $0,7M/mes."
           },
           {
             "id": "r4-hall",
-            "x": 3, "y": 4.6, "w": 4.3, "h": 1.4,
+            "x": 0,
+            "y": 4.6,
+            "w": 4.3,
+            "h": 1.6,
             "kind": "corridor",
             "tone": "core",
-            "kicker": "NIVEL 4 · DISTRIBUIDOR",
-            "name": "Hall Privado Nivel 4",
-            "short": "Hall Nivel 4",
-            "area": "6,0 m²",
-            "dims": "4,30 × 1,40 m",
-            "yes": "Acceso directo a Aptos 401, 402 y puerta oculta hacia Lavandería.",
-            "no": "Sin ruido ni tránsito de huéspedes cortos.",
-            "ops": "Mantiene el Piso 4 silencioso debajo de tu vivienda."
-          }
-        ]
-      },
-      "5": {
-        "title": "Nivel 5 · Tu Penthouse Privado Completo (86,2 m² Cubiertos + 20,0 m² Terraza Semicubierta · 7 Espacios)",
-        "sub": "Piso completamente exclusivo para ti: ascensor bloqueado con llave/biometría solo P5 · Gran sala-comedor con cocina de isla (40 m²) integrada a terraza privada con pérgola (20 m²) · Alcoba principal suite al patio silencioso (28,2 m²) + Alcoba 2/Estudio",
-        "botSub": "TU PENTHOUSE PRIVADO P5 · ASCENSOR CON PIN EXCLUSIVO · 86,2 M² CUBIERTOS + 20,0 M² TERRAZA PRIVADA",
-        "walls": [
-          [0, 4.6, 7.3, 4.6],
-          [3, 0, 3, 6],
-          [7.3, 0, 7.3, 6],
-          [0, 6, 12, 6],
-          [8, 6, 8, 11]
-        ],
-        "doors": [
-          [4.25, 4.6, "h"],
-          [6.4, 4.6, "h"],
-          [3, 5.3, "v"],
-          [1.5, 4.6, "h"],
-          [5.15, 6, "h"],
-          [7.3, 5.3, "v"],
-          [8, 8.5, "v"]
-        ],
-        "zones": [
+            "kicker": "NIVEL 4 · TU CASA",
+            "name": "Recibidor Privado (el Ascensor Abre Directo a tu Casa)",
+            "short": "RECIBIDOR",
+            "area": "6,9 m²",
+            "dims": "4,30 × 1,60 m",
+            "yes": "El ascensor solo llega aquí con tu llavero. Mueble de llaves, banca y clóset de abrigos; abre de frente a la cocina y la sala.",
+            "no": "Sin acceso de inquilinos ni visitas sin tu autorización.",
+            "ops": "La escalera sigue a la cubierta solo para mantenimiento."
+          },
           {
-            "id": "r5-social",
-            "x": 0, "y": 6, "w": 8, "h": 5,
+            "id": "r4-coc",
+            "x": 0,
+            "y": 6.2,
+            "w": 3,
+            "h": 4.4,
+            "kind": "kitchen_home",
+            "kicker": "NIVEL 4 · TU CASA · ZONA SOCIAL",
+            "name": "Cocina Abierta con Isla",
+            "short": "COCINA",
+            "area": "13,2 m²",
+            "dims": "3,00 × 4,40 m",
+            "yes": "Mesón en L de cuarzo con nevera de 2 puertas, horno empotrado, estufa de inducción de 4 puestos y lavaplatos; isla de 2,0 × 0,9 m con 3 butacos mirando a la sala.",
+            "no": "Sin gas; campana con salida a cubierta.",
+            "ops": "Ropas: lavadora-secadora en columna dentro del mueble."
+          },
+          {
+            "id": "r4-sala",
+            "x": 3,
+            "y": 6.2,
+            "w": 4.3,
+            "h": 4.4,
             "kind": "penthouse_social",
-            "kicker": "NIVEL 5 · TU VIVIENDA PRIVADA (ZONA SOCIAL)",
-            "name": "Gran Sala-Comedor + Cocina Abierta con Isla",
-            "short": "Sala + Cocina Isla",
-            "area": "40,0 m²",
-            "dims": "8,00 × 5,00 m",
-            "yes": "Espacio panorámico de 8 m de frente con ventanería piso-techo termoacústica, cocina abierta con isla en piedra sinterizada, torre de hornos, cava de vinos, comedor 6–8 puestos, sala amplia y puerta-ventana corrediza que abre por completo hacia tu terraza de 20 m².",
-            "no": "Sin columnas atravesadas en el salón ni acceso de inquilinos.",
-            "ops": "Corazón social de tu vivienda en piso alto con vista despejada."
+            "kicker": "NIVEL 4 · TU CASA · ZONA SOCIAL",
+            "name": "Sala-Comedor (Abre a la Terraza)",
+            "short": "SALA-COMEDOR",
+            "area": "18,9 m²",
+            "dims": "4,30 × 4,40 m",
+            "yes": "Comedor para 6 junto a la cocina y sala mirando a la terraza, con puerta-ventana corrediza de piso a techo. Cocina, comedor y sala suman 32 m² en un solo espacio.",
+            "no": "—",
+            "ops": "La luz entra por la terraza."
           },
           {
-            "id": "r5-terr",
-            "x": 8, "y": 6, "w": 4, "h": 5,
+            "id": "r4-terr",
+            "x": 0,
+            "y": 10.6,
+            "w": 7.3,
+            "h": 2.4,
             "kind": "rooftop_terrace",
-            "kicker": "NIVEL 5 · TERRAZA PRIVADA DEL PENTHOUSE",
-            "name": "Terraza Privada Semicubierta (Pérgola + BBQ)",
-            "short": "Terraza Privada",
-            "area": "20,0 m²",
-            "dims": "4,00 × 5,00 m",
-            "yes": "Deck exterior WPC sobre losa impermeabilizada, pérgola bioclimática liviana, mueble BBQ con punto de gas/agua, sala exterior y baranda de vidrio templado laminado 10+10 mm de 1,40–1,60 m.",
-            "no": "Sin sobrecarga no calculada (jacuzzi pesado requiere verificación estructural previa).",
-            "ops": "Espacio exterior totalmente privado integrado a la sala-comedor."
+            "kicker": "NIVEL 4 · TU CASA",
+            "name": "Terraza Privada (BBQ, Pérgola y Jardinera)",
+            "short": "TERRAZA",
+            "area": "17,5 m²",
+            "dims": "7,30 × 2,40 m",
+            "yes": "Terraza de 17,5 m² al frente con baranda de vidrio, jardinera, BBQ eléctrico, comedor exterior y pérgola de madera.",
+            "no": "Sin parlantes después de las 10 p.m. (vecinos).",
+            "ops": "Opcional: terraza grande en la cubierta (≈ 100 m²) con escalera interna, +$120M–$180M."
           },
           {
-            "id": "r5-ppal",
-            "x": 7.3, "y": 0, "w": 4.7, "h": 6,
-            "kind": "penthouse_master",
-            "kicker": "NIVEL 5 · SUITE PRINCIPAL (AL PATIO VERDE)",
-            "name": "Alcoba Principal Suite + Walk-in Closet + Baño Doble",
-            "short": "Alcoba Principal",
-            "area": "28,2 m²",
-            "dims": "4,70 × 6,00 m",
-            "yes": "Cama King mirando hacia el patio posterior silencioso (lejos del ruido de la calle), blackout motorizado, walk-in closet completo en madera nogal y baño privado con lavamanos doble y ducha amplia.",
-            "no": "Sin contacto con el ruido frontal de los locales del P1.",
-            "ops": "Máxima privacidad y descanso garantizado."
+            "id": "r4-pas",
+            "x": 4.3,
+            "y": 4.6,
+            "w": 3,
+            "h": 1.6,
+            "kind": "corridor",
+            "tone": "core",
+            "kicker": "NIVEL 4 · TU CASA · ALA PRIVADA",
+            "name": "Hall del Ala Privada (con Puerta)",
+            "short": "HALL ALCOBAS",
+            "area": "4,8 m²",
+            "dims": "3,00 × 1,60 m",
+            "yes": "Una puerta separa la zona social del ala de alcobas; da a la alcoba 3 y al pasillo de la suite.",
+            "no": "—",
+            "ops": "—"
           },
           {
-            "id": "r5-alc2",
-            "x": 0, "y": 0, "w": 3, "h": 4.6,
+            "id": "r4-alc3",
+            "x": 4.3,
+            "y": 0,
+            "w": 3,
+            "h": 4.6,
             "kind": "apt_studio",
-            "kicker": "NIVEL 5 · ALCOBA DE INVITADOS / ESTUDIO",
-            "name": "Alcoba 2 / Home Office Privado + Baño Completo",
-            "short": "Alcoba 2 / Estudio",
+            "kicker": "NIVEL 4 · TU CASA · ALA PRIVADA",
+            "name": "Alcoba 3 / Estudio (al Patio)",
+            "short": "ALCOBA 3",
             "area": "13,8 m²",
             "dims": "3,00 × 4,60 m",
-            "yes": "Habitación independiente con ventana al patio verde, cama doble o escritorio gerencial, clóset y baño completo auxiliar que sirve también a visitas.",
-            "no": "Sin sacrificar iluminación natural.",
-            "ops": "Versátil como oficina privada o habitación de huéspedes."
+            "yes": "Cama doble, clóset de 2,2 m y escritorio junto a la ventana al patio; sirve de oficina en casa.",
+            "no": "—",
+            "ops": "Usa el baño 2 del pasillo."
           },
           {
-            "id": "r5-ropas",
-            "x": 0, "y": 4.6, "w": 3, "h": 1.4,
-            "kind": "laundry",
-            "tone": "core",
-            "kicker": "NIVEL 5 · SERVICIO PRIVADO",
-            "name": "Zona de Ropas Privada + Paso Alcoba 2",
-            "short": "Ropas Privadas",
-            "area": "4,2 m²",
-            "dims": "3,00 × 1,40 m",
-            "yes": "Torre lavadora/secadora propia independiente de la lavandería de P4, lavadero compacto y clóset de linos.",
-            "no": "Sin compartir lavandería con el edificio.",
-            "ops": "Autonomía completa para tu apartamento."
-          },
-          {
-            "id": "r5-hall",
-            "x": 3, "y": 4.6, "w": 4.3, "h": 1.4,
+            "id": "r4-pasi",
+            "x": 7.3,
+            "y": 4.6,
+            "w": 1.2,
+            "h": 5.6,
             "kind": "corridor",
             "tone": "core",
-            "kicker": "NIVEL 5 · ACCESO PRIVADO",
-            "name": "Hall Privado Penthouse + Puerta de Seguridad",
-            "short": "Hall Privado P5",
-            "area": "6,0 m²",
-            "dims": "4,30 × 1,40 m",
-            "yes": "Llegada directa del ascensor (habilitada solo con tu PIN/huella) + puerta de seguridad hacia escalera de evacuación.",
-            "no": "Sin acceso libre desde los pisos inferiores.",
-            "ops": "Privacidad de casa independiente en el último piso."
+            "kicker": "NIVEL 4 · TU CASA · ALA PRIVADA",
+            "name": "Pasillo Privado (Suite, Baño 2 y Alcoba 2)",
+            "short": "PASILLO",
+            "area": "6,7 m²",
+            "dims": "1,20 × 5,60 m",
+            "yes": "Reparte a la suite principal, al baño 2 y a la alcoba 2; luz indirecta en el cielo raso.",
+            "no": "—",
+            "ops": "—"
           },
           {
-            "id": "r5-core",
-            "x": 3, "y": 0, "w": 4.3, "h": 4.6,
-            "kind": "core_stairs",
+            "id": "r4-ppal",
+            "x": 7.3,
+            "y": 0,
+            "w": 4.7,
+            "h": 4.6,
+            "kind": "penthouse_master",
+            "kicker": "NIVEL 4 · TU CASA · SUITE PRINCIPAL",
+            "name": "Suite Principal (al Patio, la Alcoba más Silenciosa)",
+            "short": "SUITE",
+            "area": "21,6 m²",
+            "dims": "4,70 × 4,60 m",
+            "yes": "Cama king de 1,80 × 2,00 m con mesas de noche, sillón de lectura junto al ventanal de piso a techo al patio y mueble de TV. Desde aquí se pasa al vestier y al baño.",
+            "no": "—",
+            "ops": "Cortinas blackout y aislamiento acústico en el piso."
+          },
+          {
+            "id": "r4-vest",
+            "x": 8.5,
+            "y": 4.6,
+            "w": 3.5,
+            "h": 2,
+            "kind": "storage",
+            "kicker": "NIVEL 4 · TU CASA · SUITE PRINCIPAL",
+            "name": "Vestier de Paso (Suite → Baño)",
+            "short": "VESTIER",
+            "area": "7,0 m²",
+            "dims": "3,50 × 2,00 m",
+            "yes": "Clósets abiertos a los dos lados (≈ 4 m lineales de colgar, cajones y zapatero) con luz LED; se pasa por aquí de la alcoba al baño.",
+            "no": "—",
+            "ops": "—"
+          },
+          {
+            "id": "r4-bano",
+            "x": 8.5,
+            "y": 6.6,
+            "w": 3.5,
+            "h": 2,
+            "kind": "wc_home",
             "tone": "core",
-            "kicker": "NÚCLEO VERTICAL P5",
-            "name": "Escalera de Emergencia + Ascensor PIN Exclusivo P5",
-            "short": "Esc. + Ascensor",
-            "area": "19,8 m²",
-            "dims": "4,30 × 4,60 m",
-            "yes": "Puerta de escalera con barra antipánico (permite bajar en emergencia, bloqueada desde afuera para que nadie suba al P5).",
-            "no": "Sin acceso de huéspedes Airbnb al último nivel.",
-            "ops": "Seguridad total y cumplimiento NSR-10."
+            "kicker": "NIVEL 4 · TU CASA · SUITE PRINCIPAL",
+            "name": "Baño de la Suite (Doble Lavamanos + Ducha de 1,20 m)",
+            "short": "BAÑO SUITE",
+            "area": "7,0 m²",
+            "dims": "3,50 × 2,00 m",
+            "yes": "Mueble de doble lavamanos de 1,40 m con espejo iluminado, ducha de piso a techo de 1,20 × 0,90 m con división de vidrio y sanitario aparte.",
+            "no": "—",
+            "ops": "Extracción mecánica a cubierta."
+          },
+          {
+            "id": "r4-bano2",
+            "x": 8.5,
+            "y": 8.6,
+            "w": 3.5,
+            "h": 1.6,
+            "kind": "wc_home",
+            "tone": "core",
+            "kicker": "NIVEL 4 · TU CASA · ALA PRIVADA",
+            "name": "Baño 2 (Alcobas 2 y 3 + Visitas)",
+            "short": "BAÑO 2",
+            "area": "5,6 m²",
+            "dims": "3,50 × 1,60 m",
+            "yes": "Ducha, sanitario y lavamanos; sirve a las alcobas 2 y 3 y a las visitas.",
+            "no": "—",
+            "ops": "Extracción mecánica a cubierta."
+          },
+          {
+            "id": "r4-alc2",
+            "x": 7.3,
+            "y": 10.2,
+            "w": 4.7,
+            "h": 2.8,
+            "kind": "apt_suite",
+            "kicker": "NIVEL 4 · TU CASA · ALA PRIVADA",
+            "name": "Alcoba 2 (Ventana a la Calle)",
+            "short": "ALCOBA 2",
+            "area": "13,2 m²",
+            "dims": "4,70 × 2,80 m",
+            "yes": "Cama queen, clóset de 1,2 m y escritorio, con ventana a la calle junto a la terraza.",
+            "no": "—",
+            "ops": "Para hijos o visitas que se quedan."
           }
         ]
       }
