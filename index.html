@@ -546,7 +546,7 @@
             <div class="micro">PROYECTO 01 · BOGOTÁ BUEN SECTOR</div>
             <h3>Edificio Corporativo + Cafeto</h3>
             <div class="price">Tope ≤ $3.000M COP (Lote + Obra + Dotación)</div>
-            <p>Nivel 1 Cafeto + Recepción + 3 Duplicadores sin sótano; Nivel 2 Consultorios Médicos/Sueroterapia (Res. 3100); Nivel 3 Coworking Abierto + Cabinas; Nivel 4 Fila 4 Oficinas + HQ + Sala Grande; Nivel 5 Rooftop controlado.</p>
+            <p>Nivel 1 Cafeto + Recepción + Parqueo real (2 bahías frontales — 2 a 4 carros según altura — + 20 bicis/motos/duchas); Nivel 2 Consultorios Médicos (Res. 3100); Nivel 3 Coworking Abierto + Cabinas; Nivel 4 Fila 4 Oficinas + HQ + Gran Sala; Nivel 5 Rooftop seguro.</p>
           </div>
           <div class="index-col" onclick="switchTab('fundacion')">
             <div class="micro">PROYECTO 02 · BOSA / SUR DE BOGOTÁ</div>
@@ -793,6 +793,73 @@
           </div>
         </div>
 
+        <!-- TECHNICAL HEIGHT & MECHANICS DIAGRAM: CAR STACKERS VS CEILING HEIGHT -->
+        <div class="cad-sheet" style="margin-top:36px;">
+          <div class="cad-header">
+            <div>
+              <h3 style="font-size:20px;">Ingeniería Real del Parqueadero: Cómo Sube/Baja el Duplicador y Altura Bajo Techo</h3>
+              <div class="muted" style="font-size:12.5px; margin-top:2px;">Corrección de auditoría: se elimina cualquier carro bloqueado al fondo · Solo 2 bahías frontales 100% conducibles + fondo completo para 20 bicis, 6–8 motos, duchas y cuarto técnico</div>
+            </div>
+            <span class="micro">NO CAMBIA DE LADO · SUBE VERTICAL · ALTURA CLAVE</span>
+          </div>
+          <div style="overflow-x:auto;">
+            <svg viewBox="0 0 900 280" style="width:100%; min-width:560px; height:auto; display:block;" role="img" aria-label="Cómo funciona el duplicador hidráulico y altura libre requerida bajo techo">
+              <!-- LEFT HALF: OBRA NUEVA (3.85m - 4.05m clear ceiling under beam) -->
+              <rect x="20" y="16" width="420" height="248" fill="#fcfbf8" stroke="#151412" stroke-width="1.5" />
+              <text x="34" y="38" font-size="11.5" font-weight="700" font-family="ui-monospace, monospace" fill="#8b3d24">A · OBRA NUEVA (TECHO DISEÑADO A 3,85 – 4,05 m LIBRES)</text>
+              <!-- Ceiling beam -->
+              <rect x="20" y="48" width="420" height="16" fill="#151412" />
+              <text x="230" y="60" text-anchor="middle" font-size="9.5" font-family="ui-monospace, monospace" fill="#f7f5f0">LOSA PISO 2 + VIGA ESTRUCTURAL (SIN SUBIR MÁS DE AQUÍ)</text>
+              <!-- Floor -->
+              <rect x="20" y="232" width="420" height="12" fill="#524e48" />
+              <!-- Hydraulic post -->
+              <rect x="76" y="74" width="10" height="158" fill="#151412" />
+              <rect x="256" y="74" width="10" height="158" fill="#151412" />
+              <!-- Upper steel platform -->
+              <rect x="86" y="146" width="170" height="8" fill="#8b3d24" />
+              <!-- Upper car (sedan 1.50m) -->
+              <rect x="108" y="96" width="126" height="46" rx="12" fill="#151412" fill-opacity="0.12" stroke="#151412" stroke-width="1.5" />
+              <text x="171" y="123" text-anchor="middle" font-size="10.5" font-weight="700" fill="#151412">CARRO ARRIBA (1,50 m)</text>
+              <!-- Lower car (SUV/sedan 1.75m) -->
+              <rect x="102" y="176" width="138" height="52" rx="12" fill="#233b2e" fill-opacity="0.16" stroke="#233b2e" stroke-width="1.5" />
+              <text x="171" y="206" text-anchor="middle" font-size="10.5" font-weight="700" fill="#233b2e">CARRO ABAJO (≤1,75 m)</text>
+              <!-- Vertical motion arrows -->
+              <line x1="52" y1="100" x2="52" y2="210" stroke="#8b3d24" stroke-width="1.6" />
+              <polygon points="52,92 47,103 57,103" fill="#8b3d24" />
+              <polygon points="52,218 47,207 57,207" fill="#8b3d24" />
+              <text x="282" y="96" font-size="10.5" font-weight="700" fill="#151412">¿Cómo funciona?</text>
+              <text x="282" y="114" font-size="10" fill="#524e48">1. Sube/baja en vertical</text>
+              <text x="282" y="129" font-size="10" fill="#524e48">   (NO se mueve de lado).</text>
+              <text x="282" y="148" font-size="10" fill="#524e48">2. Para bajar el de arriba,</text>
+              <text x="282" y="163" font-size="10" fill="#524e48">   sale primero el de abajo.</text>
+              <text x="282" y="182" font-size="10" fill="#524e48">3. Solo para carros fijos</text>
+              <text x="282" y="197" font-size="10" fill="#524e48">   (nosotros + clínica).</text>
+              <text x="282" y="218" font-size="10" font-weight="700" fill="#8b3d24">Total: 4 carros (2+2)</text>
+
+              <!-- RIGHT HALF: REMODELACIÓN (TECHO BAJO 2.60-2.80m) -->
+              <rect x="460" y="16" width="420" height="248" fill="#fcfbf8" stroke="#151412" stroke-width="1.5" />
+              <text x="474" y="38" font-size="11.5" font-weight="700" font-family="ui-monospace, monospace" fill="#233b2e">B · REMODELACIÓN (TECHO EXISTENTE 2,60 – 2,80 m)</text>
+              <!-- Low existing ceiling slab -->
+              <rect x="460" y="102" width="420" height="16" fill="#151412" />
+              <text x="670" y="114" text-anchor="middle" font-size="9.5" font-family="ui-monospace, monospace" fill="#f7f5f0">TECHO EXISTENTE BAJO (2,70 m) → NO CABE DUPLICADOR</text>
+              <!-- Floor -->
+              <rect x="460" y="232" width="420" height="12" fill="#524e48" />
+              <!-- 2 normal ground-level cars side by side -->
+              <rect x="492" y="176" width="110" height="52" rx="10" fill="#233b2e" fill-opacity="0.16" stroke="#233b2e" stroke-width="1.5" />
+              <text x="547" y="206" text-anchor="middle" font-size="10" font-weight="700" fill="#233b2e">CARRO 1 (HQ)</text>
+              <rect x="616" y="176" width="110" height="52" rx="10" fill="#151412" fill-opacity="0.12" stroke="#151412" stroke-width="1.5" />
+              <text x="671" y="206" text-anchor="middle" font-size="10" font-weight="700" fill="#151412">CARRO 2 / PMR</text>
+              <!-- Benefits right text -->
+              <text x="742" y="145" font-size="10.5" font-weight="700" fill="#233b2e">Solución limpia:</text>
+              <text x="742" y="163" font-size="10" fill="#524e48">• 2 cupos libres 100%</text>
+              <text x="742" y="178" font-size="10" fill="#524e48">  independientes.</text>
+              <text x="742" y="196" font-size="10" fill="#524e48">• Ahorras $38M sin</text>
+              <text x="742" y="211" font-size="10" fill="#524e48">  equipos hidráulicos.</text>
+              <text x="474" y="82" font-size="10.5" fill="#524e48">En ambos casos, el fondo (28,6 m²) queda 100% libre para 20 bicis, 6–8 motos, duchas y cuarto técnico.</text>
+            </svg>
+          </div>
+        </div>
+
         <!-- TECHNICAL FALL-SAFETY SECTION FOR LEVEL 5 ROOFTOP -->
         <div class="cad-sheet" style="margin-top:36px;">
           <div class="cad-header">
@@ -1013,24 +1080,60 @@
             <h2>Bares &amp; Tabernas "La Guarida" — Bogotá &amp; Neiva</h2>
           </div>
           <p>
-            Sistema replicable de marca e interiorismo diseñado para locales arrendados en primer piso (<strong>120 a 180 m²</strong>) en zonas estratégicas de Bogotá (Chapinero, Parkway, Galerías) y Neiva (El Altico, Av. La Toma, Malecón). Pensado para ser <strong>agradable, cálido y aspiracional</strong>, con <strong>fútbol visible desde cada silla</strong>, <strong>cabina DJ ocultable</strong> y materiales <strong>100% a prueba de borrachos, dummies y fugas de empleados</strong>.
+            Diseñado como <strong>SOLO BAR NOCTURNO</strong> siguiendo el modelo de los mejores bares exitosos de Bogotá (<em>BBC Pub, Mono Bandido, Statua Rota, Irish Pub</em>): cero restaurante pesado, <strong>sillas realmente cómodas</strong> para quedarse 4–5 horas tomando, <strong>ambiente oscuro con iluminación cálida escénica</strong>, <strong>sonido profesional distribuido</strong>, pantallas de fútbol con visión 360°, cabina DJ ocultable, <strong>contrato de patrocinio/exclusividad con Bavaria</strong> y blindaje legal contra la Ley 2450 de ruido y contra borrachos, dummies y empleados.
           </p>
         </div>
 
         <div class="grid-2" style="margin-bottom:44px;">
           <figure class="figure">
-            <img src="assets/p3_01_bar_interior.jpg?v=3" alt="Interior Bar La Guarida: barra blindada, pantallas fútbol y cabina DJ" class="figure-img" onclick="openLB(12)" />
-            <figcaption><span><strong>FIG. 12</strong> — Interior prototipo: barra granito/ladrillo, 3 pantallas principales de fútbol, cabina DJ modular y bancas verde botella.</span><span class="mono">AMPLIAR</span></figcaption>
+            <img src="assets/p3_01_bar_interior.jpg?v=4" alt="Interior Bar La Guarida: barra blindada, pantallas fútbol y cabina DJ" class="figure-img" onclick="openLB(12)" />
+            <figcaption><span><strong>FIG. 13</strong> — Interior prototipo: barra granito/ladrillo con torres Bavaria, pantallas fútbol 360°, cabina DJ modular y bancas verde botella.</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
           <figure class="figure">
-            <img src="assets/p3_02_bar_fachada.jpg?v=3" alt="Fachada nocturna Bar La Guarida" class="figure-img" onclick="openLB(13)" />
-            <figcaption><span><strong>FIG. 13</strong> — Fachada nocturna: acceso plano sin escalones, puertas plegables, terraza protegida y aviso retroiluminado.</span><span class="mono">AMPLIAR</span></figcaption>
+            <img src="assets/p3_02_bar_fachada.jpg?v=4" alt="Fachada nocturna Bar La Guarida" class="figure-img" onclick="openLB(13)" />
+            <figcaption><span><strong>FIG. 14</strong> — Fachada nocturna: acceso plano sin escalones, esclusa acústica nocturna (9 p.m.+), terraza tarde y aviso retroiluminado.</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
+        </div>
+
+        <!-- BAVARIA EXCLUSIVITY CONTRACT + NIGHTTIME LIGHTING & SOUND -->
+        <div class="grid-2" style="border-top:2px solid var(--ink); padding-top:24px; margin-bottom:44px;">
+          <div>
+            <div class="micro">03.1A / NEGOCIACIÓN REAL CON BAVARIA (COLOMBIA)</div>
+            <h3 style="font-size:24px; margin:6px 0 12px;">Contrato de Patrocinio &amp; Exclusividad con Bavaria</h3>
+            <p class="muted" style="font-size:13.5px; margin:0 0 12px;">
+              En Colombia estos acuerdos están regulados por la SIC y se firman como <strong>Contratos de Patrocinio</strong> (hoy mucho más justos para el dueño del bar que antes):
+            </p>
+            <div class="tbl-wrap">
+              <table style="min-width:0; font-size:12.5px;">
+                <tbody>
+                  <tr><td><strong>Qué te dan en Comodato</strong></td><td>Neveras exhibidoras, enfriadores bajo barra, <strong>torres de cerveza de barril (BBC, Club Colombia, Stella, Águila)</strong>, material de marca y apoyo/bonificación comercial según volumen proyectado. <strong>Te ahorra $25M–$35M en equipos al abrir.</strong></td></tr>
+                  <tr><td><strong>Vigencia y Salida</strong></td><td><strong>Máximo 12 meses</strong> sin prórroga automática abusiva; puedes terminar antes avisando con <strong>2 meses por escrito</strong> y sin multas desproporcionadas por mínimos forzosos.</td></tr>
+                  <tr><td><strong>Excepción Artesanal</strong></td><td>Ya contempla cupo para vender cervezas artesanales locales independientes sin romper el acuerdo.</td></tr>
+                  <tr><td><strong>Qué debes tener listo</strong></td><td>Cámara de Comercio, RUT con expendio de licor, permisos al día, pagaré de custodia por los equipos y <strong>Cuarto Frío de Barriles (Keg Room + CO₂)</strong> previsto desde el plano.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div>
+            <div class="micro">03.1B / AMBIENTE NOCTURNO OSCURO, LUCES, SONIDO Y SILLAS</div>
+            <h3 style="font-size:24px; margin:6px 0 12px;">Cómo Funcionan los Mejores Bares de Bogotá de Noche</h3>
+            <div class="tbl-wrap">
+              <table style="min-width:0; font-size:12.5px;">
+                <tbody>
+                  <tr><td><strong>3 Escenas de Luz (Dimmers)</strong></td><td><strong>1) Tarde/Fútbol:</strong> luz cálida 60% + pantallas protagonistas. <strong>2) Noche Bar (8 p.m.):</strong> techo negro mate, ambiente oscuro al 20%, <strong>spots estrechos 2200K SOLO iluminando las mesas y vasos</strong> + tiras LED cálidas bajo la barra y bancas. <strong>3) Modo DJ (10 p.m.+):</strong> luz dinámica DMX sutil en cabina/barra sin encandilar.</td></tr>
+                  <tr><td><strong>Sonido que Deja Hablar</strong></td><td><strong>6 a 8 cabinas distribuidas de 8–10" + 2 subwoofers de 15"</strong> con procesador DSP (nunca 2 parlantes gigantes gritando en una esquina). Paneles acústicos negros mate en techo para matar el eco.</td></tr>
+                  <tr><td><strong>Ley 2450 contra Ruido</strong></td><td>En Bogotá el límite nocturno afuera es <strong>60 dB(A)</strong> (55 dB si hay vecinos residenciales). Desde las 9 p.m. se cierra el vidrio laminado acústico frontal y se ingresa por <strong>Esclusa Acústica de Doble Puerta</strong> + trampas de sonido en extractores.</td></tr>
+                  <tr><td><strong>Sillas Cómodas Reales</strong></td><td>La gente bebe más si está cómoda: <strong>bancas perimetrales espuma alta densidad (D30) con espaldar ergonómico</strong> + <strong>sillas metálicas soldadas CON espaldar curvo y cojín en vinilo náutico</strong> (60% mesas altura 75 cm + 40% mesas pub 105 cm con apoya-pies y espaldar).</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
 
         <!-- BRAND IDENTITY PALETTE -->
         <div style="border-top:2px solid var(--ink); padding-top:24px;">
-          <div class="micro">03.1 / MANUAL DE IDENTIDAD VISUAL &amp; MATERIALIDAD</div>
+          <div class="micro">03.1C / MANUAL DE IDENTIDAD VISUAL &amp; MATERIALIDAD</div>
           <h3 style="font-size:26px; margin:6px 0 8px;">Paleta Oficial de Marca (Fácil de Replicar en Cualquier Local)</h3>
           <p class="muted" style="margin:0;">Cinco tonos industriales cálidos que proyectan pub contemporáneo, envejecen bien con el tráfico nocturno y disimulan rayones o salpicaduras.</p>
 
@@ -1140,19 +1243,19 @@
           </div>
         </div>
 
-        <!-- Bar Setup Budget Table -->
+        <!-- Bar Setup Budget Table (Updated with Bavaria Comodato savings!) -->
         <div class="tbl-wrap">
           <table>
             <thead>
-              <tr><th>Rubro de Montaje (Local Arrendado ~140 m²)</th><th style="text-align:right;">Neiva (El Altico / Av. Toma)</th><th style="text-align:right;">Bogotá (Chapinero / Parkway)</th></tr>
+              <tr><th>Rubro de Montaje — Solo Bar (~150 m², con Comodato Bavaria)</th><th style="text-align:right;">Neiva (El Altico / Av. Toma)</th><th style="text-align:right;">Bogotá (Chapinero / Parkway)</th></tr>
             </thead>
             <tbody>
-              <tr><td>Obra civil, pisos R11, baños antivandálicos, eléctrica, insonorización básica y fachada</td><td class="mono" style="text-align:right;">$85.000.000</td><td class="mono" style="text-align:right;">$135.000.000</td></tr>
-              <tr><td>Barra blindada 6 m (granito + acero inox), neveras bajo mostrador, torres de cerveza y cocina rápida</td><td class="mono" style="text-align:right;">$48.000.000</td><td class="mono" style="text-align:right;">$62.000.000</td></tr>
-              <tr><td>Audio zonificado 3 circuitos, 5 pantallas deportivas (85" + 4×60"), cabina DJ y CCTV cenital</td><td class="mono" style="text-align:right;">$42.000.000</td><td class="mono" style="text-align:right;">$54.000.000</td></tr>
-              <tr><td>Mobiliario indestructible (bancas vinilo verde botella, mesas pesadas, sillas acero), aviso y POS</td><td class="mono" style="text-align:right;">$38.000.000</td><td class="mono" style="text-align:right;">$52.000.000</td></tr>
-              <tr><td>Inventario inicial licores/cerveza, licencias (Sayco/Bomberos/Cámara) y capital de arranque</td><td class="mono" style="text-align:right;">$22.000.000</td><td class="mono" style="text-align:right;">$37.000.000</td></tr>
-              <tr class="row-emph"><td><strong>TOTAL MONTAJE LOCAL PROTOTIPO LLAVE EN MANO</strong></td><td class="mono" style="text-align:right;"><strong>$235.000.000</strong></td><td class="mono" style="text-align:right;"><strong>$340.000.000</strong></td></tr>
+              <tr><td>Obra civil, pisos R11, esclusa acústica doble puerta, insonorización techo/muros, baños blindados y fachada</td><td class="mono" style="text-align:right;">$86.000.000</td><td class="mono" style="text-align:right;">$138.000.000</td></tr>
+              <tr><td>Barra 6,5 m granito/acero inox, cuarto frío barriles (Keg Room) y estación mini-snacks <em>(neveras y torres de tiro en comodato Bavaria = −$30M!)</em></td><td class="mono" style="text-align:right;">$26.000.000</td><td class="mono" style="text-align:right;">$36.000.000</td></tr>
+              <tr><td>Sonido pro distribuido (8 cabinas + 2 subs + DSP), luces nocturnas dimmers/DMX, 5 pantallas fútbol, cabina DJ y CCTV</td><td class="mono" style="text-align:right;">$44.000.000</td><td class="mono" style="text-align:right;">$56.000.000</td></tr>
+              <tr><td>Mobiliario cómodo e indestructible (bancas D30 verde botella, sillas acolchadas con espaldar, mesas pesadas), aviso y POS</td><td class="mono" style="text-align:right;">$32.000.000</td><td class="mono" style="text-align:right;">$46.000.000</td></tr>
+              <tr><td>Inventario inicial (con bonificación/crédito Bavaria), licencias (Sayco/Bomberos/Cámara) y arranque</td><td class="mono" style="text-align:right;">$17.000.000</td><td class="mono" style="text-align:right;">$29.000.000</td></tr>
+              <tr class="row-emph"><td><strong>TOTAL MONTAJE LOCAL SOLO BAR CON COMODATO BAVARIA</strong></td><td class="mono" style="text-align:right;"><strong>$205.000.000</strong></td><td class="mono" style="text-align:right;"><strong>$305.000.000</strong></td></tr>
             </tbody>
           </table>
         </div>
@@ -1195,10 +1298,10 @@
               </select>
             </div>
             <div class="ctrl">
-              <label for="s-park">3. Solución de Parqueadero</label>
+              <label for="s-park">3. Solución de Parqueadero (100% Conducible)</label>
               <select id="s-park">
-                <option value="dup3" selected>Plataforma P1 (3,85 m) + 3 Duplicadores (6 carros + 5 motos + 14 bicis + EV)</option>
-                <option value="dup2">Plataforma P1 + 2 Duplicadores iniciales (4 carros + bicis + EV)</option>
+                <option value="dup2" selected>Obra Nueva (techo 3,85–4,05 m): 2 Duplicadores Frontales (4 carros) + 20 Bicis + 6–8 Motos + Duchas</option>
+                <option value="flat2">Remodelación (techo bajo 2,70 m): 2 Parqueos Planos sin Duplicador + 20 Bicis + Motos + Duchas</option>
                 <option value="sotano">Sótano Excavado Tradicional (comparación de sobrecosto)</option>
               </select>
             </div>
@@ -1294,7 +1397,7 @@
                 <tr>
                   <td><strong>03 · Bares "La Guarida" (por local)</strong></td>
                   <td>Neiva (El Altico / Av. La Toma / Malecón) y Bogotá (Chapinero / Parkway)</td>
-                  <td class="mono"><strong>$235M (Neiva) · $340M (Bogotá)</strong></td>
+                  <td class="mono"><strong>$205M (Neiva) · $305M (Bogotá)</strong></td>
                   <td class="mono">Escalable</td>
                   <td>Alto margen en cerveza/coctelería, deportes 360°, DJ fin de semana y control POS</td>
                 </tr>
@@ -1309,7 +1412,7 @@
   <footer>
     <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px;">
       <div><strong>PLAN MAESTRO HOLDING BOGOTÁ · NEIVA</strong> — Arquitectura, Interiorismo, Ingeniería NSR-10/Res. 3100/ICBF e Identidad de Marca (TRM ref. $3.445,69 COP).</div>
-      <div class="mono" style="font-size:11px;">EDICIÓN V4 · 14 VISTAS + PLANOS CAD 1:50 AMOBLADOS</div>
+      <div class="mono" style="font-size:11px;">EDICIÓN V6 · AUDITORÍA PARQUEO + BARES NOCTURNOS BAVARIA</div>
     </div>
   </footer>
 
@@ -1498,11 +1601,11 @@
         return g;
       }
       if (id === "e1-p2") {
-        const bw = (w - 24) / 2;
-        g += `<rect x="${x+8}" y="${y+16}" width="${bw}" height="${h-32}" rx="4" stroke="#151412" stroke-opacity="0.35" fill="none" stroke-dasharray="4 3" />`;
-        g += `<rect x="${x+20}" y="${y+32}" width="${bw-24}" height="${h-68}" rx="12" ${fl} />`; // 3rd stacker car
-        for (let m = 0; m < 3; m++) g += `<rect x="${x+bw+24+m*26}" y="${y+h-56}" width="14" height="34" rx="4" ${fl} />`; // motos
-        for (let b = 0; b < 6; b++) g += `<line x1="${x+bw+22+b*13}" y1="${y+12}" x2="${x+bw+22+b*13}" y2="${y+42}" stroke="#151412" stroke-opacity="0.45" stroke-width="2" />`; // wall bikes
+        // ZERO cars in back! Pure 20 bicycles + 6 motorcycles + showers/lockers + EV + technical room
+        for (let b = 0; b < 10; b++) g += `<line x1="${x+16+b*18}" y1="${y+10}" x2="${x+16+b*18}" y2="${y+42}" stroke="#151412" stroke-opacity="0.48" stroke-width="2" />`; // 20 wall bikes
+        for (let m = 0; m < 4; m++) g += `<rect x="${x+18+m*34}" y="${y+h-56}" width="16" height="36" rx="4" ${fl} />`; // motos
+        g += `<rect x="${x+w-68}" y="${y+56}" width="56" height="72" ${st} />`; // cyclist showers/lockers + technical
+        g += `<text x="${x+w-40}" y="${y+96}" text-anchor="middle" font-size="8.5" font-family="ui-monospace, monospace" fill="#524e48">DUCHAS/TEC</text>`;
         return g;
       }
       // Level 2 Medical Reception + 8 waiting chairs
@@ -1685,15 +1788,15 @@
     // ================= PROJECT 1 DATA: EDIFICIO 5 LEVELS =================
     const EDIF_LEVELS = {
       1: {
-        title: "Nivel 1 · Local Cafeto, Recepción Independiente y Parqueo Plataforma",
-        sub: "Altura libre 3,85 m · Cero sótano · 3 accesos físicamente separados en fachada de 12,00 m",
-        botSub: "4,60 m CAFETO PÚBLICO  |  2,20 m RECEPCIÓN TORNIQUETES  |  5,20 m GARAJE 2+1 DUPLICADORES",
+        title: "Nivel 1 · Local Cafeto, Recepción Independiente y Parqueo 100% Conducible",
+        sub: "Solo 2 bahías frontales directas (2 carros planos si remodelas a 2,70 m ó 2 duplicadores = 4 carros en obra nueva a 3,85–4,05 m) + fondo libre para 20 bicis, 6–8 motos y duchas",
+        botSub: "4,60 m CAFETO PÚBLICO  |  2,20 m RECEPCIÓN TORNIQUETES  |  5,20 m 2 BAHÍAS CARROS + FONDO BICIS/MOTOS",
         walls: [[4.6, 3.8, 4.6, 11.0], [6.8, 0.0, 6.8, 11.0]],
         zones: [
           { id: "e1-cafe", x: 0, y: 3.8, w: 4.6, h: 7.2, imgIdx: 2, kicker: "NIVEL 1 · LOCAL PROPIO A LA CALLE", name: "Cafetería Cafeto", short: "CAFETO (Público)", area: "33,1 m² (+7 m²)", dims: "4,60 × 7,20 m", yes: "Barra 3,4 m concreto sellado + listones pino, espresso 2 grupos, vitrina pastelería, horno convector eléctrico, 5 mesas redondas + banca vinilo coñac (18 internos + 8 terraza), ladrillo visto retroiluminado 'CAFETO' y puerta RFID interna al edificio.", no: "Cero cocina de gas pesada, cero freidora industrial ni campana hasta el techo (evita costos de $45M+ y olores subiendo a consultorios P2).", ops: "Abierta 100% a peatones de la calle y a usuarios del edificio. Separada de la recepción por muro acústico piso-techo de vidrio 5+5." },
           { id: "e1-rec", x: 4.6, y: 3.8, w: 2.2, h: 7.2, imgIdx: 3, kicker: "NIVEL 1 · ACCESO CORPORATIVO", name: "Recepción Pequeña + Torniquetes", short: "Recepción + Torn.", area: "15,8 m²", dims: "2,20 × 7,20 m", yes: "Puerta propia de vidrio desde calle, counter compacto 1,6 m en piedra oscura y madera, 2 torniquetes ópticos biométricos/QR (1 estándar 0,60 m + 1 ancho PMR 0,90 m) y CCTV.", no: "No comparte paso con clientes públicos de Cafeto; no desperdicia área rentable en lobbies gigantes innecesarios.", ops: "Una sola persona en recepción controla visitantes de clínica P2, coworking P3, oficinas P4 y lista de reserva del Rooftop P5." },
-          { id: "e1-p1", x: 6.8, y: 5.5, w: 5.2, h: 5.5, sym: "dup2", imgIdx: 1, kicker: "NIVEL 1 · PARQUEO SIN SÓTANO", name: "2 Duplicadores Frontales (4 Carros)", short: "2 Duplicadores (4C)", area: "28,6 m²", dims: "5,20 × 5,50 m", yes: "Portón automático en acero negro microperforado de 5,20 m + 2 elevadores hidráulicos de 2,7 toneladas (2,60 m exactos c/u) con placa reforzada 20 cm y acometida 220V.", no: "Cero rampa de excavación, cero sótano subterráneo (ahorra >$480M).", ops: "Entrada y salida frontal directa desde la calle para 4 vehículos (médicos y ejecutivos)." },
-          { id: "e1-p2", x: 6.8, y: 0, w: 5.2, h: 5.5, sym: "dup1", imgIdx: 1, kicker: "NIVEL 1 · MOVILIDAD POT 555", name: "Duplicador #3 + 14 Bicis + 5 Motos + EV", short: "Dup #3 · Bicis · EV", area: "28,6 m²", dims: "5,20 × 5,50 m", yes: "3er duplicador izquierdo (2 carros HQ = 6 carros total), 14 ganchos verticales para bicicletas con lockers, 5 cupos de moto, 1 cargador EV 220V y puerta RFID interna al hall del ascensor.", no: "No requiere ductos mecánicos de monóxido gracias a la ventilación natural cruzada al patio y fachada microperforada.", ops: "Cumple 100% cuotas sostenibles del POT Decreto 555 de Bogotá." },
+          { id: "e1-p1", x: 6.8, y: 5.5, w: 5.2, h: 5.5, sym: "dup2", imgIdx: 1, kicker: "NIVEL 1 · 2 BAHÍAS DIRECTAS (SIN BLOQUEO)", name: "Parqueo Frontal: 2 Carros Planos o 2 Duplicadores (4 Carros)", short: "2 Bahías Frontales (2–4C)", area: "28,6 m²", dims: "5,20 × 5,50 m", yes: "Portón automático microperforado de 5,20 m. En Obra Nueva (techo 3,85–4,05 m libres bajo viga): 2 duplicadores hidráulicos de 2,60 m (suben/bajan en vertical = 4 carros fijos de HQ y clínica). En Remodelación (techo bajo 2,70 m): 2 cupos planos amplios sin equipo hidráulico (ahorras $38M) + paso lateral libre de 1,15 m para bicis/motos.", no: "Cero carros atrás bloqueados y cero sótano excavado (ahorra >$480M). Los duplicadores nunca se usan para visitantes sueltos porque el de arriba depende de sacar primero el de abajo.", ops: "Entrada y salida 100% directa a la calle sin giros imposibles." },
+          { id: "e1-p2", x: 6.8, y: 0, w: 5.2, h: 5.5, sym: "dup1", imgIdx: 3, kicker: "NIVEL 1 · FONDO LIBRE DE CARROS (POT 555)", name: "Estación 20 Bicis + 6–8 Motos + Duchas/Lockers + EV + Técnico", short: "20 Bicis · Motos · Duchas", area: "28,6 m²", dims: "5,20 × 5,50 m", yes: "CERO carros aquí atrás: 20 ganchos verticales de bicicletas + carga patinetas eléctricas, 6–8 cupos de motos (entran por pasillo libre sin mover carros), 2 duchas/lockers de ciclistas, 1 cargador EV 220V, cuarto técnico (hidroneumático/UPS) y puerta RFID directa al ascensor.", no: "No intentar meter un 3er carro al fondo porque los 2 carros frontales bloquean la salida.", ops: "Aprovecha al 100% el fondo del lote y cumple cuotas de movilidad sostenible del POT Bogotá Decreto 555." },
           { id: "e1-bano", x: 0, y: 0, w: 2.5, h: 3.8, tone: "core", imgIdx: 2, kicker: "NIVEL 1 · SOPORTE CAFETO", name: "Baño PMR Cafeto + Bodega + Basuras", short: "Baño + Basuras", area: "9,5 m²", dims: "2,50 × 3,80 m", yes: "Baño universal PMR exclusivo de clientes Cafeto, poceta/bodega seca, cuarto de basuras ventilado al patio, tanque de reserva y tableros RETIE.", no: "Los clientes de Cafeto nunca suben a baños de consultorios ni oficinas.", ops: "Alineado verticalmente con toda la red sanitaria de Pisos 1 a 5." },
           { id: "e1-core", x: 2.5, y: 0, w: 4.3, h: 3.8, tone: "core", sym: "core", imgIdx: 1, kicker: "NIVEL 1 · NÚCLEO VERTICAL FIJO", name: "Ascensor MRL (Izq.) + Escalera U (Der.)", short: "Ascensor + Esc.", area: "16,3 m²", dims: "1,8×1,9 + 2,5×3,8 m", yes: "Ascensor MRL 6 pers./PMR (NTC 5926-1, foso 1,20 m) con controladora RFID por piso + escalera en U tramos libres de 1,20 m (NSR-10 Título K).", no: "Sin cuarto de máquinas arriba; sin acabados delicados que se rayen con el tráfico.", ops: "Núcleo idéntico del Nivel 1 al Nivel 5." }
         ]
@@ -1788,15 +1891,15 @@
       }
     };
 
-    // ================= PROJECT 3 DATA: BAR PROTOTYPE =================
+    // ================= PROJECT 3 DATA: SOLO BAR PROTOTYPE (BAVARIA + NIGHTTIME) =================
     const BAR_ZONES = [
-      { id: "b-barra", x: 0, y: 2.5, w: 3.4, h: 8.5, kicker: "CONTROL ANTI-EMPLEADOS", name: "Barra Blindada 6 m + Control POS", short: "BARRA 6 m (POS)", area: "28,9 m²", dims: "3,40 × 8,50 m", yes: "Mesón granito negro/concreto sellado, zócalo en acero inox, 2 torres de cerveza artesanal/barril, neveras bajo barra, estantería trasera retroiluminada, 2 cámaras HD cenitales fijas sobre caja y servido + báscula de inventario.", no: "Cero madera blanda en mesón, cero ángulos muertos sin cámara y cero anulaciones libres en POS.", ops: "Atiende simultáneamente 8 puestos en barra y despacho rápido a meseros." },
-      { id: "b-fut", x: 3.4, y: 2.5, w: 6.6, h: 5.5, kicker: "VISIÓN 360° DEPORTES", name: "Salón Principal Deportes — 5 Pantallas", short: "Salón Fútbol (5 TVs)", area: "36,3 m²", dims: "6,60 × 5,50 m", yes: "1 pantalla gigante de 85\" al fondo + 4 pantallas de 60\" elevadas a 2,40 m (fuera de alcance de manos/botellas), pasillos de 1,35 m, mesas de madera sellada con bases pesadas de hierro, sillas metálicas soldadas y piso porcelanato R11 gris oscuro.", no: "Cero columnas bloqueando visual, cero sillas livianas de madera que se partan y cero cables visibles.", ops: "Audio zonificado en 3 circuitos: volumen fútbol en salón, medio en barra y conversacional en terraza." },
-      { id: "b-dj", x: 7.2, y: 0, w: 2.8, h: 2.5, kicker: "MODULAR OCULTABLE", name: "Cabina DJ Plug & Play (Ocultable)", short: "Cabina DJ Modular", area: "7,0 m²", dims: "2,80 × 2,50 m", yes: "Tarima de 35 cm, frente en listones de madera y acero con cubierta abatible, tomas eléctricas dedicadas y ducto XLR oculto directo al rack de sonido.", no: "Cero extensiones ni cables cruzando el piso.", ops: "Cuando no hay DJ (Dom–Jue) se cierra la tapa en 30 segundos y funciona como consola decorativa sin verse vacía." },
-      { id: "b-bancas", x: 3.4, y: 8.0, w: 6.6, h: 3.0, kicker: "ZONA GRUPOS", name: "Bancas Verde Botella (Vinilo Náutico)", short: "Bancas Verde Botella", area: "19,8 m²", dims: "6,60 × 3,00 m", yes: "Bancas corridas tapizadas en vinilo náutico verde botella (#233B2E) impermeable, ignífugo y lavable con trapo, mesas pesadas con esquinas redondeadas para grupos de 6–8 amigos.", no: "Cero tapizados de tela que absorban cerveza o mal olor.", ops: "Maximiza sillas por metro cuadrado y fomenta consumo grupal en partidos." },
-      { id: "b-acc", x: 0, y: 11.0, w: 10.0, h: 3.0, kicker: "ACCESO ANTI-TROPIEZOS", name: "Entrada Plana + Terraza Semicubierta", short: "Acceso Plano + Terraza", area: "30,0 m²", dims: "10,00 × 3,00 m (paso plano)", yes: "Puertas plegables en acero negro mate, piso completamente plano sin escalones ocultos, terraza cubierta con mesas metálicas atornilladas o pesadas y letrero 'LA GUARIDA' en latón retroiluminado.", no: "Cero desniveles sin rampa LED ni puertas estrechas donde se formen embotellamientos.", ops: "Atrae peatones desde la calle y facilita evacuación segura." },
-      { id: "b-bano", x: 0, y: 0, w: 4.2, h: 2.5, tone: "core", kicker: "INDESTRUCTIBLES", name: "Baños Antivandálicos H/M + PMR", short: "Baños Blindados", area: "10,5 m²", dims: "4,20 × 2,50 m", yes: "Señalética luminosa ámbar gigante, grifería temporizada (pulsador), dispensadores metálicos con llave, enchape piso-techo y sifón central para lavado con manguera.", no: "Cero espejos sueltos, cero lavamanos frágiles de sobreponer ni llaves giratorias.", ops: "Se limpian en 5 minutos y resisten noches de aforo completo." },
-      { id: "b-bod", x: 4.2, y: 0, w: 3.0, h: 2.5, tone: "core", kicker: "CUSTODIA Y COCINA RÁPIDA", name: "Bodega Licores con Llave + Cocina Rápida", short: "Bodega + Cocina", area: "7,5 m²", dims: "3,00 × 2,50 m", yes: "Cuarto cerrado con cerradura de gerencia para stock de licor/barriles + estación compacta de horno rápido/freidora para picadas y alitas de alta rotación.", no: "Cero menú extenso de 40 platos que exija chef costoso y genere merma.", ops: "Reabastecimiento controlado y servicio de comida en <10 minutos." }
+      { id: "b-barra", x: 0, y: 2.5, w: 3.4, h: 8.5, kicker: "BARRA BAVARIA + CONTROL POS", name: "Barra Principal 6,5 m (Torres Barril + Coctelería)", short: "BARRA BAVARIA (6,5 m)", area: "28,9 m²", dims: "3,40 × 8,50 m", yes: "Mesón granito negro/concreto sellado, zócalo acero inox, torres de cerveza de barril (BBC/Club/Stella) y enfriadores bajo barra en comodato Bavaria, estación rápida de hielo/coctelería, tiras LED 2200K ocultas, 2 cámaras HD cenitales sobre caja/servido y báscula de pesaje de botellas.", no: "Cero madera blanda en mesón, cero ángulos muertos sin cámara y cero anulaciones sin PIN de gerencia.", ops: "Atiende 8 puestos cómodos con espaldar en barra + despacho ágil a meseros." },
+      { id: "b-fut", x: 3.4, y: 2.5, w: 6.6, h: 5.5, kicker: "SOLO BAR · SILLAS CÓMODAS + FÚTBOL 360°", name: "Salón Principal — Mesas Cómodas, Spots Nocturnos y 5 Pantallas", short: "Salón Bar + 5 TVs", area: "36,3 m²", dims: "6,60 × 5,50 m", yes: "Sillas metálicas soldadas CON espaldar curvo y asiento acolchado en vinilo náutico (60% mesas 75 cm + 40% pub 105 cm con apoya-pies), spots 2200K dirigidos solo sobre las mesas (ambiente oscuro acogedor), 1 pantalla 85\" + 4 de 60\" a 2,40 m, 8 parlantes distribuidos + 2 subwoofers y piso R11.", no: "Cero butacos de hierro incómodos sin espaldar, cero luces blancas frías de oficina ni columnas tapando pantallas.", ops: "La gente se queda 4–5 horas cómoda bebiendo con sonido envolvente que permite conversar." },
+      { id: "b-dj", x: 7.2, y: 0, w: 2.8, h: 2.5, kicker: "DJ + CONSOLA LUCES DMX", name: "Cabina DJ Ocultable + Rack Sonido & DMX", short: "Cabina DJ + DMX", area: "7,0 m²", dims: "2,80 × 2,50 m", yes: "Tarima de 35 cm, frente en listones de madera y acero con cubierta abatible, tomas dedicadas, ducto XLR oculto directo al procesador DSP y controlador DMX de escenas (Tarde → Noche Oscura → Fiesta).", no: "Cero cables cruzando el piso; no queda un cajón vacío feo entre semana.", ops: "De domingo a jueves se cierra la tapa en 30 segundos y actúa como consola decorativa." },
+      { id: "b-bancas", x: 3.4, y: 8.0, w: 6.6, h: 3.0, kicker: "GRUPOS & BOTELLAS", name: "Zona Lounge — Bancas Ergonómicas Verde Botella (D30)", short: "Bancas Cómodas D30", area: "19,8 m²", dims: "6,60 × 3,00 m", yes: "Bancas corridas con espuma alta densidad D30 y espaldar inclinado ergonómico en vinilo náutico verde botella (#233B2E) lavable en 5 segundos, luz LED cálida en zócalo y mesas pesadas con esquinas redondeadas para grupos de 6–10 personas.", no: "Cero telas absorbentes ni muebles livianos que se volteen.", ops: "Zona de mayor consumo por ticket (botellas, cubetazos y jarras de cerveza)." },
+      { id: "b-acc", x: 0, y: 11.0, w: 10.0, h: 3.0, kicker: "LEY 2450 CONTRA RUIDO", name: "Esclusa Acústica Doble Puerta + Terraza Tarde", short: "Esclusa Ruido + Acceso", area: "30,0 m²", dims: "10,00 × 3,00 m (plano)", yes: "Vestíbulo acústico de doble puerta (aísla sonido después de las 9 p.m. para cumplir límite 60/55 dB de Bogotá), vidrios laminados acústicos cerrados en la noche, acceso 100% plano sin escalones y mini-terraza frontal para la tarde/fumadores.", no: "Nunca dejar puertas abiertas hacia la calle con música alta después de las 9 p.m. (evita sellamientos).", ops: "Permite buen volumen adentro sin multas de Secretaría de Ambiente ni Policía." },
+      { id: "b-bano", x: 0, y: 0, w: 4.2, h: 2.5, tone: "core", kicker: "ANTI-BORRACHOS", name: "Baños Nocturnos Indestructibles (H/M + PMR)", short: "Baños Blindados", area: "10,5 m²", dims: "4,20 × 2,50 m", yes: "Señalética ámbar gigante iluminada visible en la oscuridad, grifería con pulsador temporizado, dispensadores metálicos con llave, enchape piso-techo y sifón central para lavar con manguera.", no: "Cero llaves giratorias ni espejos frágiles sin marco anclado.", ops: "Soporta noches de lleno total con mantenimiento mínimo." },
+      { id: "b-bod", x: 4.2, y: 0, w: 3.0, h: 2.5, tone: "core", kicker: "REQUISITO BAVARIA + SNACKS", name: "Cuarto Frío Barriles (Keg Room + CO₂) + Bodega + Mini-Snacks", short: "Keg Room + Bodega", area: "7,5 m²", dims: "3,00 × 2,50 m", yes: "Cuarto refrigerado con líneas directas a la barra para barriles de cerveza Bavaria y cilindros de CO₂, bodega cerrada con llave maestra para licor y pequeña estación de pasapalos rápidos (maní, nachos, papas/alitas en horno rápido sin chef).", no: "Cero cocina de restaurante grande ni carta extensa con desperdicios.", ops: "100% formato SOLO BAR rentable y cumple exigencia técnica de Bavaria." }
     ];
 
     // ================= BIND ALL 3 INTERACTIVE CAD PLANS =================
@@ -1921,7 +2024,7 @@
       }
 
       const elevCost = { mrl5: 178, mrl4: 158, pmr: 94, prem: 232 }[elev];
-      const parkCost = { dup3: 58, dup2: 42, sotano: 540 }[park];
+      const parkCost = { dup2: 44, flat2: 14, sotano: 540 }[park];
       const mgmtRate = mgmt === "deleg" ? 0.11 : 0.23;
       const mgmtCost = Math.round((obra + roof + parkCost) * mgmtRate);
       const total = land + obra + roof + parkCost + elevCost + dotacion + lic + mgmtCost;
@@ -1945,7 +2048,7 @@
         { k: "Obra Civil, Clínica Res. 3100 (P2), Cabinas (P3) y Oficinas (P4)", v: obra },
         { k: "Ascensor / Transporte Vertical + Obra Civil Foso + ONAC", v: elevCost },
         { k: "Dotación Base Cafeto + Coworking + Torniquetes + VLAN/CCTV", v: dotacion },
-        { k: "Parqueadero (" + (park === "sotano" ? "Sótano Excavado" : "Plataforma + Duplicadores") + ")", v: parkCost },
+        { k: "Parqueadero (" + (park === "sotano" ? "Sótano Excavado" : (park === "flat2" ? "2 Cupos Planos + 20 Bicis/Motos/Duchas" : "2 Duplicadores Frontales (4C) + 20 Bicis/Motos")) + ")", v: parkCost },
         { k: "Nivel 5 Rooftop (Pérgola Fija WPC, Barra e Impermeab.)", v: roof },
         { k: "Diseños, Licencias, Interventoría / AIU e Imprevistos", v: lic + mgmtCost }
       ];
