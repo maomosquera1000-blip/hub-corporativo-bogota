@@ -205,61 +205,61 @@ window.BIM_DATA = {
         ]
       },
       3: {
-        title: "Nivel 3 · Open Coworking 74,5 m² + 6 Cabinas en Línea (3 PC + 3 Zoom) + Baños H/M (8 Espacios)",
-        sub: "Auditoría aplicada: Las 6 cabinas (3 PC + 3 Zoom) van alineadas en un solo bloque acústico continuo sobre el muro derecho mirando al Open Cowork (100% fiel a FIG. 07) · Baños H/M y Coffee Point directos al núcleo",
-        botSub: "OPEN COWORKING 28P · 6 CABINAS EN LÍNEA (3 PC + 3 ZOOM) · COFFEE + LOCKERS · BAÑOS H/M",
-        walls: [[0.0, 3.4, 6.8, 3.4], [9.8, 0.0, 9.8, 11.0]],
+        title: "Nivel 3 · Open Coworking 74,5 m² + Sala Juntas 6–9p (TV + Video Beam) + 6 Cabinas (8 Espacios)",
+        sub: "V13: Nueva Sala de Juntas P3 (12,2 m², 6–9 pers. con TV 65\", Video Beam 100\" y escritorio auxiliar lateral) · 3 Cabinas PC con PIN de App + 3 Cabinas Zoom (30/60/90 min) · Sin mesas fijas",
+        botSub: "OPEN COWORK 28P · SALA JUNTAS P3 (6–9P TV+BEAM) · 3 CABINAS PC (PIN) · 3 ZOOM · BAÑOS H/M",
+        walls: [[0.0, 3.4, 6.8, 3.4], [8.4, 0.0, 8.4, 3.4], [8.4, 3.4, 12.0, 3.4], [9.8, 3.4, 9.8, 11.0]],
         doors: [
           [0.75, 3.4, "h"], [2.0, 3.4, "h"], [3.55, 3.4, "h"], [5.7, 3.4, "h"],
-          [9.8, 0.7, "v"],
-          [9.8, 2.2, "v"], [9.8, 3.8, "v"], [9.8, 5.4, "v"],
-          [9.8, 7.0, "v"], [9.8, 8.6, "v"], [9.8, 10.2, "v"]
+          [9.2, 3.4, "h"],
+          [9.8, 4.05, "v"], [9.8, 5.35, "v"], [9.8, 6.65, "v"],
+          [9.8, 7.9, "v"], [9.8, 9.15, "v"], [9.8, 10.4, "v"]
         ],
         zones: [
           {
             id: "e3-open", x: 0.0, y: 3.4, w: 9.8, h: 7.6, kind: "cowork_open",
-            kicker: "NIVEL 3 · PLANTA ABIERTA PRINCIPAL",
-            name: "Zona Open Coworking — Equipos Grandes (28 Puestos)",
+            kicker: "NIVEL 3 · PLANTA ABIERTA SIN MESAS FIJAS",
+            name: "Zona Open Coworking — Libre Rotación (28 Puestos)",
             short: "Open Coworking (28p)", area: "74,5 m²", dims: "9,80 × 7,60 m",
-            yes: "4 mesas largas colaborativas (7 puestos c/u) en roble/acero con canaleta eléctrica + USB-C + Ethernet, 28 sillas ergonómicas tráfico pesado, bafles acústicos, ventanal sur de 9,80 m y acceso directo frente a la línea continua de las 6 cabinas (igual a FIG. 07).",
-            no: "Cero muros ni oficinas tradicionales aquí: 100% flexible para equipos grandes.",
-            ops: "Venta por puestos flexibles, dedicados o mesa completa."
+            yes: "4 mesas largas colaborativas (7 puestos c/u) en roble/acero con canaleta eléctrica + USB-C + Ethernet, 28 sillas ergonómicas tráfico pesado, bafles acústicos, ventanal sur de 9,80 m y acceso directo a la Sala de Juntas P3 y las 6 cabinas. Política clear-desk diaria (sin mesas apartadas).",
+            no: "Cero mesas reservadas fijas; los equipos se organizan libremente entre P3 y P4 según necesidad.",
+            ops: "Permite atender 50–60 miembros híbridos activos entre P3 y P4 sin colapsar el espacio."
           },
           {
-            id: "e3-pc", x: 9.8, y: 1.4, w: 2.2, h: 4.8, kind: "pc_cubicles",
-            kicker: "NIVEL 3 · BLOQUE CABINAS EN LÍNEA (NORTE)",
-            name: "3 Cabinas Individuales Cerradas con PC / Monitor 27\"",
-            short: "3 Cabinas con PC", area: "10,6 m²", dims: "3 × (2,20 × 1,60 m)",
-            yes: "Alineadas en un solo muro continuo con las Cabinas Zoom (100% coherente con FIG. 07): 3 cubículos amplios cerrados en vidrio con franja esmerilada, puertas PIN independientes al oeste, escritorio, PC/monitor 27\" USB-C y silla ergonómica.",
-            no: "Sin pasillos muertos ni cabinas escondidas atrás.",
-            ops: "Tarifa premium por día o mes dedicado."
+            id: "e3-sala", x: 8.4, y: 0.0, w: 3.6, h: 3.4, kind: "boardroom_p3",
+            kicker: "NIVEL 3 · SALA JUNTAS 6–9 PERS. (RESERVA APP 1–2 H)",
+            name: "Sala de Juntas P3 (TV 65\" + Video Beam + Mesón Auxiliar)",
+            short: "Sala P3 (6–9p TV)", area: "12,2 m²", dims: "3,60 × 3,40 m",
+            yes: "Mesa principal de juntas para 6 personas + mesón rectangular auxiliar tipo escritorio largo en el costado para 2–3 asistentes extra cuando la reunión crece (hasta 9 pers.), pantalla 65\" 4K Smart TV fija + Video Beam láser tiro corto de techo (4.000 lm) con telón motorizado de 100\" frente al TV, hub HDMI/USB-C en mesa, acústica STC ≥42 dB y cerradura PIN TTLock conectada a la App.",
+            no: "Solo con reserva previa en la App en bloques de 1 h o 2 h (liberación automática por no-show a los 15 min).",
+            ops: "Evita ocupar la Gran Sala 16p de P4 para juntas medianas; incluida por créditos en todos los planes."
           },
           {
-            id: "e3-pods", x: 9.8, y: 6.2, w: 2.2, h: 4.8, kind: "zoom_pods",
-            kicker: "NIVEL 3 · BLOQUE CABINAS EN LÍNEA (SUR)",
-            name: "3 Cabinas Acústicas de Vidrio (Zoom / Llamadas)",
-            short: "3 Cabinas Zoom", area: "10,6 m²", dims: "3 × (2,20 × 1,60 m)",
-            yes: "Continuación exacta de la fila de cabinas PC (igual a FIG. 07): 3 cabinas individuales insonorizadas (vidrio laminado 5+5 + panel madera acústica STC ≥42 dB), puertas independientes al Open Cowork, repisa laptop, luz LED cámara y extractor silencioso.",
-            no: "Fabricación local con vidriero (~$11M las 3 vs. $54M importadas).",
-            ops: "Turnos libres de 30–60 min para llamadas confidenciales."
+            id: "e3-hall", x: 6.8, y: 0.0, w: 1.6, h: 3.4, kind: "coffee_point",
+            kicker: "NIVEL 3 · APOYO, LOCKERS Y RACK FIBRA",
+            name: "Coffee Point + 16 Lockers + Impresión + Rack Fibra",
+            short: "Coffee + Lockers + Rack", area: "5,4 m²", dims: "1,60 × 3,40 m",
+            yes: "Nicho abierto al costado del ascensor con luz natural al patio: estación de agua/café, 16 lockers metálicos (para política clear-desk), impresora en red y gabinete cerrado de pared 19\" con doble fibra óptica redundante y switches PoE VLAN.",
+            no: "Cero cocción de alimentos (comidas y café de especialidad en Cafeto P1).",
+            ops: "Centraliza red, impresión y guardado diario sin robar espacio al coworking ni a la sala."
           },
           {
-            id: "e3-hall", x: 6.8, y: 0.0, w: 3.0, h: 3.4, kind: "coffee_point",
-            kicker: "NIVEL 3 · APOYO & CONECTIVIDAD PATIO",
-            name: "Coffee Point + 16 Lockers + Estación Impresión",
-            short: "Coffee + Lockers", area: "10,2 m²", dims: "3,00 × 3,40 m",
-            yes: "Nicho abierto al costado del ascensor con luz natural del patio verde: estación de agua/café, 16 lockers metálicos con llave, impresora multifuncional en red y acceso limpio al Rack VLAN.",
-            no: "Cero cocción de alimentos (comidas en Cafeto abajo).",
-            ops: "Mantiene el ruido de cafetería/impresora separado de las mesas de trabajo."
+            id: "e3-pc", x: 9.8, y: 3.4, w: 2.2, h: 3.9, kind: "pc_cubicles",
+            kicker: "NIVEL 3 · CABINAS CERRADAS CON MONITOR (RESERVA APP + PIN)",
+            name: "3 Cabinas Cerradas con PC / Monitor 27\" (PIN App)",
+            short: "3 Cabinas PC (PIN)", area: "8,6 m²", dims: "3 × (2,20 × 1,30 m)",
+            yes: "3 cabinas individuales cerradas con cerradura inteligente PIN TTLock: permanecen cerradas y SOLO se abren con reserva previa en la App (genera PIN temporal válido únicamente durante el turno). Equipadas con escritorio, monitor 27\" + dock USB-C/PC y silla ergonómica.",
+            no: "Ninguna cabina pertenece a un solo usuario; son amenidad compartida rotativa por créditos de plan u horas extra.",
+            ops: "Protege los equipos de cómputo y genera ingresos adicionales por horas extra en App."
           },
           {
-            id: "e3-rack", x: 9.8, y: 0.0, w: 2.2, h: 1.4, kind: "rack_room", tone: "core",
-            kicker: "NIVEL 3 · CONECTIVIDAD",
-            name: "Cuarto Rack Doble Fibra & VLANs",
-            short: "Rack Fibra", area: "3,1 m²", dims: "2,20 × 1,40 m",
-            yes: "Puerta técnica con llave desde Coffee Point (sin interferir con escalera ni foso ascensor), 2 fibras ópticas redundantes, switches PoE y VLAN aislada por empresa.",
-            no: "Cero cableado visible.",
-            ops: "99,9% disponibilidad para todo el edificio."
+            id: "e3-pods", x: 9.8, y: 7.3, w: 2.2, h: 3.7, kind: "zoom_pods",
+            kicker: "NIVEL 3 · LLAMADAS EN SILENCIO (APP 30 / 60 / 90 MIN)",
+            name: "3 Cabinas Acústicas Zoom (Bloques 30 / 60 / 90 min)",
+            short: "3 Cabinas Zoom", area: "8,1 m²", dims: "3 × (2,20 × 1,23 m)",
+            yes: "3 cabinas insonorizadas en vidrio laminado 5+5 y listones de madera acústica (STC ≥42 dB), repisa laptop, luz LED frontal y extractor silencioso. Reserva rápida en la App en bloques de 30 min, 1 h o máximo 1 h 30 min (tope 3 h/día en pico).",
+            no: "No se arriendan como puestos fijos; rotación ágil para videollamadas confidenciales.",
+            ops: "Fabricación local con vidriero (~$11M las 3 vs. $54M importadas)."
           },
           {
             id: "e3-bm", x: 0.0, y: 0.0, w: 1.5, h: 3.4, kind: "wc_women_corp", tone: "core",
@@ -357,12 +357,12 @@ window.BIM_DATA = {
           },
           {
             id: "e4-sala", x: 6.8, y: 0.0, w: 5.2, h: 3.4, kind: "boardroom",
-            kicker: "NIVEL 4 · LA SALA MÁS GRANDE DEL EDIFICIO",
-            name: "Gran Sala de Juntas Corporativa (14–16 Personas)",
-            short: "Gran Sala (16p)", area: "17,7 m²", dims: "5,20 × 3,40 m",
-            yes: "Recinto 100% cerrado con puerta acústica propia desde el Mini-Coworking (x = 7,3, y = 3,4) y luz natural al patio verde: mesa ovalada en nogal para 14–16 personas, pantalla 85\" 4K, audio de techo y blackout motorizado.",
-            no: "Nadie atraviesa la sala para ir a ninguna oficina, baño ni a tu HQ.",
-            ops: "Uso prioritario tuyo + alquiler externo premium ($140K–$180K/h)."
+            kicker: "NIVEL 4 · LA SALA MÁS GRANDE DEL EDIFICIO (APP 1–2 H)",
+            name: "Gran Sala Corporativa (14–16p · TV 85\" + Video Beam 120\")",
+            short: "Gran Sala (16p AV)", area: "17,7 m²", dims: "5,20 × 3,40 m",
+            yes: "Recinto hermético con cerradura PIN TTLock (App bloques 1–2 h): mesa ovalada nogal 14–16 pers. + mesón credenza lateral de apoyo para catering/laptops, Pantalla Comercial 85\" 4K fija + Video Beam láser de techo (4.500 lm) con telón motorizado de 120\", cámara 4K con seguimiento de voz, 2 micrófonos de techo y blackout motorizado.",
+            no: "Nadie atraviesa la sala para ir a ninguna oficina, baño ni a tu HQ; cero cables sueltos en mesa.",
+            ops: "Incluida por créditos en planes Empresa Suite / Ágil + alquiler externo ($150K–$190K/h)."
           },
           {
             id: "e4-hq", x: 7.8, y: 3.4, w: 4.2, h: 3.2, kind: "hq_office",
@@ -416,7 +416,7 @@ window.BIM_DATA = {
             short: "Pérgola + Fogata", area: "39,4 m²", dims: "6,80 × 5,80 m",
             yes: "Pérgola fija acero negro + WPC + policarbonato transparente (protege de lluvia bogotana por $32M vs. $90M motorizada), sofás bajos exterior verde botella, fogata a gas y doble barrera anti-caídas en bordes.",
             no: "Cero muebles de tela ni sillas altas junto al borde.",
-            ops: "L–V día: descanso inquilinos; Jue–Sáb 4:30–11:30 p.m.: La Guarida Rooftop (carnet empresa +3 invitados o pase QR gratuito)."
+            ops: "L–Mié 8 a.m.–6 p.m. y Jue–Vie 8 a.m.–3 p.m.: Lounge gratuito para miembros (sujeto a aseo/mantenimiento/eventos); L–Mié noche y Dom: Eventos privados con catering obligatorio contigo; Jue–Sáb 4:30–11:30 p.m.: La Guarida Rooftop."
           },
           {
             id: "e5-mir", x: 6.8, y: 2.8, w: 5.2, h: 8.2, kind: "rooftop_deck",
@@ -482,11 +482,11 @@ window.BIM_DATA = {
     levels: {
       1: {
         hM: 18.0,
-        topLabel: "PATIO POSTERIOR SEGURO DE JUEGOS (48 m² · piso caucho EPDM · salida directa desde Corredor y Aula 1)",
+        topLabel: "PATIO POSTERIOR TERAPÉUTICO DE MARCHA & ACTIVACIÓN (48 m² · piso EPDM antideslizante · salida desde Rehabilitación y Corredor)",
         botLabel: "FACHADA FUNDACIÓN ALAS Y RAÍCES · BOSA / SUR (12,00 m FRENTE)",
-        title: "Piso 1 Fundación · Corredor Central 1,50 m + Escalera Alineada (12 Espacios — Cero Niños Cruzando Cocina)",
-        sub: "Auditoría aplicada: Corredor seguro central de 1,50 m separa Rehabilitación (Izq.) de Jardín CDI ICBF (Der.), con puerta propia a CADA espacio y escalera P1→P2 exactamente alineada en esquina frontal",
-        botSub: "ESCALERA P1→P2 (IZQ)  |  RAMPA PMR + RECEPCIÓN  |  CORREDOR 1,50 M  |  BAHÍA RUTA/AMBULANCIA (DER)",
+        title: "Piso 1 Fundación · Centro Integral de Rehabilitación Multi-Etaria (12 Espacios · 100% Plano)",
+        sub: "V13 (Bajo Riesgo Legal + Habilitable IPS Res. 3100): Rehabilitación Pediátrica CON acudiente (Izq.) + Rehabilitación Jóvenes/Adultos Mayores & Terapia Ocupacional (Der.) · 1ra Cita Gratis",
+        botSub: "ESCALERA P2 (IZQ) | RAMPA PMR + CITA GRATIS | CORREDOR 1,50 M | BAHÍA AMBULANCIA (DER)",
         walls: [[5.25, 0.0, 5.25, 14.0], [6.75, 0.0, 6.75, 14.0], [2.5, 14.0, 2.5, 18.0]],
         doors: [
           [4.6, 18.0, "h"], [2.5, 16.0, "v"], [6.0, 14.0, "h"], [6.0, 0.0, "h"], [6.75, 15.2, "v"], [9.4, 14.0, "h"],
@@ -496,121 +496,121 @@ window.BIM_DATA = {
         zones: [
           {
             id: "f1-corr", x: 5.25, y: 0.0, w: 1.5, h: 14.0, kind: "corridor", tone: "core",
-            kicker: "PISO 1 CENTRO · EJE SEGURO PMR (1,50 m)",
-            name: "Corredor Central Seguro (1,50 m — Cero Escaleras)",
+            kicker: "PISO 1 CENTRO · EJE SEGURO PMR + VISIBILIDAD TOTAL (1,50 m)",
+            name: "Corredor Central Accesible (1,50 m — Cero Escaleras)",
             short: "Corredor 1,50 m", area: "21,0 m²", dims: "1,50 × 14,00 m",
-            yes: "Auditoría aplicada: eje 100% plano de 1,50 m que conecta Recepción con el Patio Seguro Posterior y da puerta independiente a Rehabilitación, Cons. 1, Cons. 2, Baño PMR (izq.) y a Aula 1, Aula 2, Baños Infantiles y Comedor (der.) — NINGÚN niño cruza la cocina.",
-            no: "Puertas con control de altura infantil para separar pacientes de rehabilitación de los niños del CDI.",
-            ops: "Cumple integralmente estándares de infraestructura ICBF y accesibilidad PMR."
+            yes: "Eje 100% plano de 1,50 m con CCTV 24/7 y puertas con visor de vidrio hacia TODAS las salas y consultorios (regla Cero 1-a-1 a puerta cerrada). Conecta Recepción con Rehabilitación Pediátrica (izq.), Rehabilitación Jóvenes/Adulto Mayor (der.) y el Patio Terapéutico de 48 m².",
+            no: "Cero escalones, cero pasillos angostos ni cuartos cerrados sin visibilidad.",
+            ops: "Habilitable como IPS Ambulatoria de Rehabilitación (Res. 3100 baja complejidad)."
           },
           {
             id: "f1-rehab", x: 0.0, y: 6.4, w: 5.25, h: 7.6, kind: "rehab_gym",
-            kicker: "PISO 1 IZQ. · SIN ESCALERAS",
-            name: "Sala Amplia de Rehabilitación Infantil (Gym Terapéutico)",
-            short: "Sala Rehabilitación", area: "39,9 m²", dims: "5,25 × 7,60 m",
-            yes: "Puerta doble 1,50 m directa al corredor, piso continuo EPDM amortiguador, barras paralelas pediátricas con espejo postural irrompible, rampa/escalera de marcha, colchonetas Bobath, espaldera sueca y columpio sensorial en viga.",
-            no: "CERO máquinas de gimnasio de adultos, cero escalones ni columnas centrales.",
-            ops: "Ingreso 100% plano en silla de ruedas desde la calle."
+            kicker: "PISO 1 IZQ. · REHABILITACIÓN INFANTIL (CON ACUDIENTE)",
+            name: "Gimnasio Terapéutico Pediátrico & Sensorial",
+            short: "Rehab. Infantil", area: "39,9 m²", dims: "5,25 × 7,60 m",
+            yes: "Puerta doble 1,50 m con visor amplio, piso continuo EPDM amortiguador, barras paralelas pediátricas con espejo postural, rampa/escalera marcha infantil, colchonetas Bobath, espaldera sueca, columpio sensorial y banca lateral obligatoria para mamá/papá acompañante.",
+            no: "Cero niños sin acudiente (cero custodia de 8 horas); cero máquinas de gimnasio comercial.",
+            ops: "1ra valoración gratis + becas Sisbén A/B financiadas por subsidio cruzado y convenios EPS/donantes."
           },
           {
             id: "f1-c1", x: 0.0, y: 4.2, w: 5.25, h: 2.2, kind: "fund_consult",
-            kicker: "PISO 1 IZQ. · CONSULTORIO 1",
-            name: "Consultorio 1 — Fisioterapia y Valoración Médica",
-            short: "Consultorio 1 (Fisio)", area: "11,6 m²", dims: "5,25 × 2,20 m",
-            yes: "Puerta 0,95 m directa al Corredor 1,50 m, camilla pediátrica, escritorio, lavamanos clínico manos libres y gabinete de terapia.",
-            no: "No atraviesa la sala de rehabilitación para ingresar.",
-            ops: "Valoraciones físicas y terapias individuales."
+            kicker: "PISO 1 IZQ. · CONSULTORIO 1 (RES. 3100)",
+            name: "Consultorio 1 — Valoración Gratuita & Fisioterapia",
+            short: "Cons. 1 (Valoración)", area: "11,6 m²", dims: "5,25 × 2,20 m",
+            yes: "Puerta 0,95 m con visor de vidrio, camilla terapéutica, escritorio, equipo de ultrasonido/TENS, lavamanos clínico manos libres, piso lavable con media caña y silla para acompañante.",
+            no: "Nunca puerta opaca cerrada en citas con menores.",
+            ops: "Puerta de entrada para valoraciones gratuitas a niños, jóvenes y adultos mayores."
           },
           {
             id: "f1-c2", x: 0.0, y: 2.0, w: 5.25, h: 2.2, kind: "fund_consult_psy",
-            kicker: "PISO 1 IZQ. · CONSULTORIO 2",
-            name: "Consultorio 2 — Psicología y Fonoaudiología",
-            short: "Consultorio 2 (Psico)", area: "11,6 m²", dims: "5,25 × 2,20 m",
-            yes: "Puerta 0,95 m directa al Corredor 1,50 m, mesa terapéutica infantil con espejo didáctico, escritorio, lavamanos y aislamiento acústico.",
-            no: "Silencioso y sin cruce con otros consultorios.",
-            ops: "Lenguaje, terapia ocupacional fina y acompañamiento familiar."
+            kicker: "PISO 1 IZQ. · CONSULTORIO 2 (RES. 3100)",
+            name: "Consultorio 2 — Fonoaudiología & Psicología Clínica",
+            short: "Cons. 2 (Fono/Psico)", area: "11,6 m²", dims: "5,25 × 2,20 m",
+            yes: "Puerta 0,95 m con visor, mesa terapéutica con espejo didáctico, escritorio, lavamanos clínico y aislamiento acústico.",
+            no: "Cero atención de menores sin acudiente en sala o a la vista.",
+            ops: "Lenguaje, neurodesarrollo infantil y salud mental de jóvenes y cuidadores."
           },
           {
             id: "f1-bpmr", x: 0.0, y: 0.0, w: 5.25, h: 2.0, kind: "wc_pmr_ped", tone: "core",
-            kicker: "PISO 1 IZQ. · BAÑO ACCESIBLE",
-            name: "Baño PMR Pediátrico con Cambiador + Aseo",
-            short: "Baño PMR Niños", area: "10,5 m²", dims: "5,25 × 2,00 m",
-            yes: "Puerta 0,95 m directa al Corredor 1,50 m, radio de giro 1,50 m silla de ruedas, barras abatibles doble altura (pediátrica/adulto), camilla cambiador y closet de aseo independiente.",
-            no: "Cero pasillos estrechos.",
-            ops: "Sirve a Rehabilitación y los 2 consultorios."
+            kicker: "PISO 1 IZQ. · BAÑO ACCESIBLE UNIVERSAL 1",
+            name: "Baño PMR Pediátrico / Adulto + Cambiador",
+            short: "Baño PMR 1", area: "10,5 m²", dims: "5,25 × 2,00 m",
+            yes: "Puerta 0,95 m directa al Corredor 1,50 m, giro silla de ruedas 1,50 m, barras abatibles doble altura (niño/adulto), lavamanos sensor, camilla cambiador y cordón de emergencia.",
+            no: "Cero barreras arquitectónicas.",
+            ops: "Sirve a Rehabilitación Pediátrica y los 2 consultorios."
           },
           {
             id: "f1-aul1", x: 6.75, y: 0.0, w: 5.25, h: 4.4, kind: "cdi_aula",
-            kicker: "PISO 1 DER. · JARDÍN CDI ICBF (AULA 1)",
-            name: "Aula 1 Jardín Diurno (Caminadores / Párvulos)",
-            short: "Aula 1 CDI", area: "23,1 m²", dims: "5,25 × 4,40 m",
-            yes: "Puerta directa al Corredor Central Y salida directa al Patio Seguro Posterior de 48 m², mesas redondeadas bajas, colchonetas, cubbies bajos y tomas con tapa de seguridad.",
-            no: "Cero cruce por Aula 2 ni por la cocina.",
-            ops: "Cumple estándar ≥2 m²/niño ICBF."
+            kicker: "PISO 1 DER. · REHABILITACIÓN JÓVENES & ADULTO MAYOR",
+            name: "Sala Rehabilitación Física (Jóvenes & Adultos Mayores)",
+            short: "Rehab. Adulto/Joven", area: "23,1 m²", dims: "5,25 × 4,40 m",
+            yes: "Barras paralelas de adulto (3 m), escalera/rampa de reeducación de marcha, 2 camillas terapéuticas, bicicleta estática reclinada terapéutica, poleas de hombro, electroterapia y salida directa al Patio Terapéutico de 48 m² para marcha al aire libre.",
+            no: "Cero pesas libres peligrosas; 100% equipo de rehabilitación física clínica.",
+            ops: "Atiende lesiones deportivas en jóvenes, post-ACV, prótesis y movilidad en adultos mayores (Sisbén gratis + tarifa solidaria / EPS)."
           },
           {
             id: "f1-aul2", x: 6.75, y: 4.4, w: 5.25, h: 4.4, kind: "cdi_aula2",
-            kicker: "PISO 1 DER. · JARDÍN CDI ICBF (AULA 2)",
-            name: "Aula 2 Jardín Diurno (Prejardín / Jardín)",
-            short: "Aula 2 CDI", area: "23,1 m²", dims: "5,25 × 4,40 m",
-            yes: "Puerta propia directa al Corredor Central junto a los Baños Infantiles, rincones de lectura/arte y mobiliario infantil lavable.",
-            no: "Separada acústicamente de rehabilitación.",
-            ops: "Completa los 40–50 cupos diarios CDI."
+            kicker: "PISO 1 DER. · TERAPIA OCUPACIONAL & COGNITIVA",
+            name: "Sala Terapia Ocupacional & Motricidad Fina",
+            short: "Terapia Ocupacional", area: "23,1 m²", dims: "5,25 × 4,40 m",
+            yes: "Mesas regulables en altura para silla de ruedas, tableros de motricidad fina, estimulación cognitiva para adultos mayores y entrenamiento de autonomía diaria para jóvenes/adultos con discapacidad.",
+            no: "Cero hacinamiento; circulación libre para sillas de ruedas y caminadores.",
+            ops: "Complementa fisioterapia para reinserción laboral y escolar real."
           },
           {
             id: "f1-binf", x: 6.75, y: 8.8, w: 5.25, h: 2.0, kind: "wc_child", tone: "core",
-            kicker: "PISO 1 DER. · NORMA ICBF",
-            name: "Baños Infantiles a Escala + Cambiador",
-            short: "Baños Infantiles", area: "10,5 m²", dims: "5,25 × 2,00 m",
-            yes: "Puerta directa al Corredor entre Aulas y Comedor, 3 sanitarios infantiles (28 cm) con divisiones media altura para supervisión docente, lavamanos a 50 cm y cambiador.",
-            no: "Sin cerrojos donde un niño pueda encerrarse.",
-            ops: "Exigencia obligatoria ICBF."
+            kicker: "PISO 1 DER. · NORMA IPS RES. 3100",
+            name: "Baño PMR Universal 2 + Cuarto PGIRASA Clínico",
+            short: "Baño PMR 2 + PGIRASA", area: "10,5 m²", dims: "5,25 × 2,00 m",
+            yes: "Baño accesible amplio para adultos mayores y jóvenes + cuarto sellado independiente de residuos clínicos PGIRASA y aseo con poceta (exigencia Secretaría de Salud para habilitar IPS ambulatoria).",
+            no: "Sin mezclar residuos con zona de pacientes.",
+            ops: "Permite contratar legalmente paquetes de rehabilitación con EPS, ARL y Distrito."
           },
           {
             id: "f1-coc", x: 6.75, y: 10.8, w: 5.25, h: 3.2, kind: "kitchen_bpm",
-            kicker: "PISO 1 DER. · NUTRICIÓN ICBF (70% DIARIO)",
-            name: "Cocina Nutricional BPM (Cerrada) + Comedor Infantil",
-            short: "Cocina BPM + Comedor", area: "16,8 m²", dims: "5,25 × 3,20 m",
-            yes: "Auditoría aplicada: abastecimiento de mercado directo desde la Bahía Cubierta (y = 14,0) sin pasar por aulas; zona caliente cerrada con puerta holandesa + comedor infantil abierto al corredor.",
-            no: "Los niños nunca entran a cocción ni cruzan la cocina para llegar a sus aulas.",
-            ops: "Desayuno, refrigerio, almuerzo y onces bajo minutas ICBF."
+            kicker: "PISO 1 DER. · FAMILIAS & AYUDAS TÉCNICAS",
+            name: "Sala Espera Familias + Banco Ayudas Técnicas + Cafetín",
+            short: "Espera + Sillas Ruedas", area: "16,8 m²", dims: "5,25 × 3,20 m",
+            yes: "Sala de espera cómoda y luminosa para acompañantes/adultos mayores, estación de agua/aromática y Banco Solidario de Ayudas Técnicas (sillas de ruedas, caminadores y muletas en préstamo gratuito/solidario), con puerta directa a la Bahía Cubierta.",
+            no: "Cero cocina industrial costosa ni merma de alimentos diaria.",
+            ops: "Alto impacto social visible y muy fácil de patrocinar por empresas donantes (Art. 257 E.T.)."
           },
           {
             id: "f1-esc", x: 0.0, y: 14.0, w: 2.5, h: 4.0, kind: "stair_only", tone: "core",
             kicker: "PISO 1 FRENTE IZQ. · NÚCLEO VERTICAL P1→P2",
-            name: "Escalera Segura a Piso 2 (Con Reja Infantil)",
+            name: "Escalera Segura a Piso 2 (Hub Juventud & Empleo)",
             short: "Escalera P1→P2", area: "10,0 m²", dims: "2,50 × 4,00 m",
-            yes: "Auditoría aplicada: caja de escalera explícita en esquina frontal izquierda (exactamente debajo de la llegada de Piso 2), cerrada con puerta de seguridad infantil desde Recepción.",
-            no: "Ningún niño con movilidad reducida necesita subirla (todo lo infantil/clínico opera en P1).",
-            ops: "Alineación estructural 100% real P1→P2."
+            yes: "Caja de escalera alineada 100% con Piso 2, pasamanos doble altura y acceso directo desde Recepción hacia el Hub de Juventud, SENA y Primer Empleo arriba.",
+            no: "Ningún paciente con movilidad reducida necesita subirla (toda la rehabilitación opera 100% en P1).",
+            ops: "Separa el flujo médico de P1 del flujo educativo/laboral de P2."
           },
           {
             id: "f1-rec", x: 2.5, y: 14.0, w: 4.25, h: 4.0, kind: "fund_rec",
-            kicker: "PISO 1 FRENTE · ACCESO PLANO SEGURO",
-            name: "Rampa PMR 8% + Recepción Doble Puerta",
+            kicker: "PISO 1 FRENTE · RECEPCIÓN & CITA GRATIS",
+            name: "Rampa PMR 8% + Recepción & Agendamiento",
             short: "Rampa + Recepción", area: "17,0 m²", dims: "4,25 × 4,00 m",
-            yes: "Rampa 8% con doble pasamanos, filtro de doble puerta de seguridad (ningún niño sale solo a la calle), counter de registro, acceso a la Escalera P2 (izq.), paso al Corredor 1,50 m (norte) y puerta cubierta a Bahía Ruta (der.).",
+            yes: "Rampa 8% con doble pasamanos, counter de ingreso, registro de 1ra Cita Gratuita, clasificación Sisbén / tarifa solidaria / EPS y control CCTV de entradas.",
             no: "Cero escalones en toda la entrada.",
-            ops: "Entrega controlada únicamente a acudientes registrados."
+            ops: "Atención digna sin filas a la intemperie."
           },
           {
             id: "f1-park", x: 6.75, y: 14.0, w: 5.25, h: 4.0, kind: "fund_park",
             kicker: "PISO 1 DER. · LOGÍSTICA & AMBULANCIA",
-            name: "Bahía Cubierta Ruta Escolar / Ambulancia",
-            short: "Bahía Ruta/Amb.", area: "21,0 m²", dims: "5,25 × 4,00 m",
-            yes: "Garaje cubierto plano a nivel de calle con puerta interna hacia Recepción/Corredor (para niños en silla de ruedas sin mojarse) y puerta de abastecimiento directa hacia la Cocina BPM.",
-            no: "Sin gastos en sótanos ni parqueaderos innecesarios.",
-            ops: "Resuelve transporte escolar, ambulancia y mercado diario."
+            name: "Bahía Cubierta Ambulancia / Descenso PMR",
+            short: "Bahía Ambulancia", area: "21,0 m²", dims: "5,25 × 4,00 m",
+            yes: "Garaje cubierto plano a nivel de calle para ambulancia o transporte de adultos mayores/niños en silla de ruedas bajo techo y puerta directa al Banco de Ayudas Técnicas.",
+            no: "Sin sobrecosto de sótano.",
+            ops: "Resuelve traslados médicos y descargue de donaciones."
           }
         ]
       },
       2: {
         hM: 15.0,
-        topLabel: "VACÍO SOBRE PATIO POSTERIOR (iluminación y ventilación natural cruzada)",
-        botLabel: "FACHADA PISO 2 FUNDACIÓN ALAS Y RAÍCES (12,00 m FRENTE)",
-        title: "Piso 2 Fundación · Escalera Alineada + Corredor 1,50 m (8 Espacios — Cero Cruces)",
-        sub: "Auditoría aplicada: Escalera P2 alineada 100% sobre la escalera de Piso 1, desembocando en Corredor 1,50 m con puertas independientes a Talleres, Ludoteca, Oficinas, Bodega y Baños",
-        botSub: "ESCALERA ALINEADA P1→P2 · CORREDOR 1,50 M · TALLERES 52 M² · LUDOTECA · OFICINAS · BAÑOS ADULTOS",
+        topLabel: "VACÍO SOBRE PATIO TERAPÉUTICO POSTERIOR (iluminación y ventilación natural cruzada)",
+        botLabel: "FACHADA PISO 2 FUNDACIÓN ALAS Y RAÍCES · HUB JUVENTUD, PRIMER EMPLEO Y UNIVERSIDAD",
+        title: "Piso 2 Fundación · Hub Juventud, Primer Empleo, SENA y Acceso a Universidad (8 Espacios)",
+        sub: "V13: Escalera alineada P1→P2 + Corredor 1,50 m sirviendo Aula SENA/Pre-ICFES (52 m²), Lab Digital 12 PCs (Jóvenes a la E / Hojas de Vida), Oficina Primer Empleo & Becas y Dirección",
+        botSub: "ESCALERA P1→P2 · CORREDOR 1,50 M · AULA SENA/PRE-ICFES · LAB 12 PCS · OF. PRIMER EMPLEO & UNIVERSIDAD",
         walls: [[0.0, 9.5, 12.0, 9.5], [0.0, 11.0, 12.0, 11.0]],
         doors: [
           [1.25, 11.0, "h"], [4.25, 11.0, "h"], [7.75, 11.0, "h"], [10.75, 11.0, "h"],
@@ -620,73 +620,73 @@ window.BIM_DATA = {
           {
             id: "f2-corr", x: 0.0, y: 9.5, w: 12.0, h: 1.5, kind: "corridor", tone: "core",
             kicker: "PISO 2 · CIRCULACIÓN CENTRAL (1,50 m)",
-            name: "Corredor Distribuidor Piso 2 (1,50 m Ancho)",
+            name: "Corredor Distribuidor Hub Juventud (1,50 m)",
             short: "Corredor P2 (1,50 m)", area: "18,0 m²", dims: "12,00 × 1,50 m",
-            yes: "Auditoría aplicada: recibe directamente la Escalera P1→P2 y conecta con puertas independientes a TODOS los recintos del Piso 2 (Talleres, Ludoteca, Bodega, Coordinadora, Psicosocial y Baños Adultos).",
-            no: "Nadie atraviesa la bodega ni oficinas para pasar a los salones.",
-            ops: "Evacuación rápida y orden total NSR-10."
+            yes: "Recibe la Escalera P1→P2 y da acceso independiente a todos los salones educativos, laboratorio digital, oficinas de empleabilidad y baños adultos.",
+            no: "Nadie cruza bodegas ni oficinas para entrar a clases.",
+            ops: "Evacuación rápida NSR-10."
           },
           {
             id: "f2-tall", x: 0.0, y: 0.0, w: 5.5, h: 9.5, kind: "fund_taller",
-            kicker: "PISO 2 · IMPACTO COMUNITARIO",
-            name: "Salón Polivalente de Talleres & Escuela de Padres",
-            short: "Salón Talleres", area: "52,3 m²", dims: "5,50 × 9,50 m",
-            yes: "Puerta doble directa al Corredor 1,50 m, mesas plegables, 36–40 sillas apilables, TV/proyector, tablero y poceta para capacitación laboral a madres cabeza de hogar.",
+            kicker: "PISO 2 · FORMACIÓN SENA & PRE-ICFES GRATUITO",
+            name: "Aula Polivalente SENA, Pre-ICFES & Escuela Laboral",
+            short: "Aula SENA / Pre-ICFES", area: "52,3 m²", dims: "5,50 × 9,50 m",
+            yes: "36–40 cupos con mesas modulares, TV 75\" + Video Beam, tablero y ventilación cruzada. Convenio SENA (el SENA pone instructores GRATIS en cursos técnicos y complementarios), simulacros Saber 11 y talleres de entrevistas/habilidades blandas para jóvenes.",
             no: "Cero columnas intermedias.",
-            ops: "Talleres comunitarios y jornadas con aliados donantes."
+            ops: "Multiplica el impacto con costo operativo casi cero gracias a instructores SENA y voluntarios."
           },
           {
             id: "f2-ludo", x: 5.5, y: 0.0, w: 4.0, h: 9.5, kind: "fund_ludo",
-            kicker: "PISO 2 · REFUERZO ESCOLAR",
-            name: "Ludoteca y Sala de Tareas (6 PCs)",
-            short: "Ludoteca / 6 PCs", area: "38,0 m²", dims: "4,00 × 9,50 m",
-            yes: "Puerta directa al Corredor, biblioteca de juegos didácticos, 6 computadores para tareas escolares y mesas de lectura.",
-            no: "Sin ingreso de niños menores sin supervisión.",
-            ops: "Refuerzo escolar en jornada tarde."
+            kicker: "PISO 2 · TECNOLOGÍA, HOJAS DE VIDA & BECAS",
+            name: "Laboratorio Digital — Primer Empleo & Universidad (12 PCs)",
+            short: "Lab Digital 12 PCs", area: "38,0 m²", dims: "4,00 × 9,50 m",
+            yes: "12 computadores con fibra óptica dedicada para que jóvenes de Bosa creen su hoja de vida, presenten entrevistas virtuales, tomen cursos de programación/inglés/Excel y se postulen a becas 100% financiadas por el Distrito ('Jóvenes a la E' — Atenea) e ICETEX.",
+            no: "Uso gratuito agendado con mentoría; control de equipos.",
+            ops: "Rompe la brecha digital y conecta talento joven con empleos formales."
           },
           {
             id: "f2-bod", x: 9.5, y: 0.0, w: 2.5, h: 9.5, kind: "donation_store", tone: "core",
             kicker: "PISO 2 · LOGÍSTICA SOCIAL",
-            name: "Bodega de Donaciones y Mercados",
+            name: "Bodega Donaciones, Insumos Clínicos & Kits Escolares",
             short: "Bodega Donaciones", area: "23,8 m²", dims: "2,50 × 9,50 m",
-            yes: "Puerta doble con llave directa al Corredor 1,50 m, estantería metálica pesada de 4 niveles para ropa, mercados y juguetes donados.",
-            no: "Totalmente cerrada; ya no bloquea la escalera.",
-            ops: "Control de inventario para transparencia RTE."
+            yes: "Puerta doble con llave al Corredor 1,50 m, estantería metálica pesada para donaciones en especie, kits universitarios, insumos de fisioterapia y archivo.",
+            no: "Inventario auditado para transparencia RTE.",
+            ops: "Soporta campañas de donación empresarial."
           },
           {
             id: "f2-esc", x: 0.0, y: 11.0, w: 2.5, h: 4.0, kind: "stair_only", tone: "core",
             kicker: "PISO 2 · ESCALERA ALINEADA CON P1",
-            name: "Llegada Escalera Segura con Reja Infantil",
+            name: "Llegada Escalera P1→P2",
             short: "Escalera P1→P2", area: "10,0 m²", dims: "2,50 × 4,00 m",
-            yes: "Auditoría aplicada: ubicada exactamente encima de la escalera de Piso 1, desembocando de frente al Corredor Central 1,50 m.",
-            no: "Cero barrotes escalables; puerta de seguridad superior.",
+            yes: "Alineada verticalmente sobre P1, desembocando de frente al Corredor 1,50 m del Hub de Juventud.",
+            no: "Pasamanos reglamentario NSR-10.",
             ops: "Estructura vertical 100% coherente."
           },
           {
             id: "f2-coord", x: 2.5, y: 11.0, w: 3.5, h: 4.0, kind: "office_unit",
-            kicker: "PISO 2 · DIRECCIÓN DE SEDE",
-            name: "Oficina Privada Coordinadora + Archivo ICBF",
-            short: "Of. Coordinadora", area: "14,0 m²", dims: "3,50 × 4,00 m",
-            yes: "Puerta independiente al Corredor, escritorio privado, 2 sillas para atención a familias/auditores ICBF y archivo con llave.",
+            kicker: "PISO 2 · DIRECCIÓN & GESTIÓN DE RECURSOS",
+            name: "Oficina Dirección Sede & Convenios (EPS / Gobierno / RTE)",
+            short: "Of. Dirección & Alianzas", area: "14,0 m²", dims: "3,50 × 4,00 m",
+            yes: "Oficina privada para coordinadora de sede, radicación de proyectos ante Alcaldía Local de Bosa / Secretaría de Salud / Atenea, contratación EPS/SOAT y emisión de certificados de donación Art. 257 E.T.",
             no: "Dirección estratégica del Holding sigue en el Edificio Corporativo.",
-            ops: "Orden documental ante visitas del ICBF."
+            ops: "Motor de sostenibilidad financiera de la Fundación."
           },
           {
             id: "f2-psico", x: 6.0, y: 11.0, w: 3.5, h: 4.0, kind: "mini_cowork",
-            kicker: "PISO 2 · EQUIPO TÉCNICO",
-            name: "Oficina Psicosocial, Nutrición y Contabilidad",
-            short: "Of. Psicosocial", area: "14,0 m²", dims: "3,50 × 4,00 m",
-            yes: "Puerta propia al Corredor, 4 puestos de trabajo para psicóloga, nutricionista, trabajador social y auxiliar contable/SIM.",
-            no: "Sin mezclar atención infantil de P1.",
-            ops: "Cumple equipo interdisciplinario exigido por ICBF."
+            kicker: "PISO 2 · EMPLEABILIDAD & ACCESO UNIVERSIDAD",
+            name: "Oficina Primer Empleo, Orientación Universitaria & Trabajo Social",
+            short: "Of. Primer Empleo", area: "14,0 m²", dims: "3,50 × 4,00 m",
+            yes: "4 módulos de atención 1-a-1 para orientadores vocacionales y gestores de empleo: puente directo entre jóvenes de Bosa y vacantes en las empresas de tu Edificio Corporativo + aliados (ayudando a las empresas a cobrar el subsidio estatal del 25–30% SMMLV de Primer Empleo — MinTrabajo).",
+            no: "Sin cobrar jamás un peso al joven por conseguir empleo o beca.",
+            ops: "Genera empleabilidad real y abre patrocinios corporativos."
           },
           {
             id: "f2-banos", x: 9.5, y: 11.0, w: 2.5, h: 4.0, kind: "wc_dual_adult", tone: "core",
-            kicker: "PISO 2 · SANITARIOS ADULTOS",
-            name: "Baños de Adultos Piso 2 (Hombres + Mujeres)",
-            short: "Baños Adultos P2", area: "10,0 m²", dims: "2,50 × 4,00 m",
-            yes: "Alineados sobre la red sanitaria del ala derecha de P1; puertas independientes al Corredor para docentes, talleristas y padres.",
-            no: "Los adultos nunca usan los baños infantiles del CDI.",
+            kicker: "PISO 2 · SANITARIOS HUB JUVENTUD",
+            name: "Baños de Adultos y Jóvenes Piso 2 (Hombres + Mujeres)",
+            short: "Baños Piso 2", area: "10,0 m²", dims: "2,50 × 4,00 m",
+            yes: "Alineados sobre la red sanitaria derecha de P1; puertas independientes al Corredor para jóvenes, docentes SENA y equipo administrativo.",
+            no: "Separados de los baños clínicos PMR del Piso 1.",
             ops: "Fácil mantenimiento y ventilación natural."
           }
         ]
