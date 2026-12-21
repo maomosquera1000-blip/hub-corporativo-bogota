@@ -1267,7 +1267,7 @@ window.BIM_DATA = {
             "short": "Pérgola + Fuego",
             "area": "30,0 m²",
             "dims": "6,00 × 5,00 m",
-            "yes": "Pérgola fija de acero negro + WPC + policarbonato transparente, sofás bajos verde botella, fuego de bioetanol certificado lejos del WPC y, en el borde, jardinera de 1 m + vidrio laminado de 2,10 m.",
+            "yes": "Pérgola fija de acero negro + WPC + policarbonato transparente, sofás de exterior verde botella con asiento a 42–45 cm (no tan bajos que cueste pararse), espaldar alto y cojines de tela para exterior que seca rápido, fuego de bioetanol certificado lejos del WPC y, en el borde, jardinera de 1 m + vidrio laminado de 2,10 m. Bajo la pérgola, calentadores eléctricos infrarrojos y mantas: en Bogotá de noche hace 8–12 °C y sin calor la gente se va temprano.",
             "no": "Sin gas en cubierta ni llama abierta bajo la pérgola sin concepto de Bomberos; sin muebles de tela ni sillas altas junto al borde.",
             "ops": "L–Mié 8 a.m.–6 p.m. y Jue–Vie 8 a.m.–3 p.m.: Lounge gratuito para miembros (sujeto a aseo/mantenimiento/eventos); L–Mié noche y Dom: Eventos privados con catering obligatorio contigo; Jue–Sáb 4:30–11:30 p.m.: La Guarida Rooftop."
           },
@@ -1283,7 +1283,7 @@ window.BIM_DATA = {
             "short": "Terraza Segura",
             "area": "30,0 m²",
             "dims": "6,00 × 5,00 m",
-            "yes": "Doble barrera continua: jardinera pesada de ladrillo de 1,00 × 0,90 m + vidrio templado laminado 10+10 mm de 2,10 m, mesas bajas (75 cm) con sillas cómodas y deck WPC.",
+            "yes": "Doble barrera continua: jardinera pesada de ladrillo de 1,00 × 0,90 m + vidrio templado laminado 10+10 mm de 2,10 m, mesas de 75 cm con pedestal central y sillas de exterior con brazos, asiento a 45 cm y cojín de 6 cm y deck WPC. El vidrio de 2,10 m corta el viento.",
             "no": "Sin butacos altos pegados al borde ni parlantes apuntando hacia vecinos (DSP direccionado adentro).",
             "ops": "Aforo autorizado máx. 75 personas en TODO el rooftop (≈53 m² útiles tras jardineras: 75 de pie o ≈45 sentados). La tabla general K.3.4-1 permite 1 salida hasta 100 personas, pero para lugares de reunión la K.3.15.1.3 pide salidas adicionales alejadas de la principal: validar con Bomberos y curaduría; si no aceptan la escalera única, aforo ≤ 49 o escalera exterior de emergencia; conteo en puerta por el host."
           },
@@ -2519,9 +2519,9 @@ window.BIM_DATA = {
       "1": {
         "topLabel": "MURO POSTERIOR DE SERVICIOS (KEG ROOM TRAS BARRA · 3 BAÑOS INDEPENDIENTES AL SALÓN)",
         "botLabel": "FACHADA CALLE · ACCESO PLANO SIN ESCALONES (10,00 m)",
-        "title": "Prototipo Local Bar La Guarida — Planta Optimizada (11 Espacios · 140 m² · Aforo ≤ 85)",
-        "sub": "V14-RC: Esclusa acústica reducida de 28,0 m² a 8,4 m² (+19,6 m² ganados para mesas frontales) · Cabina DJ modular fija/ocultable (6,0 m²) en muro acústico derecho · 3 baños amplios (H 2,10 m · M 2,90 m · PMR 1,80 m) y Keg Room tras la barra · 2 salidas de emergencia en fachada (esquinas izquierda y derecha, separadas 8,8 m ≥ ½ diagonal del local) con barra antipánico, además de la esclusa: la NSR-10 K.3.15.1.3 pide para lugares de reunión, además de la salida principal, salidas alejadas de ella para 2/3 del aforo",
-        "botSub": "MESAS VENTANAL IZQ. (9,8 m²)  |  ESCLUSA ACÚSTICA 8,4 m² (RES. 0627/2006)  |  MESAS VENTANAL DER. (9,8 m²)",
+        "title": "Prototipo Local Bar La Guarida — Planta Cómoda V15 (11 Espacios · 140 m² · 47 Puestos Sentados · Aforo ≤ 85)",
+        "sub": "V15 pensado para quedarse 3 horas sin cansarse: todas las mesas a 75 cm con sillas tapizadas de espaldar curvo (no hay mesas altas de pie) · 47 puestos sentados: 8 butacos con espaldar en la barra, 20 en el salón (3 reservados con banca + 2 mesas de 4), 7 en el reservado lounge y 12 en las bancas del ventanal · Pasillo principal de 1,70 m junto a la barra · Cabina DJ contra el muro derecho con monitores hacia el salón (no hacia el lounge ni la calle) y parlantes por zonas: el lounge y el ventanal a menor volumen para conversar · Puerta interior de la esclusa corrida 1 m: ya no cae sobre una banca y el sonido no sale en línea recta a la calle · 2 salidas de emergencia en las esquinas de la fachada con barra antipánico (NSR-10 K.3.15)",
+        "botSub": "BANCAS DEL VENTANAL IZQ. (6 PUESTOS)  |  ESCLUSA ACÚSTICA 8,4 m² (PUERTAS NO ALINEADAS)  |  BANCAS DEL VENTANAL DER. (6 PUESTOS)",
         "walls": [
           [
             0,
@@ -2573,7 +2573,7 @@ window.BIM_DATA = {
             "h"
           ],
           [
-            5,
+            3.95,
             11.2,
             "h"
           ],
@@ -2617,13 +2617,13 @@ window.BIM_DATA = {
             "h": 8.7,
             "kind": "bar_counter",
             "kicker": "BARRA BAVARIA + CONTROL POS",
-            "name": "Barra Principal 6,5 m (Torres Barril + Coctelería)",
-            "short": "BARRA BAVARIA",
+            "name": "Barra Principal 6,5 m (8 Butacos con Espaldar y Reposapiés)",
+            "short": "BARRA · 8 BUTACOS",
             "area": "27,8 m²",
             "dims": "3,20 × 8,70 m",
-            "yes": "Mesón en granito negro/concreto sellado, torres de barril Bavaria y enfriadores bajo barra en comodato, conexión directa atrás al Keg Room (<2 m de manguera fría), 8 sillas cómodas con espaldar, tira LED 2200K, 2 cámaras cenitales sobre caja/servido y báscula de inventario.",
-            "no": "Sin madera blanda, sin ángulos muertos y sin circulación de clientes detrás de barra.",
-            "ops": "Control de inventario por pesaje diario, jiggers obligatorios y POS con PIN para anulaciones."
+            "yes": "Barra a 1,05 m de alto en granito negro con borde redondeado y frente de ladrillo; torres de barril y enfriadores en comodato, conexión directa al Keg Room. 8 butacos a 0,75 m entre centros (nadie queda codo con codo): asiento tapizado de 42 cm a 0,75 m de alto, espaldar curvo hasta la mitad de la espalda, aro reposapiés en el butaco y tubo de latón corrido al pie de la barra a 20 cm del piso. Ganchos para bolso y chaqueta bajo la barra cada 0,75 m y tomas USB escondidas. Tira LED 2200K bajo el mesón y 2 cámaras cenitales sobre caja y servido.",
+            "no": "Sin butacos sin espaldar ni de metal sin cojín; sin circulación de clientes detrás de la barra.",
+            "ops": "Inventario por pesaje diario, jiggers obligatorios y POS con PIN para anulaciones. Agua gratis en jarra a quien la pida: la gente se queda más y cuida el trago."
           },
           {
             "id": "b-bod",
@@ -2650,13 +2650,13 @@ window.BIM_DATA = {
             "h": 5.7,
             "kind": "bar_main",
             "kicker": "SOLO BAR · SILLAS CÓMODAS + DEPORTES 360°",
-            "name": "Salón Principal — Mesas Cómodas, Spots 2200K y 5 TVs",
-            "short": "Salón Bar + 5 TVs",
+            "name": "Salón Principal — 3 Reservados con Banca + 2 Mesas de 4 · 5 TVs",
+            "short": "SALÓN · 20 PUESTOS",
             "area": "38,8 m²",
             "dims": "6,80 × 5,70 m",
-            "yes": "Sillas metálicas soldadas con espaldar y cojín en vinilo (60% mesas 75 cm + 40% pub 105 cm), spots 2200K, 1 TV 85\" + 4 TVs 60\" a 2,40 m, 8 cabinas + 2 subwoofers DSP y porcelanato antideslizante R11.",
-            "no": "Sin butacos sin espaldar ni columnas bloqueando pantallas.",
-            "ops": "Acceso directo al fondo a los 3 baños sin cruzar detrás de la barra."
+            "yes": "20 puestos, todos a mesa de 75 cm. Contra el muro derecho, 3 reservados con banca tapizada de 1,40 m (2 en la banca + 2 sillas al frente); en el centro, 2 mesas de 4 de 0,80 × 0,80 m. Pasillo libre de 1,70 m junto a la barra hacia los baños, y 1,00 m frente a los baños sin mesas. Sillas tapizadas: asiento a 45 cm, 45 × 45 cm, espuma D30 de 8 cm, espaldar curvo hasta 80 cm con apoyo lumbar e inclinación de 100–105°, en cuero sintético microperforado que no suda. Mesas de madera maciza con pedestal central pesado y niveladores: no cojean ni golpean rodillas. 1 TV 85\" + 4 TVs 60\" a 2,40 m, visibles desde todas las mesas sin girar la silla más de 45°.",
+            "no": "Sin mesas altas de 1,05 m ni sillas metálicas con cojín delgado; sin mesas a menos de 1,00 m de la puerta de un baño.",
+            "ops": "Acceso directo a los 3 baños sin cruzar detrás de la barra."
           },
           {
             "id": "b-bancas",
@@ -2666,13 +2666,13 @@ window.BIM_DATA = {
             "h": 3,
             "kind": "bar_booths",
             "kicker": "GRUPOS & BOTELLAS",
-            "name": "Zona Lounge — Bancas Ergonómicas Verde Botella (D30)",
-            "short": "Bancas Verde Botella",
+            "name": "Zona Lounge — Reservado en U para 7 (Zona de Volumen Bajo)",
+            "short": "RESERVADO LOUNGE",
             "area": "14,4 m²",
             "dims": "4,80 × 3,00 m",
-            "yes": "Bancas de espuma alta densidad D30 con espaldar ergonómico en vinilo náutico verde botella (#233B2E) de fácil limpieza, LED cálido en zócalo y mesas pesadas redondeadas para grupos de 6–10 personas.",
-            "no": "Sin telas absorbentes ni mesas livianas inestables.",
-            "ops": "Zona de mayor consumo grupal por botella y cubetazos."
+            "yes": "Reservado en U de 3,00 × 1,60 m para 7 personas contra el muro de la esclusa, con mesa de 1,80 × 0,75 m de pedestal central. Banca de asiento a 45 cm, fondo de 52 cm, espaldar capitoné de 1,00 m de alto inclinado 105–110°, espuma D30 de 10 cm en el asiento y D25 en el espaldar, en cuero sintético verde botella (#233B2E). Delante queda un pasillo de 1,40 m que une la entrada con el salón. Parlantes de esta zona a menor volumen (zona DSP propia) para conversar sin gritar.",
+            "no": "Ninguna banca frente a la puerta interior de la esclusa (estaba sobre ella en V14); sin mesas livianas inestables.",
+            "ops": "Se reserva para grupos y cumpleaños con consumo mínimo por botella."
           },
           {
             "id": "b-dj",
@@ -2683,11 +2683,11 @@ window.BIM_DATA = {
             "kind": "dj_booth",
             "kicker": "MÚSICA FIN DE SEMANA · CONSOLA OCULTABLE",
             "name": "Cabina DJ Modular Ocultable (Muro Acústico Derecho)",
-            "short": "Cabina DJ Ocultable",
+            "short": "CABINA DJ",
             "area": "6,0 m²",
             "dims": "2,00 × 3,00 m",
-            "yes": "Ubicada al interior contra muro lateral aislado (alejada de la puerta a la calle), tomas XLR/energía empotradas en piso, tapa abatible en madera/acero y control DMX integrado.",
-            "no": "Sin cables expuestos; no bloquea puertas de baños ni la salida de evacuación.",
+            "yes": "Consola DJ de 0,60 m de fondo contra el muro derecho, con antepecho bajo y monitores mirando hacia el salón, nunca hacia el reservado ni hacia el ventanal. Tomas XLR y energía empotradas en piso, tapa abatible de madera y acero y control DMX. Queda un paso libre de 1,00 m entre el reservado lounge y la cabina hacia la salida de emergencia derecha.",
+            "no": "Sin cables expuestos; no bloquea la puerta del baño ni el paso de 1,00 m hacia la salida de emergencia.",
             "ops": "De domingo a miércoles permanece cerrada como consola sobria; de jueves a sábado opera como cabina DJ completa."
           },
           {
@@ -2698,13 +2698,13 @@ window.BIM_DATA = {
             "h": 2.8,
             "kind": "bar_front",
             "kicker": "ÁREA GANADA AL REDUCIR ESCLUSA (+9,8 m²)",
-            "name": "Zona Mesas Frente Izquierdo (Ventanal Acústico)",
-            "short": "Mesas Ventanal Izq.",
+            "name": "Bancas del Ventanal Izquierdo (6 Puestos)",
+            "short": "BANCAS VENTANAL",
             "area": "9,8 m²",
             "dims": "3,50 × 2,80 m",
-            "yes": "3 mesas bajas con sillas cómodas detrás de ventanal fijo en vidrio laminado acústico, integradas a la barra principal (ganadas al compactar la esclusa de 28 a 8,4 m²).",
+            "yes": "Banca tapizada de 2,20 m contra el ventanal acústico con 2 mesas de 75 cm y 2 sillas al frente: 6 puestos cómodos con vista a la calle. Queda un paso libre de 1,30 m hacia la salida de emergencia de la esquina.",
             "no": "El ventanal permanece cerrado desde las 9 p.m. para cumplir la Res. 0627 de 2006. La puerta de emergencia no se bloquea con mesas ni se cierra con llave en horario de atención.",
-            "ops": "Aporta 10–12 puestos adicionales con excelente visibilidad desde la calle. Puerta de emergencia de 0,90 m con barra antipánico que abre hacia afuera, señalizada e iluminada (NSR-10 K.3.15)."
+            "ops": "Puerta de emergencia de 0,90 m con barra antipánico que abre hacia afuera, señalizada e iluminada (NSR-10 K.3.15)."
           },
           {
             "id": "b-acc",
@@ -2718,7 +2718,7 @@ window.BIM_DATA = {
             "short": "Esclusa Acústica",
             "area": "8,4 m²",
             "dims": "3,00 × 2,80 m",
-            "yes": "Vestíbulo acústico compacto de 8,4 m² (reducido desde 28 m²) con doble puerta batiente hacia afuera con brazo hidráulico y sello perimetral, acceso plano sin escalones y punto de control de aforo del host.",
+            "yes": "Vestíbulo acústico de 8,4 m² con doble puerta y sello perimetral, acceso plano y punto de control de aforo. La puerta de la calle va al centro y la interior se corre a la izquierda, junto a la punta de la barra: el sonido no sale en línea recta a la calle y quien entra llega directo a la barra. Perchero para chaquetas y sombrillas.",
             "no": "No dejar ambas puertas abiertas en simultáneo con música después de las 9 p.m.",
             "ops": "Mitiga fuga de sonido (límite nocturno 60/55 dB, Res. 0627/2006) y controla aforo ≤ 85 personas para 1 sola salida (NSR-10 Tabla K.3.4-1)."
           },
@@ -2730,13 +2730,13 @@ window.BIM_DATA = {
             "h": 2.8,
             "kind": "bar_front",
             "kicker": "ÁREA GANADA AL REDUCIR ESCLUSA (+9,8 m²)",
-            "name": "Zona Mesas Frente Derecho (Ventanal Acústico)",
-            "short": "Mesas Ventanal Der.",
+            "name": "Bancas del Ventanal Derecho (6 Puestos)",
+            "short": "BANCAS VENTANAL",
             "area": "9,8 m²",
             "dims": "3,50 × 2,80 m",
-            "yes": "Banca baja y 3 mesas para parejas/grupos pequeños detrás de vidrio laminado acústico, conectadas al salón lounge.",
+            "yes": "Banca tapizada de 2,20 m contra el ventanal acústico con 2 mesas de 75 cm y 2 sillas al frente: 6 puestos para parejas y grupos pequeños. Paso libre de 1,30 m hacia la salida de emergencia de la esquina.",
             "no": "Sin parlantes apuntando hacia el vidrio frontal. La puerta de emergencia no se bloquea con mesas ni se cierra con llave en horario de atención.",
-            "ops": "Junto con el costado izquierdo recupera 19,6 m² productivos para clientes. Puerta de emergencia de 0,90 m con barra antipánico que abre hacia afuera, señalizada e iluminada (NSR-10 K.3.15)."
+            "ops": "Puerta de emergencia de 0,90 m con barra antipánico que abre hacia afuera, señalizada e iluminada (NSR-10 K.3.15)."
           },
           {
             "id": "b-bh",
@@ -2751,7 +2751,7 @@ window.BIM_DATA = {
             "short": "Baño Hombres Bar",
             "area": "5,3 m²",
             "dims": "2,10 × 2,50 m",
-            "yes": "2,10 m de ancho: 2 orinales antivandálicos con divisor de acero, 1 cabina con fluxómetro, lavamanos en concreto con pulsador temporizado y sifón central.",
+            "yes": "2,10 m de ancho: 2 orinales antivandálicos con divisor de acero, 1 cabina con fluxómetro y gancho, lavamanos en concreto con pulsador temporizado y sifón central.",
             "no": "Sin llaves giratorias ni espejos frágiles.",
             "ops": "Lavado rápido a manguera al cierre."
           },
@@ -2768,7 +2768,7 @@ window.BIM_DATA = {
             "short": "Baño Mujeres Bar",
             "area": "7,3 m²",
             "dims": "2,90 × 2,50 m",
-            "yes": "2,90 m de ancho: 2 cabinas reforzadas de 0,90 × 1,40 m con gancho para bolsos + circulación cómoda, lavamanos doble con pulsador y espejo retroiluminado anclado.",
+            "yes": "2,90 m de ancho: 2 cabinas reforzadas de 0,90 × 1,40 m con gancho para bolso y repisa para el trago, lavamanos doble con pulsador, espejo retroiluminado de cuerpo entero y luz cálida que favorece. Junto con el baño accesible (mixto) las mujeres tienen 3 sanitarios, para no hacer fila larga.",
             "no": "Sin dispensadores plásticos frágiles.",
             "ops": "Baño cómodo y bien iluminado que mejora la permanencia de grupos."
           },
