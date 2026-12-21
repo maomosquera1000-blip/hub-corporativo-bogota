@@ -23,63 +23,69 @@ window.BIM_DATA = {
     "botLabel": "FACHADA PRINCIPAL BOGOTÁ · 12,00 m FRENTE + 1,5 m ANTEJARDÍN",
     "levels": {
       "1": {
-        "title": "Nivel 1 · La Guarida Café + Lobby Boutique + Garaje Elegante 5,90 m (2 Cupos Reales + 20 Bicis y Duchas · 11 Espacios)",
-        "sub": "V14-RC Final: Recupera la fachada original con portón negro perforado (5,90 m) bien dimensionado · 2 cupos independientes a nivel sin duplicadores (1 PMR 3,50 m con franja libre 1,20 m + 1 SUV 2,40 m) · Techo 3,20 m que permite escalera U 2,50 × 4,60 m con evacuación directa al Lobby · Bicis y motos entran por la franja del garaje sin cruzar el Lobby",
-        "botSub": "3,90 m LA GUARIDA CAFÉ  |  2,20 m LOBBY → EVACUACIÓN  |  5,90 m GARAJE CUBIERTO (1 PMR + 1 SUV + 20 BICIS)",
+        "title": "Nivel 1 · La Guarida Café + Lobby Boutique + Garaje 5,90 m (2 Cupos) + 2 Motos, 8 Bicis y Cuarto de Basuras (12 Espacios)",
+        "sub": "Café con puerta propia a la calle · lobby con torniquetes y evacuación directa · garaje de 2 cupos independientes (1 PMR 3,50 m con franja libre de 1,20 m + 1 SUV 2,40 m) · por la franja del garaje entran motos, bicis, basuras y proveedores del rooftop sin cruzar el lobby ni el café · el administrador llega al patio técnico por el cuarto de bicis",
+        "botSub": "3,90 m LA GUARIDA CAFÉ  |  2,20 m LOBBY → EVACUACIÓN  |  5,90 m GARAJE (1 PMR + 1 SUV) · ATRÁS 2 MOTOS, 8 BICIS Y BASURAS",
         "walls": [
+          [
+            1.75,
+            0,
+            1.75,
+            4.6
+          ],
+          [
+            3,
+            0,
+            3,
+            6
+          ],
+          [
+            7.3,
+            0,
+            7.3,
+            6
+          ],
+          [
+            0,
+            6,
+            3.9,
+            6
+          ],
+          [
+            3.9,
+            6,
+            3.9,
+            11
+          ],
+          [
+            6.1,
+            6,
+            6.1,
+            11
+          ],
+          [
+            6.1,
+            6,
+            7.3,
+            6
+          ],
           [
             0,
             4.6,
+            9,
+            4.6
+          ],
+          [
+            7.3,
+            2.4,
             12,
-            4.6
-          ],
-          [
-            1.75,
-            0,
-            1.75,
-            4.6
-          ],
-          [
-            3,
-            0,
-            3,
-            6
-          ],
-          [
-            7.3,
-            0,
-            7.3,
-            6
+            2.4
           ],
           [
             9,
-            0,
+            2.4,
             9,
             4.6
-          ],
-          [
-            0,
-            6,
-            3.9,
-            6
-          ],
-          [
-            3.9,
-            6,
-            3.9,
-            11
-          ],
-          [
-            6.1,
-            6,
-            6.1,
-            11
-          ],
-          [
-            6.1,
-            6,
-            7.3,
-            6
           ]
         ],
         "doors": [
@@ -144,14 +150,14 @@ window.BIM_DATA = {
             "h"
           ],
           [
-            10.5,
-            4.6,
+            11.45,
+            2.4,
             "h"
           ],
           [
-            9,
-            2.3,
-            "v"
+            11.45,
+            0,
+            "h"
           ]
         ],
         "zones": [
@@ -214,13 +220,13 @@ window.BIM_DATA = {
             "kind": "trash_store",
             "tone": "core",
             "kicker": "NIVEL 1 · SERVICIO INDEPENDIENTE",
-            "name": "Cuarto Basuras Ventilado + Aseo",
-            "short": "Basuras + Aseo",
+            "name": "Cuarto de Basuras y Aseo del Café",
+            "short": "Basuras Café",
             "area": "5,8 m²",
             "dims": "1,25 × 4,60 m",
             "yes": "Cuarto de basuras y aseo con poceta, piso lavable con sifón, ventilación al patio y puerta de servicio al patio posterior.",
             "no": "Las basuras no cruzan por el baño.",
-            "ops": "El saque de residuos se realiza antes de apertura o al cierre (o hacia el garaje fuera de hora pico)."
+            "ops": "Exclusivo del café: sus bolsas salen por la puerta del café antes de abrir o al cerrar. La basura del edificio tiene su propio cuarto junto al garaje."
           },
           {
             "id": "e1-rec",
@@ -283,7 +289,7 @@ window.BIM_DATA = {
             "short": "Garaje 2 Cupos (5,9m)",
             "area": "29,5 m²",
             "dims": "5,90 × 5,00 m",
-            "yes": "Portón motorizado elegante en acero perforado negro mate a la calle, piso epóxico gris oscuro y techo plano de 3,20 m. Dos cupos amplios e independientes lado a lado: izquierda Cupo PMR reglamentario (3,50 × 5,00 m = carro + franja libre de 1,20 m para transferencia y paso de bicis/motos) y derecha Cupo estándar amplio (2,40 × 5,00 m) para SUV de HQ o clínica.",
+            "yes": "Portón motorizado elegante en acero perforado negro mate a la calle, piso epóxico gris oscuro y techo plano de 3,20 m. Dos cupos amplios e independientes lado a lado: izquierda Cupo PMR reglamentario (3,50 × 5,00 m = carro + franja libre de 1,20 m para transferencia y paso de motos, bicis, basuras y proveedores) y derecha Cupo estándar amplio (2,40 × 5,00 m) para SUV de HQ o clínica.",
             "no": "Sin duplicadores hidráulicos (permite techo normal de 3,20 m para que la escalera U quepa según norma) y sin carros bloqueados atrás.",
             "ops": "Comodidad privada para directivos y pacientes con movilidad reducida; ingreso directo al ascensor por puerta RFID sin salir a la calle."
           },
@@ -296,46 +302,64 @@ window.BIM_DATA = {
             "kind": "corridor",
             "tone": "core",
             "kicker": "NIVEL 1 · CONEXIÓN GARAJE → BICIS / DUCHAS / ASCENSOR",
-            "name": "Paso Interno Garaje a Bicicletas, Motos, Duchas y Ascensor",
-            "short": "Paso Garaje/Bicis",
+            "name": "Paso de Servicio: Garaje → Ascensor, Basuras, Motos y Bicis",
+            "short": "Paso de Servicio",
             "area": "6,6 m²",
             "dims": "4,70 × 1,40 m",
-            "yes": "Conecta directamente la franja libre de 1,20 m del garaje con la zona posterior de 20 bicicletas/4 motos, las 2 duchas ciclistas, el cargador EV en muro y la puerta RFID de acceso al ascensor.",
+            "yes": "Une la franja libre de 1,20 m del garaje con la puerta RFID del ascensor, el cuarto de basuras, las 2 motos y el cuarto de bicicletas.",
             "no": "Sin carros estacionados en esta franja de maniobra peatonal y de bicicletas.",
-            "ops": "Mantiene las bicicletas y motos completamente separadas del Lobby Boutique."
+            "ops": "Ruta de servicio del edificio: basuras, residuos de la clínica y proveedores del rooftop (barriles, hielo) entran y salen por aquí, nunca por el lobby ni el café."
+          },
+          {
+            "id": "e1-resid",
+            "x": 7.3,
+            "y": 2.4,
+            "w": 1.7,
+            "h": 2.2,
+            "kind": "trash_store",
+            "tone": "core",
+            "kicker": "NIVEL 1 · SERVICIO DEL EDIFICIO",
+            "name": "Cuarto de Basuras del Edificio + Residuos de la Clínica",
+            "short": "Basuras Edificio",
+            "yes": "Dos compartimentos con llave: reciclables y ordinarios de oficinas y rooftop, y una jaula aparte para los residuos biosanitarios de la clínica (almacenamiento central PGIRASA). Piso lavable con sifón, punto de agua y extracción mecánica a cubierta por el ducto.",
+            "no": "Nunca pasan por el café ni por el lobby: bajan por el ascensor en horario de servicio, cruzan el vestíbulo y el paso de servicio.",
+            "ops": "Recolección por el garaje: el carro de basuras sale por la franja de 1,20 m hasta la calle. Residuos de la clínica: bajan al cierre de la consulta; envases y canecas del rooftop: domingo por la mañana.",
+            "area": "3,7 m²",
+            "dims": "1,70 × 2,20 m"
+          },
+          {
+            "id": "e1-moto",
+            "x": 9,
+            "y": 2.4,
+            "w": 3,
+            "h": 2.2,
+            "kind": "parking_bikes",
+            "tone": "core",
+            "kicker": "NIVEL 1 · MOTOS",
+            "name": "Puesto de 2 Motos (abierto al paso de servicio)",
+            "short": "2 Motos",
+            "yes": "2 cupos de moto de 0,80 × 2,00 m, de frente al paso. Cada moto entra y sale en línea recta por la franja de 1,20 m del garaje, sin mover la otra ni ningún carro. A la derecha queda libre una franja de 1,10 m hacia el cuarto de bicicletas.",
+            "no": "Las motos entran empujadas y con el motor apagado (sin gases dentro del edificio).",
+            "ops": "Reja metálica perforada hacia el paso; el cargador EV de pared queda aquí.",
+            "area": "6,6 m²",
+            "dims": "3,00 × 2,20 m"
           },
           {
             "id": "e1-p2",
-            "x": 9,
-            "y": 0,
-            "w": 3,
-            "h": 4.6,
-            "kind": "parking_bikes",
-            "kicker": "NIVEL 1 · ZONA POSTERIOR BICICLETAS, MOTOS & EV",
-            "name": "Cuarto de 20 Bicicletas, 4 Motos & Cargador EV",
-            "short": "20 Bicis + 4 Motos",
-            "area": "13,8 m²",
-            "dims": "3,00 × 4,60 m",
-            "yes": "20 ganchos verticales en muro para bicicletas, 4 puestos alineados para motos, cargador EV de pared y acceso directo a las 2 duchas ciclistas con lockers.",
-            "no": "Sin automóviles atrás (acceso completamente libre y conducible).",
-            "ops": "Supera la cuota de bicicletas del POT Decreto 555 y resuelve estacionamiento de motos del equipo."
-          },
-          {
-            "id": "e1-duch",
             "x": 7.3,
             "y": 0,
-            "w": 1.7,
-            "h": 4.6,
-            "kind": "showers",
+            "w": 4.7,
+            "h": 2.4,
+            "kind": "parking_bikes",
             "tone": "core",
-            "kicker": "NIVEL 1 · BIENESTAR CICLISTAS",
-            "name": "Duchas Ciclistas (2) + Lockers",
-            "short": "Duchas + Lockers",
-            "area": "7,8 m²",
-            "dims": "1,70 × 4,60 m",
-            "yes": "2 duchas en fila con piso antideslizante R11, banca de cambio y 10 lockers ventilados; acceso desde el garaje/bicicletas.",
-            "no": "Sardinel impermeable hacia la zona de bicicletas.",
-            "ops": "Inicio de la columna sanitaria B (x 7,3–9,0 m), alineada hasta el Nivel 5."
+            "kicker": "NIVEL 1 · BICICLETAS",
+            "name": "Cuarto de 8 Bicicletas + Salida al Patio Técnico",
+            "short": "8 Bicis",
+            "yes": "8 ganchos verticales contra el muro del patio (salen 1,20 m) y un pasillo libre de 1,20 m por delante para descolgarlas. Ventana al patio y puerta de servicio al patio técnico (tanque e hidroneumático) para el administrador, sin pasar por el café.",
+            "no": "Sin carros ni motos adentro: se llega por la franja libre junto a las motos.",
+            "ops": "Las duchas para ciclistas se eliminaron para que cupieran el cuarto de basuras y las motos; el baño ejecutivo del P4 tiene ducha.",
+            "area": "11,3 m²",
+            "dims": "4,70 × 2,40 m"
           }
         ]
       },
@@ -553,7 +577,7 @@ window.BIM_DATA = {
             "dims": "1,25 × 4,60 m",
             "yes": "Poceta de aseo adelante y, al fondo, canecas roja/verde/negra con guardián de cortopunzantes, piso lavable con sifón y ventilación al patio.",
             "no": "Las bolsas solo cruzan la espera cerradas y fuera de horario de consulta (ruta y horario fijados en el plan de residuos).",
-            "ops": "Bajan por el ascensor al cierre; recolección por gestor autorizado."
+            "ops": "Al cierre de la consulta bajan por el ascensor al cuarto central del P1 (junto al garaje), sin pasar por el lobby ni el café; de ahí los recoge el gestor autorizado."
           },
           {
             "id": "e2-bh",
