@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Plan Maestro V15 — Holding Bogotá &amp; Neiva (4 Proyectos + Seguridad 2026)</title>
+  <title>Plan Maestro V16 — Holding Bogotá &amp; Neiva (4 Proyectos + Seguridad 2026)</title>
   <meta name="description" content="Anteproyecto arquitectónico, normativo y financiero para cuatro iniciativas en Bogotá y Neiva: Edificio Corporativo + La Guarida Café, Fundación Pasos Futuros, Bares La Guarida y Edificio Casa-Renta 4P (La Guarida Café + 3 Apartaestudios + 2 Apartamentos + Tu Casa)." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/" />
-  <meta property="og:title" content="Plan Maestro V15 — Ecosistema La Guarida, Fundación Pasos Futuros &amp; Edificio Casa-Renta 4P" />
-  <meta property="og:description" content="Anteproyecto técnico V15 (145 espacios CAD + 34 imágenes): Edificio Corporativo 5P · Fundación Pasos Futuros · Bares La Guarida · Edificio Casa-Renta 4P (Café + 3 Apartaestudios + 2 Aptos + Tu Casa) + Modelo Vigilancia 2026." />
+  <meta property="og:title" content="Plan Maestro V16 — Ecosistema La Guarida, Fundación Pasos Futuros &amp; Edificio Casa-Renta 4P" />
+  <meta property="og:description" content="Anteproyecto técnico V16 (140 espacios CAD + 35 imágenes): Edificio Corporativo 5P · Fundación Pasos Futuros · Bares La Guarida · Edificio Casa-Renta 4P (Café + 3 Apartaestudios + 2 Aptos + Tu Casa) + Modelo Vigilancia 2026." />
   <meta property="og:image" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/assets/p1_01_fachada.jpg?v=16" />
   <style>
     :root {
@@ -96,7 +96,7 @@
     .tabs {
       display: flex;
       align-items: stretch;
-      justify-content: center;
+      justify-content: safe center;
       flex: 1;
       min-width: 0;
       gap: 2px;
@@ -314,7 +314,7 @@
     /* Photo Grids (2-col & 3-col editorial) */
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
-    .grid-spec { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: start; }
+    .grid-spec { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 36px; align-items: start; }
 
     /* Monochrome Architectural CAD Plan Container */
     .plan-toolbar {
@@ -532,12 +532,12 @@
     }
 
     @media (max-width: 980px) {
-      .cover-grid, .sec-header, .cinema-grid, .grid-2, .grid-spec, .list-cols { grid-template-columns: 1fr; }
-      .index-strip, .grid-3 { grid-template-columns: 1fr; }
+      .cover-grid, .sec-header, .cinema-grid, .grid-2, .grid-spec, .list-cols { grid-template-columns: minmax(0, 1fr); }
+      .index-strip, .grid-3 { grid-template-columns: minmax(0, 1fr); }
       .swatch-grid { grid-template-columns: repeat(2, 1fr); }
       .lvl-btn { border-right: none; border-bottom: 1px solid var(--rule); flex: 1 1 48%; }
     }
-    @media (max-width: 820px) {
+    @media (max-width: 1180px) {
       .masthead-in {
         flex-wrap: wrap;
         gap: 4px 12px;
@@ -601,13 +601,13 @@
       <div class="wrap">
         <div class="cover-grid">
           <div>
-            <div class="micro">Dossier Técnico de Anteproyecto · Edición V15 · Planos CAD + 34 Imágenes Arquitectónicas</div>
+            <div class="micro">Dossier Técnico de Anteproyecto · Edición V16 · Planos CAD + 35 Imágenes Arquitectónicas</div>
             <h1>Arquitectura, Interiorismo y Marca para tu Holding</h1>
             <p class="cover-lead">
               Cuatro proyectos integrados bajo una familia de marca hospitalaria (<strong>La Guarida Café · La Guarida Bar · La Guarida Rooftop</strong>), la <strong>Fundación Pasos Futuros</strong> y el <strong>Edificio Casa-Renta 4P</strong> (La Guarida Café y garaje en P1 + 3 apartamentos en arriendo en P2–P3 + tu casa con terraza en P4). <em>Nota: anteproyecto de referencia; uso de suelo (SINUPOT), estructura (NSR-10), habilitación (Res. 3100/2019) y marca (SIC) requieren validación profesional antes de ofertar o construir.</em>
             </p>
             <div class="cover-actions">
-              <a href="#video" class="btn-solid">Ver Recorrido HD (V15)</a>
+              <a href="#video" class="btn-solid">Ver Recorrido HD (V16)</a>
               <button class="btn-ghost-dark" onclick="switchTab('edificio')">Abrir 01 · Edificio + La Guarida Café</button>
             </div>
           </div>
@@ -628,10 +628,10 @@
             <p>Nivel 1 <strong>La Guarida Café</strong> (3,90 m) + <strong>Lobby Boutique</strong> (2,20 m) + <strong>Garaje Cubierto 5,90 m</strong> (1 PMR + 1 SUV + 2 motos y 8 bicis); Nivel 2 Clínica Res. 3100/2019; Nivel 3 Coworking 24p + Sala P3 + 4 Cabinas; Nivel 4 3 Oficinas + HQ + Gran Sala; Nivel 5 <strong>La Guarida Rooftop</strong>.</p>
           </div>
           <div class="index-col" onclick="switchTab('fundacion')">
-            <div class="micro">PROYECTO 02 · BOSA / SUR DE BOGOTÁ</div>
+            <div class="micro">PROYECTO 02 · NEIVA (HUILA) · SEDE 1</div>
             <h3>Fundación Pasos Futuros</h3>
-            <div class="price">Meta ≤ $900M COP ($895M Fase 1 con plataforma PMR)</div>
-            <p><strong>Piso 1 completo de rehabilitación</strong> para niños (con acudiente), jóvenes y adultos · 1ra cita gratis · IPS Res. 3100/2019. Una <strong>recepción única para los 2 pisos</strong>, <strong>La Guarida Café Interno</strong> al fondo de la espera (no se ve desde la calle) y <strong>2 torniquetes</strong> (terapias / subida al P2); 2 carros en fila y motos/bicis de empleados. <strong>P2:</strong> Aula SENA, Aula de Cursos, sala de estudio y oficinas privadas.</p>
+            <div class="price">Meta ≤ $900M COP ($895M Fase 1 · casa de un piso)</div>
+            <p><strong>Casa de un piso en Neiva</strong>, todo a nivel: <strong>ala de rehabilitación</strong> para niños (con acudiente), jóvenes y adultos · 1ra cita gratis · IPS Res. 3100/2019, y <strong>ala de formación</strong> con Aula SENA, Aula de Cursos y sala de estudio. Una <strong>recepción única</strong>, <strong>La Guarida Café Interno</strong> al fondo de la espera (no se ve desde la calle) y <strong>2 torniquetes</strong> (terapias / formación); aire acondicionado, patio con sombra, oficinas privadas, 2 carros lado a lado y motos/bicis de empleados. Luego se replica en otras ciudades.</p>
           </div>
           <div class="index-col" onclick="switchTab('bares')">
             <div class="micro">PROYECTO 03 · BOGOTÁ &amp; NEIVA</div>
@@ -654,24 +654,24 @@
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <div class="micro">00 / RECORRIDO AUDIOVISUAL HD · EDICIÓN V15</div>
+            <div class="micro">00 / RECORRIDO AUDIOVISUAL HD · EDICIÓN V16</div>
             <h2>Presentación Visual de los 3 Proyectos</h2>
           </div>
           <div>
-            <p>Recorrido HD con las <strong>21 fotografías arquitectónicas a altura de persona (V15)</strong> de los proyectos 01 a 03, alineadas con sus plantas CAD: fachada con <strong>La Guarida Café</strong>, Lobby Boutique, Garaje 5,90 m, Clínica Res. 3100/2019, Coworking, Oficinas, Rooftop, Fundación Pasos Futuros (recepción única y 2 torniquetes) y Bar La Guarida. Las 11 imágenes del Proyecto 04 están en su pestaña.</p>
+            <p>Recorrido HD con las <strong>21 fotografías arquitectónicas a altura de persona (V16)</strong> de los proyectos 01 a 03, alineadas con sus plantas CAD: fachada con <strong>La Guarida Café</strong>, Lobby Boutique, Garaje 5,90 m, Clínica Res. 3100/2019, Coworking, Oficinas, Rooftop, Fundación Pasos Futuros (recepción única y 2 torniquetes) y Bar La Guarida. Las 11 imágenes del Proyecto 04 están en su pestaña.</p>
             <div style="margin-top:14px;">
-              <a href="assets/recorrido_arquitectonico.mp4?v=16" download="Plan_Maestro_Holding_V15.mp4" class="btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.4);">Descargar Video MP4 HD (V14)</a>
+              <a href="assets/recorrido_arquitectonico.mp4?v=17" download="Plan_Maestro_Holding_V16.mp4" class="btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.4);">Descargar Video MP4 HD (V16)</a>
             </div>
           </div>
         </div>
 
         <div class="cinema-grid">
           <video id="master-video" controls playsinline preload="none" poster="assets/p1_01_fachada.jpg?v=16">
-            <source src="assets/recorrido_arquitectonico.mp4?v=16" type="video/mp4" />
+            <source src="assets/recorrido_arquitectonico.mp4?v=17" type="video/mp4" />
             Tu navegador no soporta video HTML5.
           </video>
           <div>
-            <div class="micro" style="margin-bottom:10px;">Índice de Escenas (21 Fotografías V15 · 57 seg)</div>
+            <div class="micro" style="margin-bottom:10px;">Índice de Escenas (21 Fotografías V16 · 57 seg)</div>
             <div class="chap-list" id="video-chapters">
               <button class="chap-row active" data-t="0"><span>01 · Fachada 12 m · La Guarida Café + Garaje 5,90 m</span><span class="mono">0:00</span></button>
               <button class="chap-row" data-t="2.6"><span>01.A · Lobby Boutique &amp; La Guarida Café</span><span class="mono">0:03</span></button>
@@ -698,7 +698,7 @@
             <div class="micro">00 / ÍNDICE DE PROYECTOS</div>
             <h2>Explora cada expediente completo</h2>
           </div>
-          <p>Cada proyecto integra sus planos arquitectónicos interactivos a escala (V14, 115 recintos verificados en 12 plantas) con medidas exactas, ficha de qué va y qué no va por ambiente, fotografía arquitectónica V14, normativa colombiana y presupuesto.</p>
+          <p>Cada proyecto integra sus planos arquitectónicos interactivos a escala (V16, 140 espacios verificados en 11 plantas) con medidas exactas, ficha de qué va y qué no va por ambiente, fotografía arquitectónica V16, normativa colombiana y presupuesto.</p>
         </div>
 
         <div class="grid-2">
@@ -712,16 +712,16 @@
           </div>
           <div>
             <figure class="figure" style="margin-bottom:16px;">
-              <img src="assets/p2_01_fachada_fundacion.jpg?v=16" alt="Fachada Fundación Pasos Futuros en Bosa" class="figure-img" loading="lazy" onclick="switchTab('fundacion')" style="cursor:pointer;" />
-              <figcaption><span><strong>02 · FUNDACIÓN PASOS FUTUROS</strong></span><span class="mono">2 NIVELES · 32 ESPACIOS</span></figcaption>
+              <img src="assets/p2_01_fachada_neiva.jpg?v=16" alt="Fachada Fundación Pasos Futuros en Neiva, casa de un piso" class="figure-img" loading="lazy" onclick="switchTab('fundacion')" style="cursor:pointer;" />
+              <figcaption><span><strong>02 · FUNDACIÓN PASOS FUTUROS</strong></span><span class="mono">1 PISO · 27 ESPACIOS · NEIVA</span></figcaption>
             </figure>
-            <p class="muted" style="font-size:13.5px; margin:0 0 14px;">Casa en Bosa/Sur ($895M Fase 1): P1 completo de rehabilitación para niños, jóvenes y adultos (IPS Res. 3100/2019), recepción única con 2 torniquetes y <strong>La Guarida Café Interno</strong> (no se ve desde la calle) + <strong>Aula SENA, Aula de Cursos con 12 PCs, sala de estudio y oficinas privadas</strong> en P2.</p>
+            <p class="muted" style="font-size:13.5px; margin:0 0 14px;">Casa de un piso en Neiva ($895M Fase 1): ala de rehabilitación para niños, jóvenes y adultos (IPS Res. 3100/2019), recepción única con 2 torniquetes y <strong>La Guarida Café Interno</strong> (no se ve desde la calle) + <strong>ala de formación con Aula SENA, Aula de Cursos con 12 PCs y sala de estudio</strong>, oficinas privadas y patio con sombra. Sin escaleras ni plataforma.</p>
             <button class="btn-outline" onclick="switchTab('fundacion')">Abrir Expediente 02 →</button>
           </div>
           <div>
             <figure class="figure" style="margin-bottom:16px;">
               <img src="assets/p3_01_bar_interior.jpg?v=15" alt="Interior cómodo del Bar La Guarida: barra con butacos de espaldar, mesas de 75 cm y reservados con banca" class="figure-img" loading="lazy" onclick="switchTab('bares')" style="cursor:pointer;" />
-              <figcaption><span><strong>03 · BARES LA GUARIDA</strong></span><span class="mono">PROTOTIPO 140 M² · 11 ZONAS</span></figcaption>
+              <figcaption><span><strong>03 · BARES LA GUARIDA</strong></span><span class="mono">PROTOTIPO 140 M² · 13 ESPACIOS</span></figcaption>
             </figure>
             <p class="muted" style="font-size:13.5px; margin:0 0 14px;">Identidad visual replicable en Bogotá y Neiva: Keg Room tras barra Bavaria, 3 baños amplios al salón, 5 pantallas deportes 360°, cabina DJ modular ocultable, esclusa acústica compacta (8,4 m², Res. 0627/2006) y bancas verde botella D30.</p>
             <button class="btn-outline" onclick="switchTab('bares')">Abrir Expediente 03 →</button>
@@ -747,27 +747,27 @@
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <div class="micro">EXPEDIENTE 01 · BOGOTÁ SECTOR COMERCIAL-MIXTO · EDICIÓN V14</div>
+            <div class="micro">EXPEDIENTE 01 · BOGOTÁ SECTOR COMERCIAL-MIXTO · EDICIÓN V16</div>
             <h2>Edificio Corporativo, Centro Médico &amp; La Guarida Café</h2>
           </div>
           <p>
-            Lote tipo de <strong>12,00 × 16,00 m (192 m²)</strong> en sector comercial-mixto de Bogotá (<strong>Galerías, San Felipe, Barrios Unidos — Alcázares / San Fernando — o Cedritos/Santa Bárbara Occ.</strong>; Teusaquillo, La Soledad y Palermo quedan descartados para obra nueva por ser Sector de Interés Urbanístico con PEMP). Huella construida de <strong>12,00 × 11,00 m (132 m²/piso → 528 m² cubiertos + 110 m² Rooftop)</strong>, sin sótano excavado. Consulta en la pestaña <strong>04 · Presupuestos &amp; ROI</strong> el comparativo realista 2026 entre <strong>Remodelación Integral</strong>, <strong>Obra Progresiva (3 pisos)</strong> y <strong>Obra Nueva (4 pisos)</strong> incluyendo imprevistos y costo financiero.
+            Lote tipo de <strong>12,00 × 16,00 m (192 m²)</strong> en sector comercial-mixto de Bogotá (<strong>Galerías, San Felipe, Barrios Unidos — Alcázares / San Fernando — o Cedritos/Santa Bárbara Occ.</strong>; Teusaquillo, La Soledad y Palermo quedan descartados para obra nueva por ser Sector de Interés Urbanístico con PEMP). Huella construida de <strong>12,00 × 11,00 m (132 m²/piso → 528 m² cubiertos + 110 m² Rooftop)</strong>, sin sótano excavado. Consulta en la pestaña <strong>05 · Finanzas &amp; Seguridad</strong> el comparativo realista 2026 entre <strong>Remodelación Integral</strong>, <strong>Obra Progresiva (3 pisos)</strong> y <strong>Obra Nueva (4 pisos)</strong> incluyendo imprevistos y costo financiero.
           </p>
         </div>
 
-        <!-- FORENSIC ALIGNMENT AUDIT: CAD V14 VS 21 EYE-LEVEL ARCHDAILY PHOTOGRAPHS -->
+        <!-- FORENSIC ALIGNMENT AUDIT: CAD V16 VS 21 EYE-LEVEL ARCHDAILY PHOTOGRAPHS -->
         <div class="cad-sheet" style="margin-bottom:44px; border-left:4px solid var(--forest);">
           <div class="cad-header">
             <div>
-              <div class="micro" style="color:var(--forest);">01.0 / AUDITORÍA DE COHERENCIA: PLANOS CAD V14 ↔ 21 FOTOGRAFÍAS ARQUITECTÓNICAS</div>
-              <h3 style="font-size:22px; margin-top:4px;">Verificación de Correspondencia Espacio por Espacio (8 Plantas · 86 Recintos)</h3>
+              <div class="micro" style="color:var(--forest);">01.0 / AUDITORÍA DE COHERENCIA: PLANOS CAD V16 ↔ 21 FOTOGRAFÍAS ARQUITECTÓNICAS</div>
+              <h3 style="font-size:22px; margin-top:4px;">Verificación de Correspondencia Espacio por Espacio (7 Plantas · 90 Espacios)</h3>
             </div>
             <span class="micro">FOTOGRAFÍA EDITORIAL A ALTURA DE PERSONA (1,60 M)</span>
           </div>
           <div class="tbl-wrap">
             <table style="font-size:12.5px;">
               <thead>
-                <tr><th style="width:185px;">Nivel / Proyecto</th><th>Alineación verificada entre plano CAD y fotografías V14</th><th>Validación externa requerida</th></tr>
+                <tr><th style="width:185px;">Nivel / Proyecto</th><th>Alineación verificada entre plano CAD y fotografías V16</th><th>Validación externa requerida</th></tr>
               </thead>
               <tbody>
                 <tr><td><strong>Nivel 1 · Fachada, Café, Lobby y Garaje (<code>FIG. 01–04</code>)</strong></td><td>Frente original conservado con aviso <strong>LA GUARIDA CAFÉ</strong> (3,90 m), <strong>Lobby Boutique</strong> (2,20 m: directorio en nogal a izquierda, counter piedra oscura a derecha, salida directa de escalera y ascensor) y <strong>Garaje Cubierto 5,90 m</strong> (1 PMR + franja 1,20 m + 1 SUV; atrás 2 motos, 8 bicis y cuarto de basuras del edificio; techo 3,20 m sin duplicadores).</td><td class="mono">SINUPOT · NSR-10 · Rebaje andén</td></tr>
@@ -775,7 +775,7 @@
                 <tr><td><strong>Nivel 3 · Coworking, Sala P3 y Baño PMR (<code>FIG. 07–09</code>)</strong></td><td>Open Coworking de 24 puestos, 4 cabinas (2 Zoom + 2 PC) contra muro derecho, Sala P3 al patio (6–8p + mesón auxiliar + TV 75") y Baño PMR NTC 6047 con giro libre Ø 1,50 m.</td><td class="mono">Planos constructivos / RETIE</td></tr>
                 <tr><td><strong>Nivel 4 · 3 Oficinas + HQ + Gran Sala (<code>FIG. 10–11</code>)</strong></td><td>3 oficinas arrendables + Nuestra HQ (13,2 m² c/u) con vista frontal a la calle/cerros y Gran Sala (10–12p + TV 85") al patio verde.</td><td class="mono">Planos constructivos / Acústica</td></tr>
                 <tr><td><strong>Nivel 5 · La Guarida Rooftop (<code>FIG. 12</code>)</strong></td><td>Escalera cerrada con puerta de salida verde visible llegando a cubierta, ascensor, pérgola fija, sofás verde botella, fuego de bioetanol, jardinera 1 m + vidrio laminado 2,10 m y 5 sanitarios (aforo ≤ 75).</td><td class="mono">Estructural + Bomberos (K.3.15)</td></tr>
-                <tr><td><strong>Fundación Pasos Futuros (<code>FIG. 13–18</code>)</strong></td><td>Fachada con vidrio esmerilado y entrada única, reja de motos/bicis y garaje de 2 carros en fila; recepción única para los 2 pisos, café interno al fondo (no se ve desde la calle) y 2 torniquetes; P1 completo de rehabilitación (niños, jóvenes y adultos) y P2 con 2 aulas, sala de estudio y oficinas privadas.</td><td class="mono">Vulnerabilidad sísmica NSR-10</td></tr>
+                <tr><td><strong>Fundación Pasos Futuros (<code>FIG. 13–18 y 35</code>)</strong></td><td>Casa de un piso en Neiva: fachada con vidrio esmerilado y entrada única, garaje de 2 carros lado a lado y reja de motos/bicis; una sola recepción, café interno detrás de la espera (no se ve desde la calle) y 2 torniquetes: ala de rehabilitación (niños, jóvenes y adultos) a la izquierda y ala de formación a la derecha (2 aulas y sala de estudio), con oficinas privadas al fondo y patio con sombra</td><td class="mono">Vulnerabilidad sísmica NSR-10</td></tr>
                 <tr><td><strong>Bar La Guarida (<code>FIG. 19–21</code>)</strong></td><td>Barra de 6,0 m con 8 butacos de espaldar, cocineta fría de tapas, todas las mesas a 75 cm con sillas tapizadas, 3 reservados, pista de ≈ 13 m² jue–sáb desde las 9 p.m. frente a la cabina DJ, esclusa compacta (8,4 m²) y 3 baños (Hombres, Mujeres y PMR) al salón.</td><td class="mono">SINUPOT · SIC · Res. 0627/2006</td></tr>
               </tbody>
             </table>
@@ -784,7 +784,7 @@
 
         <!-- DEDICATED INTERIOR PHOTOGRAPH GALLERY -->
         <div style="margin-bottom:44px;">
-          <div class="micro" style="margin-bottom:14px;">Galería Fotográfica Arquitectónica V14 (12 Vistas del Edificio — clic en cualquier foto para ampliar)</div>
+          <div class="micro" style="margin-bottom:14px;">Galería Fotográfica Arquitectónica V16 (12 Vistas del Edificio — clic en cualquier foto para ampliar)</div>
           <div class="grid-2" id="edif-gallery"></div>
         </div>
       </div>
@@ -795,10 +795,10 @@
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <div class="micro">01.1 / PLANIMETRÍA ARQUITECTÓNICA A ESCALA (V14)</div>
+            <div class="micro">01.1 / PLANIMETRÍA ARQUITECTÓNICA A ESCALA (V16)</div>
             <h2>Diseño Interno Completo Piso por Piso</h2>
           </div>
-          <p>Selecciona un nivel y haz clic en cualquier recinto del plano para consultar su esquema ampliado 1:25, fotografía arquitectónica V14, medidas exactas, <strong>qué va adentro</strong>, <strong>qué NO debe ir</strong> y cómo opera.</p>
+          <p>Selecciona un nivel y haz clic en cualquier recinto del plano para consultar su esquema ampliado 1:25, fotografía arquitectónica V16, medidas exactas, <strong>qué va adentro</strong>, <strong>qué NO debe ir</strong> y cómo opera.</p>
         </div>
 
         <div class="plan-toolbar" id="edif-level-bar">
@@ -978,13 +978,13 @@
         <!-- TECHNICAL NOTE: LEVEL 1 COVERED GARAGE 5.90 m WITHOUT STACKERS -->
         <details class="cad-sheet" style="margin-top:36px;">
           <summary style="cursor:pointer; font-family:var(--serif); font-size:19px; color:var(--ink); list-style:none;">
-            <span class="micro" style="color:var(--accent); display:block; margin-bottom:4px;">NOTA DE INGENIERÍA (DECISIÓN FINAL V14 · CLIC PARA DESPLEGAR)</span>
+            <span class="micro" style="color:var(--accent); display:block; margin-bottom:4px;">NOTA DE INGENIERÍA (DECISIÓN FINAL V16 · CLIC PARA DESPLEGAR)</span>
             Cómo resolvimos el Garaje Cubierto 5,90 m sin sacrificar la escalera NSR-10 ni la fachada original ▾
           </summary>
           <div style="margin-top:16px; padding-top:14px; border-top:1px solid var(--rule); font-size:13.5px; color:var(--ink-2);">
             <p style="margin:0 0 10px;"><strong>1. Adiós duplicadores hidráulicos (techo limpio a 3,20 m):</strong> Al eliminar los elevadores de carros, el primer piso mantiene 3,20 m de altura libre y la <strong>escalera en U de 2,50 × 4,60 m</strong> cabe exactamente dentro del núcleo vertical con descansos reglamentarios y evacuación directa al Lobby (sin cruzar el café).</p>
             <p style="margin:0 0 10px;"><strong>2. Dos cupos reales e independientes en 5,90 × 5,00 m:</strong> Izquierda <strong>1 cupo PMR de 3,50 m</strong> (2,30 m vehículo + 1,20 m franja amarilla de transferencia que sirve además como carril seguro hacia atrás) + derecha <strong>1 cupo SUV de 2,40 m</strong>. Ningún carro bloquea a otro. Por la franja entran también las 2 motos y las 8 bicis del fondo, la basura del edificio y los proveedores del rooftop, que llegan al ascensor por una puerta RFID sin pasar por el lobby ni el café.</p>
-            <p style="margin:0;"><strong>3. Alternativa comercial en el simulador:</strong> Dado que el POT (Decreto 555) no obliga cupos de carro en edificios de esta escala, en la pestaña <strong>04 · Presupuestos &amp; ROI</strong> puedes comparar este Garaje Cubierto contra la alternativa opcional de convertir el frente derecho en <em>Local 2 arrendable (+$3,5M/mes)</em>.</p>
+            <p style="margin:0;"><strong>3. Alternativa comercial en el simulador:</strong> Dado que el POT (Decreto 555) no obliga cupos de carro en edificios de esta escala, en la pestaña <strong>05 · Finanzas &amp; Seguridad</strong> puedes comparar este Garaje Cubierto contra la alternativa opcional de convertir el frente derecho en <em>Local 2 arrendable (+$3,5M/mes)</em>.</p>
           </div>
         </details>
 
@@ -1057,50 +1057,54 @@
   </main>
 
   <!-- ======================================================================= -->
-  <!-- VIEW 02: SEDE FUNDACIÓN (BOSA / SUR · TOPE ≤ $800M - $900M)             -->
+  <!-- VIEW 02: SEDE FUNDACIÓN (NEIVA · CASA DE UN PISO · TOPE ≤ $900M)             -->
   <!-- ======================================================================= -->
   <main id="view-fundacion" class="view-panel">
     <section class="band">
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <div class="micro">EXPEDIENTE 02 · BOSA / SUR DE BOGOTÁ · META ≤ $900M · EDICIÓN V15</div>
+            <div class="micro">EXPEDIENTE 02 · NEIVA (HUILA) · SEDE 1 · META ≤ $900M · EDICIÓN V16</div>
             <h2>Fundación Pasos Futuros — Rehabilitación para Niños, Jóvenes y Adultos, Café Interno &amp; Formación SENA</h2>
           </div>
           <p>
-            Adecuación de casa amplia de 2 pisos en Bosa/Sur (lote tipo <strong>12 × 22 m = 264 m²</strong>, <strong>$895M Fase 1 operativa</strong> dentro del tope de $900M con plataforma elevadora PMR incluida; equipamiento complementario Fase 2 vía donación RTE). <strong>Piso 1 (planta plana, habilitable IPS Res. 3100/2019):</strong> todo el piso es <strong>centro de rehabilitación para niños (siempre con acudiente), jóvenes y adultos</strong> (1ra cita gratis): 2 salas de rehabilitación al patio, 2 consultorios, 2 baños accesibles, depósito del Banco de Ayudas, cuarto de aseo y cuarto de residuos separados. Adelante: una <strong>recepción única que atiende los 2 pisos</strong>, la sala de espera y, al fondo de esa zona común, <strong>La Guarida Café Interno</strong> (solo café, bebidas sin alcohol, snacks y copias; sin vitrina, puerta ni letrero a la calle). Luego <strong>2 torniquetes</strong>: el derecho entra a terapias y el izquierdo sube al piso 2. Sin bahía de ambulancia (no hay urgencias): <strong>garaje de 2 carros en fila</strong> + <strong>2 motos y 4 bicis de empleados</strong> con reja propia. <strong>Piso 2 (escalera o plataforma PMR):</strong> Aula SENA (20 puestos), Aula de Cursos con 12 PCs, <strong>mini biblioteca / sala de estudio</strong> y una <strong>zona privada con lector</strong> para la dirección, la coordinación del piso y el aseo. Baños separados de mujeres y hombres + uno accesible.
+            Adecuación de una <strong>casa amplia de un solo piso en Neiva</strong> (lote tipo <strong>18 × 28,5 m ≈ 513 m²</strong>: casa de 18 × 23,5 m + patio con sombra de 18 × 5 m al fondo; <strong>$895M Fase 1 operativa</strong> dentro del tope de $900M; equipamiento complementario Fase 2 vía donación RTE). Neiva es la <strong>sede 1</strong>: allá también va el bar La Guarida, así que se puede supervisar de cerca; cuando muestre resultados medidos (personas atendidas, jóvenes empleados, cursos terminados) se replica en Bogotá u otro municipio del Huila. <strong>Todo a nivel, sin escaleras ni plataforma.</strong> Entrada → <strong>recepción única</strong> y sala de espera → al fondo de esa zona común, <strong>La Guarida Café Interno</strong> (solo café, bebidas sin alcohol, snacks y copias; sin vitrina, puerta ni letrero a la calle) → <strong>2 torniquetes</strong>. El izquierdo entra al <strong>ala de rehabilitación para niños (siempre con acudiente), jóvenes y adultos</strong> (IPS Res. 3100/2019, 1ra cita gratis): 2 salas, 2 consultorios, 2 baños accesibles, depósito del Banco de Ayudas, aseo y residuos separados. El derecho entra al <strong>ala de formación</strong>: Aula SENA (20 puestos), Aula de Cursos con 12 PCs, <strong>mini biblioteca / sala de estudio</strong> y baños de estudiantes; al fondo, una <strong>zona privada con lector</strong> para la dirección y la coordinación. Por el calor: <strong>aire acondicionado inverter</strong> en salas, consultorios, aulas, oficinas y espera, <strong>claraboyas tubulares</strong> (luz sin calor), cubierta termoacústica y ventiladores en los corredores. Sin bahía de ambulancia (no hay urgencias): <strong>garaje de 2 carros lado a lado</strong> + <strong>2 motos y 4 bicis de empleados</strong> con reja propia.
           </p>
         </div>
 
-        <!-- 6 FOUNDATION V14 ARCHDAILY PHOTOGRAPHS -->
+        <!-- 6 FOUNDATION V16 ARCHDAILY PHOTOGRAPHS -->
         <div class="grid-3" style="margin-bottom:24px;">
           <figure class="figure">
-            <img src="assets/p2_01_fachada_fundacion.jpg?v=16" alt="Fachada Fundación Pasos Futuros en Bosa" class="figure-img" loading="lazy" onclick="openLB(12)" />
-            <figcaption><span><strong>FIG. 13</strong> — Fachada <strong>Fundación Pasos Futuros</strong> (Bosa): vidrio esmerilado, entrada única a nivel, reja de motos y bicis y garaje de 2 carros en fila.</span><span class="mono">AMPLIAR</span></figcaption>
+            <img src="assets/p2_01_fachada_neiva.jpg?v=16" alt="Fachada Fundación Pasos Futuros en Neiva, casa de un piso" class="figure-img" loading="lazy" onclick="openLB(12)" />
+            <figcaption><span><strong>FIG. 13</strong> — Fachada <strong>Fundación Pasos Futuros</strong> (Neiva): casa de un piso con alero, garaje de 2 carros, entrada única a nivel con vidrio esmerilado y reja de motos y bicis.</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
           <figure class="figure">
-            <img src="assets/p2_p1_espera.jpg?v=15" alt="Recepción única, sala de espera y 2 torniquetes de la Fundación" class="figure-img" loading="lazy" onclick="openLB(13)" />
-            <figcaption><span><strong>FIG. 14</strong> — Piso 1: Recepción, sala de espera y <strong>2 torniquetes</strong>: uno a terapias y otro a la subida al piso 2.</span><span class="mono">AMPLIAR</span></figcaption>
+            <img src="assets/p2_p1_espera_neiva.jpg?v=16" alt="Recepción única, sala de espera y 2 torniquetes de la Fundación" class="figure-img" loading="lazy" onclick="openLB(13)" />
+            <figcaption><span><strong>FIG. 14</strong> — Recepción, sala de espera y <strong>2 torniquetes</strong>: uno al ala de rehabilitación y otro al ala de formación.</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
           <figure class="figure">
             <img src="assets/p2_p1_planta3d.jpg?v=15" alt="Corredor de 1,50 m del centro de rehabilitación" class="figure-img" loading="lazy" onclick="openLB(14)" />
-            <figcaption><span><strong>FIG. 15</strong> — Piso 1: <strong>corredor de 1,50 m</strong> del centro de rehabilitación, con pasamanos, puertas con visor y salida al patio.</span><span class="mono">AMPLIAR</span></figcaption>
+            <figcaption><span><strong>FIG. 15</strong> — <strong>Corredor de 1,50 m</strong> del centro de rehabilitación, con pasamanos, puertas con visor y salida al patio.</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
         </div>
         <div class="grid-3" style="margin-bottom:24px;">
           <figure class="figure">
             <img src="assets/p2_03_rehabilitacion_gym.jpg?v=14" alt="Sala de rehabilitación física terapéutica multi-etaria" class="figure-img" loading="lazy" onclick="openLB(15)" />
-            <figcaption><span><strong>FIG. 16</strong> — Piso 1: Rehabilitación Física Multi-Etaria (planta plana con acompañante, barras paralelas y salida al patio EPDM de 48 m²).</span><span class="mono">AMPLIAR</span></figcaption>
+            <figcaption><span><strong>FIG. 16</strong> — Sala de rehabilitación infantil (con acompañante, barras paralelas y salida al patio con sombra).</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
           <figure class="figure">
-            <img src="assets/p2_02_jardin_icbf.jpg?v=15" alt="Aula de Cursos con 12 PCs en Piso 2" class="figure-img" loading="lazy" onclick="openLB(16)" />
-            <figcaption><span><strong>FIG. 17</strong> — Piso 2: <strong>Aula de Cursos con 12 PCs</strong> para hojas de vida, becas y Primer Empleo.</span><span class="mono">AMPLIAR</span></figcaption>
+            <img src="assets/p2_02_jardin_icbf.jpg?v=15" alt="Aula de Cursos con 12 PCs en el ala de formación" class="figure-img" loading="lazy" onclick="openLB(16)" />
+            <figcaption><span><strong>FIG. 17</strong> — Ala de formación: <strong>Aula de Cursos con 12 PCs</strong> para hojas de vida, becas y Primer Empleo.</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
           <figure class="figure">
-            <img src="assets/p2_p2_planta3d.jpg?v=14" alt="Aula SENA y Pre-ICFES de 20 puestos en Piso 2" class="figure-img" loading="lazy" onclick="openLB(17)" />
-            <figcaption><span><strong>FIG. 18</strong> — Piso 2: <strong>Aula SENA / Pre-ICFES de 20 puestos (34,7 m²)</strong> con ventanal al patio y pantalla de 75".</span><span class="mono">AMPLIAR</span></figcaption>
+            <img src="assets/p2_p2_aula_neiva.jpg?v=16" alt="Aula SENA y Pre-ICFES de 20 puestos con claraboyas" class="figure-img" loading="lazy" onclick="openLB(17)" />
+            <figcaption><span><strong>FIG. 18</strong> — Ala de formación: <strong>Aula SENA / Pre-ICFES de 20 puestos (35 m²)</strong> con claraboyas, aire acondicionado y pantalla de 75".</span><span class="mono">AMPLIAR</span></figcaption>
           </figure>
         </div>
+        <figure class="figure" style="margin:-8px 0 24px;">
+          <img src="assets/p2_04_patio_neiva.jpg?v=16" alt="Patio con sombra de la Fundación en Neiva: pérgola, árboles y barras de marcha" class="figure-img" loading="lazy" onclick="openLB(34)" />
+          <figcaption><span><strong>FIG. 35</strong> — <strong>Patio con sombra</strong> de 18 × 5 m al fondo de la casa: pérgola, 2 árboles, piso claro antideslizante, bancas, bebedero y barras para practicar la marcha en las horas frescas.</span><span class="mono">AMPLIAR</span></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -1109,15 +1113,14 @@
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <div class="micro">02.1 / PLANIMETRÍA DE LA SEDE (2 NIVELES · 32 ESPACIOS · 2 TORNIQUETES · PLATAFORMA PMR)</div>
-            <h2>Piso 1: Centro de Rehabilitación (IPS Res. 3100/2019) · Piso 2: Aulas SENA, Sala de Estudio y Oficinas</h2>
+            <div class="micro">02.1 / PLANIMETRÍA DE LA SEDE NEIVA (1 PISO · 27 ESPACIOS · 2 TORNIQUETES · PATIO CON SOMBRA)</div>
+            <h2>Casa de Un Piso: Ala de Rehabilitación (IPS Res. 3100/2019) a la Izquierda · Ala de Formación y Oficinas a la Derecha</h2>
           </div>
-          <p>Todo entra por <strong>una sola puerta y una recepción</strong>. Después hay dos torniquetes: quien viene a terapia pasa al corredor del centro de rehabilitación, y quien viene a estudiar o a trabajar pasa a la escalera y la plataforma PMR <strong>sin cruzar las terapias</strong>. En el piso 2, los estudiantes usan el corredor de las aulas; las oficinas quedan detrás de una puerta con lector, <strong>sin paso de público</strong>.</p>
+          <p>Todo entra por <strong>una sola puerta y una recepción</strong>. Después hay dos torniquetes, cada uno a su propio corredor de 1,50 m: quien viene a terapia pasa al ala de rehabilitación, y quien viene a estudiar o a trabajar pasa al ala de formación <strong>sin cruzar las terapias</strong>. Entre los dos corredores, una franja central de servicios (baños, depósito, aseo y archivo) atiende a cada lado por su propia puerta. Al fondo del ala de formación, las oficinas quedan detrás de una puerta con lector, <strong>sin paso de público</strong>. Al ser de un piso, no hay escaleras ni plataforma y cada espacio tiene claraboya.</p>
         </div>
 
         <div class="plan-toolbar" id="fund-level-bar">
-          <button class="lvl-btn active" data-flvl="1">PISO 1 (18 esp. + Patio 48 m²) · Rehabilitación Niños / Jóvenes / Adultos · Café · 2 Torniquetes · 2 Carros + Motos</button>
-          <button class="lvl-btn" data-flvl="2">PISO 2 (14 esp.) · Aula SENA · Aula de Cursos 12 PCs · Sala de Estudio · Oficinas Privadas</button>
+          <button class="lvl-btn active" data-flvl="1">PLANTA ÚNICA (27 esp. + Patio con sombra 90 m²) · Rehabilitación · Formación SENA · Oficinas · Café · 2 Torniquetes · 2 Carros + Motos</button>
         </div>
 
         <div class="grid-spec">
@@ -1127,7 +1130,7 @@
                 <h3 id="fund-lvl-title" style="font-size:21px;"></h3>
                 <div id="fund-lvl-sub" class="muted" style="font-size:12.5px; margin-top:2px;"></div>
               </div>
-              <span class="micro">CASA TIPO 12,00 × 18,00 M + PATIO</span>
+              <span class="micro">CASA DE UN PISO 18,00 × 23,50 M + PATIO 18 × 5 M (LOTE ≈ 513 M²)</span>
             </div>
             <div style="overflow-x:auto;">
               <svg id="fund-svg" viewBox="0 0 660 660" style="width:100%; min-width:320px; height:auto; display:block;"></svg>
@@ -1183,10 +1186,10 @@
               <table style="min-width:0;">
                 <tbody>
                   <tr><td class="mono" style="width:72px; color:var(--accent);">FUENTE 1</td><td><strong>Subsidio Cruzado + SOAT / ARL / Cajas (IPS Res. 3100/2019):</strong> 1ra valoración gratuita + becas Sisbén A/B financiadas mediante <strong>tarifa social solidaria ($25k–$45k/sesión)</strong> y convenios ágiles con <strong>SOAT, ARL y Cajas de Compensación</strong>. <em>Nota financiera: la contratación con EPS queda como ingreso potencial de mediano plazo (cartera lenta), sin depender de ella para nómina.</em></td></tr>
-                  <tr><td class="mono" style="color:var(--accent);">FUENTE 2</td><td><strong>SENA + Jóvenes a la E (Atenea Bogotá):</strong> Convenios para instructores SENA en el Aula P2 + acompañamiento en el Aula de Cursos con 12 PCs para postulación gratuita a becas distritales de educación superior.</td></tr>
-                  <tr><td class="mono" style="color:var(--accent);">FUENTE 3</td><td><strong>Puente Laboral + "Crea Empleo" (Ley 2466/2025, Res. 1789/2026):</strong> Vinculación de jóvenes a vacantes de las empresas del Edificio Corporativo y aliadas. El programa vigente otorga hasta 25% del SMMLV por máx. 6 meses sujeto a cupo fiscal y requisitos de tamaño empresarial (confirmar elegibilidad vigente; el antiguo subsidio de la Ley 2155 venció en agosto de 2026).</td></tr>
+                  <tr><td class="mono" style="color:var(--accent);">FUENTE 2</td><td><strong>SENA Regional Huila + Gobernación y Alcaldía de Neiva:</strong> Convenios para instructores SENA en el Aula SENA + acompañamiento en el Aula de Cursos con 12 PCs para becas de educación superior y convocatorias de juventud del Huila. Universidades de Neiva pueden enviar practicantes de fisioterapia, psicología y fonoaudiología.</td></tr>
+                  <tr><td class="mono" style="color:var(--accent);">FUENTE 3</td><td><strong>Puente Laboral + "Crea Empleo" (Ley 2466/2025, Res. 1789/2026):</strong> Vinculación de jóvenes a vacantes de empresas aliadas del Huila y, más adelante, del Edificio Corporativo. El programa vigente otorga hasta 25% del SMMLV por máx. 6 meses sujeto a cupo fiscal y requisitos de tamaño empresarial (confirmar elegibilidad vigente; el antiguo subsidio de la Ley 2155 venció en agosto de 2026).</td></tr>
                   <tr><td class="mono" style="color:var(--accent);">FUENTE 4</td><td><strong>Régimen Tributario Especial (RTE) + Art. 257 E.T.:</strong> Donantes empresariales obtienen <strong>descuento tributario del 25% del valor donado</strong> (con tope del 25% del impuesto a cargo; validar esquema partes vinculadas con contador/tributarista).</td></tr>
-                  <tr><td class="mono" style="color:var(--accent);">FUENTE 5</td><td><strong>Alcaldía Local de Bosa &amp; "La Guarida Café Interno":</strong> Convocatorias locales + ventas solidarias del punto interno <strong>La Guarida Café + Copias</strong> (sin alcohol ni imagen de bar) + aporte voluntario por taza desde el Edificio.</td></tr>
+                  <tr><td class="mono" style="color:var(--accent);">FUENTE 5</td><td><strong>Alcaldía de Neiva, ICBF Regional Huila &amp; "La Guarida Café Interno":</strong> Convocatorias locales y departamentales + ventas solidarias del punto interno <strong>La Guarida Café + Copias</strong> (sin alcohol ni imagen de bar). En el Huila hay menos fundaciones compitiendo por los mismos recursos que en Bogotá.</td></tr>
                 </tbody>
               </table>
             </div>
@@ -1205,19 +1208,20 @@
                   <tr><th>Capítulo de Inversión (Fase 1 Operativa)</th><th style="text-align:right;">Monto (COP)</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td><strong>1. Compra Casa Amplia en Bosa / Sur</strong><br><span class="muted" style="font-size:12px;">Lote ≈ 264 m² (12 × 22), casa de 2 pisos ≈ 396 m² construidos (P1 12 × 18 + P2 12 × 15), escrituras y estudio de títulos</span></td><td class="mono" style="text-align:right;">$445.000.000</td></tr>
-                  <tr><td><strong>2. Adecuación IPS Res. 3100/2019 (P1) y Hub Juventud (P2)</strong><br><span class="muted" style="font-size:12px;">Acceso a nivel, 2 baños PMR por sexo + cuarto de residuos, sala de espera, 2 torniquetes con puerta PMR y lector, portón de garaje y reja de motos, pisos vinílicos media caña, puertas con visor, CCTV y fachada</span></td><td class="mono" style="text-align:right;">$245.000.000</td></tr>
-                  <tr><td><strong>3. Plataforma Elevadora P1 ↔ P2 + Baño PMR en P2</strong><br><span class="muted" style="font-size:12px;">Garantiza acceso de jóvenes con discapacidad al Hub desde el Día 1 (Ley 1618/2013, Decreto 1077/2015)</span></td><td class="mono" style="text-align:right;">$85.000.000</td></tr>
-                  <tr><td><strong>4. Equipamiento Fase 1 (Rehabilitación + Aula + 6 PCs)</strong><br><span class="muted" style="font-size:12px;">Barras paralelas, camillas, bici terapéutica, banco ayudas, 24 puestos del Aula SENA, 6 PCs iniciales, estantería y mesas de la sala de estudio, y dotación de oficinas</span></td><td class="mono" style="text-align:right;">$65.000.000</td></tr>
-                  <tr><td><strong>5. Habilitación IPS REPS, Constitución ESAL/RTE, Licencias e Imprevistos</strong></td><td class="mono" style="text-align:right;">$55.000.000</td></tr>
+                  <tr><td><strong>1. Compra Casa Amplia de Un Piso en Neiva</strong><br><span class="muted" style="font-size:12px;">Lote ≈ 513 m² (18 × 28,5), casa ≈ 423 m² en un nivel + patio de 90 m², escrituras y estudio de títulos (precio estimado: verificar en el sector)</span></td><td class="mono" style="text-align:right;">$500.000.000</td></tr>
+                  <tr><td><strong>2. Adecuación IPS Res. 3100/2019 y Ala de Formación</strong><br><span class="muted" style="font-size:12px;">Acceso a nivel, 5 baños (3 accesibles), aseo y residuos separados, 2 torniquetes con puerta PMR y lector, portón de garaje y reja de motos, pisos vinílicos media caña, puertas con visor, archivo, CCTV y fachada (mano de obra más barata que en Bogotá)</span></td><td class="mono" style="text-align:right;">$200.000.000</td></tr>
+                  <tr><td><strong>3. Clima de Neiva: Aire Acondicionado, Cubierta y Claraboyas</strong><br><span class="muted" style="font-size:12px;">≈ 12 equipos inverter (salas, consultorios, aulas, oficinas y espera), cubierta termoacústica con cielo raso, claraboyas tubulares y ventiladores de techo en corredores. Reemplaza la plataforma elevadora de la sede de 2 pisos ($85M)</span></td><td class="mono" style="text-align:right;">$70.000.000</td></tr>
+                  <tr><td><strong>4. Patio con Sombra</strong><br><span class="muted" style="font-size:12px;">Pérgola, 2 árboles, piso antideslizante claro que no se calienta, bancas y bebedero de agua fría</span></td><td class="mono" style="text-align:right;">$20.000.000</td></tr>
+                  <tr><td><strong>5. Equipamiento Fase 1 (Rehabilitación + Aula + 6 PCs)</strong><br><span class="muted" style="font-size:12px;">Barras paralelas, camillas, bici terapéutica, banco ayudas, 20 puestos del Aula SENA, 6 PCs iniciales, estantería y mesas de la sala de estudio, y dotación de oficinas</span></td><td class="mono" style="text-align:right;">$60.000.000</td></tr>
+                  <tr><td><strong>6. Habilitación IPS (Secretaría de Salud del Huila), Constitución ESAL/RTE, Licencias e Imprevistos</strong></td><td class="mono" style="text-align:right;">$45.000.000</td></tr>
                   <tr class="row-emph"><td><strong>TOTAL FASE 1 OPERATIVA (DENTRO DEL TOPE ≤ $900M)</strong></td><td class="mono" style="text-align:right;"><strong>$895.000.000</strong></td></tr>
-                  <tr><td class="muted"><em>Fase 2 (vía donaciones RTE Art. 257): +6 PCs restantes y electroterapia avanzada</em></td><td class="mono muted" style="text-align:right;"><em>+$35.000.000</em></td></tr>
+                  <tr><td class="muted"><em>Fase 2 (vía donaciones RTE Art. 257): +6 PCs restantes y electroterapia avanzada · paneles solares en la cubierta (aparte, ≈ $60M–$80M) para bajar la factura de luz del aire</em></td><td class="mono muted" style="text-align:right;"><em>+$35.000.000</em></td></tr>
                 </tbody>
               </table>
             </div>
             <div class="editorial-note" style="margin-top:14px;">
-              <h4>Validación Estructural Obligatoria Antes de Comprar</h4>
-              <p>Al cambiar el uso de una casa usada en Bosa de vivienda a <strong>IPS + centro educativo (cambio de grupo de uso NSR-10)</strong>, se requiere un <strong>concepto de vulnerabilidad sísmica</strong> previo a la compra. Si la estructura requiere reforzamiento, podría sumar <strong>$60M–$120M</strong> no incluidos arriba: prioriza casas con pórticos o mampostería confinada en buen estado.</p>
+              <h4>Validaciones Antes de Comprar en Neiva</h4>
+              <p>Al cambiar el uso de la casa de vivienda a <strong>IPS + centro educativo (cambio de grupo de uso NSR-10)</strong> se requiere un <strong>concepto de vulnerabilidad sísmica</strong>; al ser de un piso el riesgo y el costo son menores, pero si pide reforzamiento podría sumar <strong>$40M–$80M</strong> no incluidos arriba. Verificar también que el <strong>POT de Neiva</strong> permita salud y educación en ese predio, que no esté en zona inundable (ríos Magdalena, Las Ceibas o del Oro) y que la red eléctrica aguante el aire acondicionado. <strong>Gasto mensual que sube por el calor:</strong> la luz con aire puede rondar <strong>$2M–$3M al mes</strong>.</p>
             </div>
           </div>
         </div>
@@ -1243,7 +1247,7 @@
 
         <figure class="figure" style="margin-bottom:28px;">
           <img src="assets/p3_01_bar_interior.jpg?v=15" alt="Interior cómodo del Bar La Guarida: barra con 8 butacos de espaldar, mesas de 75 cm con sillas tapizadas y reservados con banca" class="figure-img" loading="lazy" onclick="openLB(18)" />
-          <figcaption><span><strong>FIG. 19</strong> — <strong>Bar La Guarida cómodo</strong> (interior 10×14 m, V15): barra de granito y ladrillo con <strong>8 butacos de espaldar y reposapiés</strong>, todas las mesas a 75 cm con <strong>sillas tapizadas de espaldar alto</strong>, 3 reservados con banca capitoné y 5 TVs. Nada de mesas altas de pie.</span><span class="mono">AMPLIAR</span></figcaption>
+          <figcaption><span><strong>FIG. 19</strong> — <strong>Bar La Guarida cómodo</strong> (interior 10×14 m, V16): barra de granito y ladrillo con <strong>8 butacos de espaldar y reposapiés</strong>, todas las mesas a 75 cm con <strong>sillas tapizadas de espaldar alto</strong>, 3 reservados con banca capitoné y 5 TVs. Nada de mesas altas de pie.</span><span class="mono">AMPLIAR</span></figcaption>
         </figure>
         <div class="grid-2" style="margin-bottom:24px;">
           <figure class="figure">
@@ -1295,13 +1299,13 @@
                   <tr><td><strong>3 Escenas de Luz (Dimmers)</strong></td><td><strong>1) Tarde/Fútbol:</strong> luz cálida 60% + pantallas protagonistas. <strong>2) Noche Bar (8 p.m.):</strong> techo negro mate, ambiente oscuro al 20%, <strong>spots estrechos 2200K SOLO iluminando las mesas y vasos</strong> + tiras LED cálidas bajo la barra y bancas. <strong>3) Modo DJ (10 p.m.+):</strong> luz dinámica DMX sutil en cabina/barra sin encandilar.</td></tr>
                   <tr><td><strong>Sonido que Deja Hablar</strong></td><td><strong>6 a 8 cabinas distribuidas de 8–10" + 2 subwoofers de 15"</strong> con procesador DSP (nunca 2 parlantes gigantes gritando en una esquina). Paneles acústicos negros mate en techo para matar el eco.</td></tr>
                   <tr><td><strong>Ruido (Res. 0627/2006 + Ley 2450/2025)</strong></td><td>Límite nocturno de emisión (desde las 9:01 p.m.) según la Res. 0627 de 2006: <strong>60 dB(A)</strong> en sector comercial y 55 dB(A) en residencial. La Ley 2450 de 2025 no fija decibeles: crea la política contra el ruido y sube las multas del Código de Policía. Para cumplir con DJ adentro hace falta aislamiento tipo caja dentro de caja. Desde las 9 p.m. se cierra el vidrio laminado acústico frontal y se ingresa por <strong>Esclusa Acústica de Doble Puerta</strong> + trampas de sonido en extractores.</td></tr>
-                  <tr><td><strong>Sillas para Quedarse 3 Horas (V15)</strong></td><td>La gente vuelve al bar donde no le duele la espalda. <strong>Todas las mesas a 75 cm</strong> (se eliminan las mesas altas de 1,05 m de pie). Sillas tapizadas: asiento a 45 cm, de 45 × 45 cm, <strong>espuma D30 de 8 cm</strong>, espaldar curvo hasta 80 cm con apoyo lumbar e inclinación de 100–105°, en cuero sintético microperforado que no suda ni se pega a la piel.</td></tr>
+                  <tr><td><strong>Sillas para Quedarse 3 Horas (V16)</strong></td><td>La gente vuelve al bar donde no le duele la espalda. <strong>Todas las mesas a 75 cm</strong> (se eliminan las mesas altas de 1,05 m de pie). Sillas tapizadas: asiento a 45 cm, de 45 × 45 cm, <strong>espuma D30 de 8 cm</strong>, espaldar curvo hasta 80 cm con apoyo lumbar e inclinación de 100–105°, en cuero sintético microperforado que no suda ni se pega a la piel.</td></tr>
                   <tr><td><strong>Butacos de Barra</strong></td><td>Asiento acolchado de 42 cm a 75 cm de alto (30 cm bajo la barra de 1,05 m), <strong>espaldar curvo</strong>, aro reposapiés en el butaco y tubo de latón corrido al pie de la barra: los pies nunca quedan colgando. 0,75 m entre centros y ganchos para bolso y chaqueta bajo la barra.</td></tr>
                   <tr><td><strong>Bancas y Reservados</strong></td><td>Asiento a 45 cm con fondo de 50–55 cm, espaldar capitoné de 1,00 m inclinado 105–110°, espuma D30 de 10 cm en el asiento. Mesa con <strong>pedestal central</strong> pesado: nadie se golpea las rodillas y la mesa no cojea.</td></tr>
                   <tr><td><strong>Espacio entre Mesas</strong></td><td>60 cm de mesa por persona, pasillo principal de 1,70 m junto a la barra, mínimo 0,90–1,30 m entre grupos y 1,00 m libre frente a los baños. Solo <strong>47 puestos sentados</strong> en 140 m²: menos sillas, pero nadie queda espalda con espalda con el de la otra mesa.</td></tr>
                   <tr><td><strong>Clima y Aire</strong></td><td>Bogotá: ventilación mecánica con ≈ 30 m³/h de aire nuevo por persona (≈ 2.500 m³/h con 85 personas) y sensor de CO₂: el bar lleno no se vuelve sofocante. Neiva: además, <strong>aire acondicionado</strong> de ≈ 8–10 TR a 22–23 °C (cálculo final del ingeniero mecánico).</td></tr>
                   <tr><td><strong>Sonido para Conversar</strong></td><td>Parlantes por zonas con DSP: el reservado lounge y las bancas del ventanal a menor volumen que el salón. Monitores del DJ hacia el salón. Medidor de decibeles visible para el administrador: en la mesa se puede hablar sin gritar.</td></tr>
-                  <tr><td><strong>Horarios y Formato (V15)</strong></td><td><strong>Domingo a miércoles: gastrobar de tardeo todo el día</strong> (propuesta: 12 m. a 11 p.m.). <strong>Jueves a sábado: tardeo hasta las 9 p.m.</strong>; desde las 9 p.m. se abre la pista frente al DJ y es rumba hasta el cierre que permita el decreto de horarios de cada ciudad (Bogotá y Neiva tienen el suyo: revisar el vigente).</td></tr>
+                  <tr><td><strong>Horarios y Formato (V16)</strong></td><td><strong>Domingo a miércoles: gastrobar de tardeo todo el día</strong> (propuesta: 12 m. a 11 p.m.). <strong>Jueves a sábado: tardeo hasta las 9 p.m.</strong>; desde las 9 p.m. se abre la pista frente al DJ y es rumba hasta el cierre que permita el decreto de horarios de cada ciudad (Bogotá y Neiva tienen el suyo: revisar el vigente).</td></tr>
                   <tr><td><strong>Quién Entra</strong></td><td>Hasta las 9 p.m. (y todo el día de domingo a miércoles) es para <strong>todo público</strong>: menores solo con un adulto, nunca se les vende licor y los mayores de 18 que piden licor llevan pulsera. Jueves a sábado desde las 9 p.m.: <strong>solo mayores de 18</strong> con cédula revisada en la esclusa. Validar con un abogado y la alcaldía local cómo registrar la actividad (gastrobar de día, bar con pista de noche) para recibir menores acompañados sin problemas con el Código de Policía (Ley 1801 de 2016).</td></tr>
                   <tr><td><strong>Carta de Tapas Frías</strong></td><td>Sin estufa ni campana: tabla de quesos, tabla de salami y jamón, aceitunas y encurtidos, pan con tomate, nachos gratinados en hornito eléctrico con guacamole y pico de gallo, y paquetes de snacks. Se arma en la <strong>cocineta fría de 4,2 m²</strong> al final de la barra (concepto sanitario Res. 2674/2013 y curso de manipulación de alimentos).</td></tr>
                   <tr><td><strong>Bebidas sin Alcohol</strong></td><td>En la carta todo el día, no como relleno: limonadas (de coco, de hierbabuena), sodas italianas, 4 cócteles sin alcohol de la casa, cerveza 0,0, gaseosas, jugos y agua gratis en jarra.</td></tr>
@@ -1359,10 +1363,10 @@
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <div class="micro">03.2 / PLANTA PROTOTIPO DE LOCAL (10,00 × 14,00 M = 140 M² · V15 CÓMODA)</div>
+            <div class="micro">03.2 / PLANTA PROTOTIPO DE LOCAL (10,00 × 14,00 M = 140 M² · V16 CÓMODA)</div>
             <h2>Distribución Interna Cómoda: 47 Puestos Sentados a Mesa Baja, Reservados con Banca y Barra con Espaldar</h2>
           </div>
-          <p>Haz clic en cada zona del plano para revisar medidas, equipamiento y operación. En V15 todas las mesas quedan a 75 cm con sillas tapizadas de espaldar, la barra tiene butacos con espaldar y reposapiés, y la puerta interior de la esclusa se corrió para que ya no caiga sobre una banca. La esclusa compacta de 8,4 m² deja <strong>19,6 m² frontales</strong> para las bancas del ventanal.</p>
+          <p>Haz clic en cada zona del plano para revisar medidas, equipamiento y operación. En V16 todas las mesas quedan a 75 cm con sillas tapizadas de espaldar, la barra tiene butacos con espaldar y reposapiés, y la puerta interior de la esclusa se corrió para que ya no caiga sobre una banca. La esclusa compacta de 8,4 m² deja <strong>19,6 m² frontales</strong> para las bancas del ventanal.</p>
         </div>
 
         <div class="grid-spec">
@@ -1391,7 +1395,7 @@
             <div id="bar-room-media"></div>
             <div class="spec-sheet" id="bar-spec-sheet"></div>
             <div style="margin-top:22px;">
-              <div class="micro" style="margin-bottom:8px;">Las 11 Zonas y 3 Baños del Local</div>
+              <div class="micro" style="margin-bottom:8px;">Las 10 Zonas y 3 Baños del Local</div>
               <div class="room-index" id="bar-room-list"></div>
             </div>
           </div>
@@ -1468,7 +1472,7 @@
       <div class="wrap">
         <div class="sec-header">
           <div>
-            <div class="micro">EXPEDIENTE 04 · OBRA NUEVA · LOTE 245 M² (TIPO SANTA MARGARITA / PASADENA) · PLANIMETRÍA V15</div>
+            <div class="micro">EXPEDIENTE 04 · OBRA NUEVA · LOTE 245 M² (TIPO SANTA MARGARITA / PASADENA) · PLANIMETRÍA V16</div>
             <h2>Edificio Casa-Renta 4 Pisos — La Guarida Café, 3 Apartaestudios, 2 Apartamentos y Tu Casa con Terraza</h2>
           </div>
           <p>
@@ -1744,11 +1748,11 @@
                   <td>La Guarida Café + 4 Consultorios Res. 3100/2019 + Planes P3/P4 + La Guarida Rooftop <em>(opción Local 2)</em></td>
                 </tr>
                 <tr>
-                  <td><strong>02 · Fundación Pasos Futuros (2 Pisos)</strong></td>
-                  <td>Bosa Centro / Laureles / El Recreo o Kennedy Sur (lote ≈ 264 m² con casa de 2 pisos ≈ 396 m² · validar concepto sísmico NSR-10 previo)</td>
+                  <td><strong>02 · Fundación Pasos Futuros (Neiva · 1 Piso)</strong></td>
+                  <td>Neiva, sur u oriente de la ciudad, cerca de una vía con buses (barrios como Las Granjas, Cándido o Timanco: verificar precio, uso de suelo y que no sea inundable) · lote ≈ 513 m² con casa de un piso ≈ 423 m². Sede 2 después: Bogotá (Bosa) o Pitalito/Garzón</td>
                   <td class="mono"><strong>$895M (Fase 1)</strong><br><span class="muted">+$35M Fase 2 vía RTE</span></td>
                   <td class="mono" style="color:var(--forest);">SÍ (≤ $900M en Fase 1)</td>
-                  <td>Subsidio cruzado + SOAT/ARL/Cajas (EPS potencial) + SENA + Jóvenes a la E + RTE 25%</td>
+                  <td>Subsidio cruzado + SOAT/ARL/Cajas (EPS potencial) + SENA Huila + Gobernación/Alcaldía + RTE 25%</td>
                 </tr>
                 <tr>
                   <td><strong>03 · Bares "La Guarida" (por local)</strong></td>
@@ -1793,9 +1797,9 @@
                   <td class="mono" style="text-align:right;"><strong>$1,2M / mes</strong><br><span class="muted">($4,0M con conserje)</span></td>
                 </tr>
                 <tr>
-                  <td><strong>02 · Fundación Pasos Futuros (Bosa)</strong></td>
+                  <td><strong>02 · Fundación Pasos Futuros (Neiva)</strong></td>
                   <td class="muted">1 guarda uniformado diurno 12h L–S = <strong>$7,0M–$8,2M/mes</strong></td>
-                  <td><strong>Cierra a las 6 p.m. (sin noche):</strong> 1 Orientador/Recepcionista en nómina ESAL ($2,95M, sin exoneración Art. 114-1) + alarma monitoreada con botón de pánico y reacción ($550k). <em>Si el entorno en Bosa exige guarda uniformado diurno, presupuestar $7,0M–$8,0M/mes.</em></td>
+                  <td><strong>Cierra a las 6 p.m. (sin noche):</strong> 1 Orientador/Recepcionista en nómina ESAL ($2,95M, sin exoneración Art. 114-1) + alarma monitoreada con botón de pánico y reacción ($550k). <em>Si el entorno en Neiva exige guarda uniformado diurno, presupuestar $7,0M–$8,0M/mes.</em></td>
                   <td class="mono" style="text-align:right;"><strong>$3,5M / mes</strong><br><span class="muted">($7M–$8M guarda)</span></td>
                 </tr>
               </tbody>
@@ -1809,7 +1813,7 @@
   <footer>
     <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px;">
       <div><strong>PLAN MAESTRO HOLDING BOGOTÁ · NEIVA</strong> — Anteproyecto de Arquitectura, Interiorismo, Normativa NSR-10 / Res. 3100 de 2019 y Finanzas (TRM ref. $3.445,69 COP · validar con profesionales).</div>
-      <div class="mono" style="font-size:11px;">EDICIÓN V15 · PLANOS CAD + 34 IMÁGENES ARQUITECTÓNICAS</div>
+      <div class="mono" style="font-size:11px;">EDICIÓN V16 · PLANOS CAD + 35 IMÁGENES ARQUITECTÓNICAS</div>
     </div>
   </footer>
 
@@ -1832,47 +1836,48 @@
     </div>
   </div>
 
-  <script src="assets/plans_data.js?v=18"></script>
+  <script src="assets/plans_data.js?v=20"></script>
   <script>
-    // ================= ARCHIVE OF 21 VERIFIED V14 ARCHDAILY PHOTOGRAPHS =================
+    // ================= ARCHIVE OF 21 VERIFIED V16 ARCHDAILY PHOTOGRAPHS =================
     const IMAGES = [
-      { src: "assets/p1_01_fachada.jpg?v=16", tag: "FIG. 01 · EDIFICIO FACHADA 12,00 M · V15", title: "Fachada al Anochecer — La Guarida Café, Lobby No. 12 con Recepción a la Derecha, Portón del Garaje y Rooftop Encendido", desc: "Fiel a los planos V15, piso por piso: P1 café (3,90 m) con su puerta de vidrio; lobby (2,20 m) con muro de nogal y directorio a la izquierda, recepción curva a la derecha y torniquetes al fondo; portón del garaje (5,90 m) con puerta peatonal a la izquierda, sobre la franja de motos, bicis y basuras; antejardín con jardineras. P2 clínica: 3 consultorios iguales con vidrio esmerilado abajo. P3 coworking con las 2 cabinas privadas a la derecha. P4 cuatro oficinas entre celosías de ladrillo. P5 rooftop: pérgola a la izquierda con la escalera detrás y terraza de vidrio a la derecha." },
-      { src: "assets/p1_03_recepcion_parqueo.jpg?v=14", tag: "FIG. 02 · NIVEL 1 · LOBBY BOUTIQUE CORPORATIVO · V14", title: "Lobby Boutique (2,20 m) — Nogal Acanalado, Piedra Oscura, Torniquetes y Evacuación", desc: "Directorio en latón sobre muro de nogal acanalado a la izquierda, counter monolítico en piedra oscura a la derecha, 2 torniquetes ópticos slim y vista directa al vestíbulo del ascensor y puerta verde SALIDA de la escalera cerrada." },
-      { src: "assets/p1_02_cafeto.jpg?v=14", tag: "FIG. 03 · NIVEL 1 · LA GUARIDA CAFÉ (19,5 M²) · V14", title: "La Guarida Café — Local Abierto a la Calle (Formato Ágil Sin Cocina de Gas)", desc: "Barra en concreto sellado y madera, máquina espresso 2 grupos, vitrina fría/neutra, horno convector eléctrico, banca en vinilo verde botella con 4 mesas y puerta posterior a trastienda y baño PMR." },
-      { src: "assets/p1_00_planta3d_nivel1.jpg?v=14", tag: "FIG. 04 · NIVEL 1 · GARAJE CUBIERTO 5,90 M · V14", title: "Garaje Cubierto (1 PMR + 1 SUV sin Duplicadores) + Paso de Servicio a Motos, Bicis y Basuras", desc: "Dos cupos reales independientes en 5,90 × 5,00 m: cupo PMR izquierdo con franja amarilla de 1,20 m para transferencia y paso hacia atrás + cupo SUV derecho, zona posterior con 2 motos, 8 bicicletas, cargador EV 220V, cuarto de basuras del edificio y puerta RFID al ascensor." },
-      { src: "assets/p1_04_nivel2_consultorios.jpg?v=14", tag: "FIG. 05 · NIVEL 2 · CLÍNICA RES. 3100/2019 · V14", title: "Recepción Médica Corian y Corredor Clínico con Puertas Sólidas (201–204)", desc: "Piso vinílico homogéneo termosoldado con media caña sanitaria, counter en Corian blanco, sillas en vinilo hospitalario lavable, persianas PVC y privacidad visual completa hacia los 4 consultorios con ventana." },
-      { src: "assets/p1_l2_planta3d.jpg?v=14", tag: "FIG. 06 · NIVEL 2 · CONSULTORIO 201 (16,0 M²) · V14", title: "Consultorio 201 — Medicina Estética y Sueroterapia (Equipamiento Res. 3100/2019)", desc: "Camilla estética eléctrica, 2 sillones reclinables de sueroterapia IV, nevera de cadena de frío con termohigrómetro, lavamanos con sensor manos libres y ventanal frontal con persiana PVC." },
-      { src: "assets/p1_05_nivel3_coworking.jpg?v=14", tag: "FIG. 07 · NIVEL 3 · OPEN COWORKING (24 PUESTOS) · V14", title: "Coworking Abierto (62,7 m²) y Fila de 4 Cabinas Acústicas al Costado Derecho", desc: "Planta diáfana sin mesas fijas con 4 mesas colaborativas en roble y acero, techo visto con bafles acústicos, ventanal a la calle y 4 cabinas (2 Zoom + 2 PC con cerradura PIN) alineadas en el muro derecho." },
-      { src: "assets/p1_06_nivel3_cabinas_pc.jpg?v=14", tag: "FIG. 08 · NIVEL 3 · SALA DE JUNTAS P3 (6–8 PERS.) · V14", title: "Sala de Juntas Piso 3 (13,8 m²) con Mesón Auxiliar Lateral y TV 75\" 4K", desc: "Ventana natural al patio posterior verde, mesa principal para 6 personas + mesón rectangular auxiliar lateral para 2 acompañantes, pantalla limpia de 75\" 4K y cerradura PIN TTLock." },
-      { src: "assets/p1_l3_planta3d.jpg?v=14", tag: "FIG. 09 · ESTÁNDAR PMR · BAÑO ACCESIBLE NTC 6047 · V14", title: "Baño Accesible PMR (Ancho 1,75 m · Giro Libre Ø 1,50 m)", desc: "Estándar constructivo de baños PMR del edificio y la fundación: sanitario elevado con barras de apoyo abatibles en acero inoxidable, lavamanos suspendido sin pedestal, espejo inclinado y piso porcelanato mate antideslizante." },
-      { src: "assets/p1_07_nivel4_oficinas_sala.jpg?v=14", tag: "FIG. 10 · NIVEL 4 · GRAN SALA CORPORATIVA (10–12 PERS.) · V14", title: "Gran Sala Ejecutiva Piso 4 (21,6 m²) al Patio Verde con TV 85\" 4K", desc: "Mesa ovalada de nogal para 10–12 ejecutivos, credenza lateral de servicio, pantalla limpia de 85\" 4K con cámara de seguimiento de voz, acústica controlada y cerradura PIN." },
-      { src: "assets/p1_07b_hq_oficina.jpg?v=14", tag: "FIG. 11 · NIVEL 4 · NUESTRA SEDE PRIVADA HQ (13,2 M²) · V14", title: "Oficina Privada HQ del Holding (y Tipología Oficinas 401–403 a la Calle)", desc: "Despacho esquinero en piso 4 con vista a los Cerros Orientales de Bogotá, ladrillo visto, escritorio de nogal, dos sillas de visita y acceso biométrico independiente." },
-      { src: "assets/p1_08_nivel5_rooftop.jpg?v=14", tag: "FIG. 12 · NIVEL 5 · LA GUARIDA ROOFTOP · V14", title: "La Guarida Rooftop — Salida por Escalera, Pérgola, Bioetanol y Vidrio 2,10 m", desc: "Terraza atardecer en piso 5 con letrero retroiluminado, pérgola fija acero+WPC, mobiliario bajo en vinilo verde botella, fuego de bioetanol, jardinera de 1 m + vidrio laminado 2,10 m y núcleo posterior con ascensor y puerta verde EXIT de la escalera.", fullWidth: true },
-      { src: "assets/p2_01_fachada_fundacion.jpg?v=16", tag: "FIG. 13 · FUNDACIÓN PASOS FUTUROS · FACHADA BOSA · V15", title: "Fachada Fundación Pasos Futuros — Entrada Única, Reja de Motos y Garaje", desc: "De izquierda a derecha en los 12 m de frente: vidrio esmerilado de la sala de espera, entrada única de vidrio a nivel (el café es interno y no se ve desde la calle), reja de motos y bicis de empleados y portón del garaje de 2 carros en fila. Arriba, los ventanales de la sala de estudio y las oficinas." },
-      { src: "assets/p2_p1_espera.jpg?v=15", tag: "FIG. 14 · FUNDACIÓN PISO 1 · RECEPCIÓN Y 2 TORNIQUETES · V15", title: "Recepción, Sala de Espera y los 2 Torniquetes (Terapias / Subida al P2)", desc: "Recepción única de los 2 pisos con mesón rebajado PMR a la derecha de la entrada, sillas de espera, La Guarida Café interno al fondo a la izquierda y 2 torniquetes con puerta ancha para silla de ruedas: uno al corredor de rehabilitación y otro a la escalera y la plataforma del piso 2." },
-      { src: "assets/p2_p1_planta3d.jpg?v=15", tag: "FIG. 15 · FUNDACIÓN PISO 1 · CORREDOR DE REHABILITACIÓN · V15", title: "Corredor de 1,50 m del Centro de Rehabilitación (Después del Torniquete)", desc: "Corredor recto de 1,50 m con pasamanos a los dos lados, guía podotáctil y puertas con visor de vidrio (protocolo cero 1-a-1 a puerta cerrada): salas de rehabilitación, consultorios, baños accesibles, aseo y residuos. Al fondo, la salida al patio terapéutico." },
-      { src: "assets/p2_03_rehabilitacion_gym.jpg?v=14", tag: "FIG. 16 · FUNDACIÓN PISO 1 · REHABILITACIÓN MULTI-ETARIA · V14", title: "Sala de Rehabilitación Física (Planta Plana con Acudiente y Patio EPDM)", desc: "Barras paralelas con espejo postural, colchonetas terapéuticas, bici estática de rehabilitación, acompañante presente en sesión y salida directa al patio terapéutico posterior de 48 m²." },
-      { src: "assets/p2_02_jardin_icbf.jpg?v=15", tag: "FIG. 17 · FUNDACIÓN PISO 2 · AULA DE CURSOS + 12 PCS · V15", title: "Aula de Cursos con 12 Computadores y Mesa de Talleres (34,7 m²)", desc: "Computadores contra los muros y mesa central para talleres de hojas de vida, inglés, Excel y emprendimiento; postulación a becas Jóvenes a la E y Primer Empleo. La puerta da al corredor de las aulas." },
-      { src: "assets/p2_p2_planta3d.jpg?v=14", tag: "FIG. 18 · FUNDACIÓN PISO 2 · AULA SENA (34,7 M²) · V15", title: "Aula SENA / Pre-ICFES de 20 Puestos", desc: "Aula iluminada naturalmente por el ventanal al patio, para formación SENA gratuita y preparación Pre-ICFES, con mesas de 2, tablero y pantalla de 75\"." },
-      { src: "assets/p3_01_bar_interior.jpg?v=15", tag: "FIG. 19 · BARES LA GUARIDA · INTERIOR CÓMODO 140 M² · V15", title: "Salón Cómodo — Barra con 8 Butacos de Espaldar, Mesas de 75 cm con Sillas Tapizadas y Reservados con Banca", desc: "Imagen generada con IA a partir del plano V15: barra de granito y ladrillo a la izquierda con butacos tapizados de espaldar y tubo reposapiés de latón, pasillo de 1,70 m, 2 mesas de 4 con pedestal central y sillas verde botella de espaldar alto, y 3 reservados con banca capitoné contra el muro derecho. No hay mesas altas de pie. Al fondo, las puertas de los 3 baños." },
-      { src: "assets/p3_03_bar_banos.jpg?v=15", tag: "FIG. 20 · BARES LA GUARIDA · BAÑO DE MUJERES · V15", title: "Baño de Mujeres — 2 Cabinas con Gancho, 2 Lavamanos, Espejo Iluminado y Espejo de Cuerpo Entero", desc: "Imagen generada con IA a partir del plano V15 (2,90 × 2,50 m): cabinas de piso a techo con gancho para bolso, mesón de piedra con 2 lavamanos de pulsador, espejo retroiluminado de luz cálida y espejo de cuerpo entero junto a la puerta; enchape lavable y piso antideslizante con rejilla. Junto con el baño accesible, las mujeres tienen 3 sanitarios." },
-      { src: "assets/p3_02_bar_fachada.jpg?v=15", tag: "FIG. 21 · BARES LA GUARIDA · FACHADA NOCTURNA · V15", title: "Fachada de 10 m entre Vecinos — Ventanales Fijos Acústicos, Entrada al Centro y 2 Salidas de Emergencia", desc: "Imagen generada con IA a partir del plano V15: entrada de vidrio y madera al centro (esclusa de 8,4 m²), ventanales fijos de vidrio laminado acústico a cada lado con las bancas a la vista, y en las 2 esquinas las puertas de emergencia con letrero SALIDA. Sin puertas plegables abiertas ni mesas en el andén (espacio público)." },
-      { src: "assets/p4_01_torre.jpg?v=15", tag: "FIG. 22 · CASA-RENTA 4P · TORRE COMPLETA · V15", title: "La Torre Completa — Café con su Puerta, Entrada Peatonal, Reja de Motos y Bicis y Garaje; Apartaestudios, Apartamentos y tu Penthouse", desc: "Imagen generada con IA a partir de los planos V15 (lote 245 m², frente 12 m): 4 puertas a la calle — café 3,50 m, entrada peatonal 1,90 m, reja de motos y bicis 1,10 m y portón de garaje 5,50 m con su rampa por el antejardín; piso 2 con los apartaestudios, piso 3 con los apartamentos y piso 4 con tu terraza de 7,30 m y pérgola." },
-      { src: "assets/p4_05_vestibulo.jpg?v=15", tag: "FIG. 23 · CASA-RENTA 4P · VESTÍBULO DE ENTRADA · V15", title: "Vestíbulo de Entrada — Citófono con Pantalla, Buzones, Casilleros de Paquetes y Segunda Puerta con Llavero", desc: "Imagen generada con IA a partir de los planos V15 (vestíbulo de 2,20 m de ancho)." },
-      { src: "assets/p4_04_garaje.jpg?v=15", tag: "FIG. 24 · CASA-RENTA 4P · GARAJE 4 CUPOS · V15", title: "Garaje Solo para Carros — 2 Plataformas de Foso (4 Carros, Ninguno Bloquea a Otro)", desc: "Imagen generada con IA a partir de los planos V15: garaje de 5,50 × 6,00 m con muros completos; plataforma izquierda para 301 (arriba) y 302 (foso), derecha para tus 2 carros. Motos y bicicletas van por su propio pasillo." },
-      { src: "assets/p4_02_apto_2hab.jpg?v=15", tag: "FIG. 25 · CASA-RENTA 4P · APTO 302 · V15", title: "Apto 302 (2 Habitaciones, Piso 3) — Cocina con Barra y Sala-Comedor", desc: "Imagen generada con IA a partir de los planos V15 (sala de 3,20 m de ancho)." },
-      { src: "assets/p4_03_tu_casa.jpg?v=15", tag: "FIG. 26 · CASA-RENTA 4P · TU CASA (PISO 4) · V15", title: "Tu Casa — Cocina con Isla, Comedor y Sala Abiertos a la Terraza con Pérgola", desc: "Imagen generada con IA a partir de los planos V15 (zona social de 7,30 m de ancho)." },
-      { src: "assets/p4_06_apartaestudio.jpg?v=15", tag: "FIG. 27 · CASA-RENTA 4P · APARTAESTUDIOS 201–203 · V15", title: "Apartaestudio (Piso 2) — Cocineta, Cama Doble, Sala, Mesa para 2 y Escritorio en ≈ 40 m²", desc: "Imagen generada con IA a partir de los planos V15 (estar-dormir de 6,00 × 4,40 m con ventanal a la calle)." },
-      { src: "assets/p4_07_suite.jpg?v=15", tag: "FIG. 28 · CASA-RENTA 4P · TU SUITE PRINCIPAL · V15", title: "Tu Suite Principal — Cama King al Patio, Vestier de Paso y Baño con Doble Lavamanos y Ducha de Vidrio", desc: "Imagen generada con IA a partir de los planos V15 (suite de 4,70 × 4,60 m, vestier de 3,50 × 2,00 m y baño de 3,50 × 2,00 m)." },
-      { src: "assets/p4_08_cafe.jpg?v=15", tag: "FIG. 29 · CASA-RENTA 4P · LA GUARIDA CAFÉ POR DENTRO · V15", title: "La Guarida Café por Dentro — Barra de Espresso, Barra Contra el Muro con 4 Butacos y 2 Mesitas", desc: "Imagen generada con IA a partir de los planos V15: salón de 3,50 × 4,60 m (16,1 m²) visto desde el fondo hacia la calle, con la puerta de vidrio propia y 2 mesitas en el antejardín. Atrás de la cámara quedan el baño accesible y la trastienda." },
-      { src: "assets/p4_09_apto301.jpg?v=15", tag: "FIG. 30 · CASA-RENTA 4P · APTO 301 MEJORADO · V15", title: "Apto 301 — Cocina con Barra de Cuarzo, Sala-Comedor al Ventanal y Estudio tras Puerta Corrediza de Vidrio", desc: "Imagen generada con IA a partir de los planos V15: cocina en L blanco mate y nogal con barra para 2, comedor redondo para 4, sala con ventanal de piso a techo a la calle y, a la derecha, el estudio / alcoba de huéspedes que se abre a la sala con una corrediza de vidrio de 2,40 m. Piso de roble en espiga y luz cálida oculta." },
-      { src: "assets/p4_10_apto301_alcoba.jpg?v=15", tag: "FIG. 31 · CASA-RENTA 4P · APTO 301 · ALCOBA PRINCIPAL · V15", title: "Apto 301 — Alcoba Principal con Cabecero Tapizado Iluminado, Clóset de Nogal y Ventanal a la Calle", desc: "Imagen generada con IA a partir de los planos V15: cama queen con cabecero alto de lino y luz cálida detrás, mesas de noche flotantes de nogal con lámparas de vidrio ámbar, clóset de piso a techo en nogal junto a la puerta, butaca de lectura junto al ventanal con cortina blackout y visillo." },
-      { src: "assets/p4_11_apto301_bano.jpg?v=15", tag: "FIG. 32 · CASA-RENTA 4P · APTO 301 · BAÑO CON DUCHA A RAS · V15", title: "Apto 301 — Baño con Ducha a Ras sin Escalón, Barra de Apoyo, Mueble Flotante de Nogal y Espejo con Luz", desc: "Imagen generada con IA a partir de los planos V15 (baño de 2,00 × 2,00 m): ducha a ras con vidrio fijo, rejilla lineal, ducha de techo y de mano, nicho iluminado y barra de apoyo; piso antideslizante tipo piedra, pared en azulejo verde salvia, sanitario suspendido." },
-      { src: "assets/p3_04_bar_rumba.jpg?v=15", tag: "FIG. 33 · BARES LA GUARIDA · MODO RUMBA (JUE–SÁB DESDE 9 P.M.) · V15", title: "Modo Rumba — Pista frente a la Cabina DJ con las 2 Mesas del Centro Guardadas; Barra y Reservados Siguen para Sentarse", desc: "Imagen generada con IA a partir del plano V15: un sábado a las 11 p.m. las 2 mesas de 4 del centro y sus 8 sillas se guardan en el clóset del Keg Room y queda una pista de ≈ 13 m². Siguen 39 puestos sentados en la barra, los reservados, el lounge y el ventanal. Solo mayores de 18 y aforo ≤ 85." },
-      { src: "assets/p3_05_tapas_tardeo.jpg?v=15", tag: "FIG. 34 · BARES LA GUARIDA · TARDEO CON TAPAS FRÍAS · V15", title: "Tardeo para Todo Público — Tabla de Quesos y Embutidos, Nachos, Pan con Tomate y Bebidas sin Alcohol", desc: "Imagen generada con IA: domingo a las 4 p.m., tapas frías armadas en la cocineta sin estufa (tabla de quesos, salami y jamón, aceitunas, nachos gratinados con guacamole y pan con tomate) con cerveza, limonada de coco y cóctel sin alcohol. Menores solo con un adulto y nunca se les vende licor." }
+      { src: "assets/p1_01_fachada.jpg?v=16", tag: "FIG. 01 · EDIFICIO FACHADA 12,00 M · V16", title: "Fachada al Anochecer — La Guarida Café, Lobby No. 12 con Recepción a la Derecha, Portón del Garaje y Rooftop Encendido", desc: "Fiel a los planos V16, piso por piso: P1 café (3,90 m) con su puerta de vidrio; lobby (2,20 m) con muro de nogal y directorio a la izquierda, recepción curva a la derecha y torniquetes al fondo; portón del garaje (5,90 m) con puerta peatonal a la izquierda, sobre la franja de motos, bicis y basuras; antejardín con jardineras. P2 clínica: 3 consultorios iguales con vidrio esmerilado abajo. P3 coworking con las 2 cabinas privadas a la derecha. P4 cuatro oficinas entre celosías de ladrillo. P5 rooftop: pérgola a la izquierda con la escalera detrás y terraza de vidrio a la derecha." },
+      { src: "assets/p1_03_recepcion_parqueo.jpg?v=14", tag: "FIG. 02 · NIVEL 1 · LOBBY BOUTIQUE CORPORATIVO · V16", title: "Lobby Boutique (2,20 m) — Nogal Acanalado, Piedra Oscura, Torniquetes y Evacuación", desc: "Directorio en latón sobre muro de nogal acanalado a la izquierda, counter monolítico en piedra oscura a la derecha, 2 torniquetes ópticos slim y vista directa al vestíbulo del ascensor y puerta verde SALIDA de la escalera cerrada." },
+      { src: "assets/p1_02_cafeto.jpg?v=14", tag: "FIG. 03 · NIVEL 1 · LA GUARIDA CAFÉ (19,5 M²) · V16", title: "La Guarida Café — Local Abierto a la Calle (Formato Ágil Sin Cocina de Gas)", desc: "Barra en concreto sellado y madera, máquina espresso 2 grupos, vitrina fría/neutra, horno convector eléctrico, banca en vinilo verde botella con 4 mesas y puerta posterior a trastienda y baño PMR." },
+      { src: "assets/p1_00_planta3d_nivel1.jpg?v=14", tag: "FIG. 04 · NIVEL 1 · GARAJE CUBIERTO 5,90 M · V16", title: "Garaje Cubierto (1 PMR + 1 SUV sin Duplicadores) + Paso de Servicio a Motos, Bicis y Basuras", desc: "Dos cupos reales independientes en 5,90 × 5,00 m: cupo PMR izquierdo con franja amarilla de 1,20 m para transferencia y paso hacia atrás + cupo SUV derecho, zona posterior con 2 motos, 8 bicicletas, cargador EV 220V, cuarto de basuras del edificio y puerta RFID al ascensor." },
+      { src: "assets/p1_04_nivel2_consultorios.jpg?v=14", tag: "FIG. 05 · NIVEL 2 · CLÍNICA RES. 3100/2019 · V16", title: "Recepción Médica Corian y Corredor Clínico con Puertas Sólidas (201–204)", desc: "Piso vinílico homogéneo termosoldado con media caña sanitaria, counter en Corian blanco, sillas en vinilo hospitalario lavable, persianas PVC y privacidad visual completa hacia los 4 consultorios con ventana." },
+      { src: "assets/p1_l2_planta3d.jpg?v=14", tag: "FIG. 06 · NIVEL 2 · CONSULTORIO 201 (16,0 M²) · V16", title: "Consultorio 201 — Medicina Estética y Sueroterapia (Equipamiento Res. 3100/2019)", desc: "Camilla estética eléctrica, 2 sillones reclinables de sueroterapia IV, nevera de cadena de frío con termohigrómetro, lavamanos con sensor manos libres y ventanal frontal con persiana PVC." },
+      { src: "assets/p1_05_nivel3_coworking.jpg?v=14", tag: "FIG. 07 · NIVEL 3 · OPEN COWORKING (24 PUESTOS) · V16", title: "Coworking Abierto (62,7 m²) y Fila de 4 Cabinas Acústicas al Costado Derecho", desc: "Planta diáfana sin mesas fijas con 4 mesas colaborativas en roble y acero, techo visto con bafles acústicos, ventanal a la calle y 4 cabinas (2 Zoom + 2 PC con cerradura PIN) alineadas en el muro derecho." },
+      { src: "assets/p1_06_nivel3_cabinas_pc.jpg?v=14", tag: "FIG. 08 · NIVEL 3 · SALA DE JUNTAS P3 (6–8 PERS.) · V16", title: "Sala de Juntas Piso 3 (13,8 m²) con Mesón Auxiliar Lateral y TV 75\" 4K", desc: "Ventana natural al patio posterior verde, mesa principal para 6 personas + mesón rectangular auxiliar lateral para 2 acompañantes, pantalla limpia de 75\" 4K y cerradura PIN TTLock." },
+      { src: "assets/p1_l3_planta3d.jpg?v=14", tag: "FIG. 09 · ESTÁNDAR PMR · BAÑO ACCESIBLE NTC 6047 · V16", title: "Baño Accesible PMR (Ancho 1,75 m · Giro Libre Ø 1,50 m)", desc: "Estándar constructivo de baños PMR del edificio y la fundación: sanitario elevado con barras de apoyo abatibles en acero inoxidable, lavamanos suspendido sin pedestal, espejo inclinado y piso porcelanato mate antideslizante." },
+      { src: "assets/p1_07_nivel4_oficinas_sala.jpg?v=14", tag: "FIG. 10 · NIVEL 4 · GRAN SALA CORPORATIVA (10–12 PERS.) · V16", title: "Gran Sala Ejecutiva Piso 4 (21,6 m²) al Patio Verde con TV 85\" 4K", desc: "Mesa ovalada de nogal para 10–12 ejecutivos, credenza lateral de servicio, pantalla limpia de 85\" 4K con cámara de seguimiento de voz, acústica controlada y cerradura PIN." },
+      { src: "assets/p1_07b_hq_oficina.jpg?v=14", tag: "FIG. 11 · NIVEL 4 · NUESTRA SEDE PRIVADA HQ (13,2 M²) · V16", title: "Oficina Privada HQ del Holding (y Tipología Oficinas 401–403 a la Calle)", desc: "Despacho esquinero en piso 4 con vista a los Cerros Orientales de Bogotá, ladrillo visto, escritorio de nogal, dos sillas de visita y acceso biométrico independiente." },
+      { src: "assets/p1_08_nivel5_rooftop.jpg?v=14", tag: "FIG. 12 · NIVEL 5 · LA GUARIDA ROOFTOP · V16", title: "La Guarida Rooftop — Salida por Escalera, Pérgola, Bioetanol y Vidrio 2,10 m", desc: "Terraza atardecer en piso 5 con letrero retroiluminado, pérgola fija acero+WPC, mobiliario bajo en vinilo verde botella, fuego de bioetanol, jardinera de 1 m + vidrio laminado 2,10 m y núcleo posterior con ascensor y puerta verde EXIT de la escalera.", fullWidth: true },
+      { src: "assets/p2_01_fachada_neiva.jpg?v=16", tag: "FIG. 13 · FUNDACIÓN PASOS FUTUROS · FACHADA NEIVA · V16", title: "Fachada Fundación Pasos Futuros en Neiva — Casa de Un Piso con Alero, Entrada Única, Garaje y Reja de Motos", desc: "Imagen generada con IA a partir del plano V16. De izquierda a derecha en los 18 m de frente: portón del garaje de 2 carros lado a lado, vidrio esmerilado con celosía de la sala de espera, entrada única de vidrio a nivel bajo el alero (el café es interno y no se ve desde la calle) y reja de motos y bicis de empleados. Un solo piso: sin escaleras ni plataforma." },
+      { src: "assets/p2_p1_espera_neiva.jpg?v=16", tag: "FIG. 14 · FUNDACIÓN NEIVA · RECEPCIÓN Y 2 TORNIQUETES · V16", title: "Recepción, Sala de Espera y los 2 Torniquetes (Rehabilitación / Formación)", desc: "Recepción única de toda la sede con mesón rebajado PMR, sillas de espera, La Guarida Café interno al fondo y 2 torniquetes con puerta ancha para silla de ruedas: uno al corredor de rehabilitación y otro al corredor de formación. Aire acondicionado y todo a nivel." },
+      { src: "assets/p2_p1_planta3d.jpg?v=15", tag: "FIG. 15 · FUNDACIÓN NEIVA · CORREDOR DE REHABILITACIÓN · V16", title: "Corredor de 1,50 m del Ala de Rehabilitación (Después del Torniquete Izquierdo)", desc: "Corredor recto de 1,50 m con pasamanos a los dos lados, guía podotáctil y puertas con visor de vidrio (protocolo cero 1-a-1 a puerta cerrada): salas de rehabilitación, consultorios, baños accesibles, depósito, aseo y residuos. Al fondo, la salida al patio con sombra." },
+      { src: "assets/p2_03_rehabilitacion_gym.jpg?v=14", tag: "FIG. 16 · FUNDACIÓN NEIVA · REHABILITACIÓN · V16", title: "Sala de Rehabilitación (con Acudiente y Salida al Patio)", desc: "Barras paralelas con espejo postural, colchonetas terapéuticas, bici estática de rehabilitación, acompañante presente en sesión y puerta-ventana al patio con sombra." },
+      { src: "assets/p2_02_jardin_icbf.jpg?v=15", tag: "FIG. 17 · FUNDACIÓN NEIVA · AULA DE CURSOS + 12 PCS · V16", title: "Aula de Cursos con 12 Computadores y Mesa de Talleres (31,5 m²)", desc: "Computadores contra los muros y mesa central para talleres de hojas de vida, inglés, Excel y emprendimiento; postulación a becas y Primer Empleo. La puerta da al corredor de formación." },
+      { src: "assets/p2_p2_aula_neiva.jpg?v=16", tag: "FIG. 18 · FUNDACIÓN NEIVA · AULA SENA (35 M²) · V16", title: "Aula SENA / Pre-ICFES de 20 Puestos con Claraboyas y Aire Acondicionado", desc: "Imagen editada con IA para la sede de un piso: luz natural por claraboyas, aire acondicionado y ventiladores, mesas de 2, tablero y pantalla de 75\", para formación SENA gratuita y preparación Pre-ICFES." },
+      { src: "assets/p3_01_bar_interior.jpg?v=15", tag: "FIG. 19 · BARES LA GUARIDA · INTERIOR CÓMODO 140 M² · V16", title: "Salón Cómodo — Barra con 8 Butacos de Espaldar, Mesas de 75 cm con Sillas Tapizadas y Reservados con Banca", desc: "Imagen generada con IA a partir del plano V16: barra de granito y ladrillo a la izquierda con butacos tapizados de espaldar y tubo reposapiés de latón, pasillo de 1,70 m, 2 mesas de 4 con pedestal central y sillas verde botella de espaldar alto, y 3 reservados con banca capitoné contra el muro derecho. No hay mesas altas de pie. Al fondo, las puertas de los 3 baños." },
+      { src: "assets/p3_03_bar_banos.jpg?v=15", tag: "FIG. 20 · BARES LA GUARIDA · BAÑO DE MUJERES · V16", title: "Baño de Mujeres — 2 Cabinas con Gancho, 2 Lavamanos, Espejo Iluminado y Espejo de Cuerpo Entero", desc: "Imagen generada con IA a partir del plano V16 (2,90 × 2,50 m): cabinas de piso a techo con gancho para bolso, mesón de piedra con 2 lavamanos de pulsador, espejo retroiluminado de luz cálida y espejo de cuerpo entero junto a la puerta; enchape lavable y piso antideslizante con rejilla. Junto con el baño accesible, las mujeres tienen 3 sanitarios." },
+      { src: "assets/p3_02_bar_fachada.jpg?v=15", tag: "FIG. 21 · BARES LA GUARIDA · FACHADA NOCTURNA · V16", title: "Fachada de 10 m entre Vecinos — Ventanales Fijos Acústicos, Entrada al Centro y 2 Salidas de Emergencia", desc: "Imagen generada con IA a partir del plano V16: entrada de vidrio y madera al centro (esclusa de 8,4 m²), ventanales fijos de vidrio laminado acústico a cada lado con las bancas a la vista, y en las 2 esquinas las puertas de emergencia con letrero SALIDA. Sin puertas plegables abiertas ni mesas en el andén (espacio público)." },
+      { src: "assets/p4_01_torre.jpg?v=15", tag: "FIG. 22 · CASA-RENTA 4P · TORRE COMPLETA · V16", title: "La Torre Completa — Café con su Puerta, Entrada Peatonal, Reja de Motos y Bicis y Garaje; Apartaestudios, Apartamentos y tu Penthouse", desc: "Imagen generada con IA a partir de los planos V16 (lote 245 m², frente 12 m): 4 puertas a la calle — café 3,50 m, entrada peatonal 1,90 m, reja de motos y bicis 1,10 m y portón de garaje 5,50 m con su rampa por el antejardín; piso 2 con los apartaestudios, piso 3 con los apartamentos y piso 4 con tu terraza de 7,30 m y pérgola." },
+      { src: "assets/p4_05_vestibulo.jpg?v=15", tag: "FIG. 23 · CASA-RENTA 4P · VESTÍBULO DE ENTRADA · V16", title: "Vestíbulo de Entrada — Citófono con Pantalla, Buzones, Casilleros de Paquetes y Segunda Puerta con Llavero", desc: "Imagen generada con IA a partir de los planos V16 (vestíbulo de 2,20 m de ancho)." },
+      { src: "assets/p4_04_garaje.jpg?v=15", tag: "FIG. 24 · CASA-RENTA 4P · GARAJE 4 CUPOS · V16", title: "Garaje Solo para Carros — 2 Plataformas de Foso (4 Carros, Ninguno Bloquea a Otro)", desc: "Imagen generada con IA a partir de los planos V16: garaje de 5,50 × 6,00 m con muros completos; plataforma izquierda para 301 (arriba) y 302 (foso), derecha para tus 2 carros. Motos y bicicletas van por su propio pasillo." },
+      { src: "assets/p4_02_apto_2hab.jpg?v=15", tag: "FIG. 25 · CASA-RENTA 4P · APTO 302 · V16", title: "Apto 302 (2 Habitaciones, Piso 3) — Cocina con Barra y Sala-Comedor", desc: "Imagen generada con IA a partir de los planos V16 (sala de 3,20 m de ancho)." },
+      { src: "assets/p4_03_tu_casa.jpg?v=15", tag: "FIG. 26 · CASA-RENTA 4P · TU CASA (PISO 4) · V16", title: "Tu Casa — Cocina con Isla, Comedor y Sala Abiertos a la Terraza con Pérgola", desc: "Imagen generada con IA a partir de los planos V16 (zona social de 7,30 m de ancho)." },
+      { src: "assets/p4_06_apartaestudio.jpg?v=15", tag: "FIG. 27 · CASA-RENTA 4P · APARTAESTUDIOS 201–203 · V16", title: "Apartaestudio (Piso 2) — Cocineta, Cama Doble, Sala, Mesa para 2 y Escritorio en ≈ 40 m²", desc: "Imagen generada con IA a partir de los planos V16 (estar-dormir de 6,00 × 4,40 m con ventanal a la calle)." },
+      { src: "assets/p4_07_suite.jpg?v=15", tag: "FIG. 28 · CASA-RENTA 4P · TU SUITE PRINCIPAL · V16", title: "Tu Suite Principal — Cama King al Patio, Vestier de Paso y Baño con Doble Lavamanos y Ducha de Vidrio", desc: "Imagen generada con IA a partir de los planos V16 (suite de 4,70 × 4,60 m, vestier de 3,50 × 2,00 m y baño de 3,50 × 2,00 m)." },
+      { src: "assets/p4_08_cafe.jpg?v=15", tag: "FIG. 29 · CASA-RENTA 4P · LA GUARIDA CAFÉ POR DENTRO · V16", title: "La Guarida Café por Dentro — Barra de Espresso, Barra Contra el Muro con 4 Butacos y 2 Mesitas", desc: "Imagen generada con IA a partir de los planos V16: salón de 3,50 × 4,60 m (16,1 m²) visto desde el fondo hacia la calle, con la puerta de vidrio propia y 2 mesitas en el antejardín. Atrás de la cámara quedan el baño accesible y la trastienda." },
+      { src: "assets/p4_09_apto301.jpg?v=15", tag: "FIG. 30 · CASA-RENTA 4P · APTO 301 MEJORADO · V16", title: "Apto 301 — Cocina con Barra de Cuarzo, Sala-Comedor al Ventanal y Estudio tras Puerta Corrediza de Vidrio", desc: "Imagen generada con IA a partir de los planos V16: cocina en L blanco mate y nogal con barra para 2, comedor redondo para 4, sala con ventanal de piso a techo a la calle y, a la derecha, el estudio / alcoba de huéspedes que se abre a la sala con una corrediza de vidrio de 2,40 m. Piso de roble en espiga y luz cálida oculta." },
+      { src: "assets/p4_10_apto301_alcoba.jpg?v=15", tag: "FIG. 31 · CASA-RENTA 4P · APTO 301 · ALCOBA PRINCIPAL · V16", title: "Apto 301 — Alcoba Principal con Cabecero Tapizado Iluminado, Clóset de Nogal y Ventanal a la Calle", desc: "Imagen generada con IA a partir de los planos V16: cama queen con cabecero alto de lino y luz cálida detrás, mesas de noche flotantes de nogal con lámparas de vidrio ámbar, clóset de piso a techo en nogal junto a la puerta, butaca de lectura junto al ventanal con cortina blackout y visillo." },
+      { src: "assets/p4_11_apto301_bano.jpg?v=15", tag: "FIG. 32 · CASA-RENTA 4P · APTO 301 · BAÑO CON DUCHA A RAS · V16", title: "Apto 301 — Baño con Ducha a Ras sin Escalón, Barra de Apoyo, Mueble Flotante de Nogal y Espejo con Luz", desc: "Imagen generada con IA a partir de los planos V16 (baño de 2,00 × 2,00 m): ducha a ras con vidrio fijo, rejilla lineal, ducha de techo y de mano, nicho iluminado y barra de apoyo; piso antideslizante tipo piedra, pared en azulejo verde salvia, sanitario suspendido." },
+      { src: "assets/p3_04_bar_rumba.jpg?v=15", tag: "FIG. 33 · BARES LA GUARIDA · MODO RUMBA (JUE–SÁB DESDE 9 P.M.) · V16", title: "Modo Rumba — Pista frente a la Cabina DJ con las 2 Mesas del Centro Guardadas; Barra y Reservados Siguen para Sentarse", desc: "Imagen generada con IA a partir del plano V16: un sábado a las 11 p.m. las 2 mesas de 4 del centro y sus 8 sillas se guardan en el clóset del Keg Room y queda una pista de ≈ 13 m². Siguen 39 puestos sentados en la barra, los reservados, el lounge y el ventanal. Solo mayores de 18 y aforo ≤ 85." },
+      { src: "assets/p3_05_tapas_tardeo.jpg?v=15", tag: "FIG. 34 · BARES LA GUARIDA · TARDEO CON TAPAS FRÍAS · V16", title: "Tardeo para Todo Público — Tabla de Quesos y Embutidos, Nachos, Pan con Tomate y Bebidas sin Alcohol", desc: "Imagen generada con IA: domingo a las 4 p.m., tapas frías armadas en la cocineta sin estufa (tabla de quesos, salami y jamón, aceitunas, nachos gratinados con guacamole y pan con tomate) con cerveza, limonada de coco y cóctel sin alcohol. Menores solo con un adulto y nunca se les vende licor." },
+      { src: "assets/p2_04_patio_neiva.jpg?v=16", tag: "FIG. 35 · FUNDACIÓN NEIVA · PATIO CON SOMBRA · V16", title: "Patio con Sombra de 18 × 5 m — Pérgola, 2 Árboles y Piso Antideslizante Claro", desc: "Imagen generada con IA: al fondo de la casa, patio para practicar marcha y terapia al aire libre en las horas frescas, con pérgola, árboles, bancas y bebedero de agua fría. Salen a él la sala infantil, el corredor de terapias y las oficinas." }
     ];
 
-    // V15: galería del Proyecto 04 (FIG. 22–26)
+    // V16: galería del Proyecto 04 (FIG. 22–26)
     document.getElementById("res-gallery").innerHTML = IMAGES.slice(21, 32).map((im, k) => `
       <figure class="figure" ${k === 0 ? 'style="grid-column: 1 / -1;"' : ''}>
         <img src="${im.src}" alt="${im.title}" class="figure-img" loading="lazy" onclick="openLB(${21 + k})" />
@@ -1882,7 +1887,7 @@
         </figcaption>
       </figure>`).join("");
 
-    // Render Building Gallery (Figs 01..12 — all 12 V14 photographs of the Corporate Building)
+    // Render Building Gallery (Figs 01..12 — all 12 V16 photographs of the Corporate Building)
     document.getElementById("edif-gallery").innerHTML = IMAGES.slice(0, 12).map((im, idx) => `
       <figure class="figure" ${im.fullWidth ? 'style="grid-column: 1 / -1;"' : ''}>
         <img src="${im.src}" alt="${im.title}" class="figure-img" loading="lazy" onclick="openLB(${idx})" />
@@ -1924,6 +1929,8 @@
     function switchTab(view) {
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.view === view));
       document.querySelectorAll(".view-panel").forEach(p => p.classList.toggle("active", p.id === "view-" + view));
+      const nav = document.querySelector(".tabs"), act = nav && nav.querySelector(".tab-btn.active");
+      if (act) nav.scrollLeft += act.getBoundingClientRect().left - nav.getBoundingClientRect().left - (nav.clientWidth - act.offsetWidth) / 2;
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
     document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.view)));
@@ -1939,7 +1946,7 @@
       });
     });
 
-    // ================= MONOCHROME ARCHITECTURAL CAD ENGINE (V14-RC: 1m GRID, SCALE BAR, WINDOWS, 90° DOORS, TRUE-SCALE PMR) =================
+    // ================= MONOCHROME ARCHITECTURAL CAD ENGINE (V16-RC: 1m GRID, SCALE BAR, WINDOWS, 90° DOORS, TRUE-SCALE PMR) =================
     function drawMonochromeCAD(svgId, cfg, zones, activeId, onPick) {
       const { ox, oy, px, wM, hM, topLabel, botLabel, botSub, wallLines, doors } = cfg;
       const boxWAll = wM * px, boxHAll = hM * px;
@@ -1964,7 +1971,7 @@
           <text x="${sbX + px}" y="${sbY + 13}" text-anchor="middle" font-size="8" font-family="ui-monospace, monospace" fill="#524e48">1m</text>
           <text x="${sbX + 2*px}" y="${sbY + 13}" text-anchor="middle" font-size="8" font-family="ui-monospace, monospace" fill="#524e48">2m</text>
           <text x="${sbX + 3*px}" y="${sbY + 13}" text-anchor="middle" font-size="8" font-family="ui-monospace, monospace" fill="#524e48">3m</text>
-          <text x="${ox + boxWAll - 4}" y="${sbY + 11}" text-anchor="end" font-size="8.2" font-family="ui-monospace, monospace" fill="#837d73">COTAS A EJE EN METROS · ARQUITECTURA V15</text>
+          <text x="${ox + boxWAll - 4}" y="${sbY + 11}" text-anchor="end" font-size="8.2" font-family="ui-monospace, monospace" fill="#837d73">COTAS A EJE EN METROS · ARQUITECTURA V16</text>
         </g>
       `;
 
@@ -1997,7 +2004,7 @@
         // Exterior architectural glazing marks on street/patio windowed facades
         let winMark = "";
         const hasStreetWin = (z.y + z.h >= hM - 0.01) && !z.id.endsWith("-esc") && z.id !== "b-acc";
-        const hasPatioWin = (z.y <= 0.01) && (z.id === "e2-c4" || z.id === "e3-sala" || z.id === "e4-sala" || z.id === "f2-tall" || z.id === "f2-lab" || z.id === "f1-rehab" || z.id === "f1-rehab-adult" || z.id === "r2-c-estar" || z.id === "r3-b-alc1" || z.id === "r3-b-sala" || z.id === "r4-alc3" || z.id === "r4-ppal");
+        const hasPatioWin = (z.y <= 0.01) && (z.id === "e2-c4" || z.id === "e3-sala" || z.id === "e4-sala" || z.id === "f2-coord" || z.id === "f1-rehab" || z.id === "r2-c-estar" || z.id === "r3-b-alc1" || z.id === "r3-b-sala" || z.id === "r4-alc3" || z.id === "r4-ppal");
         if (hasStreetWin) {
           winMark += `<line x1="${rx + 8}" y1="${ry + rh}" x2="${rx + rw - 8}" y2="${ry + rh}" stroke="#4b7c74" stroke-width="4.2" style="pointer-events:none;" />`;
           winMark += `<line x1="${rx + 8}" y1="${ry + rh}" x2="${rx + rw - 8}" y2="${ry + rh}" stroke="#fcfbf8" stroke-width="1.4" style="pointer-events:none;" />`;
@@ -2056,7 +2063,7 @@
     function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       const st = 'stroke="#151412" stroke-opacity="0.50" fill="none" stroke-width="1.1"';
       const fl = 'fill="#151412" fill-opacity="0.09" stroke="#151412" stroke-opacity="0.46" stroke-width="1.05"';
-      // ---- V15 · Proyecto 04, apto 301 mejorado: muebles a escala real en metros ----
+      // ---- V16 · Proyecto 04, apto 301 mejorado: muebles a escala real en metros ----
       if (/^r3-a-(coc|sala|alc1|alc2|bano)$/.test(id)) {
         let g = "";
         const pm = w / wM, R = (rx, ry, rw, rh, kind, r) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="${r || 2}" ${kind === "f" ? fl : st} />`;
@@ -2085,7 +2092,7 @@
         }
         return g;
       }
-      // ---- V15 · Proyecto 04, piso 4 (tu casa): muebles a escala real en metros (pm = px por metro) ----
+      // ---- V16 · Proyecto 04, piso 4 (tu casa): muebles a escala real en metros (pm = px por metro) ----
       if (/^r4-(ppal|vest|bano|bano2|alc2|alc3|coc|sala)$/.test(id)) {
         let g = "";
         const pm = w / wM, R = (rx, ry, rw, rh, kind, r) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="${r || 2}" ${kind === "f" ? fl : st} />`;
@@ -2141,7 +2148,7 @@
       let g = "";
 
       if (id.endsWith("-core")) {
-        // V14-RC Core 4,30 × 4,60 m: Escalera U cerrada de 2,50 m (2 tramos de 1,20 m + ojo 0,10 m) + Ascensor MRL 1,80 m
+        // V16-RC Core 4,30 × 4,60 m: Escalera U cerrada de 2,50 m (2 tramos de 1,20 m + ojo 0,10 m) + Ascensor MRL 1,80 m
         const sx = x + 3, sw = 2.5 * pm - 4;
         const fw = (sw - 0.1 * pm) / 2;
         const land = 1.2 * pm;
@@ -2195,13 +2202,13 @@
         return g;
       }
       if (id === "r1-lobby") {
-        // V15 Lobby de vivienda: banca + espejo, sin torniquetes ni recepción
+        // V16 Lobby de vivienda: banca + espejo, sin torniquetes ni recepción
         g += `<rect x="${x+5}" y="${y+h*0.30}" width="10" height="${h*0.36}" rx="2" ${fl} />`;
         g += `<line x1="${x+w-5}" y1="${y+h*0.25}" x2="${x+w-5}" y2="${y+h*0.60}" stroke="#4b7c74" stroke-width="2.4" stroke-opacity="0.7" />`;
         return g;
       }
       if (id === "e1-rec") {
-        // V14 Lobby Boutique (2,20 × 5,00 m): Directorio nogal IZQUIERDA · Counter curvo piedra oscura DERECHA · 2 torniquetes ópticos al fondo
+        // V16 Lobby Boutique (2,20 × 5,00 m): Directorio nogal IZQUIERDA · Counter curvo piedra oscura DERECHA · 2 torniquetes ópticos al fondo
         g += `<rect x="${x+5}" y="${y+h*0.36}" width="7" height="${h*0.40}" fill="#8b3d24" fill-opacity="0.32" stroke="#8b3d24" stroke-width="0.9" />`;
         g += `<rect x="${x+w-26}" y="${y+h*0.40}" width="20" height="${h*0.34}" rx="6" ${fl} />`;
         for (let i = 0; i < 3; i++) g += `<rect x="${x+16 + i*((w-38)/2)}" y="${y+16}" width="6" height="28" rx="2" fill="#151412" fill-opacity="0.42" />`;
@@ -2209,7 +2216,7 @@
         return g;
       }
       if (id === "e1-garaje") {
-        // V14 Final: Garaje Cubierto 5,90 × 5,00 m (Izq. 3,50 m PMR = 2,30 m carro + 1,20 m franja amarilla paso bicis · Der. 2,40 m SUV)
+        // V16 Final: Garaje Cubierto 5,90 × 5,00 m (Izq. 3,50 m PMR = 2,30 m carro + 1,20 m franja amarilla paso bicis · Der. 2,40 m SUV)
         const car1W = 1.95 * pm, car1H = 4.25 * pm, car1X = x + 0.18 * pm, carY = y + 0.35 * pm;
         const laneX = x + 2.30 * pm, laneW = 1.20 * pm;
         const car2W = 1.95 * pm, car2X = x + 3.72 * pm;
@@ -2374,7 +2381,7 @@
         return g;
       }
       if (id === "e3-pods" || id === "e3-pc") {
-        // V14-RC: 2 cabinas Zoom + 2 cabinas PC apiladas contra el muro derecho
+        // V16-RC: 2 cabinas Zoom + 2 cabinas PC apiladas contra el muro derecho
         const nB = 2, ph = (h - 6 * (nB + 1)) / nB;
         for (let i = 0; i < nB; i++) {
           const py0 = y + 6 + i * (ph + 6);
@@ -2448,74 +2455,72 @@
         for (let t = 0; t < 3; t++) g += `<rect x="${x + 32 + t * ((w - 92)/2.3)}" y="${y+36}" width="44" height="44" rx="4" ${fl} />`;
         return g;
       }
-      if (/^f[12]-(rehab|rehab-adult|cafe|espera|acceso|moto|gar|dep|tall|lab|bib|aseo|res|sub|wcm|wch)$/.test(id)) {
-        // V15 Fundación: mobiliario a escala (metros → px con pm)
+      if (/^f[12]-(rehab|rehab-adult|cafe|espera|acceso|moto|gar|dep|tall|lab|bib|aseo|res|wcm|wch|arch)$/.test(id)) {
+        // V16 Fundación Neiva (casa de un piso): mobiliario a escala (metros → px con pm)
         const pm = w / wM;
         const R = (rx, ry, rw, rh, f) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="3" ${f ? fl : st} />`;
         const C = (cx, cy, r) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${st} />`;
-        const T = (tx, ty, t, c) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="6" font-family="ui-monospace, monospace" fill="${c || "#524e48"}">${t}</text>`;
+        const T = (tx, ty, t, c) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="5.6" font-family="ui-monospace, monospace" fill="${c || "#524e48"}">${t}</text>`;
         const bar = (x1, y1, x2, y2) => `<line x1="${x + x1*pm}" y1="${y + y1*pm}" x2="${x + x2*pm}" y2="${y + y2*pm}" stroke="#151412" stroke-width="2" stroke-opacity="0.55" />`;
-        if (id === "f1-rehab") {            // 5,25 × 5,20 m: colchonetas, barras paralelas bajas, escalera de marcha, pelotas
-          g += R(0.3, 0.4, 2.0, 1.4, true) + R(0.3, 2.0, 2.0, 1.4, true);
-          g += bar(3.0, 0.5, 3.0, 3.3) + bar(3.6, 0.5, 3.6, 3.3);
-          g += R(4.2, 0.4, 0.8, 1.6, false) + C(4.3, 4.3, 0.35) + C(3.4, 4.5, 0.25);
-          g += T(1.3, 4.6, "ESPEJO ▸");
-        } else if (id === "f1-rehab-adult") { // 5,25 × 5,40 m: barras paralelas 3 m, 2 camillas, bici, mesa TO
+        const ln = (x1, y1, x2, y2, c, d) => `<line x1="${x + x1*pm}" y1="${y + y1*pm}" x2="${x + x2*pm}" y2="${y + y2*pm}" stroke="${c || "#151412"}" stroke-opacity="0.6" stroke-width="2" ${d ? `stroke-dasharray="${d}"` : ""} />`;
+        if (id === "f1-rehab") {            // 5,50 × 5,30 m: colchonetas, barras paralelas bajas, escalera de marcha, pelotas; puerta al patio
+          g += R(0.3, 1.0, 2.0, 1.4, true) + R(0.3, 2.6, 2.0, 1.4, true);
+          g += bar(3.1, 1.0, 3.1, 3.8) + bar(3.7, 1.0, 3.7, 3.8);
+          g += R(4.4, 1.0, 0.8, 1.6, false) + C(4.6, 4.5, 0.35) + C(3.6, 4.7, 0.25);
+          g += T(1.3, 4.8, "ESPEJO ▸") + T(2.75, 0.55, "▲ PATIO", "#8b3d24");
+        } else if (id === "f1-rehab-adult") { // 5,50 × 5,30 m: barras paralelas 3 m, 2 camillas, bici, mesa TO
           g += bar(0.5, 0.5, 0.5, 3.5) + bar(1.2, 0.5, 1.2, 3.5);
           g += R(2.0, 0.4, 0.7, 1.9, true) + R(3.0, 0.4, 0.7, 1.9, true);
-          g += R(4.2, 0.4, 0.6, 1.2, false) + R(2.0, 3.4, 1.8, 0.9, true) + T(2.9, 3.95, "T.O.");
-        } else if (id === "f1-cafe") {      // 2,80 × 2,20 m: barra contra el muro de la escalera, copias, 3 butacos; abierta solo a la espera
-          g += R(0.15, 0.15, 1.9, 0.6, true) + R(2.2, 0.15, 0.5, 0.8, false) + T(2.45, 1.15, "COPIAS");
-          for (let k = 0; k < 3; k++) g += C(0.5 + k*0.6, 1.05, 0.18);
-        } else if (id === "f1-acceso") {    // 3,95 × 2,20 m: 2 torniquetes con puerta PMR y lector
-          [1.2, 3.2].forEach(tx => { g += R(tx - 0.55, 0.05, 0.12, 0.6, true) + R(tx + 0.43, 0.05, 0.12, 0.6, true) + `<line x1="${x + (tx-0.43)*pm}" y1="${y + 0.35*pm}" x2="${x + (tx+0.1)*pm}" y2="${y + 0.35*pm}" stroke="#8b3d24" stroke-width="2" />`; });
-          g += T(1.2, 0.95, "▲ P2", "#8b3d24") + T(3.2, 0.95, "▲ TERAPIAS", "#8b3d24");
-        } else if (id === "f1-espera") {    // 6,75 × 2,20 m: puerta al centro, recepción a la derecha, 6 sillas + rincón infantil a la izquierda
-          g += R(5.3, 0.35, 0.55, 1.45, true) + C(6.3, 1.05, 0.22) + T(5.58, 2.05, "RECEPCIÓN");
-          for (let k = 0; k < 4; k++) g += R(0.3 + k*0.55, 1.65, 0.45, 0.45, false);
-          for (let k = 0; k < 2; k++) g += R(4.05 + k*0.55, 1.65, 0.45, 0.45, false);
-          g += R(0.2, 0.25, 1.1, 0.9, false) + T(0.75, 0.78, "NIÑOS");
-          g += `<line x1="${x + 0.1*pm}" y1="${y + h - 2}" x2="${x + 2.9*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />` + `<line x1="${x + 3.9*pm}" y1="${y + h - 2}" x2="${x + 6.65*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />`;
-        } else if (id === "f1-moto") {      // 2,55 × 4,40 m: 2 motos al fondo, 4 bicis en muros laterales, paso central
-          [0.3, 1.45].forEach(mx => { g += `<rect x="${x + mx*pm}" y="${y + 0.1*pm}" width="${0.8*pm}" height="${2.0*pm}" fill="none" stroke="#151412" stroke-opacity="0.5" stroke-dasharray="4 3" />` + R(mx + 0.25, 0.3, 0.3, 1.6, true); });
-          [0.1, 2.25].forEach(bx => { g += `<line x1="${x + bx*pm}" y1="${y + 2.35*pm}" x2="${x + bx*pm}" y2="${y + 4.15*pm}" stroke="#151412" stroke-opacity="0.55" stroke-width="2" />` + `<line x1="${x + (bx + (bx < 1 ? 0.12 : -0.12))*pm}" y1="${y + 2.35*pm}" x2="${x + (bx + (bx < 1 ? 0.12 : -0.12))*pm}" y2="${y + 4.15*pm}" stroke="#151412" stroke-opacity="0.4" stroke-width="2" />`; });
-          g += T(1.27, 3.3, "2 MOTOS · 4 BICIS");
-        } else if (id === "f1-gar") {       // 2,70 × 10,00 m: 2 carros en fila pegados al muro derecho
-          [0.25, 5.25].forEach(cy => { g += R(0.8, cy, 1.8, 4.5, true) + R(0.95, cy + 0.9, 1.5, 2.6, false); });
-          g += `<line x1="${x + 0.4*pm}" y1="${y + 1.6*pm}" x2="${x + 0.4*pm}" y2="${y + h - 0.4*pm}" stroke="#8b3d24" stroke-opacity="0.6" stroke-dasharray="3 3" />` + T(0.4, 1.4, "0,80");
-          g += T(1.55, 5.0, "SALE 1º ▼", "#8b3d24");
+          g += R(4.3, 0.4, 0.6, 1.2, false) + R(2.0, 3.4, 1.8, 0.9, true) + T(2.9, 3.95, "T.O.");
+        } else if (id === "f1-cafe") {      // 4,50 × 2,50 m: barra de 2,40 m, copias, 4 butacos; abierta solo a la espera
+          g += R(0.2, 0.15, 2.4, 0.6, true) + R(3.5, 0.15, 0.8, 0.8, false) + T(3.9, 1.25, "COPIAS");
+          for (let k = 0; k < 4; k++) g += C(0.5 + k*0.6, 1.1, 0.18);
+        } else if (id === "f1-acceso") {    // 5,50 × 2,50 m: 2 torniquetes con puerta PMR y lector (izq. terapias, der. formación)
+          [0.75, 4.75].forEach(tx => { g += R(tx - 0.55, 0.05, 0.12, 0.6, true) + R(tx + 0.43, 0.05, 0.12, 0.6, true) + `<line x1="${x + (tx-0.43)*pm}" y1="${y + 0.35*pm}" x2="${x + (tx+0.1)*pm}" y2="${y + 0.35*pm}" stroke="#8b3d24" stroke-width="2" />`; });
+          g += T(0.9, 1.1, "▲ TERAPIAS", "#8b3d24") + T(4.6, 1.1, "▲ FORMACIÓN", "#8b3d24") + T(2.75, 1.1, "ARCHIVO", "#9aa3a0");
+        } else if (id === "f1-espera") {    // 10,00 × 3,00 m: puerta en x 5,0; recepción a la derecha; 10 sillas + rincón infantil
+          g += R(6.2, 0.35, 1.9, 0.55, true) + C(7.15, 1.2, 0.22) + T(7.15, 1.75, "RECEPCIÓN");
+          for (let k = 0; k < 7; k++) g += R(0.3 + k*0.55, 2.0, 0.45, 0.45, false);
+          for (let k = 0; k < 3; k++) g += R(8.4 + k*0.52, 2.0, 0.45, 0.45, false);
+          g += R(0.2, 0.3, 1.4, 1.0, false) + T(0.9, 0.9, "NIÑOS");
+          g += `<line x1="${x + 0.1*pm}" y1="${y + h - 2}" x2="${x + 4.4*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />` + `<line x1="${x + 5.6*pm}" y1="${y + h - 2}" x2="${x + 9.9*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />`;
+        } else if (id === "f1-moto") {      // 2,50 × 5,50 m: 2 motos al fondo, 4 bicis en muros laterales, paso central
+          [0.3, 1.4].forEach(mx => { g += `<rect x="${x + mx*pm}" y="${y + 0.1*pm}" width="${0.8*pm}" height="${2.0*pm}" fill="none" stroke="#151412" stroke-opacity="0.5" stroke-dasharray="4 3" />` + R(mx + 0.25, 0.3, 0.3, 1.6, true); });
+          [0.1, 2.4].forEach(bx => { g += ln(bx, 2.6, bx, 4.8) + ln(bx + (bx < 1 ? 0.12 : -0.12), 2.6, bx + (bx < 1 ? 0.12 : -0.12), 4.8); });
+          g += T(1.25, 3.7, "MOTOS") + T(1.25, 4.1, "+ BICIS");
+        } else if (id === "f1-gar") {       // 5,50 × 5,50 m: 2 carros lado a lado, pasillo de 0,70 m entre ellos
+          [0.9, 3.4].forEach(cx => { g += R(cx, 0.4, 1.8, 4.5, true) + R(cx + 0.15, 1.3, 1.5, 2.6, false); });
+          g += ln(3.05, 0.2, 3.05, 5.2, "#8b3d24", "3 3") + T(3.05, 0.25, "0,70") + T(0.45, 2.8, "0,90");
           g += `<line x1="${x + 4}" y1="${y + h - 3}" x2="${x + w - 4}" y2="${y + h - 3}" stroke="#151412" stroke-width="3.2" stroke-dasharray="6 3" />`;
-        } else if (id === "f1-dep") {       // 2,70 × 2,60 m: sillas de ruedas y caminadores
-          g += R(0.15, 0.15, 2.4, 0.5, false) + R(0.15, 0.8, 0.7, 0.7, false) + R(0.95, 0.8, 0.7, 0.7, false) + R(1.75, 0.8, 0.7, 0.7, false);
-        } else if (id === "f2-tall") {      // 5,25 × 6,60 m: 12 mesas de 2 (24 puestos) + tablero al frente del corredor
-          g += `<line x1="${x + 0.4*pm}" y1="${y + h - 4}" x2="${x + w - 0.4*pm}" y2="${y + h - 4}" stroke="#8b3d24" stroke-width="3" />`;
-          for (let r = 0; r < 5; r++) for (let c = 0; c < 2; c++) g += R(0.55 + c*2.75, 0.45 + r*1.1, 1.4, 0.5, true);
-        } else if (id === "f2-lab") {       // 5,25 × 6,60 m: 12 PCs contra muros + mesa central
-          for (let k = 0; k < 6; k++) { g += R(0.1, 0.4 + k*0.95, 0.55, 0.7, true) + R(4.6, 0.4 + k*0.95, 0.55, 0.7, true); }
-          g += R(1.7, 1.5, 1.8, 3.2, false);
-        } else if (id === "f2-bib") {       // 5,25 × 4,40 m: estantería, 2 mesas de 4 y barra a la ventana con 4 puestos
-          g += R(0.1, 0.1, 0.35, 3.0, true);
-          g += R(1.0, 0.6, 1.4, 0.9, false) + R(3.0, 0.6, 1.4, 0.9, false);
-          g += R(0.7, 3.85, 4.3, 0.45, true);
-          for (let k = 0; k < 4; k++) g += C(1.2 + k*1.1, 3.45, 0.18);
-        } else if (id === "f1-aseo") {      // 2,55 × 1,20 m: poceta + estante + carro
-          g += R(1.9, 0.1, 0.55, 0.5, false) + R(0.9, 0.1, 0.9, 0.35, true) + R(0.15, 0.15, 0.55, 0.8, false);
-        } else if (id === "f1-res") {       // 2,55 × 1,40 m: canecas por color + guardián
-          for (let k = 0; k < 3; k++) g += R(0.9 + k*0.55, 0.1, 0.45, 0.45, false);
-          g += C(2.35, 0.35, 0.12) + T(1.45, 1.05, "RESIDUOS");
-        } else if (id === "f2-wcm" || id === "f2-wch") { // 3,75 × 1,15 m: lavamanos junto a la puerta, cabina al fondo
-          g += R(0.15, 0.1, 0.5, 0.42, false);
-          g += `<line x1="${x + 2.55*pm}" y1="${y + 2}" x2="${x + 2.55*pm}" y2="${y + h - 2}" stroke="#151412" stroke-opacity="0.45" />`;
-          g += R(3.15, 0.35, 0.45, 0.65, true);
-          if (id === "f2-wch") g += R(1.8, 0.08, 0.35, 0.3, false);
-        } else if (id === "f2-aseo") {      // 1,50 × 4,00 m: poceta y estantes
-          g += R(0.1, 0.1, 0.6, 0.5, false) + R(1.0, 0.1, 0.4, 3.0, true);
-        } else if (id === "f1-sub") {
-          g += T(1.22, 1.2, "CARNÉ ▸ SUBE", "#8b3d24");
+        } else if (id === "f1-dep") {       // 2,50 × 3,00 m: estantería y sillas de ruedas (puerta a la izquierda)
+          g += R(1.85, 0.15, 0.5, 2.7, false) + R(0.95, 0.25, 0.75, 0.75, false) + R(0.95, 1.15, 0.75, 0.75, false) + R(0.95, 2.05, 0.75, 0.75, false);
+        } else if (id === "f2-tall") {      // 7,00 × 5,00 m: 10 mesas de 2 (20 puestos) mirando al tablero del muro derecho
+          g += ln(6.8, 0.5, 6.8, 4.5, "#8b3d24");
+          for (let c = 0; c < 5; c++) for (let r = 0; r < 2; r++) g += R(1.0 + c*1.1, 0.6 + r*2.2, 0.5, 1.4, true);
+        } else if (id === "f2-lab") {       // 7,00 × 4,50 m: 12 PCs contra muros + mesa central
+          for (let k = 0; k < 6; k++) { g += R(0.4 + k*1.05, 0.1, 0.7, 0.55, true) + R(0.4 + k*1.05, 3.85, 0.7, 0.55, true); }
+          g += R(1.5, 1.5, 4.0, 1.5, false);
+        } else if (id === "f2-bib") {       // 7,00 × 3,30 m: estantería, 2 mesas de 4 y barra con 4 puestos
+          g += R(6.5, 0.1, 0.4, 3.1, true);
+          g += R(1.0, 0.4, 1.4, 0.9, false) + R(3.4, 0.4, 1.4, 0.9, false);
+          g += R(0.8, 2.75, 4.8, 0.45, true);
+          for (let k = 0; k < 4; k++) g += C(1.4 + k*1.2, 2.4, 0.18);
+        } else if (id === "f1-aseo") {      // 5,50 × 1,30 m: poceta + estante + carro
+          g += R(0.15, 0.1, 0.55, 0.5, false) + R(1.0, 0.1, 1.6, 0.35, true) + R(2.9, 0.15, 0.55, 0.8, false);
+        } else if (id === "f1-res") {       // 5,50 × 1,30 m: canecas por color + guardián; sale al garaje
+          for (let k = 0; k < 4; k++) g += R(0.3 + k*0.55, 0.1, 0.45, 0.45, false);
+          g += C(2.75, 0.35, 0.12) + T(4.2, 0.75, "▼ GARAJE", "#8b3d24");
+        } else if (id === "f2-wcm" || id === "f2-wch") { // 2,50 × 1,80 m: cabina a la izquierda, lavamanos junto a la puerta (derecha)
+          g += ln(1.1, 0.05, 1.1, 1.75) + R(0.33, 0.95, 0.45, 0.65, true) + R(1.6, 0.08, 0.5, 0.42, false);
+          if (id === "f2-wch") g += R(1.65, 1.45, 0.35, 0.3, false);
+        } else if (id === "f2-aseo") {      // 2,50 × 1,50 m: poceta y estantes
+          g += R(0.1, 0.1, 0.6, 0.5, false) + R(0.1, 0.95, 1.5, 0.4, true);
+        } else if (id === "f1-arch") {      // 2,50 × 2,40 m: archivadores con llave + rack
+          g += R(0.1, 0.1, 0.5, 1.8, true) + R(1.9, 0.1, 0.5, 0.6, false) + T(2.15, 0.95, "RACK");
         }
         return g;
       }
-      // ---- V15 · Bar La Guarida cómodo: muebles a escala real en metros (pm = px por metro) ----
+      // ---- V16 · Bar La Guarida cómodo: muebles a escala real en metros (pm = px por metro) ----
       if (/^b-(barra|fut|bancas|dj|acc|lounge-izq|lounge-der|coc|paso|bod)$/.test(id)) {
         const pm = w / wM, R = (rx, ry, rw, rh, kind, r) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="${r || 2}" ${kind === "f" ? fl : kind === "v" ? 'fill="#233b2e" fill-opacity="0.30" stroke="#233b2e" stroke-opacity="0.8" stroke-width="1.05"' : kind === "d" ? 'fill="#8b3d24" fill-opacity="0.16" stroke="#8b3d24" stroke-width="1.2"' : st} />`;
         const C = (cx, cy, r, kind) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${kind === "f" ? fl : st} />`;
@@ -2555,7 +2560,7 @@
         return g;
       }
       if (id === "r1-calle") {
-        // V15 Vestíbulo de entrada: pantalla de citófono, buzones y casilleros de paquetes
+        // V16 Vestíbulo de entrada: pantalla de citófono, buzones y casilleros de paquetes
         g += `<rect x="${x+5}" y="${y+6}" width="10" height="16" rx="2" fill="#4b7c74" fill-opacity="0.45" stroke="#151412" stroke-width="0.8" />`;
         for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) g += `<rect x="${x+w-46+c*14}" y="${y+5+r*10}" width="12" height="8" ${st} />`;
         g += `<rect x="${x+20}" y="${y+h-14}" width="${w-28}" height="10" ${fl} />`;
@@ -2622,7 +2627,7 @@
         return g;
       }
       if (id === "r1-garaje") {
-        // V15 · lote 245 m²: garaje 5,50 × 6,00 m con 2 plataformas de foso de 2 niveles (2,60 m c/u) = 4 carros
+        // V16 · lote 245 m²: garaje 5,50 × 6,00 m con 2 plataformas de foso de 2 niveles (2,60 m c/u) = 4 carros
         const pm = w / wM, cw = 1.85 * pm, ch = 4.6 * pm;
         [[0.15, "301 ARRIBA", "302 EN FOSO"], [2.75, "TUYO ARRIBA", "TUYO EN FOSO"]].forEach(([bx, lab, lab2]) => {
           const X = x + bx * pm, bw = 2.6 * pm;
@@ -2641,7 +2646,7 @@
         return g;
       }
       if (id === "r1-parq") {
-        // V15: 5 cupos fijos en batería (fondo 5,00 m): 4 de 2,50 m + 1 accesible de 3,70 m junto al edificio
+        // V16: 5 cupos fijos en batería (fondo 5,00 m): 4 de 2,50 m + 1 accesible de 3,70 m junto al edificio
         const pmy = h / 13.7;
         const cupos = [[0, 2.5, "302"], [2.5, 2.5, "301"], [5.0, 2.5, "202"], [7.5, 2.5, "201"], [10.0, 3.7, "TU CASA · PMR"]];
         cupos.forEach(([y0, ch, lab]) => {
@@ -2773,7 +2778,7 @@
         <!-- Clean architectural door swing cue -->
         <path d="M${rx + 8} ${ry + rh} A22 22 0 0 1 ${rx + 30} ${ry + rh - 22}" stroke="#8b3d24" stroke-width="1.2" fill="none" stroke-dasharray="3 2" />
         <line x1="${rx + 8}" y1="${ry + rh}" x2="${rx + 8}" y2="${ry + rh - 22}" stroke="#8b3d24" stroke-width="1.6" />
-        <text x="210" y="220" text-anchor="middle" font-size="8.6" font-family="ui-monospace, monospace" fill="#524e48">${(z.short + " · " + z.dims + " · Plano Ampliado 1:25 (V14)").slice(0, 62)}</text>
+        <text x="210" y="220" text-anchor="middle" font-size="8.6" font-family="ui-monospace, monospace" fill="#524e48">${(z.short + " · " + z.dims + " · Plano Ampliado 1:25 (V16)").slice(0, 62)}</text>
       `;
     }
 
@@ -2786,10 +2791,10 @@
       return '';
     }
 
-    // V14 COMPLETE VISUAL MAPPING: ALL 8 FLOORS AND ALL 86 SPACES MAPPED TO VERIFIED ARCHDAILY PHOTOGRAPHS
+    // V16 COMPLETE VISUAL MAPPING: ALL 8 FLOORS AND ALL 86 SPACES MAPPED TO VERIFIED ARCHDAILY PHOTOGRAPHS
     const FLOOR_3D_MAP = {
       "edif-1": 3, "edif-2": 4, "edif-3": 6, "edif-4": 9, "edif-5": 11,
-      "fund-1": 13, "fund-2": 16, "bar-1": 18
+      "fund-1": 34, "bar-1": 18
     };
     const DIRECT_PHOTO_ROOMS = new Set([
       "e1-cafe", "e1-rec", "e1-vest", "e1-garaje", "e1-p2", "e1-bano",
@@ -2797,8 +2802,8 @@
       "e3-open", "e3-sala", "e3-pods", "e3-pc", "e3-bpmr",
       "e4-sala", "e4-hq", "e4-bh",
       "e5-perg", "e5-mir", "e5-bar", "e5-core", "e5-bano",
-      "f1-espera", "f1-lift", "f1-esc", "f1-corr", "f1-cafe", "f1-rehab", "f1-rehab-adult", "f1-bpmr", "f1-bano-h",
-      "f2-lab", "f2-lift", "f2-tall", "f2-bpmr",
+      "f1-espera", "f1-corr", "f1-cafe", "f1-rehab", "f1-rehab-adult", "f1-bpmr", "f1-bano-h",
+      "f2-lab", "f2-tall", "f2-bpmr",
       "b-barra", "b-fut", "b-bancas", "b-dj", "b-bh", "b-bm", "b-bpmr", "b-acc"
     ]);
     const HERO_EYE_LEVEL = {
@@ -2818,19 +2823,19 @@
       // Edificio Nivel 5 (9)
       "e5-perg": 11, "e5-mir": 11, "e5-hall": 11, "e5-bar": 11,
       "e5-bano": 8, "e5-bh": 19, "e5-bm": 19, "e5-ante": 19, "e5-core": 11,
-      // Fundación Piso 1 (18)
+      // Fundación Neiva: ala de rehabilitación y frente
       "f1-corr": 14, "f1-rehab": 15, "f1-c1": 15, "f1-c2": 15, "f1-bpmr": 8,
       "f1-aseo": 15, "f1-res": 15, "f1-rehab-adult": 15, "f1-dep": 15, "f1-bano-h": 8,
-      "f1-cafe": 14, "f1-esc": 13, "f1-lift": 13, "f1-sub": 13, "f1-espera": 13, "f1-acceso": 13, "f1-moto": 13, "f1-gar": 13,
-      // Fundación Piso 2 (14)
+      "f1-cafe": 13, "f1-arch": 13, "f1-espera": 13, "f1-acceso": 13, "f1-moto": 12, "f1-gar": 12,
+      // Fundación Neiva: ala de formación y oficinas
       "f2-corr": 16, "f2-tall": 17, "f2-lab": 16, "f2-bib": 17, "f2-aseo": 16, "f2-priv": 16,
-      "f2-esc": 16, "f2-lift": 16, "f2-hall": 16, "f2-coord": 16, "f2-psico": 16,
+      "f2-coord": 34, "f2-psico": 16,
       "f2-bpmr": 8, "f2-wcm": 8, "f2-wch": 8,
       // Bar La Guarida (11)
       "b-barra": 18, "b-bod": 18, "b-fut": 18, "b-bancas": 18, "b-dj": 32, "b-coc": 33, "b-paso": 18,
       "b-lounge-izq": 20, "b-acc": 20, "b-lounge-der": 20,
       "b-bh": 18, "b-bm": 19, "b-bpmr": 18,
-      // Proyecto 04 Casa-Renta 4P (V15): imágenes generadas sobre los planos
+      // Proyecto 04 Casa-Renta 4P (V16): imágenes generadas sobre los planos
       "r1-cafe": 28, "r1-cafe-b": 28, "r1-cafe-t": 28, "r1-calle": 22, "r1-lobby": 22, "r1-garaje": 23, "r1-paso": 21, "r1-bici": 21,
       "r2-a-coc": 26, "r2-a-estar": 26, "r2-b-coc": 26, "r2-b-estar": 26, "r2-c-coc": 26, "r2-c-estar": 26, "r3-a-coc": 29, "r3-a-sala": 29, "r3-a-alc1": 29, "r3-a-alc2": 30, "r3-a-bano": 31, "r3-a-pas": 29, "r3-b-coc": 24, "r3-b-sala": 24,
       "r4-sala": 25, "r4-terr": 25, "r4-hall": 25, "r4-coc": 25, "r4-ppal": 27, "r4-vest": 27, "r4-bano": 27
@@ -2842,7 +2847,7 @@
       if (!el || idx === undefined) return;
       const im = IMAGES[idx];
       el.innerHTML = `
-        <div class="micro" style="color:var(--forest); margin-bottom:8px;">FOTOGRAFÍA ARQUITECTÓNICA DE REFERENCIA DE ESTE NIVEL (V15 · ALTURA DE PERSONA 1,60 M)</div>
+        <div class="micro" style="color:var(--forest); margin-bottom:8px;">FOTOGRAFÍA ARQUITECTÓNICA DE REFERENCIA DE ESTE NIVEL (V16 · ALTURA DE PERSONA 1,60 M)</div>
         <figure class="figure">
           <img src="${im.src}" alt="${im.title}" class="figure-img" loading="lazy" onclick="openLB(${idx})" />
           <figcaption>
@@ -2860,7 +2865,7 @@
       if (idx === undefined || !IMAGES[idx]) {
         el.innerHTML = `
           <div class="pending-render-box">
-            <div class="micro">PLANO CAD V14 ACTIVO · FOTOGRAFÍA ARQUITECTÓNICA V15 PENDIENTE</div>
+            <div class="micro">PLANO CAD V16 ACTIVO · FOTOGRAFÍA ARQUITECTÓNICA V16 PENDIENTE</div>
             <h4 style="font-size:17px; margin:2px 0 4px;">${z.name} — ${z.dims} (${z.area})</h4>
             <p>${z.yes}</p>
           </div>
@@ -2868,7 +2873,7 @@
         return;
       }
       const im = IMAGES[idx];
-      const badge = im.tag.includes("V15") ? "IMAGEN V15 DEL ESPACIO (IA SOBRE PLANOS)" : DIRECT_PHOTO_ROOMS.has(z.id) ? "FOTOGRAFÍA V14 DEL ESPACIO" : (floorKey.startsWith("res-") ? "REFERENCIA DE MARCA / ESTÁNDAR V14" : "FOTOGRAFÍA V14 DEL NIVEL / TIPOLOGÍA");
+      const badge = im.tag.includes("V16") ? "IMAGEN V16 DEL ESPACIO (IA SOBRE PLANOS)" : DIRECT_PHOTO_ROOMS.has(z.id) ? "FOTOGRAFÍA V16 DEL ESPACIO" : (floorKey.startsWith("res-") ? "REFERENCIA DE MARCA / ESTÁNDAR V16" : "FOTOGRAFÍA V16 DEL NIVEL / TIPOLOGÍA");
       el.innerHTML = `
         <figure class="figure" style="margin-bottom:20px;">
           <img src="${im.src}" alt="${im.title}" class="figure-img" loading="lazy" onclick="openLB(${idx})" />
@@ -2946,7 +2951,7 @@
       document.getElementById("fund-lvl-sub").textContent = d.sub;
 
       const hM = d.hM;
-      const px = lvl === 1 ? 28.5 : 34;
+      const px = 21.5;
       drawMonochromeCAD("fund-svg", {
         ox: 148, oy: 66, px, wM: proj.wM, hM,
         topLabel: d.topLabel,
@@ -3008,7 +3013,7 @@
       document.getElementById("res-lvl-title").textContent = d.title;
       document.getElementById("res-lvl-sub").textContent = d.sub;
 
-      // V15: el Nivel 1 es más profundo (26,7 m: parqueadero atrás) → escala menor y lienzo más alto
+      // V16: el Nivel 1 es más profundo (26,7 m: parqueadero atrás) → escala menor y lienzo más alto
       const hM = d.hM || proj.hM;
       const px = hM > 20 ? 24 : 40;
       const ox = Math.round((660 - proj.wM * px) / 2);

@@ -1,5 +1,5 @@
 // ============================================================================
-// MASTER DATA — V15 (Proyecto 04 Casa-Renta 4P) · Anteproyecto Técnico en Revisión
+// MASTER DATA — V16 (Proyecto 04 Casa-Renta 4P) · Anteproyecto Técnico en Revisión
 // Esquema de anteproyecto: medidas y normativa sujetas a validación con arquitecto,
 // ingeniero estructural y asesor de habilitación (SINUPOT / NSR-10 / Res. 3100).
 // Revisión 21-dic-2026:
@@ -365,7 +365,7 @@ window.BIM_DATA = {
       },
       "2": {
         "title": "Nivel 2 · Clínica Res. 3100/2019: 4 Consultorios con Ventana + Espera Lineal + 2 Baños PMR por Sexo (9 Espacios)",
-        "sub": "V14-RC: Los 4 consultorios tienen ventana (3 a la calle, 1 al patio) · Banda de 2,40 m = sala de espera + corredor clínico · Baño PMR Mujeres y Baño PMR Hombres (Res. 3100/2019 pide baños por sexo con más de 2 consultorios) · Cuarto de aseo + residuos (Res. 591/2024)",
+        "sub": "Los 4 consultorios tienen ventana (3 a la calle, 1 al patio) · Banda de 2,40 m = sala de espera + corredor clínico · Baño PMR Mujeres y Baño PMR Hombres (Res. 3100/2019 pide baños por sexo con más de 2 consultorios) · Cuarto de aseo + residuos (Res. 591/2024)",
         "botSub": "CONS. 201–203 A LA CALLE · CONS. 204 AL PATIO · ESPERA 2,40 M · BAÑOS PMR M/H · ASEO + RESIDUOS",
         "walls": [
           [
@@ -617,7 +617,7 @@ window.BIM_DATA = {
       },
       "3": {
         "title": "Nivel 3 · Open Coworking 24 Puestos + Sala de Juntas al Patio + 4 Cabinas + 4 Sanitarios (10 Espacios)",
-        "sub": "V14-RC: Columna sanitaria A de 3,0 m (antebaño + Baño PMR + Baño Hombres) y Baño Mujeres de 2 cabinas en columna B · Sala de Juntas de 13,8 m² (6–8 pers.) con ventana al patio · 2 Cabinas PC a la calle + 2 Cabinas Zoom + antesala · Coffee point y lockers integrados",
+        "sub": "Columna sanitaria A de 3,0 m (antebaño + Baño PMR + Baño Hombres) y Baño Mujeres de 2 cabinas en columna B · Sala de Juntas de 13,8 m² (6–8 pers.) con ventana al patio · 2 Cabinas PC a la calle + 2 Cabinas Zoom + antesala · Coffee point y lockers integrados",
         "botSub": "OPEN COWORK 24P · SALA JUNTAS 6–8P · 2 CABINAS PC · 2 ZOOM · 4 SANITARIOS",
         "walls": [
           [
@@ -902,7 +902,7 @@ window.BIM_DATA = {
       },
       "4": {
         "title": "Nivel 4 · 3 Oficinas en Renta + Nuestra HQ a la Calle + Gran Sala 10–12p al Patio (10 Espacios)",
-        "sub": "V14-RC: 3 oficinas en renta + HQ a la calle (13,2 m² c/u) · Gran Sala de 21,6 m² (10–12 puestos cómodos, máx. 14 con apoyo) con ventana al patio · Hall Ejecutivo de 2,0 m sin cruces internos",
+        "sub": "3 oficinas en renta + HQ a la calle (13,2 m² c/u) · Gran Sala de 21,6 m² (10–12 puestos cómodos, máx. 14 con apoyo) con ventana al patio · Hall Ejecutivo de 2,0 m sin cruces internos",
         "botSub": "OF. 401–403 + HQ A LA CALLE · HALL EJECUTIVO 2,0 M · GRAN SALA 10–12P · BAÑOS EJECUTIVOS",
         "walls": [
           [
@@ -1182,7 +1182,7 @@ window.BIM_DATA = {
       },
       "5": {
         "title": "Nivel 5 · La Guarida Rooftop — Club Carnet Corporativo (9 Espacios · Aforo ≤ 75)",
-        "sub": "V14-RC: La escalera cerrada llega al P5 como salida de evacuación · Aforo controlado ≤ 75 (≈45 sentados) · 5 sanitarios (PMR + Hombres + Mujeres 2 cabinas) · Barra con bodega · Fuego de bioetanol (validar con Bomberos)",
+        "sub": "La escalera cerrada llega al P5 como salida de evacuación · Aforo controlado ≤ 75 (≈45 sentados) · 5 sanitarios (PMR + Hombres + Mujeres 2 cabinas) · Barra con bodega · Fuego de bioetanol (validar con Bomberos)",
         "botSub": "LA GUARIDA ROOFTOP · AFORO ≤ 75 · VIDRIO 2,10 M + JARDINERA 1 M · 5 SANITARIOS",
         "walls": [
           [
@@ -1409,1104 +1409,948 @@ window.BIM_DATA = {
     }
   },
   "fund": {
-    "wM": 12,
+    "wM": 18,
     "levels": {
       "1": {
-        "hM": 18,
-        "topLabel": "PATIO TERAPÉUTICO DE MARCHA (12 × 4 m · piso antideslizante · salida desde las 2 salas de rehabilitación y el corredor)",
-        "botLabel": "FACHADA FUNDACIÓN PASOS FUTUROS · BOSA / SUR (12,00 m FRENTE)",
-        "title": "Piso 1 Fundación · Rehabilitación de Niños, Jóvenes y Adultos + La Guarida Café + 2 Torniquetes + Parqueo (18 Espacios)",
-        "sub": "V15: Entrada → recepción única para los 2 pisos y espera → café interno al fondo (no se ve desde la calle) → torniquete derecho al centro de rehabilitación o torniquete izquierdo a la subida al piso 2 · Sin bahía de ambulancia (no hay urgencias) · 2 carros en fila + motos y bicis de empleados con reja propia · Residuos por el garaje",
-        "botSub": "VIDRIO ESMERILADO + ENTRADA + RECEPCIÓN  |  REJA MOTOS Y BICIS  |  GARAJE 2 CARROS EN FILA",
+        "hM": 23.5,
+        "topLabel": "PATIO CON SOMBRA 18 × 5 m (pérgola + 2 árboles + bebedero)",
+        "botLabel": "FACHADA FUNDACIÓN PASOS FUTUROS · NEIVA (18,00 m FRENTE · CASA DE UN PISO)",
+        "title": "Sede Neiva · Casa de Un Piso: Rehabilitación + Formación SENA + Oficinas + La Guarida Café Interno (27 Espacios)",
+        "sub": "V16 Neiva: Entrada → recepción única y espera → café interno al fondo (no se ve desde la calle) → torniquete izquierdo al ala de rehabilitación o torniquete derecho al ala de formación · Todo en un nivel: sin escaleras ni plataforma · Aire acondicionado y claraboyas tubulares · Patio con sombra al fondo · 2 carros lado a lado + motos y bicis",
+        "botSub": "GARAJE 2 CARROS  |  ALERO + ENTRADA + RECEPCIÓN (VIDRIO ESMERILADO)  |  REJA MOTOS Y BICIS",
         "walls": [
           [
-            2.8,
-            13.6,
-            2.8,
-            15.8
+            0,
+            5.3,
+            5.5,
+            5.3
+          ],
+          [
+            5.5,
+            0,
+            5.5,
+            5.3
           ],
           [
             0,
-            13.6,
-            2.8,
-            13.6
+            10.6,
+            5.5,
+            10.6
           ],
           [
-            6.75,
-            13.6,
-            6.75,
-            15.8
+            5.5,
+            5.3,
+            5.5,
+            10.6
           ],
           [
-            5.25,
-            13.6,
-            6.75,
-            13.6
+            0,
+            13,
+            5.5,
+            13
           ],
           [
-            2.8,
-            13.6,
-            5.25,
-            13.6
+            5.5,
+            10.6,
+            5.5,
+            13
           ],
           [
-            6.75,
-            15.8,
-            6.75,
+            0,
+            15.4,
+            5.5,
+            15.4
+          ],
+          [
+            5.5,
+            13,
+            5.5,
+            15.4
+          ],
+          [
+            0,
+            16.7,
+            5.5,
+            16.7
+          ],
+          [
+            5.5,
+            15.4,
+            5.5,
+            16.7
+          ],
+          [
+            5.5,
+            16.7,
+            5.5,
             18
           ],
           [
-            9.3,
-            13.6,
-            9.3,
+            0,
+            18,
+            5.5,
             18
           ],
           [
-            6.75,
-            13.6,
-            9.3,
-            13.6
+            7,
+            0,
+            7,
+            3
           ],
           [
-            9.3,
-            8,
-            12,
+            7,
+            3,
+            7,
+            5.5
+          ],
+          [
+            7,
+            5.5,
+            7,
             8
           ],
           [
-            9.3,
+            7,
             8,
-            9.3,
-            9.2
+            7,
+            10.5
           ],
           [
-            9.3,
-            9.2,
-            9.3,
-            10.6
+            7,
+            10.5,
+            7,
+            12.3
           ],
           [
-            9.3,
-            10.6,
-            9.3,
-            13.6
+            7,
+            12.3,
+            7,
+            14.1
           ],
           [
-            5.25,
-            11.4,
-            5.25,
-            13.6
+            7,
+            14.1,
+            7,
+            15.6
           ],
           [
-            5.25,
-            9.6,
-            5.25,
-            11.4
+            7,
+            15.6,
+            7,
+            18
           ],
           [
-            5.25,
-            7.4,
-            5.25,
-            9.6
+            5.5,
+            18,
+            7,
+            18
           ],
           [
-            5.25,
-            5.2,
-            5.25,
-            7.4
+            7,
+            3,
+            9.5,
+            3
           ],
           [
-            5.25,
+            9.5,
             0,
-            5.25,
+            9.5,
+            3
+          ],
+          [
+            7,
+            5.5,
+            9.5,
+            5.5
+          ],
+          [
+            9.5,
+            3,
+            9.5,
             5.2
           ],
           [
-            6.75,
-            0,
-            6.75,
-            5.4
+            9.5,
+            5.2,
+            9.5,
+            5.5
           ],
           [
-            6.75,
-            5.4,
-            6.75,
+            7,
+            8,
+            9.5,
             8
           ],
           [
-            6.75,
+            9.5,
+            5.5,
+            9.5,
+            8
+          ],
+          [
+            7,
+            10.5,
+            9.5,
+            10.5
+          ],
+          [
+            9.5,
             8,
-            6.75,
-            9.2
+            9.5,
+            10.5
           ],
           [
-            6.75,
-            9.2,
-            6.75,
-            10.6
+            7,
+            12.3,
+            9.5,
+            12.3
           ],
           [
-            6.75,
-            10.6,
-            6.75,
-            13.6
+            9.5,
+            10.5,
+            9.5,
+            12.3
           ],
           [
-            2.8,
-            11.4,
-            5.25,
-            11.4
+            7,
+            14.1,
+            9.5,
+            14.1
           ],
           [
-            2.8,
-            11.4,
-            2.8,
-            13.6
+            9.5,
+            12.3,
+            9.5,
+            14.1
           ],
           [
-            2.8,
-            9.6,
-            2.8,
-            11.4
+            7,
+            15.6,
+            9.5,
+            15.6
           ],
           [
-            2.8,
-            9.6,
-            5.25,
-            9.6
+            9.5,
+            14.1,
+            9.5,
+            15.6
           ],
           [
+            9.5,
+            15.6,
+            9.5,
+            18
+          ],
+          [
+            7,
+            18,
+            9.5,
+            18
+          ],
+          [
+            11,
             0,
-            9.6,
-            2.8,
-            9.6
+            11,
+            2.6
           ],
           [
-            0,
-            7.4,
-            5.25,
-            7.4
-          ],
-          [
-            0,
-            5.2,
-            5.25,
+            11,
+            2.6,
+            11,
             5.2
           ],
           [
-            9.3,
-            5.4,
-            12,
-            5.4
+            9.5,
+            5.2,
+            11,
+            5.2
           ],
           [
-            6.75,
-            5.4,
-            9.3,
-            5.4
+            11,
+            2.6,
+            18,
+            2.6
           ],
           [
-            9.3,
-            5.4,
-            9.3,
-            8
+            11,
+            5.2,
+            18,
+            5.2
           ],
           [
-            6.75,
-            8,
-            9.3,
-            8
+            11,
+            5.2,
+            11,
+            10.2
           ],
           [
-            6.75,
-            9.2,
-            9.3,
-            9.2
+            11,
+            10.2,
+            11,
+            14.7
           ],
           [
-            6.75,
-            10.6,
-            9.3,
-            10.6
+            11,
+            14.7,
+            11,
+            18
+          ],
+          [
+            9.5,
+            18,
+            11,
+            18
+          ],
+          [
+            11,
+            10.2,
+            18,
+            10.2
+          ],
+          [
+            11,
+            14.7,
+            18,
+            14.7
+          ],
+          [
+            11,
+            18,
+            15.5,
+            18
+          ],
+          [
+            15.5,
+            18,
+            18,
+            18
+          ],
+          [
+            5.5,
+            18,
+            5.5,
+            20.5
+          ],
+          [
+            5.5,
+            20.5,
+            5.5,
+            23.5
+          ],
+          [
+            11,
+            18,
+            11,
+            20.5
+          ],
+          [
+            15.5,
+            18,
+            15.5,
+            20.5
+          ],
+          [
+            15.5,
+            20.5,
+            15.5,
+            23.5
           ]
         ],
         "doors": [
           [
-            3.4,
+            2.75,
+            23.5,
+            "h"
+          ],
+          [
+            10.5,
+            23.5,
+            "h"
+          ],
+          [
+            16.75,
+            23.5,
+            "h"
+          ],
+          [
+            6.25,
             18,
             "h"
           ],
           [
-            8,
+            10.25,
             18,
             "h"
           ],
           [
-            10.65,
+            8.25,
             18,
             "h"
           ],
           [
-            6,
-            13.6,
+            3.05,
+            18,
             "h"
           ],
           [
-            4,
-            13.6,
-            "h"
-          ],
-          [
-            2.8,
-            12.5,
+            5.5,
+            2.65,
             "v"
           ],
           [
-            4,
+            5.5,
+            7.95,
+            "v"
+          ],
+          [
+            5.5,
+            11.8,
+            "v"
+          ],
+          [
+            5.5,
+            14.2,
+            "v"
+          ],
+          [
+            5.5,
+            16.05,
+            "v"
+          ],
+          [
+            5.5,
+            17.35,
+            "v"
+          ],
+          [
+            7,
+            1.5,
+            "v"
+          ],
+          [
+            7,
+            4.25,
+            "v"
+          ],
+          [
+            7,
+            6.75,
+            "v"
+          ],
+          [
+            9.5,
+            9.25,
+            "v"
+          ],
+          [
+            9.5,
             11.4,
+            "v"
+          ],
+          [
+            9.5,
+            13.2,
+            "v"
+          ],
+          [
+            9.5,
+            14.85,
+            "v"
+          ],
+          [
+            11,
+            7.7,
+            "v"
+          ],
+          [
+            11,
+            12.45,
+            "v"
+          ],
+          [
+            11,
+            16.35,
+            "v"
+          ],
+          [
+            10.25,
+            5.2,
             "h"
           ],
           [
-            5.25,
-            2.6,
+            11,
+            1.3,
             "v"
           ],
           [
-            5.25,
-            6.3,
+            11,
+            3.9,
             "v"
           ],
           [
-            5.25,
-            8.5,
-            "v"
-          ],
-          [
-            6.75,
-            2.6,
-            "v"
-          ],
-          [
-            6.75,
-            6.7,
-            "v"
-          ],
-          [
-            6.75,
-            8.6,
-            "v"
-          ],
-          [
-            6.75,
-            9.9,
-            "v"
-          ],
-          [
-            9.3,
-            9.9,
-            "v"
-          ],
-          [
-            6.75,
-            12.1,
-            "v"
-          ],
-          [
-            10.65,
-            5.4,
-            "h"
-          ],
-          [
-            6,
+            10.25,
             0,
             "h"
           ],
           [
-            2.6,
+            2.75,
             0,
             "h"
           ],
           [
-            9.4,
+            6.25,
             0,
             "h"
           ]
         ],
         "zones": [
           {
-            "id": "f1-cafe",
+            "id": "f1-rehab",
             "x": 0,
-            "y": 13.6,
-            "w": 2.8,
-            "h": 2.2,
-            "kind": "kitchen_bpm",
-            "kicker": "PISO 1 · ZONA COMÚN INTERNA (NO SE VE DESDE LA CALLE)",
-            "name": "La Guarida Café Interno + Copias",
-            "short": "La Guarida Café",
-            "yes": "Barra de 1,80 m con vitrina de pan, máquina de café, nevera de bebidas y punto de copias. Está al fondo de la zona común, detrás de la sala de espera: la usan las familias de terapia y los estudiantes del piso 2 antes o después de pasar los torniquetes.",
-            "no": "Sin puerta, vitrina ni letrero a la calle; nadie de afuera llega sin pasar por recepción. Sin licor, sin cocina caliente, solo café, bebidas no alcohólicas, snacks y copias.",
-            "ops": "Lo atiende un joven del programa de Primer Empleo; los ingresos van a la Fundación.",
-            "area": "6,2 m²",
-            "dims": "2,80 × 2,20 m"
-          },
-          {
-            "id": "f1-acceso",
-            "x": 2.8,
-            "y": 13.6,
-            "w": 3.95,
-            "h": 2.2,
-            "kind": "corridor",
-            "kicker": "PISO 1 · CONTROL DE ACCESO",
-            "name": "Antesala de los 2 Torniquetes",
-            "short": "2 Torniquetes",
-            "tone": "core",
-            "yes": "2 torniquetes trípode con puerta batiente de 0,90 m para silla de ruedas y lector de carné. Izquierdo: PISO 2 · AULAS (escalera + plataforma). Derecho: REHABILITACIÓN (corredor de terapias). La recepción los ve a los dos.",
-            "no": "Nadie pasa a terapias ni sube al piso 2 sin registro.",
-            "ops": "Se liberan solos con la alarma de incendio (salida libre).",
-            "area": "8,7 m²",
-            "dims": "3,95 × 2,20 m"
-          },
-          {
-            "id": "f1-espera",
-            "x": 0,
-            "y": 15.8,
-            "w": 6.75,
-            "h": 2.2,
-            "kind": "fund_wait",
-            "kicker": "PISO 1 FRENTE · ENTRADA, RECEPCIÓN Y ESPERA (ATIENDE LOS 2 PISOS)",
-            "name": "Entrada + Recepción Única + Sala de Espera",
-            "short": "Recepción + Espera",
-            "yes": "Puerta de vidrio a nivel del andén. A la derecha, el counter de recepción con parte rebajada PMR: es el único punto de atención de los 2 pisos (citas de terapia, inscripciones SENA y cursos, visitas a las oficinas). A la izquierda, 6 sillas y un rincón infantil. La fachada de este frente es vidrio esmerilado: desde la calle no se ve el interior.",
-            "no": "Sin vitrina abierta a la calle.",
-            "ops": "El recepcionista entrega carné y libera el torniquete que corresponde. Los 2 baños accesibles del piso 1 están detrás del torniquete derecho: recepción lo abre a quien espera o compra en el café.",
-            "area": "14,9 m²",
-            "dims": "6,75 × 2,20 m"
-          },
-          {
-            "id": "f1-moto",
-            "x": 6.75,
-            "y": 13.6,
-            "w": 2.55,
-            "h": 4.4,
-            "kind": "parking_bikes",
-            "kicker": "PISO 1 FRENTE · EMPLEADOS",
-            "name": "Motos y Bicicletas de los Empleados",
-            "short": "Motos + Bicis",
-            "tone": "core",
-            "yes": "Reja propia de 2,20 m a la calle. 2 motos al fondo (entran de frente y salen en reversa por el paso central) y 4 bicis en soportes de 2 niveles contra los muros laterales (2 por muro). Queda un paso libre de 1,30 m por el centro: cada una sale sin mover otra.",
-            "no": "No pasa por el garaje ni junto a los carros.",
-            "ops": "Llave o control solo para empleados.",
-            "area": "11,2 m²",
-            "dims": "2,55 × 4,40 m"
-          },
-          {
-            "id": "f1-gar",
-            "x": 9.3,
-            "y": 8,
-            "w": 2.7,
-            "h": 10,
-            "kind": "garage_2bay",
-            "kicker": "PISO 1 DER. · 2 CARROS EN FILA",
-            "name": "Garaje de 2 Carros en Fila",
-            "short": "Garaje 2 Carros",
-            "tone": "core",
-            "yes": "2 cupos uno detrás del otro (2,70 × 10,00 m, cada uno de 5,00 m): el de adelante sale primero. Carros de hasta 1,80 m de ancho pegados al muro derecho, para dejar 0,80 m libres al lado del conductor. Portón de 2,50 m con rebaje del andén.",
-            "no": "Sin bahía de ambulancia: la Fundación no presta urgencias.",
-            "ops": "Los residuos salen por aquí desde el cuarto de residuos (puerta corrediza), por la franja libre de 0,80 m, sin pasar por la sala de espera.",
-            "area": "27,0 m²",
-            "dims": "2,70 × 10,00 m"
-          },
-          {
-            "id": "f1-corr",
-            "x": 5.25,
             "y": 0,
-            "w": 1.5,
-            "h": 13.6,
-            "kind": "corridor",
-            "kicker": "PISO 1 CENTRO · DESPUÉS DEL TORNIQUETE",
-            "name": "Corredor del Centro de Rehabilitación (1,50 m)",
-            "short": "Corredor 1,50 m",
-            "tone": "core",
-            "yes": "Corredor de 1,50 m libre, con pasamanos a los dos lados, que reparte a las 2 salas de rehabilitación, los 2 consultorios, los 2 baños y el aseo. Al fondo sale al patio terapéutico.",
-            "no": "Sin sillas ni equipos en el pasillo.",
-            "ops": "Solo se entra por el torniquete de la derecha.",
-            "area": "20,4 m²",
-            "dims": "1,50 × 13,60 m"
+            "w": 5.5,
+            "h": 5.3,
+            "kind": "rehab_gym",
+            "kicker": "ALA DE REHABILITACIÓN · AL PATIO · NIÑOS",
+            "name": "Sala de Rehabilitación Infantil",
+            "short": "Rehab. Niños",
+            "yes": "Colchonetas, barras paralelas bajas, escalera de marcha, pelotas y espejo. Puerta-ventana al patio con sombra para practicar marcha afuera en las mañanas frescas. Claraboya tubular: entra luz sin calor.",
+            "no": "El niño siempre va con su acudiente.",
+            "ops": "Aire acondicionado inverter con control por horario (24 °C). Adultos en la mañana; niños en la tarde, después del colegio.",
+            "area": "29,2 m²",
+            "dims": "5,50 × 5,30 m"
           },
           {
-            "id": "f1-sub",
-            "x": 2.8,
-            "y": 11.4,
-            "w": 2.45,
-            "h": 2.2,
-            "kind": "corridor",
-            "kicker": "PISO 1 · DESPUÉS DEL TORNIQUETE IZQUIERDO",
-            "name": "Hall de Subida al Piso 2",
-            "short": "Subida P2",
-            "tone": "core",
-            "yes": "Después del torniquete izquierdo: aquí están la escalera y la plataforma elevadora. Quien va a las aulas o a las oficinas no cruza el centro de rehabilitación.",
-            "no": "Sin puerta hacia el corredor de terapias.",
-            "ops": "Estudiantes y personal suben con su carné.",
-            "area": "5,4 m²",
-            "dims": "2,45 × 2,20 m"
-          },
-          {
-            "id": "f1-lift",
-            "x": 2.8,
-            "y": 9.6,
-            "w": 2.45,
-            "h": 1.8,
-            "kind": "lift_platform",
-            "kicker": "PISO 1 · ACCESO PMR AL PISO 2",
-            "name": "Plataforma Elevadora P1 → P2",
-            "short": "Plataforma PMR",
-            "tone": "core",
-            "yes": "Plataforma de cabina cerrada de 1,10 × 1,40 m para silla de ruedas y acompañante.",
-            "no": "No baja al centro de terapias: sale al hall de subida.",
-            "ops": "Ley 1618 de 2013: el piso 2 es accesible desde el día 1.",
-            "area": "4,4 m²",
-            "dims": "2,45 × 1,80 m"
-          },
-          {
-            "id": "f1-esc",
+            "id": "f1-rehab-adult",
             "x": 0,
-            "y": 9.6,
-            "w": 2.8,
-            "h": 4,
-            "kind": "stair_only",
-            "kicker": "PISO 1 · ESCALERA AL PISO 2",
-            "name": "Escalera en U al Piso 2",
-            "short": "Escalera",
-            "tone": "core",
-            "yes": "Escalera en U de 2 tramos de 1,20 m con pasamanos a los dos lados y bordes de huella contrastados.",
-            "no": "No sale al café: sale al hall de subida.",
-            "ops": "Ruta de evacuación del piso 2: hall → torniquete libre → espera → calle.",
-            "area": "11,2 m²",
-            "dims": "2,80 × 4,00 m"
+            "y": 5.3,
+            "w": 5.5,
+            "h": 5.3,
+            "kind": "rehab_adult",
+            "kicker": "ALA DE REHABILITACIÓN · JÓVENES Y ADULTOS",
+            "name": "Sala de Rehabilitación Jóvenes y Adultos + Terapia Ocupacional",
+            "short": "Rehab. Jóvenes/Adultos",
+            "yes": "Barras paralelas de 3 m, 2 camillas, bicicleta estática, mesa de terapia ocupacional y espalderas. Claraboya tubular y aire acondicionado inverter con control por horario.",
+            "no": "",
+            "ops": "El depósito de equipos queda al frente, cruzando el corredor.",
+            "area": "29,2 m²",
+            "dims": "5,50 × 5,30 m"
           },
           {
             "id": "f1-c1",
             "x": 0,
-            "y": 7.4,
-            "w": 5.25,
-            "h": 2.2,
+            "y": 10.6,
+            "w": 5.5,
+            "h": 2.4,
             "kind": "fund_consult",
-            "kicker": "PISO 1 IZQ. · CONSULTORIO (RES. 3100/2019)",
+            "kicker": "ALA DE REHABILITACIÓN · CONSULTORIO (RES. 3100/2019)",
             "name": "Consultorio de Valoración y Fisiatría",
             "short": "Cons. Valoración",
             "yes": "Escritorio, camilla, lavamanos y báscula. Aquí se valora a cada niño, joven o adulto antes de su plan de terapia.",
-            "no": "Sin ventana: ventilación mecánica.",
+            "no": "Sin ventana: claraboya, aire acondicionado y renovación de aire.",
             "ops": "Primera cita gratuita.",
-            "area": "11,6 m²",
-            "dims": "5,25 × 2,20 m"
+            "area": "13,2 m²",
+            "dims": "5,50 × 2,40 m"
           },
           {
-            "id": "f1-bpmr",
+            "id": "f1-c2",
             "x": 0,
-            "y": 5.2,
-            "w": 5.25,
-            "h": 2.2,
-            "kind": "wc_pmr_ped",
-            "kicker": "PISO 1 IZQ. · BAÑO ACCESIBLE",
-            "name": "Baño Accesible Mujeres + Cambiador Familiar",
-            "short": "Baño PMR Mujeres",
-            "tone": "core",
-            "yes": "Baño accesible con giro de 1,50 m, barras, lavamanos a 0,80 m y un cambiador para niños grandes con discapacidad.",
-            "no": "",
-            "ops": "Puerta corrediza de 1,00 m.",
-            "area": "11,6 m²",
-            "dims": "5,25 × 2,20 m"
-          },
-          {
-            "id": "f1-rehab",
-            "x": 0,
-            "y": 0,
-            "w": 5.25,
-            "h": 5.2,
-            "kind": "rehab_gym",
-            "kicker": "PISO 1 IZQ. AL PATIO · NIÑOS",
-            "name": "Sala de Rehabilitación Infantil",
-            "short": "Rehab. Niños",
-            "yes": "Colchonetas, barras paralelas bajas, escalera de marcha, pelotas y espejo. Ventanal y salida al patio terapéutico; claraboyas en los 3 m de atrás (no hay piso 2 encima).",
-            "no": "El niño siempre va con su acudiente.",
-            "ops": "Horario escolar de la mañana para adultos; tarde para niños.",
-            "area": "27,3 m²",
-            "dims": "5,25 × 5,20 m"
-          },
-          {
-            "id": "f1-rehab-adult",
-            "x": 6.75,
-            "y": 0,
-            "w": 5.25,
-            "h": 5.4,
-            "kind": "rehab_adult",
-            "kicker": "PISO 1 DER. AL PATIO · JÓVENES Y ADULTOS",
-            "name": "Sala de Rehabilitación Jóvenes y Adultos + Terapia Ocupacional",
-            "short": "Rehab. Jóvenes/Adultos",
-            "yes": "Barras paralelas de 3 m, 2 camillas, bicicleta estática, mesa de terapia ocupacional y espalderas. Ventanal y salida al patio de marcha; claraboyas atrás.",
-            "no": "",
-            "ops": "Al fondo, el depósito de equipos.",
-            "area": "28,4 m²",
-            "dims": "5,25 × 5,40 m"
-          },
-          {
-            "id": "f1-dep",
-            "x": 9.3,
-            "y": 5.4,
-            "w": 2.7,
-            "h": 2.6,
-            "kind": "donation_store",
-            "kicker": "PISO 1 DER. · DEPÓSITO",
-            "name": "Depósito de Equipos y Banco de Ayudas Técnicas",
-            "short": "Depósito",
-            "tone": "core",
-            "yes": "Sillas de ruedas, caminadores y muletas del banco de ayudas, y equipos de terapia.",
-            "no": "",
-            "ops": "Se entra desde la sala de jóvenes y adultos.",
-            "area": "7,0 m²",
-            "dims": "2,70 × 2,60 m"
-          },
-          {
-            "id": "f1-bano-h",
-            "x": 6.75,
-            "y": 5.4,
-            "w": 2.55,
-            "h": 2.6,
-            "kind": "wc_child",
-            "kicker": "PISO 1 DER. · BAÑO ACCESIBLE",
-            "name": "Baño Accesible Hombres",
-            "short": "Baño PMR Hombres",
-            "tone": "core",
-            "yes": "Baño accesible con giro de 1,50 m, barras y lavamanos a 0,80 m.",
-            "no": "",
+            "y": 13,
+            "w": 5.5,
+            "h": 2.4,
+            "kind": "fund_consult_psy",
+            "kicker": "ALA DE REHABILITACIÓN · CONSULTORIO (RES. 3100/2019)",
+            "name": "Consultorio de Psicología y Fonoaudiología",
+            "short": "Cons. Psico/Fono",
+            "yes": "Mesa redonda baja para niños, 3 sillas y espejo para terapia de lenguaje.",
+            "no": "Aislamiento acústico en muros y puerta.",
             "ops": "",
-            "area": "6,6 m²",
-            "dims": "2,55 × 2,60 m"
+            "area": "13,2 m²",
+            "dims": "5,50 × 2,40 m"
           },
           {
             "id": "f1-aseo",
-            "x": 6.75,
-            "y": 8,
-            "w": 2.55,
-            "h": 1.2,
+            "x": 0,
+            "y": 15.4,
+            "w": 5.5,
+            "h": 1.3,
             "kind": "pgirasa",
-            "kicker": "PISO 1 DER. · CUARTO DE ASEO (RES. 3100/2019)",
+            "kicker": "ALA DE REHABILITACIÓN · CUARTO DE ASEO (RES. 3100/2019)",
             "name": "Cuarto de Aseo",
             "short": "Aseo",
             "tone": "core",
             "yes": "Poceta con agua, estante de insumos y carro de aseo. Separado del cuarto de residuos, como pide la habilitación.",
             "no": "No guarda residuos.",
             "ops": "Puerta al corredor.",
-            "area": "3,1 m²",
-            "dims": "2,55 × 1,20 m"
+            "area": "7,2 m²",
+            "dims": "5,50 × 1,30 m"
           },
           {
             "id": "f1-res",
-            "x": 6.75,
-            "y": 9.2,
-            "w": 2.55,
-            "h": 1.4,
+            "x": 0,
+            "y": 16.7,
+            "w": 5.5,
+            "h": 1.3,
             "kind": "pgirasa",
-            "kicker": "PISO 1 DER. · ALMACENAMIENTO DE RESIDUOS (RES. 591/2024)",
+            "kicker": "ALA DE REHABILITACIÓN · ALMACENAMIENTO DE RESIDUOS (RES. 591/2024)",
             "name": "Cuarto de Residuos",
             "short": "Residuos",
             "tone": "core",
             "yes": "Canecas por color y guardián de cortopunzantes, piso y muros lavables, rejilla de ventilación y sifón. Una puerta al corredor (entra el personal) y una puerta corrediza al garaje (sale el gestor).",
             "no": "Los residuos no cruzan la sala de espera ni la recepción: salen por el garaje.",
             "ops": "Recolección por gestor autorizado, con los carros afuera o antes de abrir.",
-            "area": "3,6 m²",
-            "dims": "2,55 × 1,40 m"
+            "area": "7,2 m²",
+            "dims": "5,50 × 1,30 m"
           },
           {
-            "id": "f1-c2",
-            "x": 6.75,
-            "y": 10.6,
-            "w": 2.55,
-            "h": 3,
-            "kind": "fund_consult_psy",
-            "kicker": "PISO 1 DER. · CONSULTORIO (RES. 3100/2019)",
-            "name": "Consultorio de Psicología y Fonoaudiología",
-            "short": "Cons. Psico/Fono",
-            "yes": "Mesa redonda baja para niños, 3 sillas y espejo para terapia de lenguaje.",
-            "no": "Sin ventana: ventilación mecánica y aislamiento acústico.",
-            "ops": "",
-            "area": "7,7 m²",
-            "dims": "2,55 × 3,00 m"
-          }
-        ]
-      },
-      "2": {
-        "hM": 15,
-        "topLabel": "CUBIERTA CON CLARABOYAS SOBRE LOS 3 m DE ATRÁS DE LAS SALAS DE REHABILITACIÓN + PATIO",
-        "botLabel": "FACHADA PISO 2 FUNDACIÓN PASOS FUTUROS · AULAS, SALA DE ESTUDIO Y OFICINAS",
-        "title": "Piso 2 Fundación · Aula SENA + Aula de Cursos + Sala de Estudio + Oficinas Privadas (14 Espacios)",
-        "sub": "V15: Se llega por escalera o plataforma después del torniquete izquierdo · Corredor de estudiantes a 2 aulas, sala de estudio y baños · Al fondo, puerta con lector a la zona privada: dirección, coordinación del piso y aseo",
-        "botSub": "SALA DE ESTUDIO  |  ZONA PRIVADA: DIRECCIÓN + COORDINACIÓN",
-        "walls": [
-          [
-            5.25,
-            0,
-            5.25,
-            6.6
-          ],
-          [
-            0,
-            6.6,
-            2.8,
-            6.6
-          ],
-          [
-            2.8,
-            6.6,
-            5.25,
-            6.6
-          ],
-          [
-            6.75,
-            0,
-            6.75,
-            6.6
-          ],
-          [
-            6.75,
-            6.6,
-            10.5,
-            6.6
-          ],
-          [
-            10.5,
-            6.6,
-            12,
-            6.6
-          ],
-          [
-            5.25,
-            6.6,
-            5.25,
-            8.4
-          ],
-          [
-            6.75,
-            6.6,
-            6.75,
-            8.3
-          ],
-          [
-            6.75,
-            8.3,
-            6.75,
-            9.45
-          ],
-          [
-            6.75,
-            9.45,
-            6.75,
-            10.6
-          ],
-          [
-            5.25,
-            10.6,
-            6.75,
-            10.6
-          ],
-          [
-            2.8,
-            6.6,
-            2.8,
-            8.4
-          ],
-          [
-            2.8,
-            8.4,
-            2.8,
-            10.6
-          ],
-          [
-            0,
-            10.6,
-            2.8,
-            10.6
-          ],
-          [
-            2.8,
-            8.4,
-            5.25,
-            8.4
-          ],
-          [
-            2.8,
-            10.6,
-            5.25,
-            10.6
-          ],
-          [
-            5.25,
-            10.6,
-            5.25,
-            11.8
-          ],
-          [
-            5.25,
-            11.8,
-            5.25,
-            15
-          ],
-          [
-            6.75,
-            8.3,
-            10.5,
-            8.3
-          ],
-          [
-            10.5,
-            6.6,
-            10.5,
-            8.3
-          ],
-          [
-            6.75,
-            9.45,
-            10.5,
-            9.45
-          ],
-          [
-            10.5,
-            8.3,
-            10.5,
-            9.45
-          ],
-          [
-            10.5,
-            9.45,
-            10.5,
-            10.6
-          ],
-          [
-            6.75,
-            10.6,
-            10.5,
-            10.6
-          ],
-          [
-            10.5,
-            10.6,
-            12,
-            10.6
-          ],
-          [
-            5.25,
-            11.8,
-            8.6,
-            11.8
-          ],
-          [
-            8.6,
-            11.8,
-            12,
-            11.8
-          ],
-          [
-            8.6,
-            11.8,
-            8.6,
-            15
-          ]
-        ],
-        "doors": [
-          [
-            2.8,
-            9.5,
-            "v"
-          ],
-          [
-            4,
-            8.4,
-            "h"
-          ],
-          [
-            4,
-            10.6,
-            "h"
-          ],
-          [
-            5.25,
-            4,
-            "v"
-          ],
-          [
-            6.75,
-            4,
-            "v"
-          ],
-          [
-            6.75,
-            7.85,
-            "v"
-          ],
-          [
-            6.75,
-            8.875,
-            "v"
-          ],
-          [
-            6.75,
-            10.025,
-            "v"
-          ],
-          [
-            6,
-            10.6,
-            "h"
-          ],
-          [
-            11.25,
-            10.6,
-            "h"
-          ],
-          [
-            6.9,
-            11.8,
-            "h"
-          ],
-          [
-            10.3,
-            11.8,
-            "h"
-          ]
-        ],
-        "zones": [
-          {
-            "id": "f2-tall",
-            "x": 0,
-            "y": 0,
-            "w": 5.25,
-            "h": 6.6,
-            "kind": "fund_taller",
-            "kicker": "PISO 2 IZQ. AL PATIO · SENA",
-            "name": "Aula SENA (20 puestos)",
-            "short": "Aula SENA",
-            "yes": "20 puestos en 10 mesas de 2 (1,7 m² por estudiante, NTC 4595), tablero, TV de 75\" y video beam. Ventanal al patio.",
-            "no": "",
-            "ops": "Cursos SENA y Pre-ICFES en jornada diurna (la sede cierra a las 6 p.m.).",
-            "area": "34,7 m²",
-            "dims": "5,25 × 6,60 m"
-          },
-          {
-            "id": "f2-lab",
-            "x": 6.75,
-            "y": 0,
-            "w": 5.25,
-            "h": 6.6,
-            "kind": "fund_ludo",
-            "kicker": "PISO 2 DER. AL PATIO · CURSOS",
-            "name": "Aula de Cursos + Lab Digital (12 PCs)",
-            "short": "Aula Cursos + PCs",
-            "yes": "12 computadores contra los muros y mesa central para talleres: hojas de vida, inglés, Excel, emprendimiento.",
-            "no": "",
-            "ops": "Fase 1 con 6 PCs; la Fase 2 completa los 12.",
-            "area": "34,7 m²",
-            "dims": "5,25 × 6,60 m"
-          },
-          {
-            "id": "f2-corr",
-            "x": 5.25,
+            "id": "f1-corr",
+            "x": 5.5,
             "y": 0,
             "w": 1.5,
-            "h": 10.6,
+            "h": 18,
             "kind": "corridor",
-            "kicker": "PISO 2 · CORREDOR DE ESTUDIANTES",
-            "name": "Corredor Central (1,50 m)",
+            "kicker": "ALA DE REHABILITACIÓN · DESPUÉS DEL TORNIQUETE IZQUIERDO",
+            "name": "Corredor del Centro de Rehabilitación (1,50 m)",
             "short": "Corredor 1,50 m",
             "tone": "core",
-            "yes": "Reparte a las 2 aulas, los baños y la sala de estudio.",
-            "no": "No entra a las oficinas: la puerta del fondo es solo para el personal.",
-            "ops": "",
-            "area": "15,9 m²",
-            "dims": "1,50 × 10,60 m"
+            "yes": "Corredor de 1,50 m libre, con pasamanos a los dos lados y ventiladores de techo, que reparte a las 2 salas, los 2 consultorios, los 2 baños, el depósito, el aseo y los residuos. Al fondo sale al patio con sombra.",
+            "no": "Sin sillas ni equipos en el pasillo.",
+            "ops": "Solo se entra por el torniquete de la izquierda.",
+            "area": "27,0 m²",
+            "dims": "1,50 × 18,00 m"
           },
           {
-            "id": "f2-esc",
-            "x": 0,
-            "y": 6.6,
-            "w": 2.8,
-            "h": 4,
-            "kind": "stair_only",
-            "kicker": "PISO 2 · ESCALERA",
-            "name": "Llegada de la Escalera",
-            "short": "Escalera",
+            "id": "f1-dep",
+            "x": 7,
+            "y": 0,
+            "w": 2.5,
+            "h": 3,
+            "kind": "donation_store",
+            "kicker": "FRANJA CENTRAL · DEPÓSITO",
+            "name": "Depósito de Equipos y Banco de Ayudas Técnicas",
+            "short": "Depósito",
             "tone": "core",
-            "yes": "Alineada con la del piso 1.",
+            "yes": "Sillas de ruedas, caminadores y muletas del banco de ayudas, y equipos de terapia.",
             "no": "",
-            "ops": "",
-            "area": "11,2 m²",
-            "dims": "2,80 × 4,00 m"
+            "ops": "Se entra desde el corredor de rehabilitación.",
+            "area": "7,5 m²",
+            "dims": "2,50 × 3,00 m"
           },
           {
-            "id": "f2-lift",
-            "x": 2.8,
-            "y": 6.6,
-            "w": 2.45,
-            "h": 1.8,
-            "kind": "lift_platform",
-            "kicker": "PISO 2 · PLATAFORMA PMR",
-            "name": "Llegada de la Plataforma Elevadora",
-            "short": "Plataforma PMR",
+            "id": "f1-bpmr",
+            "x": 7,
+            "y": 3,
+            "w": 2.5,
+            "h": 2.5,
+            "kind": "wc_pmr_ped",
+            "kicker": "FRANJA CENTRAL · BAÑO ACCESIBLE (REHABILITACIÓN)",
+            "name": "Baño Accesible Mujeres + Cambiador Familiar",
+            "short": "Baño PMR Mujeres",
             "tone": "core",
-            "yes": "Llega al hall, frente a la sala de estudio.",
+            "yes": "Baño accesible con giro de 1,50 m, barras, lavamanos a 0,80 m y un cambiador para niños grandes con discapacidad.",
             "no": "",
-            "ops": "",
-            "area": "4,4 m²",
-            "dims": "2,45 × 1,80 m"
+            "ops": "Puerta corrediza de 1,00 m al corredor de rehabilitación.",
+            "area": "6,3 m²",
+            "dims": "2,50 × 2,50 m"
           },
           {
-            "id": "f2-hall",
-            "x": 2.8,
-            "y": 8.4,
-            "w": 2.45,
-            "h": 2.2,
-            "kind": "corridor",
-            "kicker": "PISO 2 · LLEGADA",
-            "name": "Hall de Llegada",
-            "short": "Hall",
+            "id": "f1-bano-h",
+            "x": 7,
+            "y": 5.5,
+            "w": 2.5,
+            "h": 2.5,
+            "kind": "wc_child",
+            "kicker": "FRANJA CENTRAL · BAÑO ACCESIBLE (REHABILITACIÓN)",
+            "name": "Baño Accesible Hombres",
+            "short": "Baño PMR Hombres",
             "tone": "core",
-            "yes": "Aquí llegan la escalera y la plataforma; se abre al corredor y a la sala de estudio.",
+            "yes": "Baño accesible con giro de 1,50 m, barras y lavamanos a 0,80 m.",
             "no": "",
-            "ops": "",
-            "area": "5,4 m²",
-            "dims": "2,45 × 2,20 m"
-          },
-          {
-            "id": "f2-bib",
-            "x": 0,
-            "y": 10.6,
-            "w": 5.25,
-            "h": 4.4,
-            "kind": "fund_ludo",
-            "kicker": "PISO 2 FRENTE IZQ. · SALA DE ESTUDIO",
-            "name": "Mini Biblioteca / Sala de Estudio",
-            "short": "Sala de Estudio",
-            "yes": "Estantería de libros donados contra el muro, 2 mesas de 4 puestos y una barra contra la ventana con 4 puestos más (12 en total). Ventanal a la calle.",
-            "no": "Sala de silencio: no es aula.",
-            "ops": "Abierta en las tardes para tareas y preparación del ICFES.",
-            "area": "23,1 m²",
-            "dims": "5,25 × 4,40 m"
+            "ops": "Puerta corrediza de 1,00 m al corredor de rehabilitación.",
+            "area": "6,3 m²",
+            "dims": "2,50 × 2,50 m"
           },
           {
             "id": "f2-bpmr",
-            "x": 6.75,
-            "y": 6.6,
-            "w": 3.75,
-            "h": 1.7,
+            "x": 7,
+            "y": 8,
+            "w": 2.5,
+            "h": 2.5,
             "kind": "wc_pmr_corp",
-            "kicker": "PISO 2 · BAÑO ACCESIBLE",
+            "kicker": "FRANJA CENTRAL · BAÑO ACCESIBLE (FORMACIÓN)",
             "name": "Baño Accesible Familiar",
-            "short": "Baño PMR",
+            "short": "Baño PMR Formación",
             "tone": "core",
-            "yes": "Giro de 1,50 m, barras y lavamanos a 0,80 m. Lo puede usar cualquier persona.",
+            "yes": "Giro de 1,50 m, barras y lavamanos a 0,80 m. Lo usa cualquier estudiante o visitante.",
             "no": "",
-            "ops": "Puerta corrediza de 1,00 m.",
-            "area": "6,4 m²",
-            "dims": "3,75 × 1,70 m"
+            "ops": "Puerta corrediza de 1,00 m al corredor de formación.",
+            "area": "6,3 m²",
+            "dims": "2,50 × 2,50 m"
           },
           {
             "id": "f2-wcm",
-            "x": 6.75,
-            "y": 8.3,
-            "w": 3.75,
-            "h": 1.15,
+            "x": 7,
+            "y": 10.5,
+            "w": 2.5,
+            "h": 1.8,
             "kind": "wc_dual_adult",
-            "kicker": "PISO 2 · BAÑO MUJERES",
+            "kicker": "FRANJA CENTRAL · BAÑO MUJERES (FORMACIÓN)",
             "name": "Baño Mujeres",
             "short": "Baño Mujeres",
             "tone": "core",
             "yes": "Lavamanos junto a la puerta y sanitario en cabina al fondo.",
             "no": "",
             "ops": "",
-            "area": "4,3 m²",
-            "dims": "3,75 × 1,15 m"
+            "area": "4,5 m²",
+            "dims": "2,50 × 1,80 m"
           },
           {
             "id": "f2-wch",
-            "x": 6.75,
-            "y": 9.45,
-            "w": 3.75,
-            "h": 1.15,
+            "x": 7,
+            "y": 12.3,
+            "w": 2.5,
+            "h": 1.8,
             "kind": "wc_dual_adult",
-            "kicker": "PISO 2 · BAÑO HOMBRES",
+            "kicker": "FRANJA CENTRAL · BAÑO HOMBRES (FORMACIÓN)",
             "name": "Baño Hombres",
             "short": "Baño Hombres",
             "tone": "core",
-            "yes": "Lavamanos junto a la puerta, orinal y sanitario en cabina al fondo.",
+            "yes": "Lavamanos junto a la puerta, orinal y sanitario en cabina.",
             "no": "",
             "ops": "",
-            "area": "4,3 m²",
-            "dims": "3,75 × 1,15 m"
+            "area": "4,5 m²",
+            "dims": "2,50 × 1,80 m"
           },
           {
             "id": "f2-aseo",
-            "x": 10.5,
-            "y": 6.6,
-            "w": 1.5,
-            "h": 4,
+            "x": 7,
+            "y": 14.1,
+            "w": 2.5,
+            "h": 1.5,
             "kind": "donation_store",
-            "kicker": "PISO 2 · ZONA PRIVADA",
-            "name": "Cuarto de Aseo + Bodega",
+            "kicker": "FRANJA CENTRAL · FORMACIÓN",
+            "name": "Cuarto de Aseo + Bodega de Papelería",
             "short": "Aseo + Bodega",
             "tone": "core",
-            "yes": "Poceta, implementos de aseo y estantes de bodega (donaciones y papelería).",
-            "no": "Solo personal: se entra desde el pasillo privado.",
+            "yes": "Poceta, implementos de aseo y estantes de papelería y donaciones.",
+            "no": "Con llave: solo personal.",
             "ops": "",
+            "area": "3,8 m²",
+            "dims": "2,50 × 1,50 m"
+          },
+          {
+            "id": "f1-arch",
+            "x": 7,
+            "y": 15.6,
+            "w": 2.5,
+            "h": 2.4,
+            "kind": "donation_store",
+            "kicker": "FRANJA CENTRAL · SOLO PERSONAL",
+            "name": "Archivo de Historias Clínicas + Rack",
+            "short": "Archivo + Rack",
+            "tone": "core",
+            "yes": "Archivadores con llave para las historias clínicas (Res. 1995/1999), rack de internet, grabador de cámaras y UPS.",
+            "no": "Puerta con llave detrás de la recepción: no es paso.",
+            "ops": "Lo abre solo el personal de recepción.",
             "area": "6,0 m²",
-            "dims": "1,50 × 4,00 m"
+            "dims": "2,50 × 2,40 m"
           },
           {
             "id": "f2-priv",
-            "x": 5.25,
-            "y": 10.6,
-            "w": 6.75,
-            "h": 1.2,
+            "x": 9.5,
+            "y": 0,
+            "w": 1.5,
+            "h": 5.2,
             "kind": "corridor",
-            "kicker": "PISO 2 · ZONA PRIVADA",
+            "kicker": "ZONA PRIVADA",
             "name": "Pasillo Privado de las Oficinas",
             "short": "Pasillo Privado",
             "tone": "core",
-            "yes": "Puerta con lector (solo personal) al final del corredor. Reparte a la dirección, la coordinación y el aseo.",
+            "yes": "Puerta con lector (solo personal) al final del corredor de formación. Reparte a la dirección y a la coordinación, y tiene salida propia al patio.",
             "no": "Los estudiantes no pasan por aquí.",
             "ops": "",
-            "area": "8,1 m²",
-            "dims": "6,75 × 1,20 m"
+            "area": "7,8 m²",
+            "dims": "1,50 × 5,20 m"
           },
           {
             "id": "f2-coord",
-            "x": 5.25,
-            "y": 11.8,
-            "w": 3.35,
-            "h": 3.2,
+            "x": 11,
+            "y": 0,
+            "w": 7,
+            "h": 2.6,
             "kind": "office_unit",
-            "kicker": "PISO 2 FRENTE · ZONA PRIVADA",
+            "kicker": "ZONA PRIVADA · AL PATIO",
             "name": "Oficina de la Dirección y Alianzas",
             "short": "Of. Dirección",
-            "yes": "Escritorio, 2 sillas de visita y mesa pequeña de reuniones para 4. Ventana a la calle.",
+            "yes": "Escritorio, 2 sillas de visita y mesa de reuniones para 4. Ventana al patio con sombra.",
             "no": "",
-            "ops": "",
-            "area": "10,7 m²",
-            "dims": "3,35 × 3,20 m"
+            "ops": "Aire acondicionado inverter con control por horario.",
+            "area": "18,2 m²",
+            "dims": "7,00 × 2,60 m"
           },
           {
             "id": "f2-psico",
-            "x": 8.6,
-            "y": 11.8,
-            "w": 3.4,
-            "h": 3.2,
+            "x": 11,
+            "y": 2.6,
+            "w": 7,
+            "h": 2.6,
             "kind": "mini_cowork",
-            "kicker": "PISO 2 FRENTE · ZONA PRIVADA",
-            "name": "Coordinación del Piso + Primer Empleo",
+            "kicker": "ZONA PRIVADA",
+            "name": "Coordinación de la Sede + Primer Empleo",
             "short": "Coordinación",
-            "yes": "2 puestos de trabajo (coordinador del piso y asesora de Primer Empleo) y archivo con llave. Ventana a la calle.",
+            "yes": "2 puestos de trabajo (coordinador de la sede y asesora de Primer Empleo), archivo con llave y claraboya.",
             "no": "",
             "ops": "",
-            "area": "10,9 m²",
-            "dims": "3,40 × 3,20 m"
+            "area": "18,2 m²",
+            "dims": "7,00 × 2,60 m"
+          },
+          {
+            "id": "f2-corr",
+            "x": 9.5,
+            "y": 5.2,
+            "w": 1.5,
+            "h": 12.8,
+            "kind": "corridor",
+            "kicker": "ALA DE FORMACIÓN · DESPUÉS DEL TORNIQUETE DERECHO",
+            "name": "Corredor de Formación (1,50 m)",
+            "short": "Corredor Formación",
+            "tone": "core",
+            "yes": "Reparte a las 2 aulas, la sala de estudio y los baños de estudiantes. Ventiladores de techo y bebedero de agua fría.",
+            "no": "No entra a las oficinas: la puerta del fondo es solo para el personal.",
+            "ops": "",
+            "area": "19,2 m²",
+            "dims": "1,50 × 12,80 m"
+          },
+          {
+            "id": "f2-tall",
+            "x": 11,
+            "y": 5.2,
+            "w": 7,
+            "h": 5,
+            "kind": "fund_taller",
+            "kicker": "ALA DE FORMACIÓN · SENA",
+            "name": "Aula SENA (20 puestos)",
+            "short": "Aula SENA",
+            "yes": "20 puestos en 10 mesas de 2 (1,75 m² por estudiante, NTC 4595), tablero, TV de 75\" y video beam. 2 claraboyas tubulares.",
+            "no": "",
+            "ops": "Cursos SENA Regional Huila y Pre-ICFES en jornada diurna (la sede cierra a las 6 p.m.). Aire acondicionado inverter con control por horario.",
+            "area": "35,0 m²",
+            "dims": "7,00 × 5,00 m"
+          },
+          {
+            "id": "f2-lab",
+            "x": 11,
+            "y": 10.2,
+            "w": 7,
+            "h": 4.5,
+            "kind": "fund_ludo",
+            "kicker": "ALA DE FORMACIÓN · CURSOS",
+            "name": "Aula de Cursos + Lab Digital (12 PCs)",
+            "short": "Aula Cursos + PCs",
+            "yes": "12 computadores contra los muros y mesa central para talleres: hojas de vida, inglés, Excel, emprendimiento.",
+            "no": "",
+            "ops": "Fase 1 con 6 PCs; la Fase 2 completa los 12.",
+            "area": "31,5 m²",
+            "dims": "7,00 × 4,50 m"
+          },
+          {
+            "id": "f2-bib",
+            "x": 11,
+            "y": 14.7,
+            "w": 7,
+            "h": 3.3,
+            "kind": "fund_ludo",
+            "kicker": "ALA DE FORMACIÓN · SALA DE ESTUDIO",
+            "name": "Mini Biblioteca / Sala de Estudio",
+            "short": "Sala de Estudio",
+            "yes": "Estantería de libros donados contra el muro, 2 mesas de 4 puestos y una barra con 4 puestos más (12 en total).",
+            "no": "Sala de silencio: no es aula.",
+            "ops": "Abierta en las tardes para tareas y preparación del ICFES.",
+            "area": "23,1 m²",
+            "dims": "7,00 × 3,30 m"
+          },
+          {
+            "id": "f1-gar",
+            "x": 0,
+            "y": 18,
+            "w": 5.5,
+            "h": 5.5,
+            "kind": "garage_2bay",
+            "kicker": "FRENTE IZQ. · 2 CARROS LADO A LADO",
+            "name": "Garaje Cubierto de 2 Carros",
+            "short": "Garaje 2 Carros",
+            "tone": "core",
+            "yes": "2 cupos lado a lado (5,50 × 5,50 m) para carros de hasta 1,80 m de ancho: 0,90 m libres junto a la puerta del conductor del primero y un pasillo de 0,70 m entre los dos (puerta del conductor del segundo). Ninguno tapa al otro. Portón de 5 m a la calle y techo que les da sombra.",
+            "no": "Sin bahía de ambulancia: la Fundación no presta urgencias.",
+            "ops": "Los residuos salen por aquí desde el cuarto de residuos (puerta corrediza), por el pasillo entre los 2 carros, sin pasar por la sala de espera.",
+            "area": "30,3 m²",
+            "dims": "5,50 × 5,50 m"
+          },
+          {
+            "id": "f1-acceso",
+            "x": 5.5,
+            "y": 18,
+            "w": 5.5,
+            "h": 2.5,
+            "kind": "corridor",
+            "kicker": "CONTROL DE ACCESO",
+            "name": "Antesala de los 2 Torniquetes",
+            "short": "2 Torniquetes",
+            "tone": "core",
+            "yes": "2 torniquetes trípode con puerta batiente de 0,90 m para silla de ruedas y lector de carné. Izquierdo: REHABILITACIÓN. Derecho: FORMACIÓN (aulas, sala de estudio y oficinas). La recepción los ve de frente.",
+            "no": "Nadie pasa a terapias ni a las aulas sin registro.",
+            "ops": "Se liberan solos con la alarma de incendio (salida libre).",
+            "area": "13,8 m²",
+            "dims": "5,50 × 2,50 m"
+          },
+          {
+            "id": "f1-cafe",
+            "x": 11,
+            "y": 18,
+            "w": 4.5,
+            "h": 2.5,
+            "kind": "kitchen_bpm",
+            "kicker": "ZONA COMÚN INTERNA (NO SE VE DESDE LA CALLE)",
+            "name": "La Guarida Café Interno + Copias",
+            "short": "La Guarida Café",
+            "yes": "Barra de 2,40 m con vitrina de pan, máquina de café, nevera de bebidas frías y punto de copias, con 4 butacos. Está al fondo de la zona común, detrás de la sala de espera: la usan las familias de terapia y los estudiantes.",
+            "no": "Sin puerta, vitrina ni letrero a la calle; nadie de afuera llega sin pasar por recepción. Sin licor, sin cocina caliente: solo café, bebidas sin alcohol, snacks y copias.",
+            "ops": "Lo atiende un joven del programa de Primer Empleo.",
+            "area": "11,3 m²",
+            "dims": "4,50 × 2,50 m"
+          },
+          {
+            "id": "f1-espera",
+            "x": 5.5,
+            "y": 20.5,
+            "w": 10,
+            "h": 3,
+            "kind": "fund_wait",
+            "kicker": "FRENTE · ENTRADA, RECEPCIÓN Y ESPERA (ATIENDE TODA LA SEDE)",
+            "name": "Entrada + Recepción Única + Sala de Espera",
+            "short": "Recepción + Espera",
+            "yes": "Puerta de vidrio a nivel del andén, bajo un alero que da sombra. Al lado, el counter de recepción con parte rebajada PMR: es el único punto de atención de toda la sede (citas de terapia, inscripciones SENA y cursos, visitas a las oficinas). 10 sillas, rincón infantil y aire acondicionado.",
+            "no": "Sin vitrina abierta a la calle: vidrio esmerilado y celosía.",
+            "ops": "El recepcionista entrega carné y libera el torniquete que corresponde.",
+            "area": "30,0 m²",
+            "dims": "10,00 × 3,00 m"
+          },
+          {
+            "id": "f1-moto",
+            "x": 15.5,
+            "y": 18,
+            "w": 2.5,
+            "h": 5.5,
+            "kind": "parking_bikes",
+            "kicker": "FRENTE DER. · EMPLEADOS",
+            "name": "Motos y Bicicletas de los Empleados",
+            "short": "Motos + Bicis",
+            "tone": "core",
+            "yes": "Reja propia de 2,20 m a la calle. 2 motos al fondo (entran de frente y salen en reversa por el paso central) y 4 bicis en soportes contra los muros laterales. En Neiva casi todo el personal llega en moto: hay espacio para sumar 1 más.",
+            "no": "No pasa por el garaje ni junto a los carros.",
+            "ops": "Llave o control solo para empleados.",
+            "area": "13,8 m²",
+            "dims": "2,50 × 5,50 m"
           }
         ]
       }
@@ -2520,7 +2364,7 @@ window.BIM_DATA = {
         "topLabel": "MURO POSTERIOR DE SERVICIOS (KEG ROOM TRAS BARRA · 3 BAÑOS INDEPENDIENTES AL SALÓN)",
         "botLabel": "FACHADA CALLE · ACCESO PLANO SIN ESCALONES (10,00 m)",
         "title": "Prototipo Local Bar La Guarida — Gastrobar de Día + Rumba Jue–Sáb (13 Espacios · 140 m² · 47 Puestos · Aforo ≤ 85)",
-        "sub": "V15 con 2 formatos: de domingo a miércoles todo el día y de jueves a sábado hasta las 9 p.m. es gastrobar de tardeo para todo público (tapas frías, bebidas sin alcohol y cerveza; menores solo con un adulto y nunca se les vende licor) · Jueves a sábado desde las 9 p.m.: solo mayores de 18, se guardan las 2 mesas de 4 del centro y queda una pista de ≈ 13 m² frente a la cabina DJ hasta el cierre · Cocineta fría sin estufa al final de la barra · 47 puestos sentados de día y 39 con la pista abierta · 2 salidas de emergencia en las esquinas de la fachada (NSR-10 K.3.15)",
+        "sub": "V16 con 2 formatos: de domingo a miércoles todo el día y de jueves a sábado hasta las 9 p.m. es gastrobar de tardeo para todo público (tapas frías, bebidas sin alcohol y cerveza; menores solo con un adulto y nunca se les vende licor) · Jueves a sábado desde las 9 p.m.: solo mayores de 18, se guardan las 2 mesas de 4 del centro y queda una pista de ≈ 13 m² frente a la cabina DJ hasta el cierre · Cocineta fría sin estufa al final de la barra · 47 puestos sentados de día y 39 con la pista abierta · 2 salidas de emergencia en las esquinas de la fachada (NSR-10 K.3.15)",
         "botSub": "BANCAS DEL VENTANAL IZQ. (6 PUESTOS)  |  ESCLUSA ACÚSTICA 8,4 m² (PUERTAS NO ALINEADAS)  |  BANCAS DEL VENTANAL DER. (6 PUESTOS)",
         "walls": [
           [
@@ -2728,7 +2572,7 @@ window.BIM_DATA = {
             "area": "14,4 m²",
             "dims": "4,80 × 3,00 m",
             "yes": "Reservado en U de 3,00 × 1,60 m para 7 personas contra el muro de la esclusa, con mesa de 1,80 × 0,75 m de pedestal central. Banca de asiento a 45 cm, fondo de 52 cm, espaldar capitoné de 1,00 m de alto inclinado 105–110°, espuma D30 de 10 cm en el asiento y D25 en el espaldar, en cuero sintético verde botella (#233B2E). Delante queda un pasillo de 1,40 m que une la entrada con el salón. Parlantes de esta zona a menor volumen (zona DSP propia) para conversar sin gritar.",
-            "no": "Ninguna banca frente a la puerta interior de la esclusa (estaba sobre ella en V14); sin mesas livianas inestables.",
+            "no": "Ninguna banca frente a la puerta interior de la esclusa (debe quedar libre para evacuar); sin mesas livianas inestables.",
             "ops": "Se reserva para grupos y cumpleaños con consumo mínimo por botella."
           },
           {
