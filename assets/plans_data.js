@@ -2519,8 +2519,8 @@ window.BIM_DATA = {
       "1": {
         "topLabel": "MURO POSTERIOR DE SERVICIOS (KEG ROOM TRAS BARRA · 3 BAÑOS INDEPENDIENTES AL SALÓN)",
         "botLabel": "FACHADA CALLE · ACCESO PLANO SIN ESCALONES (10,00 m)",
-        "title": "Prototipo Local Bar La Guarida — Planta Cómoda V15 (11 Espacios · 140 m² · 47 Puestos Sentados · Aforo ≤ 85)",
-        "sub": "V15 pensado para quedarse 3 horas sin cansarse: todas las mesas a 75 cm con sillas tapizadas de espaldar curvo (no hay mesas altas de pie) · 47 puestos sentados: 8 butacos con espaldar en la barra, 20 en el salón (3 reservados con banca + 2 mesas de 4), 7 en el reservado lounge y 12 en las bancas del ventanal · Pasillo principal de 1,70 m junto a la barra · Cabina DJ contra el muro derecho con monitores hacia el salón (no hacia el lounge ni la calle) y parlantes por zonas: el lounge y el ventanal a menor volumen para conversar · Puerta interior de la esclusa corrida 1 m: ya no cae sobre una banca y el sonido no sale en línea recta a la calle · 2 salidas de emergencia en las esquinas de la fachada con barra antipánico (NSR-10 K.3.15)",
+        "title": "Prototipo Local Bar La Guarida — Gastrobar de Día + Rumba Jue–Sáb (13 Espacios · 140 m² · 47 Puestos · Aforo ≤ 85)",
+        "sub": "V15 con 2 formatos: de domingo a miércoles todo el día y de jueves a sábado hasta las 9 p.m. es gastrobar de tardeo para todo público (tapas frías, bebidas sin alcohol y cerveza; menores solo con un adulto y nunca se les vende licor) · Jueves a sábado desde las 9 p.m.: solo mayores de 18, se guardan las 2 mesas de 4 del centro y queda una pista de ≈ 13 m² frente a la cabina DJ hasta el cierre · Cocineta fría sin estufa al final de la barra · 47 puestos sentados de día y 39 con la pista abierta · 2 salidas de emergencia en las esquinas de la fachada (NSR-10 K.3.15)",
         "botSub": "BANCAS DEL VENTANAL IZQ. (6 PUESTOS)  |  ESCLUSA ACÚSTICA 8,4 m² (PUERTAS NO ALINEADAS)  |  BANCAS DEL VENTANAL DER. (6 PUESTOS)",
         "walls": [
           [
@@ -2564,6 +2564,24 @@ window.BIM_DATA = {
             11.2,
             6.5,
             14
+          ],
+          [
+            0,
+            9.3,
+            2.2,
+            9.3
+          ],
+          [
+            2.2,
+            9.3,
+            2.2,
+            11.2
+          ],
+          [
+            0,
+            11.2,
+            2.2,
+            11.2
           ]
         ],
         "doors": [
@@ -2606,6 +2624,11 @@ window.BIM_DATA = {
             9.4,
             14,
             "h"
+          ],
+          [
+            1,
+            9.3,
+            "h"
           ]
         ],
         "zones": [
@@ -2614,16 +2637,50 @@ window.BIM_DATA = {
             "x": 0,
             "y": 2.5,
             "w": 3.2,
-            "h": 8.7,
+            "h": 6.8,
             "kind": "bar_counter",
             "kicker": "BARRA BAVARIA + CONTROL POS",
-            "name": "Barra Principal 6,5 m (8 Butacos con Espaldar y Reposapiés)",
+            "name": "Barra Principal 6,0 m (8 Butacos con Espaldar y Reposapiés)",
             "short": "BARRA · 8 BUTACOS",
-            "area": "27,8 m²",
-            "dims": "3,20 × 8,70 m",
-            "yes": "Barra a 1,05 m de alto en granito negro con borde redondeado y frente de ladrillo; torres de barril y enfriadores en comodato, conexión directa al Keg Room. 8 butacos a 0,75 m entre centros (nadie queda codo con codo): asiento tapizado de 42 cm a 0,75 m de alto, espaldar curvo hasta la mitad de la espalda, aro reposapiés en el butaco y tubo de latón corrido al pie de la barra a 20 cm del piso. Ganchos para bolso y chaqueta bajo la barra cada 0,75 m y tomas USB escondidas. Tira LED 2200K bajo el mesón y 2 cámaras cenitales sobre caja y servido.",
+            "area": "21,8 m²",
+            "dims": "3,20 × 6,80 m",
+            "yes": "Barra a 1,05 m de alto en granito negro con borde redondeado y frente de ladrillo; torres de barril y enfriadores en comodato, conexión directa al Keg Room. Barra de 6,0 m con 8 butacos a 0,80 m entre centros (nadie queda codo con codo): asiento tapizado de 42 cm a 0,75 m de alto, espaldar curvo hasta la mitad de la espalda, aro reposapiés en el butaco y tubo de latón corrido al pie de la barra a 20 cm del piso. Ganchos para bolso y chaqueta bajo la barra cada 0,75 m y tomas USB escondidas. Tira LED 2200K bajo el mesón y 2 cámaras cenitales sobre caja y servido.",
             "no": "Sin butacos sin espaldar ni de metal sin cojín; sin circulación de clientes detrás de la barra.",
-            "ops": "Inventario por pesaje diario, jiggers obligatorios y POS con PIN para anulaciones. Agua gratis en jarra a quien la pida: la gente se queda más y cuida el trago."
+            "ops": "Inventario por pesaje diario, jiggers obligatorios y POS con PIN para anulaciones. Agua gratis en jarra a quien la pida. Bebidas sin alcohol en la carta todo el día: limonadas, sodas italianas, cócteles sin alcohol, cerveza 0,0, gaseosas y jugos."
+          },
+          {
+            "id": "b-coc",
+            "kind": "kitchen_home",
+            "tone": "core",
+            "kicker": "LOCAL BAR · SOLO PERSONAL",
+            "short": "COCINETA FRÍA",
+            "name": "Cocineta Fría de Tapas (Sin Estufa ni Campana)",
+            "yes": "Mesón de acero inoxidable en L con nevera bajo mesón, cortadora de embutidos, tablas de picar por color, hornito eléctrico de convección para gratinar nachos, lavaplatos de 2 pozos y lavamanos aparte con pedal. Entra solo el personal desde el paso detrás de la barra; los platos salen por la barra.",
+            "no": "Sin estufa de gas ni freidora: así no se necesita campana industrial ni ducto a la cubierta. Sin clientes adentro.",
+            "ops": "Carta fría: tablas de quesos, de salami y jamón, aceitunas, pan con tomate, nachos gratinados y paquetes de snacks. Requiere concepto sanitario (Res. 2674/2013) y personal con curso de manipulación de alimentos.",
+            "x": 0,
+            "y": 9.3,
+            "w": 2.2,
+            "h": 1.9,
+            "area": "4,2 m²",
+            "dims": "2,20 × 1,90 m"
+          },
+          {
+            "id": "b-paso",
+            "kind": "corridor",
+            "tone": "core",
+            "kicker": "LOCAL BAR · CIRCULACIÓN",
+            "short": "PASO 1,00 m",
+            "name": "Paso a la Salida de Emergencia Izquierda",
+            "yes": "Paso libre de 1,00 m entre la cocineta y el reservado lounge que lleva del salón a las bancas del ventanal y a la salida de emergencia de la esquina izquierda.",
+            "no": "Nunca se usa para guardar canecas, sillas ni la mesa del DJ.",
+            "ops": "Señalización de salida iluminada y luz de emergencia.",
+            "x": 2.2,
+            "y": 9.3,
+            "w": 1,
+            "h": 1.9,
+            "area": "1,9 m²",
+            "dims": "1,00 × 1,90 m"
           },
           {
             "id": "b-bod",
@@ -2634,11 +2691,11 @@ window.BIM_DATA = {
             "kind": "keg_room",
             "tone": "core",
             "kicker": "REQUISITO BAVARIA (DETRÁS DE LA BARRA)",
-            "name": "Cuarto Frío Barriles (Keg Room + CO₂) + Bodega Licor",
+            "name": "Keg Room (Barriles + CO₂) + Bodega de Licor + Clóset de Mobiliario",
             "short": "Keg Room Bavaria",
             "area": "8,0 m²",
             "dims": "3,20 × 2,50 m",
-            "yes": "Ubicado directamente detrás de la Barra (puerta interna con llave maestra para bartender), barriles Bavaria + cilindros CO₂ con recorrido corto a las torres + estación compacta de pasabocas.",
+            "yes": "Detrás de la barra con puerta y llave maestra del bartender: barriles y cilindros de CO₂ con recorrido corto a las torres, bodega de licor y clóset de 1,20 × 0,60 m para las 2 mesas abatibles y las 8 sillas apilables del modo rumba.",
             "no": "Sin acceso de clientes ni cocina pesada de restaurante.",
             "ops": "Cumple el requerimiento técnico del comodato Bavaria y reduce merma por espuma."
           },
@@ -2650,13 +2707,13 @@ window.BIM_DATA = {
             "h": 5.7,
             "kind": "bar_main",
             "kicker": "SOLO BAR · SILLAS CÓMODAS + DEPORTES 360°",
-            "name": "Salón Principal — 3 Reservados con Banca + 2 Mesas de 4 · 5 TVs",
+            "name": "Salón Principal — 3 Reservados + 2 Mesas de 4 · Pista Jue–Sáb desde 9 p.m.",
             "short": "SALÓN · 20 PUESTOS",
             "area": "38,8 m²",
             "dims": "6,80 × 5,70 m",
             "yes": "20 puestos, todos a mesa de 75 cm. Contra el muro derecho, 3 reservados con banca tapizada de 1,40 m (2 en la banca + 2 sillas al frente); en el centro, 2 mesas de 4 de 0,80 × 0,80 m. Pasillo libre de 1,70 m junto a la barra hacia los baños, y 1,00 m frente a los baños sin mesas. Sillas tapizadas: asiento a 45 cm, 45 × 45 cm, espuma D30 de 8 cm, espaldar curvo hasta 80 cm con apoyo lumbar e inclinación de 100–105°, en cuero sintético microperforado que no suda. Mesas de madera maciza con pedestal central pesado y niveladores: no cojean ni golpean rodillas. 1 TV 85\" + 4 TVs 60\" a 2,40 m, visibles desde todas las mesas sin girar la silla más de 45°.",
-            "no": "Sin mesas altas de 1,05 m ni sillas metálicas con cojín delgado; sin mesas a menos de 1,00 m de la puerta de un baño.",
-            "ops": "Acceso directo a los 3 baños sin cruzar detrás de la barra."
+            "no": "Sin mesas altas de 1,05 m ni sillas metálicas con cojín delgado; sin mesas a menos de 1,00 m de la puerta de un baño. Las 2 mesas del centro no se venden después de las 8 p.m. de jueves a sábado, para no levantar a nadie.",
+            "ops": "Modo rumba (jue–sáb, 9 p.m.): las 2 mesas de 4 (tablero abatible) y sus 8 sillas apilables se guardan en el clóset del Keg Room y queda una pista de ≈ 13 m² frente a la cabina DJ, más el pasillo de 1,70 m. Los 3 reservados siguen para quien quiera sentarse. Acceso directo a los 3 baños sin cruzar detrás de la barra."
           },
           {
             "id": "b-bancas",
@@ -2688,7 +2745,7 @@ window.BIM_DATA = {
             "dims": "2,00 × 3,00 m",
             "yes": "Consola DJ de 0,60 m de fondo contra el muro derecho, con antepecho bajo y monitores mirando hacia el salón, nunca hacia el reservado ni hacia el ventanal. Tomas XLR y energía empotradas en piso, tapa abatible de madera y acero y control DMX. Queda un paso libre de 1,00 m entre el reservado lounge y la cabina hacia la salida de emergencia derecha.",
             "no": "Sin cables expuestos; no bloquea la puerta del baño ni el paso de 1,00 m hacia la salida de emergencia.",
-            "ops": "De domingo a miércoles permanece cerrada como consola sobria; de jueves a sábado opera como cabina DJ completa."
+            "ops": "Domingo a miércoles: cerrada, solo música ambiental de tardeo. Jueves a sábado: música de fondo hasta las 9 p.m.; desde las 9 p.m., DJ en vivo, subwoofers de la pista encendidos y escena de luces rumba hasta el cierre."
           },
           {
             "id": "b-lounge-izq",
@@ -2720,7 +2777,7 @@ window.BIM_DATA = {
             "dims": "3,00 × 2,80 m",
             "yes": "Vestíbulo acústico de 8,4 m² con doble puerta y sello perimetral, acceso plano y punto de control de aforo. La puerta de la calle va al centro y la interior se corre a la izquierda, junto a la punta de la barra: el sonido no sale en línea recta a la calle y quien entra llega directo a la barra. Perchero para chaquetas y sombrillas.",
             "no": "No dejar ambas puertas abiertas en simultáneo con música después de las 9 p.m.",
-            "ops": "Mitiga fuga de sonido (límite nocturno 60/55 dB, Res. 0627/2006) y controla aforo ≤ 85 personas para 1 sola salida (NSR-10 Tabla K.3.4-1)."
+            "ops": "Hasta las 9 p.m. entra todo público (menores solo con un adulto; pulsera para los mayores de 18 que pidan licor). Jueves a sábado desde las 9 p.m.: solo mayores de 18 con cédula revisada por el host, y aforo ≤ 85 contado en la esclusa (NSR-10 Tabla K.3.4-1). Mitiga la fuga de sonido (Res. 0627/2006)."
           },
           {
             "id": "b-lounge-der",
