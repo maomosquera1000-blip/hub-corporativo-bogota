@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/" />
   <meta property="og:title" content="Proyectos Bogotá y Neiva" />
   <meta property="og:description" content="Planos, imágenes y costos de cuatro proyectos." />
-  <meta property="og:image" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/assets/p1_01_fachada.jpg?v=17" />
+  <meta property="og:image" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/assets/p1_01_fachada.jpg?v=23" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&amp;display=swap" />
@@ -130,6 +130,13 @@
     .sheet h3 { font-size: 24px; }
     .sheet .sub { margin: 6px 0 18px; font-size: 16px; color: var(--ink-2); }
     .sheet svg { display: block; width: 100%; height: auto; }
+    .laminas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .laminas a { color: inherit; text-decoration: none; }
+    .laminas img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: #fff; }
+    .laminas span { display: block; padding-top: 10px; font-size: 15px; color: var(--ink-2); }
+    .bajar { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 28px; }
+    .bajar a { font-weight: 600; color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; padding: 6px 0; }
+    @media (max-width: 700px) { .laminas { grid-template-columns: 1fr; } }
     .floor-photo:not(:empty) { margin-top: 24px; }
     .cad-zone { cursor: pointer; transition: fill-opacity 0.15s; }
     .cad-zone:hover { fill-opacity: 0.22 !important; }
@@ -282,10 +289,10 @@
     <section class="home">
       <div class="home-list">
         <h1>Cuatro proyectos entre Bogotá y Neiva</h1>
-        <button class="home-row on" data-i="0" onclick="switchTab('edificio')"><img src="assets/p1_01_fachada.jpg?v=17" alt="" style="object-position:84% 50%" /><span class="t"><b>Edificio de oficinas</b><span>Bogotá</span></span><span class="d">Café a la calle, consultorios, coworking, oficinas y un bar en la terraza.</span><span class="c">$2.973M a $3.126M</span></button><button class="home-row" data-i="1" onclick="switchTab('fundacion')"><img src="assets/p2_01_fachada_neiva.jpg?v=16" alt="" style="object-position:72% 50%" /><span class="t"><b>Fundación Pasos Futuros</b><span>Neiva</span></span><span class="d">Rehabilitación y cursos en una casa de un piso.</span><span class="c">$895M</span></button><button class="home-row" data-i="2" onclick="switchTab('bares')"><img src="assets/p3_01_bar_interior.jpg?v=15" alt="" style="object-position:40% 50%" /><span class="t"><b>Bares La Guarida</b><span>Neiva y Bogotá</span></span><span class="d">Tapas y fútbol de día. Pista de jueves a sábado.</span><span class="c">Desde $290M en Neiva y $433M en Bogotá</span></button><button class="home-row" data-i="3" onclick="switchTab('residencial')"><img src="assets/p4_01_torre.jpg?v=16" alt="" style="object-position:60% 50%" /><span class="t"><b>Casa y renta</b><span>Bogotá</span></span><span class="d">Tu casa arriba, cinco arriendos en medio y el café abajo.</span><span class="c">$3.400M a $3.850M con lote</span></button>
+        <button class="home-row on" data-i="0" onclick="switchTab('edificio')"><img src="assets/p1_01_fachada.jpg?v=23" alt="" style="object-position:84% 50%" /><span class="t"><b>Edificio de oficinas</b><span>Bogotá</span></span><span class="d">Café a la calle, consultorios, coworking, oficinas y un bar en la terraza.</span><span class="c">$2.973M a $3.126M</span></button><button class="home-row" data-i="1" onclick="switchTab('fundacion')"><img src="assets/p2_01_fachada_neiva.jpg?v=23" alt="" style="object-position:72% 50%" /><span class="t"><b>Fundación Pasos Futuros</b><span>Neiva</span></span><span class="d">Rehabilitación y cursos en una casa de un piso.</span><span class="c">$895M</span></button><button class="home-row" data-i="2" onclick="switchTab('bares')"><img src="assets/p3_01_bar_interior.jpg?v=23" alt="" style="object-position:40% 50%" /><span class="t"><b>Bares La Guarida</b><span>Neiva y Bogotá</span></span><span class="d">Tapas y fútbol de día. Pista de jueves a sábado.</span><span class="c">Desde $290M en Neiva y $433M en Bogotá</span></button><button class="home-row" data-i="3" onclick="switchTab('residencial')"><img src="assets/p4_01_torre.jpg?v=23" alt="" style="object-position:60% 50%" /><span class="t"><b>Casa y renta</b><span>Bogotá</span></span><span class="d">Tu casa arriba, cinco arriendos en medio y el café abajo.</span><span class="c">$3.440M a $3.880M con lote</span></button>
       </div>
       <div class="home-photo" aria-hidden="true">
-        <img src="assets/p1_01_fachada.jpg?v=17" alt="" class="on" style="object-position:84% 50%" /><img src="assets/p2_01_fachada_neiva.jpg?v=16" alt="" class="" style="object-position:72% 50%" /><img src="assets/p3_01_bar_interior.jpg?v=15" alt="" class="" style="object-position:40% 50%" /><img src="assets/p4_01_torre.jpg?v=16" alt="" class="" style="object-position:60% 50%" />
+        <img src="assets/p1_01_fachada.jpg?v=23" alt="" class="on" style="object-position:84% 50%" /><img src="assets/p2_01_fachada_neiva.jpg?v=23" alt="" class="" style="object-position:72% 50%" /><img src="assets/p3_01_bar_interior.jpg?v=23" alt="" class="" style="object-position:40% 50%" /><img src="assets/p4_01_torre.jpg?v=23" alt="" class="" style="object-position:60% 50%" />
       </div>
     </section>
 
@@ -299,24 +306,24 @@
 
     <section id="video" class="band band-stone">
       <div class="wrap">
-        <div class="sec-head"><h2>Recorrido en video</h2><p>Un minuto por las oficinas, la fundación y el bar. Las imágenes de Casa y renta están en su propia página.</p></div>
+        <div class="sec-head"><h2>Recorrido en video</h2><p>Un minuto por los cuatro proyectos.</p></div>
         <div class="cinema">
-          <video id="master-video" controls playsinline preload="none" poster="assets/p1_01_fachada.jpg?v=17">
-            <source src="assets/recorrido_arquitectonico.mp4?v=19" type="video/mp4" />
+          <video id="master-video" controls playsinline preload="none" poster="assets/p1_01_fachada.jpg?v=23">
+            <source src="assets/recorrido_arquitectonico.mp4?v=23" type="video/mp4" />
           </video>
           <div>
             <div id="video-chapters">
-              <button class="chap-row active" data-t="0"><span>Fachada del edificio de oficinas</span><span class="num">0:00</span></button><button class="chap-row" data-t="2.6"><span>Entrada y La Guarida Café</span><span class="num">0:03</span></button><button class="chap-row" data-t="7.8"><span>Garaje</span><span class="num">0:08</span></button><button class="chap-row" data-t="10.4"><span>Consultorios</span><span class="num">0:10</span></button><button class="chap-row" data-t="15.6"><span>Coworking y sala de juntas</span><span class="num">0:16</span></button><button class="chap-row" data-t="23.4"><span>Oficinas del piso 4</span><span class="num">0:23</span></button><button class="chap-row" data-t="28.6"><span>Rooftop</span><span class="num">0:29</span></button><button class="chap-row" data-t="31.2"><span>Fundación: fachada y recepción</span><span class="num">0:31</span></button><button class="chap-row" data-t="36.4"><span>Fundación: rehabilitación</span><span class="num">0:36</span></button><button class="chap-row" data-t="41.6"><span>Fundación: aulas</span><span class="num">0:42</span></button><button class="chap-row" data-t="46.8"><span>Bar La Guarida</span><span class="num">0:47</span></button>
+              <button class="chap-row active" data-t="0.0"><span>Oficinas: fachada</span><span class="num">0:00</span></button><button class="chap-row" data-t="2.6"><span>Oficinas: entrada y café</span><span class="num">0:03</span></button><button class="chap-row" data-t="7.0"><span>Oficinas: garaje</span><span class="num">0:07</span></button><button class="chap-row" data-t="9.2"><span>Oficinas: consultorios</span><span class="num">0:09</span></button><button class="chap-row" data-t="13.6"><span>Oficinas: coworking</span><span class="num">0:14</span></button><button class="chap-row" data-t="18.0"><span>Oficinas: piso 4</span><span class="num">0:18</span></button><button class="chap-row" data-t="22.5"><span>Oficinas: rooftop</span><span class="num">0:22</span></button><button class="chap-row" data-t="24.7"><span>Fundación: fachada y recepción</span><span class="num">0:25</span></button><button class="chap-row" data-t="29.1"><span>Fundación: rehabilitación</span><span class="num">0:29</span></button><button class="chap-row" data-t="33.5"><span>Fundación: aulas y patio</span><span class="num">0:34</span></button><button class="chap-row" data-t="40.1"><span>Bar La Guarida</span><span class="num">0:40</span></button><button class="chap-row" data-t="49.0"><span>Casa y renta: fachada y garaje</span><span class="num">0:49</span></button><button class="chap-row" data-t="53.4"><span>Casa y renta: apartamentos</span><span class="num">0:53</span></button><button class="chap-row" data-t="60.0"><span>Casa y renta: piso 4</span><span class="num">1:00</span></button>
             </div>
-            <p style="margin-top:20px;"><a href="assets/recorrido_arquitectonico.mp4?v=19" download="recorrido.mp4">Descargar el video</a></p>
+            <p style="margin-top:20px;"><a href="assets/recorrido_arquitectonico.mp4?v=23" download="recorrido.mp4">Descargar el video</a></p>
           </div>
         </div>
       </div>
     </section>
   </main>
   <main id="view-edificio" class="view-panel">
-    <section class="page-head"><div class="wrap"><h1>Edificio de oficinas</h1><p class="lead">Un edificio angosto de ladrillo en una zona comercial de Bogotá. Cada piso tiene su negocio, y el del primero, La Guarida Café, le da vida a la entrada.</p><dl class="facts"><div><dt>Dónde</dt><dd>Galerías, San Felipe, Barrios Unidos o Cedritos</dd></div><div><dt>Lote</dt><dd>12 × 16 m, 192 m²</dd></div><div><dt>Área</dt><dd>528 m² en 4 pisos y 110 m² de terraza</dd></div><div><dt>Costo</dt><dd>$2.973M a $3.126M si se compra y se remodela</dd></div></dl></div></section>
-    <div class="wrap"><div class="facade" style="--left:28.35%; --right:93.3%;"><img src="assets/p1_01_fachada.jpg?v=17" alt="Fachada del edificio de oficinas al anochecer" /><button style="top:1.2%; height:15.2%;" onclick="openEdif(5)" aria-label="Ver el plano del piso 5: Rooftop"><span><b>5</b> Rooftop</span></button><button style="top:16.8%; height:16.8%;" onclick="openEdif(4)" aria-label="Ver el plano del piso 4: Oficinas"><span><b>4</b> Oficinas</span></button><button style="top:35.8%; height:14.6%;" onclick="openEdif(3)" aria-label="Ver el plano del piso 3: Coworking"><span><b>3</b> Coworking</span></button><button style="top:52.5%; height:15%;" onclick="openEdif(2)" aria-label="Ver el plano del piso 2: Consultorios"><span><b>2</b> Consultorios</span></button><button style="top:69.3%; height:22%;" onclick="openEdif(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
+    <section class="page-head"><div class="wrap"><h1>Edificio de oficinas</h1><p class="lead">Un edificio angosto de ladrillo en una zona comercial de Bogotá. Cada piso tiene su negocio, y el del primero, La Guarida Café, le da vida a la entrada.</p><dl class="facts"><div><dt>Dónde</dt><dd>Galerías, San Felipe, Barrios Unidos o Cedritos</dd></div><div><dt>Lote</dt><dd>12 × 17,5 m, 210 m²</dd></div><div><dt>Área</dt><dd>600 m² en 5 pisos y 60 m² de terraza abierta</dd></div><div><dt>Costo</dt><dd>$2.973M a $3.126M si se compra y se remodela</dd></div></dl></div></section>
+    <div class="wrap"><div class="facade" style="--left:28.2%; --right:93.8%;"><img src="assets/p1_01_fachada.jpg?v=23" alt="Fachada del edificio de oficinas al anochecer" /><button style="top:1.2%; height:15.2%;" onclick="openEdif(5)" aria-label="Ver el plano del piso 5: Rooftop"><span><b>5</b> Rooftop</span></button><button style="top:16.8%; height:16.8%;" onclick="openEdif(4)" aria-label="Ver el plano del piso 4: Oficinas"><span><b>4</b> Oficinas</span></button><button style="top:35.8%; height:14.6%;" onclick="openEdif(3)" aria-label="Ver el plano del piso 3: Coworking"><span><b>3</b> Coworking</span></button><button style="top:52.5%; height:15%;" onclick="openEdif(2)" aria-label="Ver el plano del piso 2: Consultorios"><span><b>2</b> Consultorios</span></button><button style="top:69.3%; height:22%;" onclick="openEdif(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
     <section class="band"><div class="wrap"><div class="gallery" data-rows="11;2,1;4,5;6;7,10,9;3,8"></div></div></section>
     
     <section class="band band-stone" id="edif-planos">
@@ -327,14 +334,14 @@
           <div class="sheet">
             <h3 id="edif-lvl-title"></h3>
             <p class="sub" id="edif-lvl-sub"></p>
-            <div style="overflow-x:auto;"><svg id="edif-svg" viewBox="0 0 660 640" style="min-width:560px;"></svg></div>
+            <div style="overflow-x:auto;"><svg id="edif-svg" viewBox="0 0 660 640" style="min-width:470px;"></svg></div>
             <div class="floor-photo" id="edif-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="edif-room-media"></div>
             <div id="edif-spec-sheet"></div>
             <div class="detail-box">
-              <div class="muted" style="font-size:15px;"><span id="edif-det-title"></span> <span id="edif-det-dims"></span></div>
+              <div class="muted" style="font-size:15px;">El espacio, más cerca</div>
               <svg id="edif-detail-svg" viewBox="0 0 420 212"></svg>
             </div>
             <h4 style="margin-top:30px; font-size:18px;">Todos los espacios</h4>
@@ -345,8 +352,15 @@
     </section>
     <section class="band">
       <div class="wrap">
+        <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>El juego sigue lo que pide una curaduría: implantación, plantas, cubierta, cortes, fachadas, puertas y ventanas, y cuadro de áreas. Es un anteproyecto. Para radicarlo falta el predio y la firma de arquitecto, ingeniero estructural e ingeniero de suelos.</p></div>
+        <div class="laminas"><a class="figure" href="planos/planos-oficinas.pdf" target="_blank" rel="noopener"><img src="planos/oficinas-1.jpg" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-oficinas.pdf" target="_blank" rel="noopener"><img src="planos/oficinas-2.jpg" alt="Corte del edificio" loading="lazy" /><span>Corte del edificio</span></a><a class="figure" href="planos/planos-oficinas.pdf" target="_blank" rel="noopener"><img src="planos/oficinas-3.jpg" alt="Fachada con medidas" loading="lazy" /><span>Fachada con medidas</span></a></div>
+        <div class="bajar"><a href="planos/planos-oficinas.pdf" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-oficinas.pdf" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
         <div class="sec-head"><h2>Cómo funciona cada negocio</h2></div>
-        <details class="more" open><summary>La Guarida Café</summary><div class="more-in"><p>Un local de 19,5 m² con puerta propia a la calle y otra interna para quienes trabajan en el edificio. Montarlo cuesta cerca de $115M.</p><dl class="notes"><div><dt>Qué lleva</dt><dd>Máquina de espresso de dos grupos, molino, vitrina, horno eléctrico para panadería, barra de 3,20 m en concreto y madera, banca, cuatro mesas (12 a 14 puestos) y baño accesible. Las mesas afuera dependen del permiso.</dd></div><div><dt>Qué no lleva</dt><dd>Estufa de gas, freidora ni campana. Así no sube el olor a los consultorios y se ahorra el ducto hasta la cubierta.</dd></div><div><dt>Control</dt><dd>Caja con inventario por receta, cámara sobre la caja y cierre a las 8 p.m.</dd></div></dl></div></details>
+        <details class="more" open><summary>La Guarida Café</summary><div class="more-in"><p>Un local de 18,5 m² con puerta propia a la calle y otra interna para quienes trabajan en el edificio. Montarlo cuesta cerca de $115M.</p><dl class="notes"><div><dt>Qué lleva</dt><dd>Máquina de espresso de dos grupos, molino, vitrina, horno eléctrico para panadería, barra de 3,20 m en concreto y madera, banca, cuatro mesas (12 a 14 puestos) y baño accesible. Las mesas afuera dependen del permiso.</dd></div><div><dt>Qué no lleva</dt><dd>Estufa de gas, freidora ni campana. Así no sube el olor a los consultorios y se ahorra el ducto hasta la cubierta.</dd></div><div><dt>Control</dt><dd>Caja con inventario por receta, cámara sobre la caja y cierre a las 8 p.m.</dd></div></dl></div></details>
         <details class="more"><summary>Consultorios</summary><div class="more-in"><p>El bótox y el ácido hialurónico son actos médicos, y la sueroterapia solo procede con indicación médica. El piso se diseñó desde el comienzo para cumplir la Resolución 3100 de 2019, que sigue vigente.</p><dl class="notes"><div><dt>Los consultorios</dt><dd>Tres con ventana a la calle, de 16 m² cada uno, y uno al patio, de 13,8 m².</dd></div><div><dt>Acabados</dt><dd>Piso vinílico sin juntas, pintura lavable y esquinas curvas entre piso y pared.</dd></div><div><dt>Agua y baños</dt><dd>Lavamanos manos libres dentro de cada consultorio y dos baños accesibles, uno para mujeres y otro para hombres. Es obligatorio cuando hay más de dos consultorios.</dd></div><div><dt>Residuos y urgencias</dt><dd>Cuarto de aseo y de residuos, nevera con control de temperatura y carro de paro básico (Resolución 591 de 2024).</dd></div><div><dt>Por definir</dt><dd>Si se inscribe una sola IPS o cada especialista por su cuenta. Lo resuelve un asesor de habilitación.</dd></div></dl></div></details>
         <details class="more"><summary>Coworking y oficinas</summary><div class="more-in"><p>Nadie tiene mesa fija, así que 24 puestos alcanzan para 45 a 55 personas que van y vienen. Precios al mes, sin IVA.</p><div class="tbl-wrap"><table class="wide-table">
           <thead><tr><th>Plan</th><th>Para quién</th><th>Qué incluye</th><th class="r">Al mes</th></tr></thead><tbody>
@@ -370,14 +384,14 @@
               <text x="702" y="112" font-size="14" font-weight="600" fill="#18201c">Vidrio de 2,10 m</text><text x="702" y="130" font-size="12" fill="#4d5852">Laminado, 10+10 mm</text>
               <line x1="270" y1="200" x2="505" y2="200" stroke="#18201c" stroke-dasharray="3 2" /><text x="387" y="193" text-anchor="middle" font-size="12" fill="#4d5852">Pasillo de 1,20 m</text>
             </svg></div></div></details>
-        <details class="more"><summary>El garaje</summary><div class="more-in"><dl class="notes"><div><dt>Los cupos</dt><dd>Dos, uno al lado del otro: el accesible de 3,50 m y otro de 2,40 m donde cabe una camioneta. Ninguno tapa al otro.</dd></div><div><dt>Motos y bicis</dt><dd>La franja amarilla del cupo accesible es también el paso hacia el fondo, donde van dos motos, ocho bicicletas y el cuarto de basuras. De ahí se llega al ascensor sin cruzar la entrada ni el café.</dd></div><div><dt>Sin elevadores de carros</dt><dd>El techo queda a 3,20 m y la escalera cabe con sus medidas de norma, con salida directa a la entrada.</dd></div><div><dt>La alternativa</dt><dd>Como la norma no exige parqueaderos en un edificio de este tamaño, ese espacio podría ser un segundo local de unos $3,5M al mes. En la página de Costos se puede comparar.</dd></div></dl></div></details>
+        <details class="more"><summary>El garaje</summary><div class="more-in"><dl class="notes"><div><dt>Los cupos</dt><dd>Dos, uno al lado del otro: el accesible de 3,70 m y otro de 2,40 m donde cabe una camioneta. Ninguno tapa al otro.</dd></div><div><dt>Motos y bicis</dt><dd>La franja amarilla del cupo accesible es también el paso hacia el fondo, donde van dos motos, ocho bicicletas y el cuarto de basuras. De ahí se llega al ascensor sin cruzar la entrada ni el café.</dd></div><div><dt>Sin elevadores de carros</dt><dd>El techo queda a 2,90 m y la escalera cabe con sus medidas de norma, con salida directa a la entrada.</dd></div><div><dt>La alternativa</dt><dd>Como la norma no exige parqueaderos en un edificio de este tamaño, ese espacio podría ser un segundo local de unos $3,5M al mes. En la página de Costos se puede comparar.</dd></div></dl></div></details>
         <details class="more"><summary>Antes de comprar</summary><div class="more-in"><dl class="notes"><div><dt>Uso del suelo</dt><dd>Consultar el predio en <a href="https://sinu.sdp.gov.co/visor/" target="_blank" rel="noopener">SINUPOT</a>. Teusaquillo, La Soledad y Palermo quedan por fuera porque son zona patrimonial.</dd></div><div><dt>Estructura</dt><dd>Estudio de sismorresistencia (NSR-10), sobre todo si se compra un edificio usado y se le pone gente en la cubierta.</dd></div><div><dt>Terraza</dt><dd>Cálculo del viento sobre el vidrio y visto bueno de Bomberos.</dd></div><div><dt>Nombre</dt><dd>Buscar La Guarida en la SIC antes de mandar a hacer los avisos.</dd></div></dl></div></details>
       </div>
     </section>
   </main>
   <main id="view-fundacion" class="view-panel">
     <section class="page-head"><div class="wrap"><h1>Fundación Pasos Futuros</h1><p class="lead">Rehabilitación para niños, jóvenes y adultos, y formación para el trabajo, en una casa de un piso en Neiva. Es la primera sede: cuando dé resultados, se repite en otra ciudad.</p><dl class="facts"><div><dt>Dónde</dt><dd>Neiva, Huila</dd></div><div><dt>Lote</dt><dd>18 × 28,5 m, 513 m²</dd></div><div><dt>Área</dt><dd>Casa de 423 m² y patio de 90 m²</dd></div><div><dt>Costo</dt><dd>$895M, con tope de $900M</dd></div></dl></div></section>
-    <div class="wrap"><figure class="figure wide"><img src="assets/p2_01_fachada_neiva.jpg?v=16" alt="Fachada de la fundación en Neiva" class="figure-img" loading="lazy" onclick="openLB(12)" /><figcaption>La casa vista desde la calle: garaje, entrada a nivel y reja para motos y bicicletas.</figcaption></figure></div>
+    <div class="wrap"><figure class="figure wide"><img src="assets/p2_01_fachada_neiva.jpg?v=23" alt="Fachada de la fundación en Neiva" class="figure-img" loading="lazy" onclick="openLB(12)" /><figcaption>La casa vista desde la calle: garaje, entrada a nivel en el centro y reja para motos y bicicletas.</figcaption></figure></div>
     <section class="band">
       <div class="wrap">
         <div class="gallery" data-rows="13,15;14,16,17;34"></div>
@@ -392,20 +406,27 @@
           <div class="sheet">
             <h3 id="fund-lvl-title"></h3>
             <p class="sub" id="fund-lvl-sub"></p>
-            <div style="overflow-x:auto;"><svg id="fund-svg" viewBox="0 0 660 660" style="min-width:560px;"></svg></div>
+            <div style="overflow-x:auto;"><svg id="fund-svg" viewBox="0 0 660 660" style="min-width:470px;"></svg></div>
             <div class="floor-photo" id="fund-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="fund-room-media"></div>
             <div id="fund-spec-sheet"></div>
             <div class="detail-box">
-              <div class="muted" style="font-size:15px;"><span id="fund-det-title"></span> <span id="fund-det-dims"></span></div>
+              <div class="muted" style="font-size:15px;">El espacio, más cerca</div>
               <svg id="fund-detail-svg" viewBox="0 0 420 212"></svg>
             </div>
             <h4 style="margin-top:30px; font-size:18px;">Todos los espacios</h4>
             <div class="room-index" id="fund-room-list"></div>
           </div>
         </div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>El juego sigue lo que pide una curaduría: implantación, planta, cubierta, cortes, fachadas y cuadro de áreas. Es un anteproyecto. Para radicarlo falta escoger la casa y la firma de arquitecto e ingeniero estructural.</p></div>
+        <div class="laminas"><a class="figure" href="planos/planos-fundacion.pdf" target="_blank" rel="noopener"><img src="planos/fundacion-1.jpg" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-fundacion.pdf" target="_blank" rel="noopener"><img src="planos/fundacion-2.jpg" alt="Cortes de la casa" loading="lazy" /><span>Cortes de la casa</span></a><a class="figure" href="planos/planos-fundacion.pdf" target="_blank" rel="noopener"><img src="planos/fundacion-3.jpg" alt="Fachadas con medidas" loading="lazy" /><span>Fachadas con medidas</span></a></div>
+        <div class="bajar"><a href="planos/planos-fundacion.pdf" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-fundacion.pdf" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
       </div>
     </section>
     <section class="band">
@@ -429,7 +450,7 @@
   </main>
   <main id="view-bares" class="view-panel">
     <section class="page-head"><div class="wrap"><h1>Bares La Guarida</h1><p class="lead">Un bar donde la gente se queda tres horas sin que le duela la espalda. De domingo a miércoles es un sitio tranquilo para tapear. De jueves a sábado también, hasta las nueve, cuando se abre la pista.</p><dl class="facts"><div><dt>Dónde</dt><dd>Neiva primero, después Bogotá</dd></div><div><dt>Local</dt><dd>10 × 14 m, 140 m²</dd></div><div><dt>Cabida</dt><dd>47 sentados, máximo 85 personas</dd></div><div><dt>Costo</dt><dd>$290M a $320M en Neiva, $433M a $498M en Bogotá</dd></div></dl></div></section>
-    <div class="wrap"><figure class="figure wide"><img src="assets/p3_01_bar_interior.jpg?v=15" alt="Interior del bar con barra, mesas y reservados" class="figure-img" loading="lazy" onclick="openLB(18)" /><figcaption>La barra, las mesas del centro y los reservados contra el muro.</figcaption></figure></div>
+    <div class="wrap"><figure class="figure wide"><img src="assets/p3_01_bar_interior.jpg?v=23" alt="Interior del bar con barra, mesas y reservados" class="figure-img" loading="lazy" onclick="openLB(18)" /><figcaption>La barra, las mesas del centro y los reservados contra el muro.</figcaption></figure></div>
     <section class="band"><div class="wrap"><div class="gallery" data-rows="33,32;19,20"></div></div></section>
     
     <section class="band band-stone" id="bar-planos">
@@ -440,20 +461,27 @@
           <div class="sheet">
             <h3 id="bar-lvl-title"></h3>
             <p class="sub" id="bar-lvl-sub"></p>
-            <div style="overflow-x:auto;"><svg id="bar-svg" viewBox="0 0 600 660" style="min-width:520px;"></svg></div>
+            <div style="overflow-x:auto;"><svg id="bar-svg" viewBox="0 0 600 660" style="min-width:470px;"></svg></div>
             <div class="floor-photo" id="bar-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="bar-room-media"></div>
             <div id="bar-spec-sheet"></div>
             <div class="detail-box">
-              <div class="muted" style="font-size:15px;"><span id="bar-det-title"></span> <span id="bar-det-dims"></span></div>
+              <div class="muted" style="font-size:15px;">El espacio, más cerca</div>
               <svg id="bar-detail-svg" viewBox="0 0 420 212"></svg>
             </div>
             <h4 style="margin-top:30px; font-size:18px;">Todos los espacios</h4>
             <div class="room-index" id="bar-room-list"></div>
           </div>
         </div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>Planta, cortes, fachada, puertas y cuadro de áreas de un local de 10 × 14 m. Es un anteproyecto: cuando haya local se ajusta a sus medidas y lo firma un arquitecto.</p></div>
+        <div class="laminas"><a class="figure" href="planos/planos-bares.pdf" target="_blank" rel="noopener"><img src="planos/bares-1.jpg" alt="Ubicación y áreas" loading="lazy" /><span>Ubicación y áreas</span></a><a class="figure" href="planos/planos-bares.pdf" target="_blank" rel="noopener"><img src="planos/bares-2.jpg" alt="Cortes del local" loading="lazy" /><span>Cortes del local</span></a><a class="figure" href="planos/planos-bares.pdf" target="_blank" rel="noopener"><img src="planos/bares-3.jpg" alt="Fachada con medidas" loading="lazy" /><span>Fachada con medidas</span></a></div>
+        <div class="bajar"><a href="planos/planos-bares.pdf" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-bares.pdf" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
       </div>
     </section>
     <section class="band">
@@ -487,8 +515,8 @@
     </section>
   </main>
   <main id="view-residencial" class="view-panel">
-    <section class="page-head"><div class="wrap"><h1>Casa y renta</h1><p class="lead">Tu propio edificio. Abajo La Guarida Café y los parqueaderos, en el segundo tres apartaestudios, en el tercero dos apartamentos y arriba tu casa con terraza.</p><dl class="facts"><div><dt>Dónde</dt><dd>Santa Margarita, Cedritos o Galerías, en Bogotá</dd></div><div><dt>Lote</dt><dd>12 × 20,4 m, 245 m²</dd></div><div><dt>Área</dt><dd>624 m² en 4 pisos, más la terraza</dd></div><div><dt>Costo</dt><dd>$3.400M a $3.850M con lote</dd></div></dl></div></section>
-    <div class="wrap"><div class="facade" style="--left:20%; --right:86.8%;"><img src="assets/p4_01_torre.jpg?v=16" alt="El edificio completo visto desde la calle" /><button style="top:9.6%; height:19%;" onclick="openRes(4)" aria-label="Ver el plano del piso 4: Tu casa"><span><b>4</b> Tu casa</span></button><button style="top:31.4%; height:15.4%;" onclick="openRes(3)" aria-label="Ver el plano del piso 3: Apartamentos"><span><b>3</b> Apartamentos</span></button><button style="top:49.4%; height:15.4%;" onclick="openRes(2)" aria-label="Ver el plano del piso 2: Apartaestudios"><span><b>2</b> Apartaestudios</span></button><button style="top:67.4%; height:20.6%;" onclick="openRes(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
+    <section class="page-head"><div class="wrap"><h1>Casa y renta</h1><p class="lead">Tu propio edificio. Abajo La Guarida Café y los parqueaderos, en el segundo tres apartaestudios, en el tercero dos apartamentos y arriba tu casa con terraza.</p><dl class="facts"><div><dt>Dónde</dt><dd>Santa Margarita, Cedritos o Galerías, en Bogotá</dd></div><div><dt>Lote</dt><dd>12 × 21,5 m, 258 m²</dd></div><div><dt>Área</dt><dd>606 m² en 4 pisos y 17,5 m² de terraza</dd></div><div><dt>Costo</dt><dd>$3.440M a $3.880M con lote</dd></div></dl></div></section>
+    <div class="wrap"><div class="facade" style="--left:19.8%; --right:87.1%;"><img src="assets/p4_01_torre.jpg?v=23" alt="El edificio completo visto desde la calle" /><button style="top:9.6%; height:19%;" onclick="openRes(4)" aria-label="Ver el plano del piso 4: Tu casa"><span><b>4</b> Tu casa</span></button><button style="top:31.4%; height:15.4%;" onclick="openRes(3)" aria-label="Ver el plano del piso 3: Apartamentos"><span><b>3</b> Apartamentos</span></button><button style="top:49.4%; height:15.4%;" onclick="openRes(2)" aria-label="Ver el plano del piso 2: Apartaestudios"><span><b>2</b> Apartaestudios</span></button><button style="top:67.4%; height:20.6%;" onclick="openRes(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
     <section class="band"><div class="wrap"><div class="gallery" data-rows="25;27,28;29,24;30,31,26;22,23"></div></div></section>
     
     <section class="band band-stone" id="res-planos">
@@ -499,14 +527,14 @@
           <div class="sheet">
             <h3 id="res-lvl-title"></h3>
             <p class="sub" id="res-lvl-sub"></p>
-            <div style="overflow-x:auto;"><svg id="res-svg" viewBox="0 0 660 690" style="min-width:560px;"></svg></div>
+            <div style="overflow-x:auto;"><svg id="res-svg" viewBox="0 0 660 690" style="min-width:470px;"></svg></div>
             <div class="floor-photo" id="res-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="res-room-media"></div>
             <div id="res-spec-sheet"></div>
             <div class="detail-box">
-              <div class="muted" style="font-size:15px;"><span id="res-det-title"></span> <span id="res-det-dims"></span></div>
+              <div class="muted" style="font-size:15px;">El espacio, más cerca</div>
               <svg id="res-detail-svg" viewBox="0 0 420 212"></svg>
             </div>
             <h4 style="margin-top:30px; font-size:18px;">Todos los espacios</h4>
@@ -517,16 +545,23 @@
     </section>
     <section class="band">
       <div class="wrap">
+        <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>El juego sigue lo que pide una curaduría: implantación, plantas, cubierta, cortes, fachadas, puertas y ventanas, y cuadro de áreas. Es un anteproyecto. Para radicarlo falta el lote y la firma de arquitecto, ingeniero estructural e ingeniero de suelos.</p></div>
+        <div class="laminas"><a class="figure" href="planos/planos-casa-y-renta.pdf" target="_blank" rel="noopener"><img src="planos/casa-y-renta-1.jpg" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-casa-y-renta.pdf" target="_blank" rel="noopener"><img src="planos/casa-y-renta-2.jpg" alt="Corte del edificio" loading="lazy" /><span>Corte del edificio</span></a><a class="figure" href="planos/planos-casa-y-renta.pdf" target="_blank" rel="noopener"><img src="planos/casa-y-renta-3.jpg" alt="Fachada con medidas" loading="lazy" /><span>Fachada con medidas</span></a></div>
+        <div class="bajar"><a href="planos/planos-casa-y-renta.pdf" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-casa-y-renta.pdf" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
         <div class="sec-head"><h2>Cuánto cuesta y cuánto deja</h2></div>
-        <details class="more" open><summary>Presupuesto</summary><div class="more-in"><p>En millones de pesos. La meta es no pasar de $4.000M. El valor medio usa el precio que piden por un lote en Santa Margarita ($860M por 245 m²). Lo menos seguro son las plataformas de parqueo: hay que cotizarlas antes de comprar.</p>
+        <details class="more" open><summary>Presupuesto</summary><div class="more-in"><p>En millones de pesos. La meta es no pasar de $4.000M. El valor medio usa el precio por metro que piden en Santa Margarita ($860M por 245 m²). Ese lote se queda corto en unos 13 m²: aquí se necesitan 258. Lo menos seguro son las plataformas de parqueo: hay que cotizarlas antes de comprar.</p>
           <div class="tbl-wrap"><table style="min-width:620px;"><thead><tr><th></th><th class="r">Bajo</th><th class="r">Medio</th><th class="r">Alto</th></tr></thead><tbody>
-          <tr><td>Lote<small>A $3,3M, $3,5M y $4,0M por m².</small></td><td class="r">$808M</td><td class="r">$858M</td><td class="r">$980M</td></tr>
-          <tr><td>Escrituras y demolición de la casa que haya</td><td class="r">$61M</td><td class="r">$62M</td><td class="r">$65M</td></tr>
+          <tr><td>Lote<small>A $3,3M, $3,5M y $4,0M por m².</small></td><td class="r">$851M</td><td class="r">$903M</td><td class="r">$1.032M</td></tr>
+          <tr><td>Escrituras y demolición de la casa que haya</td><td class="r">$62M</td><td class="r">$63M</td><td class="r">$66M</td></tr>
           <tr><td>Construcción<small>Incluye ascensor ($150M), plataformas de parqueo ($200M a $270M) y la entrada con cámaras y casilleros ($60M).</small></td><td class="r">$1.903M</td><td class="r">$2.110M</td><td class="r">$2.328M</td></tr>
           <tr><td>Constructor<small>12, 15 o 18%.</small></td><td class="r">$228M</td><td class="r">$317M</td><td class="r">$419M</td></tr>
           <tr><td>Diseños, licencia y conexiones</td><td class="r">$249M</td><td class="r">$272M</td><td class="r">$296M</td></tr>
           <tr><td>Imprevistos<small>6, 8 o 10%.</small></td><td class="r">$143M</td><td class="r">$216M</td><td class="r">$304M</td></tr>
-          <tr class="sum"><td>Total con lote</td><td class="r">$3.393M</td><td class="r">$3.834M</td><td class="r">$4.392M</td></tr></tbody></table></div></div></details>
+          <tr class="sum"><td>Total con lote</td><td class="r">$3.436M</td><td class="r">$3.881M</td><td class="r">$4.445M</td></tr></tbody></table></div></div></details>
         <details class="more"><summary>Cuánto deja al mes</summary><div class="more-in"><div class="tbl-wrap"><table><thead><tr><th>Arriendos</th><th class="r">Al mes</th></tr></thead><tbody>
           <tr><td>Apartaestudio 201, 40 m² a la calle</td><td class="r">$1,6M</td></tr>
           <tr><td>Apartaestudio 202, 40 m² a la calle</td><td class="r">$1,6M</td></tr>
@@ -537,8 +572,8 @@
           <tr class="sum"><td>Queda libre</td><td class="r">$5,0M</td></tr>
           <tr><td>El arriendo que no pagas<small>Una casa de 138 m² con tres alcobas, terraza y dos parqueaderos.</small></td><td class="r">$6,0M</td></tr>
           <tr><td>La Guarida Café<small>La utilidad si lo manejas tú, o unos $2,5M si lo arriendas.</small></td><td class="r">Variable</td></tr></tbody></table></div>
-          <div class="note"><h4>Vale la pena como casa, no como inversión</h4><p>Lo que queda libre equivale al 1,6% anual de lo invertido, o al 3,4% si se cuenta el arriendo que no pagas. Un CDT a un año da cerca del 12,5% (diciembre de 2026). A cambio tienes tu casa, una renta y un lote que se valoriza. Los arriendos se calcularon con precios de Galerías y Pasadena en 2026, entre $40.000 y $55.000 por m².</p></div></div></details>
-        <details class="more"><summary>El lote y las puertas</summary><div class="more-in"><dl class="notes"><div><dt>Frente</dt><dd>12 m repartidos en café (3,50), entrada de personas (1,90), motos y bicis (1,10) y garaje (5,50).</dd></div><div><dt>Fondo</dt><dd>3,5 m de antejardín, 13 m de edificio y 3,9 m de patio. El antejardín y el patio los exige la norma.</dd></div><div><dt>Si el lote es distinto</dt><dd>El diseño se puede ajustar a uno de 10 × 24,5 m. Conviene medirlo antes de ofrecer.</dd></div><div><dt>Vender por partes</dt><dd>Queda en propiedad horizontal: cada apartamento, con su parqueadero, se puede vender por separado.</dd></div></dl></div></details>
+          <div class="note"><h4>Vale la pena como casa, no como inversión</h4><p>Lo que queda libre equivale al 1,5% anual de lo invertido, o al 3,4% si se cuenta el arriendo que no pagas. Un CDT a un año da cerca del 12,5% (diciembre de 2026). A cambio tienes tu casa, una renta y un lote que se valoriza. Los arriendos se calcularon con precios de Galerías y Pasadena en 2026, entre $40.000 y $55.000 por m².</p></div></div></details>
+        <details class="more"><summary>El lote y las puertas</summary><div class="more-in"><dl class="notes"><div><dt>Frente</dt><dd>12 m repartidos en café (3,50), entrada de personas (1,90), motos y bicis (1,10) y garaje (5,50).</dd></div><div><dt>Fondo</dt><dd>3,5 m de antejardín, 13 m de edificio y 5 m de patio. El antejardín y el patio los exige la norma.</dd></div><div><dt>Si el lote es distinto</dt><dd>El diseño se puede ajustar a uno de 10 × 24,5 m. Conviene medirlo antes de ofrecer.</dd></div><div><dt>Vender por partes</dt><dd>Queda en propiedad horizontal: cada apartamento, con su parqueadero, se puede vender por separado.</dd></div></dl></div></details>
         <details class="more"><summary>Entrar sin portero</summary><div class="more-in"><dl class="notes"><div><dt>Visitas</dt><dd>Tocan en la pantalla de la entrada y les abren desde el apartamento o el celular.</dd></div><div><dt>Residentes</dt><dd>Una segunda puerta se abre solo con llavero, y el ascensor marca únicamente el piso de cada uno.</dd></div><div><dt>Correspondencia</dt><dd>Buzones y casilleros para paquetes entre las dos puertas.</dd></div><div><dt>El café</dt><dd>No tiene ninguna conexión por dentro con el edificio.</dd></div></dl></div></details>
         <details class="more"><summary>Carros, motos y bicicletas</summary><div class="more-in"><dl class="notes"><div><dt>Cuatro carros</dt><dd>Dos plataformas, cada una con un carro a nivel de la calle y otro abajo. Para sacar el de abajo la plataforma sube con los dos: nadie tiene que mover el carro de otro.</dd></div><div><dt>De quién es cada cupo</dt><dd>Uno del 301, uno del 302 y dos tuyos.</dd></div><div><dt>Motos y bicis</dt><dd>Entran por su propia reja y un pasillo separado por un muro. Al fondo caben dos motos y ocho bicicletas. Por ahí también sale la basura.</dd></div></dl></div></details>
         <details class="more"><summary>Arriendo y permisos</summary><div class="more-in"><dl class="notes"><div><dt>Arriendo tradicional</dt><dd>Contratos de un año con póliza. Sin IVA, sin registro de turismo y sin huéspedes rotando.</dd></div><div><dt>Antes de comprar</dt><dd>Revisar uso del suelo y altura en <a href="https://sinu.sdp.gov.co/visor/" target="_blank" rel="noopener">SINUPOT</a>, las distancias exactas de antejardín y patio, el estudio de suelos, el diseño estructural y la licencia.</dd></div></dl></div></details>
@@ -552,7 +587,7 @@
         <tr><td><b>Edificio de oficinas</b></td><td>Galerías, San Felipe, Barrios Unidos o Cedritos</td><td>Consultorios, coworking, oficinas, café y rooftop</td><td class="r">$2.973M a $3.126M remodelando<small>$3.600M a $4.300M en obra nueva</small></td></tr>
         <tr><td><b>Fundación Pasos Futuros</b></td><td>Neiva, cerca de una vía con buses: Las Granjas, Cándido o Timanco. Una segunda sede podría ir en Bogotá, Pitalito o Garzón</td><td>Terapias, convenios, SENA y donaciones</td><td class="r">$895M<small>$35M más con donaciones</small></td></tr>
         <tr><td><b>Bares La Guarida</b></td><td>El Altico o La Toma en Neiva. Chapinero o Galerías en Bogotá</td><td>Cerveza, cócteles y tapas</td><td class="r">$290M a $320M en Neiva<small>$433M a $498M en Bogotá</small></td></tr>
-        <tr><td><b>Casa y renta</b></td><td>Santa Margarita, Cedritos o Galerías</td><td>Cinco arriendos por $10,3M al mes, y el café</td><td class="r">$3.400M a $3.850M<small>Hasta $4.400M con un lote caro</small></td></tr>
+        <tr><td><b>Casa y renta</b></td><td>Santa Margarita, Cedritos o Galerías</td><td>Cinco arriendos por $10,3M al mes, y el café</td><td class="r">$3.440M a $3.880M<small>Hasta $4.450M con un lote caro</small></td></tr>
       </tbody></table></div>
     </section>
     <section class="band band-stone">
@@ -625,44 +660,48 @@
     </div>
   </div>
 
-  <script src="assets/plans_data.js?v=21"></script>
+  <script src="assets/plans_data.js?v=24"></script>
+  <script src="assets/aberturas.js?v=24"></script>
+  <script src="assets/muebles.js?v=24"></script>
+  <script src="planos/proyectos.js?v=24"></script>
+  <script src="assets/plano.js?v=24"></script>
   <script>
     const IMAGES = [
-      { src: "assets/p1_01_fachada.jpg?v=17", title: "La fachada al anochecer", desc: "El café a la izquierda, la entrada en el centro y el garaje a la derecha. Arriba, consultorios, coworking, oficinas y la terraza." },
-      { src: "assets/p1_03_recepcion_parqueo.jpg?v=14", title: "Entrada a las oficinas", desc: "Recepción de piedra oscura, directorio en latón sobre muro de nogal y dos torniquetes. Al fondo, la escalera y el ascensor." },
-      { src: "assets/p1_02_cafeto.jpg?v=14", title: "La Guarida Café", desc: "Local de 19,5 m² con barra de concreto y madera, banca verde y cuatro mesas." },
-      { src: "assets/p1_00_planta3d_nivel1.jpg?v=16", title: "Garaje del edificio", desc: "Dos cupos que no se tapan. La franja amarilla lleva a las motos, las bicicletas y el ascensor." },
-      { src: "assets/p1_04_nivel2_consultorios.jpg?v=14", title: "Sala de espera de los consultorios", desc: "Piso y sillas lavables, con puertas sólidas hacia los cuatro consultorios." },
-      { src: "assets/p1_l2_planta3d.jpg?v=14", title: "Consultorio 201", desc: "16 m² para medicina estética, con camilla eléctrica, lavamanos manos libres y ventana a la calle." },
-      { src: "assets/p1_05_nivel3_coworking.jpg?v=14", title: "Coworking", desc: "24 puestos sin dueño en cuatro mesas largas, y las cabinas a la derecha." },
-      { src: "assets/p1_06_nivel3_cabinas_pc.jpg?v=14", title: "Sala de juntas del piso 3", desc: "Mesa para seis, mesón lateral para dos más y ventana al patio." },
-      { src: "assets/p1_l3_planta3d.jpg?v=14", title: "Baño accesible", desc: "Barras de apoyo y espacio para girar una silla de ruedas. Así son los del edificio y la fundación." },
-      { src: "assets/p1_07_nivel4_oficinas_sala.jpg?v=14", title: "Sala grande del piso 4", desc: "21,6 m² para 10 a 12 personas, con pantalla de 85 pulgadas y vista al patio." },
-      { src: "assets/p1_07b_hq_oficina.jpg?v=14", title: "Nuestra oficina", desc: "13,2 m² en la esquina del piso 4. Las tres oficinas para arrendar miden lo mismo." },
-      { src: "assets/p1_08_nivel5_rooftop.jpg?v=14", title: "La Guarida Rooftop", desc: "Pérgola, fogata, muebles bajos y vidrio de 2,10 m detrás de la jardinera." },
-      { src: "assets/p2_01_fachada_neiva.jpg?v=16", title: "Fachada de la fundación", desc: "De izquierda a derecha: garaje, sala de espera con vidrio esmerilado, entrada y reja de motos." },
-      { src: "assets/p2_p1_espera_neiva.jpg?v=16", title: "Recepción y sala de espera", desc: "Un solo mesón atiende toda la casa. Al fondo, los dos torniquetes y el café interno." },
-      { src: "assets/p2_p1_planta3d.jpg?v=15", title: "Corredor de rehabilitación", desc: "1,50 m de ancho, pasamanos a los dos lados y puertas con visor. Termina en el patio." },
-      { src: "assets/p2_03_rehabilitacion_gym.jpg?v=14", title: "Sala de rehabilitación", desc: "Barras paralelas, colchonetas y espejo, con espacio para el acompañante." },
-      { src: "assets/p2_02_jardin_icbf.jpg?v=15", title: "Aula de cursos", desc: "31,5 m² con 12 computadores contra los muros y una mesa central para talleres." },
-      { src: "assets/p2_p2_aula_neiva.jpg?v=16", title: "Aula SENA", desc: "35 m² para 20 personas, con luz natural por el techo y aire acondicionado." },
-      { src: "assets/p3_01_bar_interior.jpg?v=15", title: "El bar por dentro", desc: "Barra con ocho butacos, mesas con sillas tapizadas y reservados contra el muro. Al fondo, los baños." },
-      { src: "assets/p3_03_bar_banos.jpg?v=15", title: "Baño de mujeres del bar", desc: "Dos cabinas con gancho para el bolso, dos lavamanos y espejo de cuerpo entero." },
-      { src: "assets/p3_02_bar_fachada.jpg?v=15", title: "Fachada del bar", desc: "Entrada en el centro, ventanales fijos que aíslan el ruido y una salida de emergencia en cada esquina." },
-      { src: "assets/p4_01_torre.jpg?v=16", title: "El edificio completo", desc: "Café, entrada de personas, reja de motos y garaje. Arriba, apartaestudios, apartamentos y tu casa con terraza." },
-      { src: "assets/p4_05_vestibulo.jpg?v=15", title: "Entrada de los apartamentos", desc: "Citófono con pantalla, buzones, casilleros para paquetes y una segunda puerta con llavero." },
-      { src: "assets/p4_04_garaje.jpg?v=15", title: "Garaje para cuatro carros", desc: "Dos plataformas, con un carro arriba y otro abajo en cada una. Ninguno bloquea al otro." },
-      { src: "assets/p4_02_apto_2hab.jpg?v=15", title: "Apartamento 302", desc: "Cocina con barra y sala-comedor de 3,20 m de ancho." },
-      { src: "assets/p4_03_tu_casa.jpg?v=15", title: "Tu casa, en el piso 4", desc: "Cocina con isla, comedor y sala abiertos a la terraza." },
-      { src: "assets/p4_06_apartaestudio.jpg?v=15", title: "Apartaestudio", desc: "Unos 40 m² con cocineta, cama doble, sala, mesa para dos y escritorio." },
-      { src: "assets/p4_07_suite.jpg?v=15", title: "Tu habitación", desc: "Cama king hacia el patio, vestier y baño con doble lavamanos." },
-      { src: "assets/p4_08_cafe.jpg?v=15", title: "La Guarida Café de tu edificio", desc: "Salón de 16,1 m² visto desde el fondo, con barra, cuatro butacos y dos mesitas." },
-      { src: "assets/p4_09_apto301.jpg?v=15", title: "Apartamento 301", desc: "Cocina con barra, comedor para cuatro y un estudio que se abre a la sala con puerta corrediza de vidrio." },
-      { src: "assets/p4_10_apto301_alcoba.jpg?v=15", title: "Alcoba principal del 301", desc: "Cabecero tapizado, clóset de nogal y ventanal a la calle." },
-      { src: "assets/p4_11_apto301_bano.jpg?v=15", title: "Baño del 301", desc: "Ducha a ras de piso, barra de apoyo y mueble flotante de nogal." },
-      { src: "assets/p3_04_bar_rumba.jpg?v=15", title: "El bar con la pista abierta", desc: "Un sábado a las once: se guardan dos mesas y quedan unos 13 m² para bailar. Siguen 39 puestos para sentarse." },
-      { src: "assets/p3_05_tapas_tardeo.jpg?v=15", title: "Tapas de la tarde", desc: "Quesos, embutidos, nachos y pan con tomate, con cerveza, limonada de coco o cóctel sin alcohol." },
-      { src: "assets/p2_04_patio_neiva.jpg?v=16", title: "El patio de la fundación", desc: "18 × 5 m con pérgola, dos árboles, bancas y agua fría." }
+      { src: "assets/p1_01_fachada.jpg?v=23", title: "La fachada al anochecer", desc: "El café a la izquierda, la entrada en el centro y el garaje a la derecha. Arriba, consultorios, coworking, oficinas y la terraza." },
+      { src: "assets/p1_03_recepcion_parqueo.jpg?v=23", title: "Entrada a las oficinas", desc: "Recepción de piedra oscura, directorio en latón sobre muro de nogal y dos torniquetes. Al fondo, la escalera y el ascensor." },
+      { src: "assets/p1_02_cafeto.jpg?v=23", title: "La Guarida Café", desc: "Local de 18,5 m² con barra de concreto y madera, banca verde y cuatro mesas." },
+      { src: "assets/p1_00_planta3d_nivel1.jpg?v=23", title: "Garaje del edificio", desc: "Dos cupos que no se tapan. La franja amarilla lleva a las motos, las bicicletas y el ascensor." },
+      { src: "assets/p1_04_nivel2_consultorios.jpg?v=23", title: "Sala de espera de los consultorios", desc: "Piso y sillas lavables, con puertas sólidas hacia los cuatro consultorios." },
+      { src: "assets/p1_l2_planta3d.jpg?v=23", title: "Consultorio 201", desc: "16 m² para medicina estética, con camilla eléctrica, lavamanos manos libres y ventana a la calle." },
+      { src: "assets/p1_05_nivel3_coworking.jpg?v=23", title: "Coworking", desc: "24 puestos sin dueño en cuatro mesas largas, y las cabinas a la izquierda." },
+      { src: "assets/p1_06_nivel3_cabinas_pc.jpg?v=23", title: "Sala de juntas del piso 3", desc: "Mesa para seis, mesón lateral para dos más y ventana al patio." },
+      { src: "assets/p1_l3_planta3d.jpg?v=23", title: "Baño accesible", desc: "Barras de apoyo y espacio para girar una silla de ruedas. Así son los del edificio y la fundación." },
+      { src: "assets/p1_07_nivel4_oficinas_sala.jpg?v=23", title: "Sala grande del piso 4", desc: "21,6 m² para 10 a 12 personas, con pantalla de 85 pulgadas y vista al patio." },
+      { src: "assets/p1_07b_hq_oficina.jpg?v=23", title: "Nuestra oficina", desc: "13,2 m² en el piso 4, con ventanal a la calle. Las tres oficinas para arrendar miden lo mismo." },
+      { src: "assets/p1_08_nivel5_rooftop.jpg?v=23", title: "La Guarida Rooftop", desc: "Pérgola, fogata, muebles bajos y vidrio de 2,10 m detrás de la jardinera." },
+      { src: "assets/p2_01_fachada_neiva.jpg?v=23", title: "Fachada de la fundación", desc: "De izquierda a derecha: garaje, celosía de la sala de espera, entrada, celosía y reja de motos." },
+      { src: "assets/p2_p1_espera_neiva.jpg?v=23", title: "Recepción y sala de espera", desc: "Un solo mesón atiende toda la casa. Al fondo, los dos torniquetes y el café interno." },
+      { src: "assets/p2_p1_planta3d.jpg?v=23", title: "Corredor de rehabilitación", desc: "1,50 m de ancho, pasamanos a los dos lados y puertas con visor. Termina en el patio." },
+      { src: "assets/p2_03_rehabilitacion_gym.jpg?v=23", title: "Sala de rehabilitación", desc: "Barras paralelas, colchonetas y espejo, con espacio para el acompañante." },
+      { src: "assets/p2_02_jardin_icbf.jpg?v=23", title: "Aula de cursos", desc: "31,5 m² con 12 computadores contra los muros y una mesa central para talleres." },
+      { src: "assets/p2_p2_aula_neiva.jpg?v=23", title: "Aula SENA", desc: "35 m² para 20 personas, con luz natural por el techo y aire acondicionado." },
+      { src: "assets/p3_01_bar_interior.jpg?v=23", title: "El bar por dentro", desc: "Barra con ocho butacos, mesas con sillas tapizadas y reservados contra el muro. Al fondo, los baños." },
+      { src: "assets/p3_03_bar_banos.jpg?v=23", title: "Baño de mujeres del bar", desc: "Dos cabinas con gancho para el bolso, dos lavamanos y espejo de cuerpo entero." },
+      { src: "assets/p3_02_bar_fachada.jpg?v=23", title: "Fachada del bar", desc: "Entrada en el centro, ventanales fijos que aíslan el ruido y una salida de emergencia en cada esquina." },
+      { src: "assets/p4_01_torre.jpg?v=23", title: "El edificio completo", desc: "Café, entrada de personas, reja de motos y garaje. Arriba, apartaestudios, apartamentos y tu casa con terraza." },
+      { src: "assets/p4_05_vestibulo.jpg?v=23", title: "Entrada de los apartamentos", desc: "Citófono con pantalla, buzones, casilleros para paquetes y una segunda puerta con llavero." },
+      { src: "assets/p4_04_garaje.jpg?v=23", title: "Garaje para cuatro carros", desc: "Dos plataformas, con un carro arriba y otro abajo en cada una. Ninguno bloquea al otro." },
+      { src: "assets/p4_02_apto_2hab.jpg?v=23", title: "Apartamento 302", desc: "Cocina con barra y sala-comedor de 3,20 m de ancho." },
+      { src: "assets/p4_03_tu_casa.jpg?v=23", title: "Tu casa, en el piso 4", desc: "Cocina con isla, comedor y sala abiertos a la terraza." },
+      { src: "assets/p4_06_apartaestudio.jpg?v=23", title: "Apartaestudio 202", desc: "Unos 40 m² con cocineta, cama doble, sala, mesa para dos y escritorio." },
+      { src: "assets/p4_07_suite.jpg?v=23", title: "Tu habitación", desc: "Cama king hacia el patio, vestier y baño con doble lavamanos." },
+      { src: "assets/p4_08_cafe.jpg?v=23", title: "La Guarida Café de tu edificio", desc: "Salón de 16,1 m² visto desde el fondo, con barra, cuatro butacos y dos mesitas." },
+      { src: "assets/p4_09_apto301.jpg?v=23", title: "Apartamento 301", desc: "Cocina con barra, comedor para cuatro y un estudio que se abre a la sala con puerta corrediza de vidrio." },
+      { src: "assets/p4_10_apto301_alcoba.jpg?v=23", title: "Alcoba principal del 301", desc: "Cabecero tapizado, clóset de nogal y ventanal a la calle." },
+      { src: "assets/p4_11_apto301_bano.jpg?v=23", title: "Baño del 301", desc: "Ducha a ras de piso, barra de apoyo y mueble flotante de nogal." },
+      { src: "assets/p3_04_bar_rumba.jpg?v=23", title: "El bar con la pista abierta", desc: "Un sábado a las once: se guardan dos mesas y quedan unos 13 m² para bailar. Siguen 39 puestos para sentarse." },
+      { src: "assets/p3_05_tapas_tardeo.jpg?v=23", title: "Tapas de la tarde", desc: "Quesos, embutidos, nachos y pan con tomate, con cerveza, limonada de coco o cóctel sin alcohol." },
+      { src: "assets/p2_04_patio_neiva.jpg?v=23", title: "El patio de la fundación", desc: "18 × 5 m con pérgola, dos árboles, bancas y agua fría." }
     ];
 
     const figure = (i, cls = "", name = "") => `
@@ -693,19 +732,12 @@
 
     // Primer piso de cada proyecto, dibujado a la misma escala
     function drawScaleRow() {
-      const P = 45;
       const items = [["edif", "edificio", "Oficinas"], ["fund", "fundacion", "Fundación"], ["bar", "bares", "Bar"], ["res", "residencial", "Casa y renta"]];
       document.getElementById("scale-row").innerHTML = items.map(([k, view, name]) => {
-        const p = window.BIM_DATA[k], l = p.levels[1], W = p.wM, H = l.hM || p.hM;
-        const line = w => `<line x1="${w[0]*P}" y1="${w[1]*P}" x2="${w[2]*P}" y2="${w[3]*P}" stroke="#18201c" stroke-width="7" />`;
-        const gap = d => d[2] === "h"
-          ? `<line x1="${d[0]*P-19}" y1="${d[1]*P}" x2="${d[0]*P+19}" y2="${d[1]*P}" stroke="#ffffff" stroke-width="10" />`
-          : `<line x1="${d[0]*P}" y1="${d[1]*P-19}" x2="${d[0]*P}" y2="${d[1]*P+19}" stroke="#ffffff" stroke-width="10" />`;
-        const inside = l.zones.map(z => drawRoomFurniture(z.id, z.x*P, z.y*P, z.w*P, z.h*P, z.w, z.h)).join("").replace(/<text[^]*?<[/]text>/g, "");
-        const dim = x => x.toLocaleString("es-CO");
+        const P = planoDe(k), W = P.W, H = P.H, dim = x => x.toLocaleString("es-CO");
+        const inside = P.plan(1, 0, 0, 10, { noDims: 1, noLabels: 1 }).replace(/<text[^]*?<[/]text>/g, "");
         return `<button class="scale-item" style="--w:${W}" onclick="switchTab('${view}')">
-          <svg viewBox="-6 -6 ${W*P+12} ${H*P+12}" aria-hidden="true"><rect class="ground" width="${W*P}" height="${H*P}" fill="#ffffff" />${inside}
-          <rect width="${W*P}" height="${H*P}" fill="none" stroke="#18201c" stroke-width="10" />${(l.walls || []).map(line).join("")}${(l.doors || []).map(gap).join("")}</svg>
+          <svg viewBox="-1 -1 ${W*10+2} ${H*10+2}" aria-hidden="true"><rect class="ground" width="${W*10}" height="${H*10}" fill="#ffffff" />${inside}</svg>
           <b>${name}</b><span>${dim(W)} × ${dim(H)} m</span></button>`;
       }).join("");
     }
@@ -750,838 +782,26 @@
         vid.play().catch(() => {});
       });
     });
-    function drawMonochromeCAD(svgId, cfg, zones, activeId, onPick) {
-      const { ox, oy, px, wM, hM, topLabel, botLabel, botSub, wallLines, doors } = cfg;
-      const boxWAll = wM * px, boxHAll = hM * px;
-      const fitSz = (txt, maxW, base, min) => Math.max(min, Math.min(base, (maxW - 16) / (Math.max(1, txt.length) * 0.62)));
-      const topSz = fitSz(topLabel, boxWAll, 10.5, 7.2);
-      const botSz = fitSz(botLabel, boxWAll, 11.0, 7.8);
-      const subSz = fitSz(botSub, boxWAll, 9.6, 6.8);
-
-      // Subtle 1.0 m architectural drafting grid inside footprint
-      let gridLines = "";
-      for (let gx = 1; gx < wM; gx++) gridLines += `<line x1="${ox + gx*px}" y1="${oy}" x2="${ox + gx*px}" y2="${oy + boxHAll}" stroke="#18201c" stroke-opacity="0.055" stroke-width="0.7" />`;
-      for (let gy = 1; gy < hM; gy++) gridLines += `<line x1="${ox}" y1="${oy + gy*px}" x2="${ox + boxWAll}" y2="${oy + gy*px}" stroke="#18201c" stroke-opacity="0.055" stroke-width="0.7" />`;
-
-      // Architectural graphic scale bar (0–1–2–3 m) + North mark
-      const sbX = ox + 6, sbY = oy + boxHAll + 58;
-      const scaleBar = `
-        <g style="pointer-events:none;">
-          <rect x="${sbX}" y="${sbY}" width="${px}" height="4" fill="#18201c" />
-          <rect x="${sbX + px}" y="${sbY}" width="${px}" height="4" fill="#ffffff" stroke="#18201c" stroke-width="0.8" />
-          <rect x="${sbX + 2*px}" y="${sbY}" width="${px}" height="4" fill="#18201c" />
-          <text x="${sbX}" y="${sbY + 13}" font-size="8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">0</text>
-          <text x="${sbX + px}" y="${sbY + 13}" text-anchor="middle" font-size="8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">1m</text>
-          <text x="${sbX + 2*px}" y="${sbY + 13}" text-anchor="middle" font-size="8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">2m</text>
-          <text x="${sbX + 3*px}" y="${sbY + 13}" text-anchor="middle" font-size="8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">3m</text>
-          <text x="${ox + boxWAll - 4}" y="${sbY + 11}" text-anchor="end" font-size="8.2" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#6d7872">Medidas en metros, a eje de muro</text>
-        </g>
-      `;
-
-      let s = `
-        <rect x="${ox}" y="12" width="${boxWAll}" height="40" fill="#f1f4f1" />
-        <text x="${ox + boxWAll/2}" y="36" text-anchor="middle" font-size="${topSz.toFixed(1)}" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">${topLabel}</text>
-        <rect x="${ox}" y="${oy + boxHAll + 10}" width="${boxWAll}" height="42" fill="#f1f4f1" />
-        <text x="${ox + boxWAll/2}" y="${oy + boxHAll + 27}" text-anchor="middle" font-size="${botSz.toFixed(1)}" font-family="Archivo, Helvetica, Arial, sans-serif" font-weight="600" fill="#18201c">${botLabel}</text>
-        <text x="${ox + boxWAll/2}" y="${oy + boxHAll + 43}" text-anchor="middle" font-size="${subSz.toFixed(1)}" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">${botSub}</text>
-        ${scaleBar}
-        <line x1="${ox - 22}" y1="${oy}" x2="${ox - 22}" y2="${oy + boxHAll}" stroke="#6d7872" stroke-width="1" />
-        <line x1="${ox - 26}" y1="${oy}" x2="${ox - 18}" y2="${oy}" stroke="#6d7872" stroke-width="1" />
-        <line x1="${ox - 26}" y1="${oy + boxHAll}" x2="${ox - 18}" y2="${oy + boxHAll}" stroke="#6d7872" stroke-width="1" />
-        <text x="${ox - 31}" y="${oy + boxHAll/2}" text-anchor="middle" font-size="10.5" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852" transform="rotate(-90 ${ox-31} ${oy+boxHAll/2})">${hM.toFixed(1).replace('.',',')} m</text>
-        <rect x="${ox}" y="${oy}" width="${boxWAll}" height="${boxHAll}" fill="#ffffff" stroke="#18201c" stroke-width="2.6" />
-        ${gridLines}
-      `;
-
-      zones.forEach(z => {
-        const rx = ox + z.x * px, ry = oy + z.y * px, rw = z.w * px, rh = z.h * px;
-        const active = z.id === activeId;
-        const isCorr = z.kind === "corridor" || z.kind === "bike_lane";
-        const fill = active ? "#1f5a43" : (isCorr ? "#1f5a43" : (z.tone === "core" ? "#6d7872" : "#18201c"));
-        const op = active ? 0.16 : (isCorr ? 0.08 : (z.tone === "core" ? 0.07 : 0.025));
-        const stroke = active ? "#1f5a43" : "#3b4540";
-        const sw = active ? 2.4 : 0.9;
-        const short = z.short || (z.name.length > 24 ? z.name.slice(0, 22) + "…" : z.name);
-
-        let sym = drawRoomFurniture(z.id, rx, ry, rw, rh, z.w, z.h);
-        // Exterior architectural glazing marks on street/patio windowed facades
-        let winMark = "";
-        const hasStreetWin = (z.y + z.h >= hM - 0.01) && !z.id.endsWith("-esc") && z.id !== "b-acc";
-        const hasPatioWin = (z.y <= 0.01) && (z.id === "e2-c4" || z.id === "e3-sala" || z.id === "e4-sala" || z.id === "f2-coord" || z.id === "f1-rehab" || z.id === "r2-c-estar" || z.id === "r3-b-alc1" || z.id === "r3-b-sala" || z.id === "r4-alc3" || z.id === "r4-ppal");
-        if (hasStreetWin) {
-          winMark += `<line x1="${rx + 8}" y1="${ry + rh}" x2="${rx + rw - 8}" y2="${ry + rh}" stroke="#5f9aa8" stroke-width="4.2" style="pointer-events:none;" />`;
-          winMark += `<line x1="${rx + 8}" y1="${ry + rh}" x2="${rx + rw - 8}" y2="${ry + rh}" stroke="#ffffff" stroke-width="1.4" style="pointer-events:none;" />`;
-        }
-        if (hasPatioWin) {
-          winMark += `<line x1="${rx + 8}" y1="${ry}" x2="${rx + rw - 8}" y2="${ry}" stroke="#5f9aa8" stroke-width="4.2" style="pointer-events:none;" />`;
-          winMark += `<line x1="${rx + 8}" y1="${ry}" x2="${rx + rw - 8}" y2="${ry}" stroke="#ffffff" stroke-width="1.4" style="pointer-events:none;" />`;
-        }
-
-        const narrow = rw < 82;
-        const fSz = rw < 52 ? 7.4 : (rw < 75 ? 8.3 : (rw < 105 ? 9.5 : 10.6));
-        const aSz = rw < 52 ? 7.2 : (rw < 75 ? 8.0 : 9.8);
-        const maxCh = Math.max(6, Math.floor((rw - 8) / (fSz * 0.55)));
-        const lbl = short.length > maxCh ? short.slice(0, maxCh - 1) + "…" : short;
-        const boxW = Math.max(22, Math.min(rw - 4, Math.max(lbl.length * fSz * 0.65 + 8, 38)));
-        const boxH = narrow ? 25 : 30;
-
-        s += `
-          <g class="cad-g" data-id="${z.id}">
-            <rect x="${rx+1.5}" y="${ry+1.5}" width="${rw-3}" height="${rh-3}" fill="${fill}" fill-opacity="${op}" stroke="${stroke}" stroke-width="${sw}" class="cad-zone" />
-            ${sym}
-            ${winMark}
-            <rect x="${rx + rw/2 - boxW/2}" y="${ry + rh/2 - boxH/2}" width="${boxW}" height="${boxH}" rx="2" fill="#ffffff" fill-opacity="0.93" style="pointer-events:none;" />
-            <text x="${rx + rw/2}" y="${ry + rh/2 - (narrow ? 1.5 : 2)}" text-anchor="middle" font-size="${fSz}" font-weight="${active ? 700 : 600}" fill="${active ? '#1f5a43' : '#18201c'}" style="pointer-events:none;">${lbl}</text>
-            <text x="${rx + rw/2}" y="${ry + rh/2 + (narrow ? 8.5 : 11)}" text-anchor="middle" font-size="${aSz}" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852" style="pointer-events:none;">${z.area}</text>
-          </g>
-        `;
-      });
-
-      (wallLines || []).forEach(w => {
-        s += `<line x1="${ox + w[0]*px}" y1="${oy + w[1]*px}" x2="${ox + w[2]*px}" y2="${oy + w[3]*px}" stroke="#18201c" stroke-width="3.6" style="pointer-events:none;" />`;
-      });
-
-      // Architectural 90° Door Swing Symbols (clear wall cut + leaf + dashed quarter-circle arc)
-      const dHalf = Math.max(9, Math.min(18, 0.45 * px));
-      const leaf = dHalf * 1.85;
-      (doors || []).forEach(d => {
-        const dx = ox + d[0] * px, dy = oy + d[1] * px;
-        if (d[2] === "h") {
-          s += `<line x1="${dx - dHalf}" y1="${dy}" x2="${dx + dHalf}" y2="${dy}" stroke="#ffffff" stroke-width="5.2" style="pointer-events:none;" />`;
-          s += `<line x1="${dx - dHalf}" y1="${dy}" x2="${dx - dHalf}" y2="${dy - leaf}" stroke="#9a3f25" stroke-width="1.6" style="pointer-events:none;" />`;
-          s += `<path d="M${dx - dHalf} ${dy - leaf} A${leaf} ${leaf} 0 0 1 ${dx - dHalf + leaf} ${dy}" fill="none" stroke="#9a3f25" stroke-width="1.1" stroke-dasharray="2.5 2" style="pointer-events:none;" />`;
-        } else {
-          s += `<line x1="${dx}" y1="${dy - dHalf}" x2="${dx}" y2="${dy + dHalf}" stroke="#ffffff" stroke-width="5.2" style="pointer-events:none;" />`;
-          s += `<line x1="${dx}" y1="${dy - dHalf}" x2="${dx + leaf}" y2="${dy - dHalf}" stroke="#9a3f25" stroke-width="1.6" style="pointer-events:none;" />`;
-          s += `<path d="M${dx + leaf} ${dy - dHalf} A${leaf} ${leaf} 0 0 1 ${dx} ${dy - dHalf + leaf}" fill="none" stroke="#9a3f25" stroke-width="1.1" stroke-dasharray="2.5 2" style="pointer-events:none;" />`;
-        }
-      });
-
-      const el = document.getElementById(svgId);
-      el.innerHTML = s;
+    // Planos interactivos: el mismo dibujo de las láminas, con cada espacio como botón
+    const PLANOS = {}, planoDe = k => PLANOS[k] || (PLANOS[k] = Plano(k));
+    const PLAN_S = { edif: 11, res: 11, bar: 12, fund: 9.4 };
+    function drawPlan(svgId, key, lvl, activeId, onPick) {
+      const P = planoDe(key), S = PLAN_S[key], L = P.D.levels[lvl], ox = 14, oy = 17, w = P.W * S, h = P.H * S, el = document.getElementById(svgId);
+      const top = L.topLabel || P.D.topLabel || "", bot = L.botLabel || P.D.botLabel || "Calle";
+      el.setAttribute("viewBox", `0 0 ${w + 25} ${h + 46}`);
+      el.setAttribute("font-family", "Archivo, Helvetica, Arial, sans-serif");
+      el.innerHTML = P.text(ox + w / 2, 4.6, top, 2.8, "middle", { c: "#4d5852" }) + P.plan(lvl, ox, oy, S, { page: 1 })
+        + L.zones.map(z => `<g class="cad-g" data-id="${z.id}"><rect class="cad-zone" x="${ox + z.x * S}" y="${oy + z.y * S}" width="${z.w * S}" height="${z.h * S}" fill="#1f5a43" fill-opacity="${z.id === activeId ? 0.18 : 0}" stroke="#1f5a43" stroke-width="${z.id === activeId ? 0.7 : 0}" /></g>`).join("")
+        + P.text(ox + w / 2, oy + h + 17.4, bot, 3, "middle", { b: 1 }) + P.bar(ox, oy + h + 22, S, 3) + P.text(ox + w, oy + h + 23.4, "Medidas en metros, a eje de muro", 2.3, "end", { c: "#6d7872" });
       el.querySelectorAll(".cad-g").forEach(g => g.addEventListener("click", () => onPick(g.dataset.id)));
     }
 
-    // 1:50 & 1:25 True-to-Scale Architectural Furniture & PMR Sanitary Fixture Drafting Generator
-    function drawRoomFurniture(id, x, y, w, h, wM, hM) {
-      const st = 'stroke="#18201c" stroke-opacity="0.50" fill="none" stroke-width="1.1"';
-      const fl = 'fill="#18201c" fill-opacity="0.09" stroke="#18201c" stroke-opacity="0.46" stroke-width="1.05"';
-
-      if (/^r3-a-(coc|sala|alc1|alc2|bano)$/.test(id)) {
-        let g = "";
-        const pm = w / wM, R = (rx, ry, rw, rh, kind, r) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="${r || 2}" ${kind === "f" ? fl : st} />`;
-        const C = (cx, cy, r) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${st} />`;
-        const T = (tx, ty, t) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#6d7872">${t}</text>`;
-        if (id === "r3-a-coc") {            // 3,20 × 2,20 m: cocina en L + península-barra hacia la sala
-          g += R(0, 0, 1.9, 0.6, "f") + R(0, 0.6, 0.6, 1.6, "f") + R(0.6, 1.65, 1.3, 0.5, "f");
-          g += R(0.1, 0.65, 0.4, 0.55) + T(1.0, 0.4, "Cocina") + T(1.25, 1.55, "Barra");
-        } else if (id === "r3-a-sala") {    // 3,20 × 4,40 m: butacos de barra, comedor redondo, sala; corrediza de vidrio al estudio
-          g += C(0.9, 0.3, 0.17) + C(1.5, 0.3, 0.17);
-          g += C(2.1, 1.25, 0.5) + C(1.45, 1.25, 0.15) + C(2.75, 1.25, 0.15) + C(2.1, 0.62, 0.15) + C(2.1, 1.88, 0.15);
-          g += R(0.1, 2.3, 0.85, 1.95, "f", 4) + R(1.35, 2.95, 0.7, 0.8, "s", 3) + C(2.65, 3.85, 0.3);
-          g += `<line x1="${x + w - 1.5}" y1="${y + 1.0*pm}" x2="${x + w - 1.5}" y2="${y + 3.4*pm}" stroke="#5f9aa8" stroke-width="3.2" stroke-dasharray="7 3" />`;
-        } else if (id === "r3-a-alc1") {    // 2,90 × 4,60 m: estudio / huéspedes
-          g += R(1.95, 0.05, 0.9, 0.6, "f") + R(2.0, 1.25, 0.8, 2.0, "f", 4) + R(0.55, 4.0, 1.7, 0.5, "f") + C(1.4, 3.6, 0.22);
-          g += `<line x1="${x + 1.5}" y1="${y + 1.2*pm}" x2="${x + 1.5}" y2="${y + 3.6*pm}" stroke="#5f9aa8" stroke-width="3.2" stroke-dasharray="7 3" />`;
-          g += T(2.4, 3.45, "Sofá cama");
-        } else if (id === "r3-a-alc2") {    // 2,90 × 4,60 m: cabecero contra el muro izquierdo, clóset de nogal a la derecha de la puerta, butaca junto a la ventana
-          g += R(2.3, 0.1, 0.6, 1.6, "f") + R(0, 1.8, 2.0, 1.6, "s", 4) + R(0, 1.75, 0.12, 1.7, "f", 2);
-          g += R(0.05, 1.3, 0.4, 0.4, "s") + R(0.05, 3.5, 0.4, 0.4, "s") + C(2.45, 4.1, 0.3) + T(1.1, 2.7, "Cama") + T(2.6, 1.0, "Clóset");
-        } else if (id === "r3-a-bano") {    // 2,00 × 2,00 m: mueble flotante y sanitario suspendido al norte, ducha a ras al fondo con vidrio fijo
-          g += R(0.15, 0.03, 0.85, 0.48, "f") + R(1.1, 0.03, 0.4, 0.55, "s", 6);
-          g += `<line x1="${x + 1.1*pm}" y1="${y + 0.7*pm}" x2="${x + 1.1*pm}" y2="${y + 1.65*pm}" stroke="#5f9aa8" stroke-width="2.6" />`;
-          g += `<line x1="${x + 1.85*pm}" y1="${y + 0.95*pm}" x2="${x + 1.85*pm}" y2="${y + 1.75*pm}" stroke="#18201c" stroke-opacity="0.45" stroke-width="1.5" />`;
-          g += T(1.5, 1.95, "Ducha a ras");
-        }
-        return g;
-      }
-
-      if (/^r4-(ppal|vest|bano|bano2|alc2|alc3|coc|sala)$/.test(id)) {
-        let g = "";
-        const pm = w / wM, R = (rx, ry, rw, rh, kind, r) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="${r || 2}" ${kind === "f" ? fl : st} />`;
-        const C = (cx, cy, r) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${st} />`;
-        const T = (tx, ty, t) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#6d7872">${t}</text>`;
-        if (id === "r4-ppal") {
-          g += R(2.7, 1.3, 2.0, 1.8, "f", 4);                       // cama king (cabecera contra el muro derecho)
-          g += R(4.2, 1.45, 0.4, 0.6, "s", 3) + R(4.2, 2.25, 0.4, 0.6, "s", 3);   // almohadas
-          g += R(4.2, 0.75, 0.45, 0.45, "s") + R(4.2, 3.2, 0.45, 0.45, "s");      // mesas de noche
-          g += R(0.35, 0.35, 0.8, 0.8, "s", 8);                      // sillón de lectura junto al ventanal
-          g += R(0.1, 1.6, 0.4, 1.7, "f");                           // mueble de TV
-          g += T(3.7, 3.95, "Cama king");
-        } else if (id === "r4-vest") {
-          g += R(0.05, 0.1, 0.6, 1.8, "f") + R(2.85, 0.1, 0.6, 1.8, "f");          // clósets a los dos lados
-          for (let i = 0; i < 6; i++) { g += `<line x1="${x + 0.12*pm}" y1="${y + (0.25 + i*0.28)*pm}" x2="${x + 0.58*pm}" y2="${y + (0.25 + i*0.28)*pm}" stroke="#18201c" stroke-opacity="0.3" />`; g += `<line x1="${x + 2.92*pm}" y1="${y + (0.25 + i*0.28)*pm}" x2="${x + 3.38*pm}" y2="${y + (0.25 + i*0.28)*pm}" stroke="#18201c" stroke-opacity="0.3" />`; }
-          g += C(1.75, 1.0, 0.22);                                     // puf central
-        } else if (id === "r4-bano") {
-          g += R(0.08, 1.45, 1.4, 0.5, "f") + C(0.45, 1.7, 0.15) + C(1.1, 1.7, 0.15);   // doble lavamanos
-          g += R(0.1, 0.1, 0.42, 0.65, "s", 6);                       // sanitario
-          g += R(2.45, 0.08, 0.98, 1.84, "f");                         // ducha 1,20 m con vidrio
-          g += `<line x1="${x + 2.45*pm}" y1="${y + 0.08*pm}" x2="${x + 3.43*pm}" y2="${y + 1.92*pm}" stroke="#18201c" stroke-opacity="0.3" />`;
-          g += T(2.95, 1.05, "Ducha");
-        } else if (id === "r4-bano2") {
-          g += R(1.0, 0.06, 0.6, 0.45, "s", 4) + R(1.85, 0.08, 0.42, 0.62, "s", 6);
-          g += R(2.5, 0.08, 0.92, 1.44, "f");
-          g += `<line x1="${x + 2.5*pm}" y1="${y + 0.08*pm}" x2="${x + 3.42*pm}" y2="${y + 1.52*pm}" stroke="#18201c" stroke-opacity="0.3" />`;
-        } else if (id === "r4-alc2") {
-          g += R(2.6, 0.65, 2.0, 1.6, "f", 4) + R(4.15, 0.78, 0.38, 0.6, "s", 3) + R(4.15, 1.52, 0.38, 0.6, "s", 3);   // cama queen
-          g += R(1.3, 0.05, 1.2, 0.55, "f");                           // clóset
-          g += R(0.1, 1.55, 0.55, 1.1, "s");                           // escritorio
-        } else if (id === "r4-alc3") {
-          g += R(0.05, 0.75, 1.9, 1.4, "f", 4) + R(0.12, 0.85, 0.38, 0.55, "s", 3) + R(0.12, 1.5, 0.38, 0.55, "s", 3);   // cama doble
-          g += R(2.35, 2.3, 0.6, 2.2, "f");                            // clóset
-          g += R(2.0, 0.08, 0.9, 0.55, "s");                           // escritorio a la ventana
-        } else if (id === "r4-coc") {
-          g += R(0.05, 0.1, 0.7, 0.7, "s") + T(0.4, 0.5, "Nevera");       // nevera
-          g += R(0.05, 0.85, 0.6, 3.0, "f");                           // mesón lateral (horno, inducción, lavaplatos)
-          g += R(0.05, 3.85, 2.0, 0.5, "f");                           // mesón hacia la terraza
-          g += R(0.15, 1.3, 0.4, 0.5, "s", 3);                          // lavaplatos
-          for (let i = 0; i < 4; i++) g += C(0.25 + (i % 2) * 0.25, 2.35 + Math.floor(i / 2) * 0.27, 0.09);   // inducción
-          g += R(1.35, 1.1, 0.9, 2.0, "f") + T(1.8, 2.15, "Isla");     // isla
-          for (let i = 0; i < 3; i++) g += C(2.55, 1.45 + i * 0.65, 0.18);   // butacos
-        } else if (id === "r4-sala") {
-          g += R(0.35, 0.45, 1.8, 0.9, "f", 3);                        // comedor 6 puestos
-          [[0.65, 0.25], [1.25, 0.25], [1.85, 0.25], [0.65, 1.55], [1.25, 1.55], [1.85, 1.55]].forEach(([cx, cy]) => g += C(cx, cy, 0.17));
-          g += R(1.9, 2.0, 2.2, 0.85, "s", 6);                         // sofá mirando a la terraza
-          g += R(2.5, 3.1, 1.0, 0.5, "f", 3);                          // mesa de centro
-          g += C(3.9, 1.3, 0.35);                                      // poltrona
-        }
-        return g;
-      }
-      const pm = (wM && wM > 0) ? (w / wM) : Math.min(w, h) / 3;
-      let g = "";
-
-      if (id.endsWith("-core")) {
-
-        const sx = x + 3, sw = 2.5 * pm - 4;
-        const fw = (sw - 0.1 * pm) / 2;
-        const land = 1.2 * pm;
-        const landF = 1.2 * pm;
-        g += `<rect x="${sx}" y="${y+3}" width="${sw}" height="${land - 3}" ${st} />`;
-        g += `<line x1="${sx + fw + 0.05*pm}" y1="${y + land}" x2="${sx + fw + 0.05*pm}" y2="${y + h - landF}" stroke="#18201c" stroke-opacity="0.5" stroke-width="1.2" />`;
-        g += `<line x1="${sx}" y1="${y + h - landF}" x2="${sx + sw}" y2="${y + h - landF}" stroke="#18201c" stroke-opacity="0.5" stroke-width="1.2" />`;
-        const steps = 8, run = (h - land - landF) / steps;
-        for (let i = 0; i <= steps; i++) {
-          const sy = y + land + i * run;
-          g += `<line x1="${sx}" y1="${sy}" x2="${sx + fw}" y2="${sy}" stroke="#18201c" stroke-opacity="0.34" />`;
-          g += `<line x1="${sx + fw + 0.1*pm}" y1="${sy}" x2="${sx + sw}" y2="${sy}" stroke="#18201c" stroke-opacity="0.34" />`;
-        }
-        g += `<text x="${sx + sw/2}" y="${y + land - 6}" text-anchor="middle" font-size="7.2" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Escalera</text>`;
-        const ex = x + 2.5 * pm + 3, ew = 1.8 * pm - 6, eh = Math.min(h - 22, 2.6 * pm);
-        const ey = y + h - eh - 4;
-        g += `<rect x="${ex}" y="${y+5}" width="${ew}" height="${ey - y - 9}" stroke="#18201c" stroke-opacity="0.22" fill="none" stroke-dasharray="2 3" />`;
-        g += `<text x="${ex+ew/2}" y="${y + (ey - y) / 2 + 3}" text-anchor="middle" font-size="6.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Ductos</text>`;
-        g += `<rect x="${ex}" y="${ey}" width="${ew}" height="${eh}" ${fl} />`;
-        g += `<line x1="${ex}" y1="${ey}" x2="${ex+ew}" y2="${ey+eh}" stroke="#18201c" stroke-opacity="0.26" />`;
-        g += `<line x1="${ex+ew}" y1="${ey}" x2="${ex}" y2="${ey+eh}" stroke="#18201c" stroke-opacity="0.26" />`;
-        g += `<text x="${ex+ew/2}" y="${ey + eh/2 + 3}" text-anchor="middle" font-size="8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Ascensor</text>`;
-        return g;
-      }
-      if (id === "f1-esc" || id === "f2-esc") {
-        const mid = x + w / 2;
-        g += `<line x1="${mid}" y1="${y+8}" x2="${mid}" y2="${y+h-8}" stroke="#18201c" stroke-opacity="0.45" stroke-width="1.2" />`;
-        for (let i = 0; i < 9; i++) {
-          const sy = y + 10 + i * ((h - 20) / 8);
-          g += `<line x1="${x+6}" y1="${sy}" x2="${x+w-6}" y2="${sy}" stroke="#18201c" stroke-opacity="0.35" />`;
-        }
-        return g;
-      }
-      if (id.includes("-corr") || id === "e5-hall") {
-        if (w >= h) {
-          g += `<line x1="${x+10}" y1="${y+h/2}" x2="${x+w-10}" y2="${y+h/2}" stroke="#1f5a43" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4" />`;
-        } else {
-          g += `<line x1="${x+w/2}" y1="${y+10}" x2="${x+w/2}" y2="${y+h-10}" stroke="#1f5a43" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4" />`;
-        }
-        return g;
-      }
-      if (id === "e1-cafe" || id === "r1-cafe") {
-        g += `<rect x="${x+8}" y="${y+18}" width="18" height="${h-58}" ${fl} />`;
-        for (let i = 0; i < 4; i++) {
-          const cy = y + 38 + i * ((h - 86) / 3);
-          g += `<circle cx="${x+44}" cy="${cy}" r="10" ${st} /><circle cx="${x+61}" cy="${cy}" r="4.5" ${st} />`;
-        }
-        g += `<rect x="${x+w-50}" y="${y+38}" width="36" height="${h-92}" rx="4" ${fl} />`;
-        g += `<rect x="${x+w-44}" y="${y+50}" width="22" height="24" ${st} />`;
-        g += `<rect x="${x+w-44}" y="${y+h-92}" width="22" height="30" ${st} />`;
-        return g;
-      }
-      if (id === "r1-lobby") {
-
-        g += `<rect x="${x+5}" y="${y+h*0.30}" width="10" height="${h*0.36}" rx="2" ${fl} />`;
-        g += `<line x1="${x+w-5}" y1="${y+h*0.25}" x2="${x+w-5}" y2="${y+h*0.60}" stroke="#5f9aa8" stroke-width="2.4" stroke-opacity="0.7" />`;
-        return g;
-      }
-      if (id === "e1-rec") {
-
-        g += `<rect x="${x+5}" y="${y+h*0.36}" width="7" height="${h*0.40}" fill="#9a3f25" fill-opacity="0.32" stroke="#9a3f25" stroke-width="0.9" />`;
-        g += `<rect x="${x+w-26}" y="${y+h*0.40}" width="20" height="${h*0.34}" rx="6" ${fl} />`;
-        for (let i = 0; i < 3; i++) g += `<rect x="${x+16 + i*((w-38)/2)}" y="${y+16}" width="6" height="28" rx="2" fill="#18201c" fill-opacity="0.42" />`;
-        g += `<path d="M${x+w*0.24} ${y+h-4} A22 22 0 0 1 ${x+w*0.24+22} ${y+h-26}" stroke="#18201c" stroke-opacity="0.35" fill="none" stroke-dasharray="3 2" />`;
-        return g;
-      }
-      if (id === "e1-garaje") {
-
-        const car1W = 1.95 * pm, car1H = 4.25 * pm, car1X = x + 0.18 * pm, carY = y + 0.35 * pm;
-        const laneX = x + 2.30 * pm, laneW = 1.20 * pm;
-        const car2W = 1.95 * pm, car2X = x + 3.72 * pm;
-        // PMR Vehicle bay (left)
-        g += `<rect x="${car1X}" y="${carY}" width="${car1W}" height="${car1H}" rx="10" ${fl} />`;
-        g += `<rect x="${car1X+5}" y="${carY+car1H*0.20}" width="${car1W-10}" height="${car1H*0.56}" rx="5" ${st} />`;
-        g += `<text x="${car1X+car1W/2}" y="${carY+car1H*0.52}" text-anchor="middle" font-size="7.5" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Accesible</text>`;
-        // 1,20 m Striped Transfer + Bicycle/Motorcycle Lane (center-left)
-        g += `<rect x="${laneX}" y="${y+5}" width="${laneW}" height="${h-10}" fill="#d4933b" fill-opacity="0.14" stroke="#9a3f25" stroke-opacity="0.55" stroke-dasharray="4 3" />`;
-        for (let s = 0; s < 7; s++) {
-          const sy = y + 14 + s * ((h - 28) / 6);
-          g += `<line x1="${laneX+4}" y1="${sy+10}" x2="${laneX+laneW-4}" y2="${sy}" stroke="#9a3f25" stroke-opacity="0.35" stroke-width="1" />`;
-        }
-        g += `<line x1="${laneX+laneW/2}" y1="${y+h-14}" x2="${laneX+laneW/2}" y2="${y+12}" stroke="#1f5a43" stroke-opacity="0.65" stroke-width="1.4" stroke-dasharray="4 3" />`;
-        g += `<polygon points="${laneX+laneW/2},${y+8} ${laneX+laneW/2-4},${y+16} ${laneX+laneW/2+4},${y+16}" fill="#1f5a43" fill-opacity="0.7" />`;
-        // SUV Vehicle bay (right)
-        g += `<rect x="${car2X}" y="${carY}" width="${car2W}" height="${car1H}" rx="10" ${fl} />`;
-        g += `<rect x="${car2X+5}" y="${carY+car1H*0.18}" width="${car2W-10}" height="${car1H*0.60}" rx="5" ${st} />`;
-        g += `<text x="${car2X+car2W/2}" y="${carY+car1H*0.52}" text-anchor="middle" font-size="7.5" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Camioneta</text>`;
-        // Street perforated steel gate line
-        g += `<line x1="${x+6}" y1="${y+h-3}" x2="${x+w-6}" y2="${y+h-3}" stroke="#18201c" stroke-width="3.2" stroke-dasharray="6 3" />`;
-        return g;
-      }
-      if (id === "e1-vest-gar") {
-        // Paso de servicio entre Garaje 5,90 m, motos, bicis, basuras del edificio y puerta RFID al Ascensor
-        g += `<line x1="${x+10}" y1="${y+h/2}" x2="${x+w-10}" y2="${y+h/2}" stroke="#1f5a43" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="5 4" />`;
-        return g;
-      }
-      if (id === "r1-bici") {
-        // 6,60 × 2,60 m: la puerta del paso entra por la izquierda (0,10–1,00 m); 8 bicis colgadas en el muro del patio (salen 1,1 m);
-        // pasillo de 1,40 m por delante; 2 motos de 1,0 × 2,0 m al fondo derecho
-        const pm = w / wM;
-        for (let b = 0; b < 8; b++) {
-          const bx = x + 1.35*pm + b * (2.6*pm / 7);
-          g += `<line x1="${bx}" y1="${y + 4}" x2="${bx}" y2="${y + 1.1*pm}" stroke="#18201c" stroke-opacity="0.52" stroke-width="2" />`;
-        }
-        g += `<text x="${x + 2.65*pm}" y="${y + 1.1*pm + 9}" text-anchor="middle" font-size="6.5" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">8 bicis</text>`;
-        [4.35, 5.5].forEach((mx) => {
-          g += `<rect x="${x + mx*pm}" y="${y + 0.12*pm}" width="${1.0*pm}" height="${2.0*pm}" fill="none" stroke="#18201c" stroke-opacity="0.5" stroke-dasharray="4 3" />`;
-          g += `<rect x="${x + (mx+0.32)*pm}" y="${y + 0.3*pm}" width="${0.36*pm}" height="${1.64*pm}" rx="6" ${fl} />`;
-        });
-        g += `<text x="${x + 5.4*pm}" y="${y + h - 4}" text-anchor="middle" font-size="6.5" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">2 motos</text>`;
-        return g;
-      }
-      if (id === "e1-p2") {
-        // 4,70 × 2,40 m: 8 bicis colgadas contra el muro del patio (salen 1,20 m) + pasillo libre de 1,20 m; puerta al patio técnico a la derecha
-        const pm = w / wM;
-        for (let b = 0; b < 8; b++) {
-          const bx = x + 0.35*pm + b * (3.2*pm / 7);
-          g += `<line x1="${bx}" y1="${y + 4}" x2="${bx}" y2="${y + 1.2*pm}" stroke="#18201c" stroke-opacity="0.52" stroke-width="2" />`;
-          g += `<circle cx="${bx}" cy="${y + 0.3*pm}" r="${0.2*pm}" fill="none" stroke="#18201c" stroke-opacity="0.28" />`;
-        }
-        g += `<text x="${x + 4.15*pm}" y="${y + 0.75*pm}" text-anchor="middle" font-size="6" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#9a3f25">Al patio ▲</text>`;
-        return g;
-      }
-      if (id === "e1-moto") {
-        // 3,00 × 2,20 m abierto al paso: 2 motos de 0,80 × 2,00 m de frente + franja libre de 1,10 m hacia las bicis
-        const pm = w / wM;
-        [0.1, 1.0].forEach((mx) => {
-          g += `<rect x="${x + mx*pm}" y="${y + 0.1*pm}" width="${0.8*pm}" height="${2.0*pm}" fill="none" stroke="#18201c" stroke-opacity="0.5" stroke-dasharray="4 3" />`;
-          g += `<rect x="${x + (mx+0.25)*pm}" y="${y + 0.3*pm}" width="${0.3*pm}" height="${1.6*pm}" rx="5" ${fl} />`;
-        });
-        g += `<text x="${x + 0.95*pm}" y="${y + h - 5}" text-anchor="middle" font-size="6.5" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">2 motos</text>`;
-        const cx = x + 2.45*pm;
-        g += `<line x1="${cx}" y1="${y + h - 6}" x2="${cx}" y2="${y + 14}" stroke="#1f5a43" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="4 3" />`;
-        g += `<polygon points="${cx},${y + 6} ${cx - 4},${y + 14} ${cx + 4},${y + 14}" fill="#1f5a43" fill-opacity="0.7" />`;
-        return g;
-      }
-      if (id === "e1-resid") {
-        // 1,70 × 2,20 m: canecas de reciclables/ordinarios + jaula con llave para biosanitarios de la clínica
-        const pm = w / wM;
-        for (let c = 0; c < 3; c++) g += `<rect x="${x + (0.12 + c*0.5)*pm}" y="${y + 0.12*pm}" width="${0.42*pm}" height="${0.5*pm}" rx="3" ${st} />`;
-        g += `<rect x="${x + 0.12*pm}" y="${y + 0.85*pm}" width="${1.46*pm}" height="${0.55*pm}" fill="#9a3f25" fill-opacity="0.12" stroke="#9a3f25" stroke-opacity="0.6" stroke-dasharray="3 2" />`;
-        g += `<text x="${x + w/2}" y="${y + 1.2*pm}" text-anchor="middle" font-size="5.5" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#9a3f25">Consultorios</text>`;
-        return g;
-      }
-      if (id === "f1-lift" || id === "f2-lift") {
-        g += `<rect x="${x+6}" y="${y+6}" width="${w-12}" height="${h-12}" ${fl} />`;
-        g += `<line x1="${x+6}" y1="${y+6}" x2="${x+w-6}" y2="${y+h-6}" stroke="#18201c" stroke-opacity="0.3" /><line x1="${x+w-6}" y1="${y+6}" x2="${x+6}" y2="${y+h-6}" stroke="#18201c" stroke-opacity="0.3" />`;
-        return g;
-      }
-      if (id === "r4-bano" || /^r[23]-[abc]-bano$/.test(id)) {
-        // Baño de apartamento: ducha 0,90 × 1,20 m, sanitario y lavamanos (sin círculo PMR: es privado)
-        const shW = Math.min(0.9*pm, w*0.45), shH = Math.min(1.2*pm, h - 8);
-        g += `<rect x="${x + w - shW - 4}" y="${y + 4}" width="${shW}" height="${shH}" ${fl} />`;
-        g += `<line x1="${x + w - shW - 4}" y1="${y + 4}" x2="${x + w - 4}" y2="${y + 4 + shH}" stroke="#18201c" stroke-opacity="0.35" stroke-width="0.9" />`;
-        g += `<rect x="${x + 5}" y="${y + 5}" width="${0.4*pm}" height="${0.55*pm}" rx="6" ${st} />`;
-        g += `<rect x="${x + 5}" y="${y + h - 0.5*pm - 5}" width="${0.55*pm}" height="${0.45*pm}" rx="4" ${st} />`;
-        return g;
-      }
-      if (id === "e1-bano" || id === "e2-bpmr" || id === "e2-bh" || id === "e3-bpmr" || id === "e4-bh" || id === "e5-bano" || id === "f1-bpmr" || id === "f1-bano-h" || id === "f2-bpmr" || id === "b-bpmr" || id === "r1-cafe-b" || id === "r1-bano1" || id === "r1-bano2") {
-        // True-to-scale NTC 6047 PMR restroom: Ø 1,50 m turning circle + scaled WC (0,42×0,70 m) + grab bars + vanity (0,52×0,42 m)
-        const rTurn = Math.min(0.75 * pm, Math.min(w, h) * 0.44);
-        const wcW = Math.max(12, 0.42 * pm), wcH = Math.max(16, 0.70 * pm);
-        const sinkW = Math.max(14, 0.52 * pm), sinkH = Math.max(11, 0.40 * pm);
-        const cx = x + w * 0.52, cy = y + h * 0.62;
-        g += `<circle cx="${cx}" cy="${cy}" r="${rTurn}" stroke="#9a3f25" stroke-opacity="0.65" fill="#9a3f25" fill-opacity="0.05" stroke-width="1.2" stroke-dasharray="4 3" />`;
-        if (rTurn >= 18) g += `<text x="${cx}" y="${cy + rTurn - 4}" text-anchor="middle" font-size="6.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#9a3f25">Giro 1,50 m</text>`;
-        // Toilet + tank + side grab bars
-        g += `<rect x="${x+6}" y="${y+5}" width="${wcW}" height="${wcH*0.28}" rx="1.5" ${fl} />`;
-        g += `<rect x="${x+6 + wcW*0.08}" y="${y+5 + wcH*0.28}" width="${wcW*0.84}" height="${wcH*0.72}" rx="${wcW*0.35}" ${fl} />`;
-        g += `<line x1="${x+4}" y1="${y+5}" x2="${x+4}" y2="${y+5+wcH+6}" stroke="#9a3f25" stroke-width="1.4" />`;
-        g += `<line x1="${x+8+wcW}" y1="${y+5}" x2="${x+8+wcW}" y2="${y+5+wcH+6}" stroke="#9a3f25" stroke-width="1.4" stroke-dasharray="3 2" />`;
-        // Accessible washbasin
-        g += `<rect x="${x+w-sinkW-5}" y="${y+6}" width="${sinkW}" height="${sinkH}" rx="3" ${st} />`;
-        g += `<ellipse cx="${x+w-sinkW/2-5}" cy="${y+6+sinkH/2}" rx="${sinkW*0.3}" ry="${sinkH*0.3}" ${st} />`;
-        return g;
-      }
-      if (id.includes("-bh") || id.includes("-bm") || id === "f2-banos") {
-        // Multi-fixture Men's / Women's restrooms to scale
-        const wcW = Math.max(11, 0.40 * pm), wcH = Math.max(15, 0.66 * pm);
-        if (id === "e3-bm" || id === "e5-bm" || id === "f2-banos" || id === "b-bm") {
-          // 2 stalls + washbasin
-          g += `<rect x="${x+5}" y="${y+5}" width="${w*0.56}" height="${h*0.36}" ${st} />`;
-          g += `<rect x="${x+8}" y="${y+8}" width="${wcW}" height="${wcH}" rx="4" ${fl} />`;
-          g += `<rect x="${x+5}" y="${y+5+h*0.38}" width="${w*0.56}" height="${h*0.36}" ${st} />`;
-          g += `<rect x="${x+8}" y="${y+8+h*0.38}" width="${wcW}" height="${wcH}" rx="4" ${fl} />`;
-          g += `<rect x="${x+w-16}" y="${y+h-26}" width="12" height="20" rx="3" ${st} />`;
-        } else {
-          // Men's: 1 WC stall + urinals
-          g += `<rect x="${x+5}" y="${y+5}" width="${w-10}" height="${h*0.42}" ${st} />`;
-          g += `<rect x="${x+w/2-wcW/2}" y="${y+8}" width="${wcW}" height="${wcH}" rx="4" ${fl} />`;
-          g += `<circle cx="${x+12}" cy="${y+h*0.64}" r="5.5" ${fl} />`;
-          g += `<circle cx="${x+12}" cy="${y+h*0.82}" r="5.5" ${fl} />`;
-        }
-        return g;
-      }
-      if (id === "e2-rec") {
-        // 12,00 × 2,40 m: sillas contra el muro de los consultorios (entre puertas) y recepción frente al ascensor; pasillo libre ≥ 1,20 m
-        const pm = w / wM;
-        g += `<path d="M${x + 6.7*pm} ${y + 1.25*pm} H${x + 9.3*pm} V${y + 1.8*pm} H${x + 6.7*pm} Z" ${fl} />`;
-        g += `<circle cx="${x + 8.0*pm}" cy="${y + 2.1*pm}" r="${0.2*pm}" ${st} />`;
-        [2.65, 3.2, 3.75, 4.3, 4.85, 10.65, 11.2].forEach((cx) => {
-          g += `<rect x="${x + cx*pm}" y="${y + 1.85*pm}" width="${0.45*pm}" height="${0.45*pm}" rx="3" ${st} />`;
-        });
-        g += `<line x1="${x + 0.3*pm}" y1="${y + 0.75*pm}" x2="${x + w - 0.3*pm}" y2="${y + 0.75*pm}" stroke="#1f5a43" stroke-opacity="0.35" stroke-dasharray="5 4" />`;
-        return g;
-      }
-      if (id === "e2-c1") {
-        g += `<rect x="${x+12}" y="${y+12}" width="72" height="28" ${fl} />`;
-        g += `<rect x="${x+w-56}" y="${y+10}" width="44" height="16" ${st} /><circle cx="${x+w-34}" cy="${y+18}" r="4.5" ${st} />`;
-        g += `<rect x="${x+20}" y="${y+82}" width="54" height="84" rx="6" ${fl} />`;
-        g += `<rect x="${x+108}" y="${y+88}" width="42" height="74" rx="6" ${fl} /><circle cx="${x+158}" cy="${y+104}" r="5" ${st} />`;
-        g += `<rect x="${x+176}" y="${y+88}" width="42" height="74" rx="6" ${fl} /><circle cx="${x+226}" cy="${y+104}" r="5" ${st} />`;
-        return g;
-      }
-      if (id === "e2-c2" || id === "e2-c3" || id === "e2-c4" || id === "f1-c1" || id === "f1-c2") {
-        g += `<rect x="${x+10}" y="${y+12}" width="${Math.min(62, w-24)}" height="22" ${fl} />`;
-        g += `<rect x="${x+w-Math.min(72, w-18)}" y="${y+h-56}" width="${Math.min(60, w-20)}" height="38" rx="4" ${fl} />`;
-        g += `<circle cx="${x+w-18}" cy="${y+16}" r="4.5" ${st} />`;
-        return g;
-      }
-      if (id === "e3-open") {
-        for (let col = 0; col < 2; col++) for (let row = 0; row < 2; row++) {
-          const tx = x + 28 + col * (w/2 - 10), ty = y + 34 + row * (h/2 - 10), tw = w/2 - 54, th = 44;
-          g += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" ${fl} />`;
-          for (let s = 0; s < 6; s++) {
-            const cx = tx + 14 + s * ((tw - 28)/5);
-            g += `<circle cx="${cx}" cy="${ty-9}" r="5.5" ${st} /><circle cx="${cx}" cy="${ty+th+9}" r="5.5" ${st} />`;
-          }
-        }
-        return g;
-      }
-      if (id === "e3-pods" || id === "e3-pc") {
-
-        const nB = 2, ph = (h - 6 * (nB + 1)) / nB;
-        for (let i = 0; i < nB; i++) {
-          const py0 = y + 6 + i * (ph + 6);
-          g += `<rect x="${x+8}" y="${py0}" width="${w-16}" height="${ph}" ${st} />`;
-          g += `<rect x="${x+w-26}" y="${py0+8}" width="14" height="${ph-16}" ${fl} />`;
-          g += `<circle cx="${x+w*0.42}" cy="${py0+ph/2}" r="6.5" ${st} />`;
-        }
-        return g;
-      }
-      if (id === "e3-hall") {
-        g += `<rect x="${x+10}" y="${y+10}" width="${w-20}" height="18" ${fl} />`;
-        g += `<rect x="${x+10}" y="${y+36}" width="16" height="${Math.max(24, h-50)}" ${st} />`;
-        return g;
-      }
-      if (id.startsWith("e4-of") || id === "f2-coord") {
-        g += `<rect x="${x+16}" y="${y+h-56}" width="${w-32}" height="24" ${fl} />`;
-        g += `<circle cx="${x+w/2}" cy="${y+h-22}" r="6" ${st} />`;
-        g += `<circle cx="${x+w/2-14}" cy="${y+h-68}" r="5" ${st} /><circle cx="${x+w/2+14}" cy="${y+h-68}" r="5" ${st} />`;
-        return g;
-      }
-      if (id === "e3-sala") {
-        // Sala de Juntas P3 (6–8p): mesa 6p + escritorio auxiliar 2p + 1 pantalla 75" limpia
-        const tx = x + 16, ty = y + 28, tw = w - 60, th = h - 50;
-        g += `<line x1="${x+16}" y1="${y+7}" x2="${x+w-36}" y2="${y+7}" stroke="#9a3f25" stroke-width="3.2" />`;
-        g += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="5" ${fl} />`;
-        for (let i = 0; i < 3; i++) {
-          const cx = tx + 14 + i * ((tw - 28)/2);
-          g += `<circle cx="${cx}" cy="${ty-8}" r="4.8" ${st} /><circle cx="${cx}" cy="${ty+th+8}" r="4.8" ${st} />`;
-        }
-        g += `<rect x="${x+w-22}" y="${y+26}" width="15" height="${h-48}" rx="2" ${fl} />`;
-        for (let j = 0; j < 2; j++) g += `<circle cx="${x+w-29}" cy="${y+42+j*((h-84))}" r="4.2" ${st} />`;
-        return g;
-      }
-      if (id === "e4-sala") {
-        // Gran Sala P4 (10–12p): mesa ovalada 10–12p + credenza lateral + 1 pantalla 85" limpia
-        const tx = x + 36, ty = y + 34, tw = w - 82, th = h - 68;
-        g += `<line x1="${x+26}" y1="${y+7}" x2="${x+w-42}" y2="${y+7}" stroke="#9a3f25" stroke-width="3.4" />`;
-        g += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="10" ${fl} />`;
-        for (let i = 0; i < 5; i++) {
-          const cx = tx + 16 + i * ((tw - 32)/4);
-          g += `<circle cx="${cx}" cy="${ty-9}" r="5.2" ${st} /><circle cx="${cx}" cy="${ty+th+9}" r="5.2" ${st} />`;
-        }
-        g += `<circle cx="${tx-11}" cy="${ty+th/2}" r="5.2" ${st} /><circle cx="${tx+tw+11}" cy="${ty+th/2}" r="5.2" ${st} />`;
-        g += `<rect x="${x+w-18}" y="${y+24}" width="12" height="${h-48}" ${fl} />`;
-        return g;
-      }
-      if (id === "e4-mini" || id === "f2-psico") {
-        g += `<rect x="${x+22}" y="${y+28}" width="${w-44}" height="30" ${fl} />`;
-        for (let i = 0; i < 3; i++) g += `<circle cx="${x+36+i*36}" cy="${y+18}" r="5" ${st} /><circle cx="${x+36+i*36}" cy="${y+68}" r="5" ${st} />`;
-        return g;
-      }
-      if (id === "e4-hq") {
-        g += `<rect x="${x+18}" y="${y+18}" width="74" height="28" ${fl} />`;
-        g += `<rect x="${x+w-92}" y="${y+h-56}" width="76" height="34" ${fl} />`;
-        g += `<rect x="${x+22}" y="${y+h-56}" width="22" height="22" rx="4" ${st} /><rect x="${x+54}" y="${y+h-56}" width="22" height="22" rx="4" ${st} />`;
-        return g;
-      }
-      if (id === "e5-bar") {
-        g += `<rect x="${x+10}" y="${y+8}" width="${w-20}" height="18" ${fl} />`;
-        g += `<rect x="${x+14}" y="${y+h-30}" width="${w-28}" height="16" ${fl} />`;
-        for (let i = 0; i < 5; i++) g += `<circle cx="${x+28+i*((w-56)/4)}" cy="${y+h-8}" r="5" ${st} />`;
-        return g;
-      }
-      if (id === "e5-perg" || id === "e5-mir") {
-        g += `<rect x="${x+4}" y="${y+h-34}" width="${w-8}" height="28" fill="#1f5a43" fill-opacity="0.16" stroke="#1f5a43" stroke-opacity="0.55" stroke-dasharray="3 2" />`;
-        if (id === "e5-mir") {
-          g += `<rect x="${x+w-34}" y="${y+4}" width="28" height="${h-8}" fill="#1f5a43" fill-opacity="0.16" stroke="#1f5a43" stroke-opacity="0.55" stroke-dasharray="3 2" />`;
-          g += `<line x1="${x+w-3}" y1="${y+3}" x2="${x+w-3}" y2="${y+h-3}" stroke="#9a3f25" stroke-width="3" />`;
-        }
-        g += `<line x1="${x+3}" y1="${y+h-3}" x2="${x+w-3}" y2="${y+h-3}" stroke="#9a3f25" stroke-width="3" />`;
-        for (let t = 0; t < 3; t++) g += `<rect x="${x + 32 + t * ((w - 92)/2.3)}" y="${y+36}" width="44" height="44" rx="4" ${fl} />`;
-        return g;
-      }
-      if (/^f[12]-(rehab|rehab-adult|cafe|espera|acceso|moto|gar|dep|tall|lab|bib|aseo|res|wcm|wch|arch)$/.test(id)) {
-
-        const pm = w / wM;
-        const R = (rx, ry, rw, rh, f) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="3" ${f ? fl : st} />`;
-        const C = (cx, cy, r) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${st} />`;
-        const T = (tx, ty, t, c) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="5.6" font-family="Archivo, Helvetica, Arial, sans-serif" fill="${c || "#4d5852"}">${t}</text>`;
-        const bar = (x1, y1, x2, y2) => `<line x1="${x + x1*pm}" y1="${y + y1*pm}" x2="${x + x2*pm}" y2="${y + y2*pm}" stroke="#18201c" stroke-width="2" stroke-opacity="0.55" />`;
-        const ln = (x1, y1, x2, y2, c, d) => `<line x1="${x + x1*pm}" y1="${y + y1*pm}" x2="${x + x2*pm}" y2="${y + y2*pm}" stroke="${c || "#18201c"}" stroke-opacity="0.6" stroke-width="2" ${d ? `stroke-dasharray="${d}"` : ""} />`;
-        if (id === "f1-rehab") {            // 5,50 × 5,30 m: colchonetas, barras paralelas bajas, escalera de marcha, pelotas; puerta al patio
-          g += R(0.3, 1.0, 2.0, 1.4, true) + R(0.3, 2.6, 2.0, 1.4, true);
-          g += bar(3.1, 1.0, 3.1, 3.8) + bar(3.7, 1.0, 3.7, 3.8);
-          g += R(4.4, 1.0, 0.8, 1.6, false) + C(4.6, 4.5, 0.35) + C(3.6, 4.7, 0.25);
-          g += T(1.3, 4.8, "Espejo ▸") + T(2.75, 0.55, "▲ Patio", "#9a3f25");
-        } else if (id === "f1-rehab-adult") { // 5,50 × 5,30 m: barras paralelas 3 m, 2 camillas, bici, mesa TO
-          g += bar(0.5, 0.5, 0.5, 3.5) + bar(1.2, 0.5, 1.2, 3.5);
-          g += R(2.0, 0.4, 0.7, 1.9, true) + R(3.0, 0.4, 0.7, 1.9, true);
-          g += R(4.3, 0.4, 0.6, 1.2, false) + R(2.0, 3.4, 1.8, 0.9, true) + T(2.9, 3.95, "Terapia");
-        } else if (id === "f1-cafe") {      // 4,50 × 2,50 m: barra de 2,40 m, copias, 4 butacos; abierta solo a la espera
-          g += R(0.2, 0.15, 2.4, 0.6, true) + R(3.5, 0.15, 0.8, 0.8, false) + T(3.9, 1.25, "Copias");
-          for (let k = 0; k < 4; k++) g += C(0.5 + k*0.6, 1.1, 0.18);
-        } else if (id === "f1-acceso") {    // 5,50 × 2,50 m: 2 torniquetes con puerta PMR y lector (izq. terapias, der. formación)
-          [0.75, 4.75].forEach(tx => { g += R(tx - 0.55, 0.05, 0.12, 0.6, true) + R(tx + 0.43, 0.05, 0.12, 0.6, true) + `<line x1="${x + (tx-0.43)*pm}" y1="${y + 0.35*pm}" x2="${x + (tx+0.1)*pm}" y2="${y + 0.35*pm}" stroke="#9a3f25" stroke-width="2" />`; });
-          g += T(0.9, 1.1, "▲ Terapias", "#9a3f25") + T(4.6, 1.1, "▲ Formación", "#9a3f25") + T(2.75, 1.1, "Archivo", "#9aa3a0");
-        } else if (id === "f1-espera") {    // 10,00 × 3,00 m: puerta en x 5,0; recepción a la derecha; 10 sillas + rincón infantil
-          g += R(6.2, 0.35, 1.9, 0.55, true) + C(7.15, 1.2, 0.22) + T(7.15, 1.75, "Recepción");
-          for (let k = 0; k < 7; k++) g += R(0.3 + k*0.55, 2.0, 0.45, 0.45, false);
-          for (let k = 0; k < 3; k++) g += R(8.4 + k*0.52, 2.0, 0.45, 0.45, false);
-          g += R(0.2, 0.3, 1.4, 1.0, false) + T(0.9, 0.9, "Niños");
-          g += `<line x1="${x + 0.1*pm}" y1="${y + h - 2}" x2="${x + 4.4*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />` + `<line x1="${x + 5.6*pm}" y1="${y + h - 2}" x2="${x + 9.9*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />`;
-        } else if (id === "f1-moto") {      // 2,50 × 5,50 m: 2 motos al fondo, 4 bicis en muros laterales, paso central
-          [0.3, 1.4].forEach(mx => { g += `<rect x="${x + mx*pm}" y="${y + 0.1*pm}" width="${0.8*pm}" height="${2.0*pm}" fill="none" stroke="#18201c" stroke-opacity="0.5" stroke-dasharray="4 3" />` + R(mx + 0.25, 0.3, 0.3, 1.6, true); });
-          [0.1, 2.4].forEach(bx => { g += ln(bx, 2.6, bx, 4.8) + ln(bx + (bx < 1 ? 0.12 : -0.12), 2.6, bx + (bx < 1 ? 0.12 : -0.12), 4.8); });
-          g += T(1.25, 3.7, "Motos") + T(1.25, 4.1, "y bicis");
-        } else if (id === "f1-gar") {       // 5,50 × 5,50 m: 2 carros lado a lado, pasillo de 0,70 m entre ellos
-          [0.9, 3.4].forEach(cx => { g += R(cx, 0.4, 1.8, 4.5, true) + R(cx + 0.15, 1.3, 1.5, 2.6, false); });
-          g += ln(3.05, 0.2, 3.05, 5.2, "#9a3f25", "3 3") + T(3.05, 0.25, "0,70") + T(0.45, 2.8, "0,90");
-          g += `<line x1="${x + 4}" y1="${y + h - 3}" x2="${x + w - 4}" y2="${y + h - 3}" stroke="#18201c" stroke-width="3.2" stroke-dasharray="6 3" />`;
-        } else if (id === "f1-dep") {       // 2,50 × 3,00 m: estantería y sillas de ruedas (puerta a la izquierda)
-          g += R(1.85, 0.15, 0.5, 2.7, false) + R(0.95, 0.25, 0.75, 0.75, false) + R(0.95, 1.15, 0.75, 0.75, false) + R(0.95, 2.05, 0.75, 0.75, false);
-        } else if (id === "f2-tall") {      // 7,00 × 5,00 m: 10 mesas de 2 (20 puestos) mirando al tablero del muro derecho
-          g += ln(6.8, 0.5, 6.8, 4.5, "#9a3f25");
-          for (let c = 0; c < 5; c++) for (let r = 0; r < 2; r++) g += R(1.0 + c*1.1, 0.6 + r*2.2, 0.5, 1.4, true);
-        } else if (id === "f2-lab") {       // 7,00 × 4,50 m: 12 PCs contra muros + mesa central
-          for (let k = 0; k < 6; k++) { g += R(0.4 + k*1.05, 0.1, 0.7, 0.55, true) + R(0.4 + k*1.05, 3.85, 0.7, 0.55, true); }
-          g += R(1.5, 1.5, 4.0, 1.5, false);
-        } else if (id === "f2-bib") {       // 7,00 × 3,30 m: estantería, 2 mesas de 4 y barra con 4 puestos
-          g += R(6.5, 0.1, 0.4, 3.1, true);
-          g += R(1.0, 0.4, 1.4, 0.9, false) + R(3.4, 0.4, 1.4, 0.9, false);
-          g += R(0.8, 2.75, 4.8, 0.45, true);
-          for (let k = 0; k < 4; k++) g += C(1.4 + k*1.2, 2.4, 0.18);
-        } else if (id === "f1-aseo") {      // 5,50 × 1,30 m: poceta + estante + carro
-          g += R(0.15, 0.1, 0.55, 0.5, false) + R(1.0, 0.1, 1.6, 0.35, true) + R(2.9, 0.15, 0.55, 0.8, false);
-        } else if (id === "f1-res") {       // 5,50 × 1,30 m: canecas por color + guardián; sale al garaje
-          for (let k = 0; k < 4; k++) g += R(0.3 + k*0.55, 0.1, 0.45, 0.45, false);
-          g += C(2.75, 0.35, 0.12) + T(4.2, 0.75, "▼ Garaje", "#9a3f25");
-        } else if (id === "f2-wcm" || id === "f2-wch") { // 2,50 × 1,80 m: cabina a la izquierda, lavamanos junto a la puerta (derecha)
-          g += ln(1.1, 0.05, 1.1, 1.75) + R(0.33, 0.95, 0.45, 0.65, true) + R(1.6, 0.08, 0.5, 0.42, false);
-          if (id === "f2-wch") g += R(1.65, 1.45, 0.35, 0.3, false);
-        } else if (id === "f2-aseo") {      // 2,50 × 1,50 m: poceta y estantes
-          g += R(0.1, 0.1, 0.6, 0.5, false) + R(0.1, 0.95, 1.5, 0.4, true);
-        } else if (id === "f1-arch") {      // 2,50 × 2,40 m: archivadores con llave + rack
-          g += R(0.1, 0.1, 0.5, 1.8, true) + R(1.9, 0.1, 0.5, 0.6, false) + T(2.15, 0.95, "Internet");
-        }
-        return g;
-      }
-
-      if (/^b-(barra|fut|bancas|dj|acc|lounge-izq|lounge-der|coc|paso|bod)$/.test(id)) {
-        const pm = w / wM, R = (rx, ry, rw, rh, kind, r) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="${r || 2}" ${kind === "f" ? fl : kind === "v" ? 'fill="#1f5a43" fill-opacity="0.30" stroke="#1f5a43" stroke-opacity="0.8" stroke-width="1.05"' : kind === "d" ? 'fill="#9a3f25" fill-opacity="0.16" stroke="#9a3f25" stroke-width="1.2"' : st} />`;
-        const C = (cx, cy, r, kind) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${kind === "f" ? fl : st} />`;
-        const T = (tx, ty, t) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#6d7872">${t}</text>`;
-        const chair = (cx, cy) => R(cx - 0.22, cy - 0.22, 0.44, 0.44, "s", 4);
-        if (id === "b-barra") {            // 3,20 × 6,80 m: contrabarra, paso del bartender 1,0 m, barra de 6,0 m a 1,05 m, 8 butacos a 0,80 m
-          g += R(0, 0.5, 0.5, 6.3, "f") + R(1.5, 0.8, 0.7, 6.0, "f");
-          for (let i = 0; i < 8; i++) { const cy = 1.1 + i * 0.8; g += C(2.55, cy, 0.21) + `<path d="M ${x + 2.78*pm} ${y + (cy - 0.17)*pm} Q ${x + 2.9*pm} ${y + cy*pm} ${x + 2.78*pm} ${y + (cy + 0.17)*pm}" stroke="#18201c" stroke-opacity="0.6" stroke-width="1.6" fill="none" />`; }
-          g += T(1.0, 5.4, "Barra 6,0 m");
-        } else if (id === "b-coc") {        // 2,20 × 1,90 m: mesón inox en L, nevera bajo mesón, hornito, lavaplatos 2 pozos, lavamanos
-          g += R(0, 0, 0.6, 1.9, "f") + R(0.6, 1.3, 1.6, 0.6, "f") + R(0.08, 0.15, 0.44, 0.5) + R(1.5, 1.38, 0.62, 0.44) + C(0.3, 1.25, 0.12);
-          g += T(1.25, 0.75, "Tapas frías");
-        } else if (id === "b-paso") {       // 1,00 × 1,90 m: paso libre a la salida de emergencia izquierda
-          g += T(0.5, 1.0, "1,00") + T(0.5, 1.4, "▼");
-        } else if (id === "b-bod") {        // 3,20 × 2,50 m: barriles, CO₂ y clóset de mobiliario del modo rumba
-          for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) g += C(0.4 + c * 0.55, 0.4 + r * 0.55, 0.22, "f");
-          g += R(2.0, 0.1, 1.2, 0.6, "s", 2) + T(2.6, 0.48, "Clóset");
-        } else if (id === "b-fut") {        // 6,80 × 5,70 m: 3 reservados con banca al muro derecho + 2 mesas de 4; pasillo 1,70 m junto a la barra
-          g += R(6.25, 1.5, 0.55, 4.2, "v", 3);
-          [2.2, 3.6, 5.0].forEach(cy => { g += R(5.5, cy - 0.35, 0.7, 0.7, "f", 3) + chair(5.1, cy - 0.25) + chair(5.1, cy + 0.25); });
-          [2.05, 4.15].forEach(cy => { g += R(2.25, cy - 0.4, 0.8, 0.8, "f", 3) + chair(1.95, cy) + chair(3.35, cy) + chair(2.65, cy - 0.7) + chair(2.65, cy + 0.7); });
-          g += `<rect x="${x + 1.75*pm}" y="${y + 1.15*pm}" width="${3.05*pm}" height="${3.95*pm}" rx="6" fill="#9a3f25" fill-opacity="0.04" stroke="#9a3f25" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="6 4" />`;
-          g += T(3.3, 5.0, "Pista, jue a sáb 9 p.m.") + T(0.85, 3.2, "Pasillo") + T(0.85, 3.55, "1,70 m") + T(2.65, 0.6, "1,00 m libre");
-        } else if (id === "b-bancas") {     // 4,80 × 3,00 m: reservado en U para 7 contra la esclusa; pasillo de 1,40 m al frente
-          g += R(1.4, 2.45, 3.0, 0.55, "v", 3) + R(1.4, 1.4, 0.55, 1.05, "v", 3) + R(3.85, 1.4, 0.55, 1.05, "v", 3) + R(2.0, 1.6, 1.8, 0.75, "f", 3);
-          g += T(0.75, 2.3, "Entrada ▲");
-        } else if (id === "b-dj") {         // 2,00 × 3,00 m: consola contra el muro derecho, antepecho, paso de 1,00 m al costado
-          g += R(1.4, 0.4, 0.6, 2.2, "d", 2) + R(0.6, 0.4, 0.08, 2.2, "f", 1) + C(1.1, 1.5, 0.2);
-          g += T(0.3, 2.9, "1,00");
-        } else if (id === "b-acc") {        // esclusa: puerta de la calle al centro, interior corrida a la izquierda
-          g += R(2.55, 0.15, 0.3, 0.3, "s", 6) + T(1.5, 1.5, "Doble puerta");
-        } else {                            // bancas del ventanal: banca de 2,20 m + 2 mesas de 75 cm + 2 sillas; paso de 1,30 m a la salida de emergencia
-          const bx = id === "b-lounge-izq" ? 1.3 : 0;
-          g += R(bx, 2.25, 2.2, 0.55, "v", 3);
-          [bx + 0.55, bx + 1.65].forEach(cx => { g += R(cx - 0.3, 1.6, 0.6, 0.6, "f", 3) + chair(cx, 1.2); });
-        }
-        return g;
-      }
-      if (id === "r1-calle") {
-
-        g += `<rect x="${x+5}" y="${y+6}" width="10" height="16" rx="2" fill="#5f9aa8" fill-opacity="0.45" stroke="#18201c" stroke-width="0.8" />`;
-        for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) g += `<rect x="${x+w-46+c*14}" y="${y+5+r*10}" width="12" height="8" ${st} />`;
-        g += `<rect x="${x+20}" y="${y+h-14}" width="${w-28}" height="10" ${fl} />`;
-        return g;
-      }
-      if (id === "r1-cafe-t") {
-        g += `<rect x="${x+6}" y="${y+6}" width="${w-12}" height="12" ${fl} />`;
-        g += `<rect x="${x+6}" y="${y+h-26}" width="20" height="20" ${st} />`;
-        return g;
-      }
-      if (/^r2-[abc]-coc$/.test(id)) {
-        // Cocinetas de apartaestudio: mesón de 0,60 m con lavaplatos, 2 puestos de inducción y nevera bajo mesón.
-        // 201: muro del hall, 0,10–2,30 m (la puerta entra a 2,80 m). 202: muro del hall, 1,05–3,95 m (puerta a 0,50 m).
-        // 203: muro inferior, 0,95–2,95 m (la puerta del hall barre los primeros 0,90 m).
-        const dep = 0.6 * pm;
-        const [a0, a1, atTop] = id === "r2-a-coc" ? [0.1, 2.3, true] : (id === "r2-b-coc" ? [1.05, 3.95, true] : [0.95, 2.95, false]);
-        const cy = atTop ? y + 3 : y + h - dep - 3, X0 = x + a0*pm, X1 = x + a1*pm;
-        g += `<rect x="${X0}" y="${cy}" width="${X1 - X0}" height="${dep}" ${fl} />`;
-        g += `<rect x="${X0 + 0.12*pm}" y="${cy + 5}" width="${0.5*pm}" height="${dep - 10}" rx="3" ${st} />`;
-        for (let i = 0; i < 2; i++) g += `<circle cx="${X1 - 0.35*pm - i*0.3*pm}" cy="${cy + dep/2}" r="${0.1*pm}" ${st} />`;
-        g += `<text x="${(X0 + X1)/2}" y="${cy + dep/2 + 2}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Nevera y lavadora</text>`;
-        return g;
-      }
-      if (/^r2-[abc]-estar$/.test(id)) {
-        // Estar-dormir de apartaestudio: cama doble 2,00 × 1,50, clóset 0,60 × 2,00, sofá 1,90 × 0,80, mesa Ø 0,80 y escritorio 1,20 × 0,55
-        const mir = id === "r2-b-estar";
-        const items = id === "r2-c-estar"
-          ? [["bed", 0.15, 1.4, 2.0, 1.5], ["clo", 0.15, 3.85, 2.0, 0.6], ["sofa", 5.4, 2.6, 1.9, 0.8], ["mesa", 3.8, 1.2, 0.8, 0.8], ["esc", 6.3, 0.2, 1.2, 0.55]]
-          : [["bed", 0.15, 0.3, 2.0, 1.5], ["clo", 5.25, 0.3, 0.6, 2.0], ["sofa", 2.5, 3.45, 1.9, 0.8], ["mesa", 4.4, 2.3, 0.8, 0.8], ["esc", 0.15, 3.7, 1.2, 0.55]];
-        items.forEach(([k, ix, iy, iw, ih]) => {
-          const X = x + (mir ? (w/pm - ix - iw) : ix) * pm, Y = y + iy * pm, W = iw * pm, H = ih * pm;
-          if (k === "mesa") { g += `<circle cx="${X + W/2}" cy="${Y + H/2}" r="${W/2}" ${st} />`; return; }
-          g += `<rect x="${X}" y="${Y}" width="${W}" height="${H}" rx="${k === "sofa" ? 5 : 2}" ${k === "clo" || k === "bed" ? fl : st} />`;
-          if (k === "bed") {
-            const px = mir ? X + W - 0.45*pm : X + 0.08*pm;
-            g += `<rect x="${px}" y="${Y + 0.12*pm}" width="${0.37*pm}" height="${0.55*pm}" rx="3" ${st} /><rect x="${px}" y="${Y + 0.82*pm}" width="${0.37*pm}" height="${0.55*pm}" rx="3" ${st} />`;
-          }
-          if (k === "clo") g += `<line x1="${X}" y1="${Y}" x2="${X + W}" y2="${Y + H}" stroke="#18201c" stroke-opacity="0.25" />`;
-        });
-        return g;
-      }
-      if (/^r3-[ab]-coc$/.test(id)) {
-        // Cocina de apartamento. 201/301: nevera + mesón en los primeros 2,10 m del muro del hall (la puerta entra a 2,65 m).
-        // 202/302: puerta a 0,45 m; mesón y nevera de 1,00 m a 4,70 m contra el recibidor + barra hacia la sala.
-        const dep = 0.6 * pm, top = /-a-coc$/.test(id);
-        const cy = top ? y + 3 : y + h - dep - 3;
-        const x0 = top ? x + 3 : x + 1.0*pm, x1 = top ? x + 2.1*pm : x + w - 3;
-        const fx = top ? x0 : x1 - 0.7*pm;
-        g += `<rect x="${fx}" y="${cy}" width="${0.7*pm}" height="${0.7*pm}" rx="2" ${st} />`;
-        g += `<text x="${fx + 0.35*pm}" y="${cy + 0.42*pm}" text-anchor="middle" font-size="6" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Nevera</text>`;
-        const cx0 = top ? x0 + 0.72*pm : x0, cx1 = top ? x1 : x1 - 0.72*pm;
-        g += `<rect x="${cx0}" y="${cy}" width="${cx1 - cx0}" height="${dep}" ${fl} />`;
-        g += `<rect x="${cx0 + 0.1*pm}" y="${cy + 6}" width="${0.55*pm}" height="${dep - 12}" rx="3" ${st} />`;
-        for (let i = 0; i < 4; i++) g += `<circle cx="${cx1 - 0.45*pm + (i%2)*0.28*pm}" cy="${cy + dep/2 + (i<2?-1:1)*0.13*pm}" r="${0.08*pm}" ${st} />`;
-        if (top) g += `<rect x="${x + 3}" y="${cy + 0.72*pm}" width="${dep}" height="${h - 0.72*pm - 6}" ${fl} />`;
-        if (!top) g += `<rect x="${x + 0.6*pm}" y="${y + 4}" width="${w - 1.2*pm}" height="${0.4*pm}" ${fl} />`;
-        return g;
-      }
-      if (id === "r3-coc") {
-        // Cocina en L al patio + zona de ropas (isla en tu casa)
-        g += `<rect x="${x+6}" y="${y+6}" width="${w-12}" height="14" ${fl} />`;
-        g += `<rect x="${x+6}" y="${y+20}" width="14" height="${h*0.46}" ${fl} />`;
-        g += `<rect x="${x+w-30}" y="${y+h-34}" width="22" height="22" rx="3" ${st} />`;
-        return g;
-      }
-      if (id === "r1-garaje") {
-
-        const pm = w / wM, cw = 1.85 * pm, ch = 4.6 * pm;
-        [[0.15, "301 arriba", "302 abajo"], [2.75, "Tuyo arriba", "Tuyo abajo"]].forEach(([bx, lab, lab2]) => {
-          const X = x + bx * pm, bw = 2.6 * pm;
-          g += `<rect x="${X}" y="${y + 0.3*pm}" width="${bw}" height="${5.2*pm}" fill="#18201c" fill-opacity="0.05" stroke="#18201c" stroke-opacity="0.45" stroke-dasharray="5 3" />`;
-          g += `<rect x="${X + (bw-cw)/2}" y="${y + 0.6*pm}" width="${cw}" height="${ch}" rx="10" ${fl} />`;
-          g += `<rect x="${X + (bw-cw)/2 + 5}" y="${y + 0.6*pm + ch*0.22}" width="${cw-10}" height="${ch*0.5}" rx="5" ${st} />`;
-          g += `<text x="${X + bw/2}" y="${y + 0.6*pm + 12}" text-anchor="middle" font-size="7" font-weight="700" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">${lab}</text>`;
-          g += `<text x="${X + bw/2}" y="${y + 0.6*pm + 22}" text-anchor="middle" font-size="6.6" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#6d7872">${lab2}</text>`;
-          // carro de abajo (en el foso), punteado y corrido para que se lea que está debajo
-          g += `<rect x="${X + (bw-cw)/2 + 4}" y="${y + 0.6*pm + 4}" width="${cw}" height="${ch}" rx="10" fill="none" stroke="#18201c" stroke-opacity="0.35" stroke-dasharray="3 3" />`;
-        });
-        // Entrada de carros desde la calle: puerta enrollable de 5,0 m (línea roja) + flechas de entrada a cada plataforma
-        g += `<line x1="${x + 0.35*pm}" y1="${y+h-2}" x2="${x + 5.15*pm}" y2="${y+h-2}" stroke="#9a3f25" stroke-width="4" stroke-dasharray="7 3" />`;
-        g += `<rect x="${x + 0.9*pm}" y="${y + h - 0.6*pm}" width="${3.7*pm}" height="15" rx="7" fill="#ffffff" stroke="#9a3f25" stroke-width="1" />`;
-        g += `<text x="${x + 2.75*pm}" y="${y + h - 0.6*pm + 10.5}" text-anchor="middle" font-size="7" font-weight="700" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#9a3f25">▲ Entrada de carros, 4,80 m</text>`;
-        return g;
-      }
-      if (id === "r1-parq") {
-
-        const pmy = h / 13.7;
-        const cupos = [[0, 2.5, "302"], [2.5, 2.5, "301"], [5.0, 2.5, "202"], [7.5, 2.5, "201"], [10.0, 3.7, "TU CASA · PMR"]];
-        cupos.forEach(([y0, ch, lab]) => {
-          const Y = y + y0 * pmy, H = ch * pmy;
-          g += `<line x1="${x}" y1="${Y + H}" x2="${x + w}" y2="${Y + H}" stroke="#18201c" stroke-opacity="0.55" stroke-width="1.2" />`;
-          g += `<rect x="${x + 0.35*pmy}" y="${Y + (H - 1.85*pmy)/2}" width="${4.4*pmy}" height="${1.85*pmy}" rx="7" ${fl} />`;
-          g += `<text x="${x + w/2}" y="${Y + 0.5*pmy + 3}" text-anchor="middle" font-size="7.5" font-family="Archivo, Helvetica, Arial, sans-serif" font-weight="700" fill="#4d5852">${lab}</text>`;
-          if (ch > 3) g += `<rect x="${x + 0.2*pmy}" y="${Y + H - 1.2*pmy}" width="${w - 0.4*pmy}" height="${1.15*pmy}" fill="none" stroke="#18201c" stroke-opacity="0.4" stroke-dasharray="3 3" />`;
-        });
-        return g;
-      }
-      if (id === "r1-via") {
-        const cx = x + w / 2;
-        for (let yy = y + 30; yy < y + h - 20; yy += 70) g += `<path d="M ${cx} ${yy + 22} L ${cx} ${yy} M ${cx - 6} ${yy + 8} L ${cx} ${yy} L ${cx + 6} ${yy + 8}" stroke="#18201c" stroke-opacity="0.35" fill="none" stroke-width="1.3" />`;
-        return g;
-      }
-      if (id === "r1-dep") {
-        for (let i = 0; i < 5; i++) g += `<rect x="${x + 3}" y="${y + 3 + i*((h-6)/5)}" width="${w - 6}" height="${(h-6)/5 - 4}" ${st} />`;
-        return g;
-      }
-      if (id === "r1-loc2") {
-        g += `<rect x="${x+8}" y="${y+10}" width="12" height="${h-24}" ${fl} />`;
-        g += `<rect x="${x+w-20}" y="${y+10}" width="12" height="${h-24}" ${fl} />`;
-        g += `<rect x="${x+w*0.26}" y="${y+h*0.42}" width="${w*0.48}" height="18" rx="3" ${st} />`;
-        return g;
-      }
-      if (id === "r1-paso") {
-        // Paso vertical de 1,10 m: flecha de entrada desde la reja de la calle hasta el cuarto de motos y bicis
-        const cx = x + w*0.32;
-        g += `<line x1="${cx}" y1="${y + h - 8}" x2="${cx}" y2="${y + 14}" stroke="#9a3f25" stroke-width="1.6" stroke-dasharray="6 4" />`;
-        g += `<path d="M ${cx - 5} ${y + 22} L ${cx} ${y + 12} L ${cx + 5} ${y + 22} Z" fill="#9a3f25" />`;
-        g += `<text x="${x + w*0.72}" y="${y + h*0.74}" text-anchor="middle" font-size="6.4" font-weight="700" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#9a3f25" transform="rotate(-90 ${x + w*0.72} ${y + h*0.74})" dy="2">Motos y bicis</text>`;
-        return g;
-      }
-      if (id === "r1-vest" || id === "r2-hall" || id === "r3-hall" || id === "r4-hall" || id === "r3-pas" || id === "r4-pas" || id === "r4-pasi" || id === "r2-a-pas" || id === "r2-b-pas" || id === "r3-a-pas" || id === "r3-b-pas" || id === "r1-paso") {
-        g += `<line x1="${x+10}" y1="${y+h/2}" x2="${x+w-10}" y2="${y+h/2}" stroke="#1f5a43" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4" />`;
-        return g;
-      }
-      if (id === "r2-e1") {
-        // Loft doble fachada 3,0 × 11,0 m: cama al patio, baño+cocina centro, sala/escritorio a calle
-        g += `<rect x="${x+14}" y="${y+16}" width="${w-28}" height="${h*0.22}" rx="4" ${fl} />`;
-        g += `<rect x="${x+8}" y="${y+h*0.36}" width="${w*0.42}" height="${h*0.22}" ${st} />`;
-        g += `<rect x="${x+w-20}" y="${y+h*0.38}" width="12" height="${h*0.20}" ${fl} />`;
-        g += `<rect x="${x+12}" y="${y+h*0.72}" width="${w-24}" height="${h*0.16}" rx="4" ${fl} />`;
-        return g;
-      }
-      if (id === "r2-c" || id === "r3-ppal" || id === "r4-ppal") {
-        // Estudio patio 4,7 × 6,0 m o Suite Principal: cama amplia + baño/closet lateral + mesa
-        g += `<rect x="${x+14}" y="${y+14}" width="${w*0.48}" height="${h*0.42}" rx="5" ${fl} />`;
-        g += `<rect x="${x+w*0.68}" y="${y+10}" width="${w*0.26}" height="${h*0.48}" ${st} />`;
-        g += `<rect x="${x+16}" y="${y+h-34}" width="${w*0.52}" height="20" rx="3" ${fl} />`;
-        return g;
-      }
-      if (id === "r4-alc2" || id === "r2-b-alc2" || id === "r3-b-alc2") {
-        // Suite 1 alcoba o Apto 401: alcoba izq + sala/cocina derecha
-        g += `<line x1="${x+w*0.46}" y1="${y+6}" x2="${x+w*0.46}" y2="${y+h-6}" stroke="#18201c" stroke-opacity="0.32" stroke-dasharray="4 3" />`;
-        g += `<rect x="${x+14}" y="${y+18}" width="${w*0.34}" height="${h*0.54}" rx="5" ${fl} />`;
-        g += `<rect x="${x+w*0.52}" y="${y+14}" width="${w*0.40}" height="18" ${fl} />`;
-        g += `<rect x="${x+w*0.54}" y="${y+h*0.54}" width="${w*0.36}" height="${h*0.30}" rx="4" ${st} />`;
-        return g;
-      }
-      if (id === "r4-a2") {
-        // Apto 402 (2 Hab doble fachada 4,7 × 11,0 m): alcoba patio + sala/cocina centro + alcoba calle
-        g += `<rect x="${x+16}" y="${y+14}" width="${w-32}" height="${h*0.22}" rx="5" ${fl} />`;
-        g += `<rect x="${x+12}" y="${y+h*0.38}" width="${w-24}" height="${h*0.22}" rx="4" ${st} />`;
-        g += `<rect x="${x+16}" y="${y+h*0.70}" width="${w-32}" height="${h*0.22}" rx="5" ${fl} />`;
-        return g;
-      }
-      if (id === "r4-lav" || id === "r5-ropas") {
-        for (let i = 0; i < 3; i++) g += `<rect x="${x+8 + i*((w-24)/3)}" y="${y+10}" width="${Math.max(14, (w-32)/3)}" height="${Math.min(26, h*0.45)}" rx="3" ${fl} />`;
-        return g;
-      }
-      if (id === "r3-sala" || id === "r4-sala" || id === "r2-a-sala" || id === "r2-b-sala" || id === "r3-a-sala" || id === "r3-b-sala") {
-        // Gran Sala-Comedor + Cocina con Isla (8,0 × 5,0 m)
-        g += `<rect x="${x+16}" y="${y+14}" width="${w*0.34}" height="16" ${fl} />`;
-        g += `<rect x="${x+24}" y="${y+48}" width="${w*0.28}" height="22" rx="3" ${fl} />`;
-        g += `<rect x="${x+w*0.52}" y="${y+20}" width="${w*0.38}" height="34" rx="5" ${st} />`;
-        g += `<rect x="${x+w*0.46}" y="${y+h-62}" width="${w*0.44}" height="44" rx="6" ${fl} />`;
-        return g;
-      }
-      if (id === "r4-terr") {
-        // Terraza 7,30 × 2,40 m: jardinera + baranda de vidrio a la calle, sala exterior bajo pérgola y BBQ
-        const jh = Math.min(20, h * 0.2);
-        g += `<rect x="${x+4}" y="${y+h-jh-6}" width="${w-8}" height="${jh}" fill="#1f5a43" fill-opacity="0.18" stroke="#1f5a43" stroke-dasharray="3 2" />`;
-        g += `<line x1="${x+3}" y1="${y+h-3}" x2="${x+w-3}" y2="${y+h-3}" stroke="#9a3f25" stroke-width="3" />`;
-        const ih = Math.max(8, h - jh - 30);
-        g += `<rect x="${x+14}" y="${y+12}" width="${w*0.42}" height="${ih}" rx="5" ${st} />`;
-        g += `<rect x="${x+w*0.55}" y="${y+12}" width="${w*0.22}" height="${ih}" rx="${ih/2}" ${st} />`;
-        g += `<rect x="${x+w-30}" y="${y+12}" width="22" height="${Math.min(22, ih)}" ${fl} />`;
-        return g;
-      }
-      if (id === "r3-alc2" || id === "r3-alc3" || id === "r4-alc3" || id === "r2-a-alc1" || id === "r2-a-alc2" || id === "r2-b-alc1" || id === "r3-a-alc1" || id === "r3-a-alc2" || id === "r3-b-alc1") {
-        g += `<rect x="${x+14}" y="${y+16}" width="${w-28}" height="${h*0.46}" rx="4" ${fl} />`;
-        g += `<rect x="${x+12}" y="${y+h-36}" width="${w-24}" height="20" rx="2" ${st} />`;
-        return g;
-      }
-      return g;
-    }
-
-    // Crisp Monochrome Enlarged 1:25 Architectural Detail CAD Blueprint for EVERY SINGLE ROOM & BATHROOM
-    function drawRoomDetailCAD(svgId, titleId, dimsId, z) {
-      const svg = document.getElementById(svgId);
-      if (!svg) return;
-      document.getElementById(titleId).textContent = "Detalle del plano";
-      document.getElementById(dimsId).textContent = "";
-
-      const maxW = 310, maxH = 160;
-      const scale = Math.min(maxW / z.w, maxH / z.h);
-      const rw = z.w * scale, rh = z.h * scale;
-      const rx = (420 - rw) / 2 + 12, ry = (212 - rh) / 2 + 8;
-      const sym = drawRoomFurniture(z.id, rx, ry, rw, rh, z.w, z.h);
-
-      svg.innerHTML = `
-        <rect x="0" y="0" width="420" height="212" fill="#ffffff" />
-        <!-- Dimension top (width in meters) -->
-        <line x1="${rx}" y1="${ry - 14}" x2="${rx + rw}" y2="${ry - 14}" stroke="#9a3f25" stroke-width="1" />
-        <line x1="${rx}" y1="${ry - 18}" x2="${rx}" y2="${ry - 10}" stroke="#9a3f25" stroke-width="1" />
-        <line x1="${rx + rw}" y1="${ry - 18}" x2="${rx + rw}" y2="${ry - 10}" stroke="#9a3f25" stroke-width="1" />
-        <text x="${rx + rw/2}" y="${ry - 18}" text-anchor="middle" font-size="10.5" font-weight="700" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#9a3f25">${z.w.toFixed(2).replace('.',',')} m</text>
-        <!-- Dimension left (depth in meters) -->
-        <line x1="${rx - 14}" y1="${ry}" x2="${rx - 14}" y2="${ry + rh}" stroke="#9a3f25" stroke-width="1" />
-        <line x1="${rx - 18}" y1="${ry}" x2="${rx - 10}" y2="${ry}" stroke="#9a3f25" stroke-width="1" />
-        <line x1="${rx - 18}" y1="${ry + rh}" x2="${rx - 10}" y2="${ry + rh}" stroke="#9a3f25" stroke-width="1" />
-        <text x="${rx - 22}" y="${ry + rh/2}" text-anchor="middle" font-size="10.5" font-weight="700" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#9a3f25" transform="rotate(-90 ${rx-22} ${ry+rh/2})">${z.h.toFixed(2).replace('.',',')} m</text>
-        <!-- Structural wall poché & room footprint -->
-        <rect x="${rx - 4}" y="${ry - 4}" width="${rw + 8}" height="${rh + 8}" fill="#18201c" />
-        <rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" fill="#ffffff" />
-        ${sym}
-        <!-- Clean architectural door swing cue -->
-        <path d="M${rx + 8} ${ry + rh} A22 22 0 0 1 ${rx + 30} ${ry + rh - 22}" stroke="#9a3f25" stroke-width="1.2" fill="none" stroke-dasharray="3 2" />
-        <line x1="${rx + 8}" y1="${ry + rh}" x2="${rx + 8}" y2="${ry + rh - 22}" stroke="#9a3f25" stroke-width="1.6" />
-      `;
+    // El espacio elegido, ampliado, con sus puertas y ventanas donde van
+    function drawRoomDetail(svgId, key, lvl, z) {
+      const svg = document.getElementById(svgId), P = planoDe(key), S = Math.min(80 / z.w, 38 / z.h), w = z.w * S, h = z.h * S, x = (104 - w) / 2 + 3, y = (54 - h) / 2 + 3, m = 0.3 * S, id = "clip-" + svgId;
+      svg.setAttribute("viewBox", "0 0 104 56"); svg.setAttribute("font-family", "Archivo, Helvetica, Arial, sans-serif");
+      svg.innerHTML = `<clipPath id="${id}"><rect x="${x - m}" y="${y - m}" width="${w + 2 * m}" height="${h + 2 * m}" /></clipPath><g clip-path="url(#${id})">${P.plan(lvl, x - z.x * S, y - z.y * S, S, { noDims: 1, noLabels: 1 })}</g>`
+        + P.dimH(x, S, y - m - 2.6, [0, z.w], y - m - 0.6, 2.8) + P.dimV(y, S, x - m - 2.6, [0, z.h], x - m - 0.6, 2.8);
     }
 
     const FLOOR_3D_MAP = {
@@ -1653,17 +873,10 @@
       document.getElementById("edif-lvl-title").textContent = d.title;
       document.getElementById("edif-lvl-sub").textContent = d.sub;
 
-      drawMonochromeCAD("edif-svg", {
-        ox: 60, oy: 66, px: 45, wM: proj.wM, hM: proj.hM,
-        topLabel: proj.topLabel,
-        botLabel: proj.botLabel,
-        botSub: d.botSub,
-        wallLines: d.walls,
-        doors: d.doors
-      }, d.zones, curEdifRoom, id => updateEdifPlan(lvl, id));
+      drawPlan("edif-svg", "edif", lvl, curEdifRoom, id => updateEdifPlan(lvl, id));
 
       const z = d.zones.find(x => x.id === curEdifRoom);
-      drawRoomDetailCAD("edif-detail-svg", "edif-det-title", "edif-det-dims", z);
+      drawRoomDetail("edif-detail-svg", "edif", lvl, z);
       renderFloor3D("edif-floor-3d", "edif-" + lvl, z);
       renderRoomMedia("edif-room-media", z, "edif-" + lvl);
       renderSpecSheet("edif-spec-sheet", z);
@@ -1687,19 +900,10 @@
       document.getElementById("fund-lvl-title").textContent = d.title;
       document.getElementById("fund-lvl-sub").textContent = d.sub;
 
-      const hM = d.hM;
-      const px = 21.5;
-      drawMonochromeCAD("fund-svg", {
-        ox: 148, oy: 66, px, wM: proj.wM, hM,
-        topLabel: d.topLabel,
-        botLabel: d.botLabel,
-        botSub: d.botSub,
-        wallLines: d.walls,
-        doors: d.doors
-      }, d.zones, curFundRoom, id => updateFundPlan(lvl, id));
+      drawPlan("fund-svg", "fund", lvl, curFundRoom, id => updateFundPlan(lvl, id));
 
       const z = d.zones.find(x => x.id === curFundRoom);
-      drawRoomDetailCAD("fund-detail-svg", "fund-det-title", "fund-det-dims", z);
+      drawRoomDetail("fund-detail-svg", "fund", lvl, z);
       renderFloor3D("fund-floor-3d", "fund-" + lvl, z);
       renderRoomMedia("fund-room-media", z, "fund-" + lvl);
       renderSpecSheet("fund-spec-sheet", z);
@@ -1718,19 +922,12 @@
       const proj = window.BIM_DATA.bar;
       const d = proj.levels[1];
       curBarRoom = (roomId && d.zones.some(z => z.id === roomId)) ? roomId : d.zones[0].id;
-      drawMonochromeCAD("bar-svg", {
-        ox: 120, oy: 66, px: 36, wM: proj.wM, hM: proj.hM,
-        topLabel: d.topLabel,
-        botLabel: d.botLabel,
-        botSub: d.botSub,
-        wallLines: d.walls,
-        doors: d.doors
-      }, d.zones, curBarRoom, id => updateBarPlan(id));
+      drawPlan("bar-svg", "bar", 1, curBarRoom, id => updateBarPlan(id));
 
       document.getElementById("bar-lvl-title").textContent = d.title;
       document.getElementById("bar-lvl-sub").textContent = d.sub;
       const z = d.zones.find(x => x.id === curBarRoom);
-      drawRoomDetailCAD("bar-detail-svg", "bar-det-title", "bar-det-dims", z);
+      drawRoomDetail("bar-detail-svg", "bar", 1, z);
       renderFloor3D("bar-floor-3d", "bar-1", z);
       renderRoomMedia("bar-room-media", z, "bar-1");
       renderSpecSheet("bar-spec-sheet", z);
@@ -1752,21 +949,10 @@
       document.getElementById("res-lvl-title").textContent = d.title;
       document.getElementById("res-lvl-sub").textContent = d.sub;
 
-      const hM = d.hM || proj.hM;
-      const px = hM > 20 ? 24 : 40;
-      const ox = Math.round((660 - proj.wM * px) / 2);
-      document.getElementById("res-svg").setAttribute("viewBox", `0 0 660 ${Math.round(66 + hM * px + 90)}`);
-      drawMonochromeCAD("res-svg", {
-        ox, oy: 66, px, wM: proj.wM, hM,
-        topLabel: d.topLabel || proj.topLabel,
-        botLabel: proj.botLabel,
-        botSub: d.botSub,
-        wallLines: d.walls,
-        doors: d.doors
-      }, d.zones, curResRoom, id => updateResPlan(lvl, id));
+      drawPlan("res-svg", "res", lvl, curResRoom, id => updateResPlan(lvl, id));
 
       const z = d.zones.find(x => x.id === curResRoom);
-      drawRoomDetailCAD("res-detail-svg", "res-det-title", "res-det-dims", z);
+      drawRoomDetail("res-detail-svg", "res", lvl, z);
       renderRoomMedia("res-room-media", z, "res-" + lvl);
       renderSpecSheet("res-spec-sheet", z);
 

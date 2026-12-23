@@ -1,0 +1,32 @@
+@page { size: 420mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+html { font-family: Archivo, "Helvetica Neue", Helvetica, Arial, sans-serif; color: #18201c; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: #d9ddd9; }
+.sheet { position: relative; width: 420mm; height: 297mm; background: #fff; overflow: hidden; break-after: page; margin: 0 auto 6mm; }
+.sheet:last-child { break-after: auto; }
+@media print { body { background: #fff; } .sheet { margin: 0; } }
+.sheet > svg.draw { position: absolute; inset: 0; width: 420mm; height: 297mm; }
+.frame { position: absolute; inset: 8mm; border: 0.5mm solid #18201c; }
+.strip { position: absolute; right: 8mm; top: 8mm; bottom: 8mm; width: 74mm; border-left: 0.35mm solid #18201c; background: #fff; display: flex; flex-direction: column; font-size: 2.9mm; line-height: 1.35; }
+.strip > div { border-bottom: 0.2mm solid #18201c; padding: 2.6mm 3.4mm; }
+.strip .grow { flex: 1; overflow: hidden; }
+.strip h1 { font-size: 5.6mm; line-height: 1.1; margin: 0 0 1mm; }
+.strip h2 { font-size: 4mm; line-height: 1.15; margin: 0; }
+.strip h3 { font-size: 2.9mm; margin: 0 0 1mm; }
+.strip p { margin: 0 0 1mm; }
+.strip .lab { color: #5a655f; font-size: 2.4mm; display: block; }
+.strip .sign { height: 17mm; }
+.strip .num { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 0; }
+.strip .num b { font-size: 11mm; line-height: 0.95; }
+.strip table { width: 100%; }
+.dense { font-size: 2.5mm; } .dense td { padding: 0.45mm 1.2mm; }
+table { border-collapse: collapse; font-size: 2.75mm; line-height: 1.28; }
+td, th { border-bottom: 0.15mm solid #b9c2bc; padding: 0.85mm 1.2mm; text-align: left; vertical-align: top; }
+th { border-bottom: 0.3mm solid #18201c; font-weight: 700; }
+.n { text-align: right; white-space: nowrap; }
+tr.sum td { font-weight: 700; border-top: 0.3mm solid #18201c; }
+.panel { position: absolute; }
+.panel h3 { font-size: 3.9mm; margin: 0 0 1.4mm; }
+.panel p { font-size: 2.9mm; line-height: 1.4; margin: 0 0 1.6mm; }
+.panel ul, .panel ol { font-size: 2.9mm; line-height: 1.4; margin: 0 0 2mm; padding-left: 4.4mm; }
+.ok { color: #1f5a43; font-weight: 700; } .fix { color: #9a3f25; font-weight: 700; } .ask { color: #7a5a10; font-weight: 700; }

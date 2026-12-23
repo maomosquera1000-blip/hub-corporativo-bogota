@@ -3,13 +3,13 @@ window.BIM_DATA = {
   "edif": {
     "wM": 12,
     "hM": 11,
-    "topLabel": "Patio de atrás, 3,5 m",
+    "topLabel": "Patio de atrás, 5 m",
     "botLabel": "Calle",
     "levels": {
       "1": {
         "title": "Piso 1",
         "sub": "La Guarida Café, entrada a las oficinas y garaje.",
-        "botSub": "Café 3,90 m, entrada 2,20 m, garaje 5,90 m",
+        "botSub": "Café 3,70 m, entrada 2,20 m, garaje 6,10 m",
         "walls": [
           [
             1.75,
@@ -32,23 +32,23 @@ window.BIM_DATA = {
           [
             0,
             6,
-            3.9,
+            3.7,
             6
           ],
           [
-            3.9,
+            3.7,
             6,
-            3.9,
+            3.7,
             11
           ],
           [
-            6.1,
+            5.9,
             6,
-            6.1,
+            5.9,
             11
           ],
           [
-            6.1,
+            5.9,
             6,
             7.3,
             6
@@ -79,12 +79,7 @@ window.BIM_DATA = {
             "h"
           ],
           [
-            5,
-            11,
-            "h"
-          ],
-          [
-            9.05,
+            4.8,
             11,
             "h"
           ],
@@ -94,9 +89,9 @@ window.BIM_DATA = {
             "h"
           ],
           [
-            3.45,
-            6,
-            "h"
+            3,
+            5.3,
+            "v"
           ],
           [
             0.875,
@@ -149,13 +144,13 @@ window.BIM_DATA = {
             "id": "e1-cafe",
             "x": 0,
             "y": 6,
-            "w": 3.9,
+            "w": 3.7,
             "h": 5,
             "kind": "cafeto",
             "name": "La Guarida Café",
             "short": "La Guarida Café",
-            "area": "19,5 m²",
-            "dims": "3,90 × 5,00 m",
+            "area": "18,5 m²",
+            "dims": "3,70 × 5,00 m",
             "yes": "Barra de 3,20 m en concreto y madera, máquina de espresso, vitrina de pastelería, horno eléctrico, banca verde y cuatro mesitas. Tiene puerta propia a la calle y su baño queda por la trastienda.",
             "no": "Cocina de gas, freidora ni campana, para que no suba el olor a los consultorios.",
             "ops": "Quienes trabajan en el edificio entran por una puerta interna con llavero y tienen 10% de descuento. La evacuación del edificio no pasa por aquí."
@@ -210,7 +205,7 @@ window.BIM_DATA = {
           },
           {
             "id": "e1-rec",
-            "x": 3.9,
+            "x": 3.7,
             "y": 6,
             "w": 2.2,
             "h": 5,
@@ -256,16 +251,16 @@ window.BIM_DATA = {
           },
           {
             "id": "e1-garaje",
-            "x": 6.1,
+            "x": 5.9,
             "y": 6,
-            "w": 5.9,
+            "w": 6.1,
             "h": 5,
             "kind": "garage_2bay",
             "name": "Garaje para dos carros",
             "short": "Garaje",
-            "area": "29,5 m²",
-            "dims": "5,90 × 5,00 m",
-            "yes": "Dos cupos lado a lado. El de la izquierda es accesible y mide 3,50 × 5,00 m, con una franja libre de 1,20 m. El de la derecha mide 2,40 × 5,00 m y le cabe una camioneta. Portón negro perforado y techo a 3,20 m.",
+            "area": "30,5 m²",
+            "dims": "6,10 × 5,00 m",
+            "yes": "Dos cupos lado a lado. El de la izquierda es accesible y mide 3,70 × 5,00 m, con una franja libre de 1,20 m. El de la derecha mide 2,40 × 5,00 m y le cabe una camioneta. Portón negro perforado y techo a 2,90 m.",
             "no": "Elevadores de carros. Ningún carro queda tapado por otro.",
             "ops": "De aquí se llega al ascensor sin salir a la calle."
           },
@@ -311,7 +306,7 @@ window.BIM_DATA = {
             "tone": "core",
             "name": "Puesto de dos motos",
             "short": "Motos",
-            "yes": "Dos cupos de 0,80 × 2,00 m. Cada moto entra y sale derecho por la franja del garaje, sin mover la otra ni ningún carro.",
+            "yes": "Dos cupos de 1,00 × 2,50 m. Cada moto entra y sale derecho por la franja del garaje, sin mover la otra ni ningún carro.",
             "no": "Motos prendidas adentro: entran empujadas.",
             "ops": "Aquí queda también el cargador para carro eléctrico.",
             "area": "6,6 m²",
@@ -1022,7 +1017,7 @@ window.BIM_DATA = {
             "short": "Nuestra oficina",
             "area": "13,2 m²",
             "dims": "3,00 × 4,40 m",
-            "yes": "Esquinera con ventanal, puerta con huella, escritorio de nogal, dos puestos de trabajo y archivo con caja fuerte.",
+            "yes": "Ventanal a la calle de lado a lado, puerta con huella, escritorio de nogal, dos puestos de trabajo y archivo con caja fuerte.",
             "no": "Entrada de inquilinos ni visitantes sin autorización.",
             "ops": "Desde aquí se manejan el café, los consultorios, la fundación y los bares."
           },
@@ -2591,7 +2586,7 @@ window.BIM_DATA = {
   "res": {
     "wM": 12,
     "hM": 13,
-    "topLabel": "Patio de atrás, 3,9 m",
+    "topLabel": "Patio de atrás, 5 m",
     "botLabel": "Calle, con antejardín de 3,5 m",
     "levels": {
       "1": {
@@ -2923,7 +2918,7 @@ window.BIM_DATA = {
             "short": "Motos y bicis",
             "area": "17,2 m²",
             "dims": "6,60 × 2,60 m",
-            "yes": "8 bicicletas colgadas en el muro del patio y 2 cupos de moto de 1,0 × 2,0 m al fondo, con pasillo de 1,40 m por delante para maniobrar. Sirve sobre todo a los apartaestudios, que no tienen carro.",
+            "yes": "8 bicicletas colgadas en el muro del patio y 2 cupos de moto de 1,00 × 2,50 m al fondo, con pasillo de 1,40 m por delante para maniobrar. Sirve sobre todo a los apartaestudios, que no tienen carro.",
             "no": "Gasolina guardada ni carga de baterías sin tomacorriente protegido.",
             "ops": "Ventila al patio."
           }

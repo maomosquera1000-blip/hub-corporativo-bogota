@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex" />
+<title>Ficha del proyecto</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap" />
+<style>
+@page { size: 297mm 210mm; margin: 0; }
+* { box-sizing: border-box; }
+html { font-family: Archivo, Helvetica, Arial, sans-serif; color: #18201c; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; }
+.pg { position: relative; width: 297mm; height: 210mm; overflow: hidden; break-after: page; background: #fff; }
+.pg:last-child { break-after: auto; }
+.pad { padding: 14mm 16mm; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cover { height: 164mm; }
+.under { display: grid; grid-template-columns: 1.1fr 1.2fr; gap: 10mm; padding: 7mm 16mm 0; }
+h1 { font-size: 9mm; line-height: 1; letter-spacing: -0.03em; margin: 0; }
+h2 { font-size: 8.6mm; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 7mm; }
+h3 { font-size: 4.6mm; margin: 0 0 2mm; }
+p, li, td, dd { font-size: 3.9mm; line-height: 1.4; }
+.line { font-size: 4.3mm; line-height: 1.35; margin: 2.5mm 0 0; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; margin: 0; }
+.facts dt { color: #5a655f; font-size: 3.2mm; margin-bottom: 0.4mm; } .facts dd { margin: 0; font-weight: 600; font-size: 3.8mm; line-height: 1.25; }
+.photos { display: grid; gap: 5mm 5mm; height: 163mm; }
+.photos figure { margin: 0; display: flex; flex-direction: column; min-height: 0; } .photos figure div { flex: 1; min-height: 0; } figcaption { font-size: 3.6mm; padding-top: 1.4mm; color: #37423c; }
+.five { grid-template-columns: 1.5fr 1fr 1fr; grid-template-rows: 1fr 1fr; } .five figure:first-child { grid-row: 1 / 3; }
+.four { grid-template-columns: 1.5fr 1fr; grid-template-rows: 1fr 1fr 1fr; } .four figure:first-child { grid-row: 1 / 4; }
+.plans { display: grid; gap: 7mm 9mm; } .plans svg { display: block; width: 100%; } .plans b { font-size: 4mm; display: block; margin-top: 2mm; } .plans p { margin: 0.5mm 0 0; font-size: 3.4mm; line-height: 1.3; color: #37423c; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm 14mm; }
+table { border-collapse: collapse; width: 100%; } td, th { border-bottom: 0.2mm solid #c3ccc6; padding: 1.5mm 0; vertical-align: top; text-align: left; font-size: 3.8mm; } td + td, th + th { text-align: right; white-space: nowrap; padding-left: 4mm; } .soft td + td { white-space: normal; } tr.sum td { font-weight: 700; border-top: 0.35mm solid #18201c; }
+ul { margin: 0; padding-left: 4.6mm; } li { margin-bottom: 1.2mm; }
+.foot { position: absolute; left: 16mm; right: 16mm; bottom: 9mm; font-size: 3.1mm; line-height: 1.35; color: #5a655f; }
+</style>
+</head>
+<body>
+<script src="../assets/plans_data.js"></script>
+<script src="../assets/aberturas.js"></script>
+<script src="../assets/muebles.js"></script>
+<script src="proyectos.js"></script>
+<script src="fichas.js"></script>
+<script src="../assets/plano.js"></script>
+<script>
+(function () {
+  const key = new URLSearchParams(location.search).get("p") || "edif", F = window.FICHAS[key], P = Plano(key), a = f => "../assets/" + f;
+  document.title = "Ficha: " + F.name;
+  const one = P.lvls.length === 1, S = 10, dims = { noDims: 1, noLabels: !one };
+  const svg = l => { const m = l === 1 && !one && (key === "edif" || key === "res") ? 1 : 1; return `<svg viewBox="-1 -1 ${P.W * S + 2} ${P.H * S + 9}" font-family="Archivo, Helvetica, Arial, sans-serif">${P.plan(l, 0, 0, S, dims).replace(one ? /$^/ : /<text[^]*?<[/]text>/g, "")}</svg>`; };
+  const cols = one ? "" : P.lvls.length === 5 ? "grid-template-columns:repeat(3,1fr);padding:0 14mm" : "grid-template-columns:repeat(4,1fr)";
+  const front = `<div><svg style="width:auto;height:${P.lvls.length === 5 ? 73 : 60}mm" viewBox="-1 0 ${P.W * S + 2} ${P.X.over * S + 4}">${P.elev("front", 0, P.X.over * S + 1, S, { bare: 1 })}</svg><b>Fachada</b></div>`;
+  const table = (t, soft) => `<div${soft ? ' class="soft"' : ""}><h3>${t[0]}</h3><table>${t[2] ? `<tr><th></th>${t[2].map(x => `<th>${x}</th>`).join("")}</tr>` : ""}${t[1].map(r => `<tr${r[2] ? ' class="sum"' : ""}><td>${r[0]}</td><td>${r[1]}</td>${r[3] ? `<td>${r[3]}</td>` : ""}</tr>`).join("")}</table></div>`;
+  const rooms = `<table>${P.I.areas.map(r => `<tr${r[2] ? ' class="sum"' : ""}><td>${r[0]}</td><td>${r[1]}${/ndice/.test(r[0]) ? "" : " m²"}</td></tr>`).join("")}</table>`;
+  document.body.insertAdjacentHTML("beforeend", `
+  <section class="pg"><div class="cover"><img src="${a(F.photo)}" style="object-position:${F.pos}" /></div><div class="under"><div><h1>${F.name}</h1><p class="line">${F.line}</p></div><dl class="facts">${F.facts.map(f => `<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join("")}</dl></div></section>
+  <section class="pg pad"><h2>Cómo se vería</h2><div class="photos ${F.photos.length === 5 ? "five" : "four"}">${F.photos.map(f => `<figure><div><img src="${a(f[0])}" /></div><figcaption>${f[1]}</figcaption></figure>`).join("")}</div></section>
+  <section class="pg pad"><h2>${one ? "El plano" : "Piso por piso"}</h2>${one ? `<div style="display:grid;grid-template-columns:${key === "bar" ? 112 : 120}mm 1fr;gap:14mm">${svg(1)}<div><p style="margin:0 0 5mm">${F.floors[0]}</p>${rooms}</div></div>`
+    : `<div class="plans" style="${cols}">${P.lvls.map((l, i) => `<div>${svg(l)}<b>Piso ${l}</b><p>${F.floors[i]}</p></div>`).join("")}${P.lvls.length === 5 ? front : ""}</div>${P.lvls.length === 4 ? `<div style="display:grid;grid-template-columns:76mm 1fr;gap:16mm;margin-top:8mm"><div class="plans">${front}</div><div><h3>Áreas</h3><div style="columns:2;column-gap:12mm">${rooms}</div></div></div>` : ""}`}</section>
+  <section class="pg pad"><h2>Los números</h2><div class="two">${F.tables.map((t, i) => table(t, key === "fund" && i)).join("")}${F.tables.length === 1 ? `<div><h3>Por qué funciona</h3><ul>${F.why.map(x => `<li>${x}</li>`).join("")}</ul><h3 style="margin-top:7mm">Qué falta</h3><ul>${F.pending.map(x => `<li>${x}</li>`).join("")}</ul></div>` : `<div><h3>Por qué funciona</h3><ul>${F.why.map(x => `<li>${x}</li>`).join("")}</ul></div><div><h3>Qué falta</h3><ul>${F.pending.map(x => `<li>${x}</li>`).join("")}</ul></div>`}</div>
+  <p class="foot">Anteproyecto de diciembre de 2026. Las cifras son estimadas y se deben confirmar con cotizaciones; no son una oferta ni una promesa de rentabilidad. Las imágenes se hicieron con inteligencia artificial a partir de los planos: muestran la idea, no obras terminadas.</p></section>`);
+})();
+</script>
+</body>
+</html>
