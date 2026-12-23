@@ -73,12 +73,12 @@ window.PROYECTOS = {
       ["Salidas", "Según el número de personas", "Entrada y dos salidas a la calle", "Confirmar"],
       ["Baño accesible", "Al menos uno", "Uno, de 1,80 × 2,50 m", "Cumple"],
       ["Entrada", "Sin escalones", "A nivel del andén, 1,80 m", "Cumple"],
-      ["Puertas de salida", "Abrir hacia afuera sin ocupar el andén", "Abren hacia adentro", "Ajustar"],
+      ["Puertas de salida", "Abrir hacia afuera sin ocupar el andén", "Abren hacia afuera, sobre el andén", "Ajustar"],
       ["Ruido", "Límite de la zona y de la hora", "Vestíbulo doble y techo acústico", "Confirmar"]
     ],
     roof: [], heights: ["Libre: 3,60 m.", "Cielo acústico colgado bajo la placa.", "Puertas: 2,10 m.", "Los pisos de arriba no se tocan."],
-    materials: ["Ladrillo recuperado.", "Ventanas negras con vidrio de seguridad doble, para el ruido.", "Aviso iluminado sobre la entrada.", "Dos puertas de salida que abren desde adentro."],
-    todo: ["Escoger el local y medirlo.", "Meter las puertas de salida hacia adentro del paramento para que abran hacia afuera sin ocupar el andén.", "Pedir el concepto de uso del suelo antes de firmar.", "Pedir los planos aprobados del edificio.", "Autorización de la copropiedad, si la hay.", "Estudio de ruido y diseño del extractor.", "Calcular cuántas personas caben sentadas y de pie."],
+    materials: ["Ladrillo recuperado.", "Ventanas negras con vidrio de seguridad doble, para el ruido.", "Aviso iluminado sobre la entrada.", "Dos puertas de salida que abren con solo empujarlas."],
+    todo: ["Escoger el local y medirlo.", "Meter la entrada y las dos salidas unos 90 cm para que abran hacia afuera sin ocupar el andén.", "Pedir el concepto de uso del suelo antes de firmar.", "Pedir los planos aprobados del edificio.", "Autorización de la copropiedad, si la hay.", "Estudio de ruido y diseño del extractor.", "Calcular cuántas personas caben sentadas y de pie."],
     labels: {}
   },
   res: {

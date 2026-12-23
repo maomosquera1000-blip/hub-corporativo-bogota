@@ -4,7 +4,7 @@
   const { D, X, I, W, H, lvls, n1, n2, text, bar, plan, elev, section, roof, site } = Plano(key);
 
   /* ---------- cuadros ---------- */
-  const doorName = { d: "Abatible", 2: "Doble hoja", e: "Ascensor", r: "Reja", o: "Vano libre" };
+  const doorName = { d: "Abatible", c: "Corrediza", 2: "Doble hoja", e: "Ascensor", r: "Reja", o: "Vano libre" };
   function openingsTable() {
     const dc = {}, wc = {}; lvls.forEach(l => { D.levels[l].doors.forEach(d => { const [t, w] = window.planDoor(key, l, d); if (t === "x") return; const street = d[1] >= H - 0.01 || d[1] <= 0.01, core = /:4\.25,4\.6|:1\.25,4\.6/.test(":" + d[0] + "," + d[1]) && (key === "edif" || key === "res"); const m = t === "e" ? "Acero" : t === "r" ? "Metálica" : t === "o" ? "Sin hoja" : core ? "Metálica, resistente al fuego" : street ? (t === "2" ? "Vidrio templado" : "Metálica") : "Madera"; const k = [doorName[t], w, m].join("|"); dc[k] = (dc[k] || 0) + 1; }); [["front", "Calle"], ["rear", "Patio"], ["inner", "Terraza"]].forEach(([s, nm]) => ((X[s] || {})[l] || []).forEach(a => { if (a[4] === "p" || a[4] === "r") return; const nmk = { v: "Ventana", vp: "Vidrio de piso a techo", g: "Portón", c: "Celosía con vidrio", a: "Ventana alta" }[a[4]]; const k = [nmk, n2(a[1] - a[0]), n2(a[3] - a[2]), n2(a[2]), nm].join("|"); wc[k] = (wc[k] || 0) + 1; })); });
     const d = Object.entries(dc).sort((a, b) => b[1] - a[1]).map(([k, c], i) => { const p = k.split("|"); return `<tr><td>P${i + 1}</td><td>${p[0]}</td><td class="n">${p[0] === "Vano libre" ? n2(+p[1]) : n2(+p[1]) + " × 2,10"}</td><td>${p[2]}</td><td class="n">${c}</td></tr>`; }).join("");

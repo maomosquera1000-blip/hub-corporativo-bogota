@@ -53,6 +53,7 @@ function Plano(key) {
     let dir = !za ? 1 : !zb ? -1 : soft(za) && !soft(zb) ? 1 : soft(zb) && !soft(za) ? -1 : za.w * za.h <= zb.w * zb.h ? -1 : 1;
     if (force) dir = force;
     const zt = (dir < 0 ? za : zb) || za || zb, lo = h ? d[0] - zt.x : d[1] - zt.y, hi = h ? zt.x + zt.w - d[0] : zt.y + zt.h - d[1];
+    if (t === "c") { const off = dir * 0.13 * S, sg = lo <= hi ? 1 : -1, a0 = -r / 2 + sg * r * 0.45, b0 = r / 2 + sg * r * 0.45; return g + (h ? line(x + a0, y + off, x + b0, y + off, 0.5, RED) : line(x + off, y + a0, x + off, y + b0, 0.5, RED)); }
     const leaf = (hinge, sgn, len) => h
       ? line(x + hinge, y, x + hinge, y + dir * len, 0.35, RED) + `<path d="M${x + hinge} ${y + dir * len} A${len} ${len} 0 0 ${(sgn * dir > 0) ? 0 : 1} ${x + hinge + sgn * len} ${y}" fill="none" stroke="${RED}" stroke-width="0.14"/>`
       : line(x, y + hinge, x + dir * len, y + hinge, 0.35, RED) + `<path d="M${x + dir * len} ${y + hinge} A${len} ${len} 0 0 ${(sgn * dir > 0) ? 1 : 0} ${x} ${y + hinge + sgn * len}" fill="none" stroke="${RED}" stroke-width="0.14"/>`;
@@ -76,7 +77,7 @@ function Plano(key) {
     tmp.innerHTML = drawRoomFurniture(z.id, z.x * 45, z.y * 45, z.w * 45, z.h * 45, z.w, z.h); document.body.appendChild(tmp);
     const B = [...tmp.querySelectorAll("rect,circle,ellipse,path,line,text,polygon")].map(e => { const b = e.getBBox(), big = b.width * b.height > z.w * z.h * 45 * 45 * 0.55; return { x: b.x / 45, y: b.y / 45, w: Math.max(b.width / 45, 0.04), h: Math.max(b.height / 45, 0.04), k: big ? 0 : e.tagName === "text" ? 6 : e.tagName === "circle" && b.width > 50 ? 0.3 : 1.5 }; });
     tmp.remove();
-    D.levels[l].doors.forEach(d => { const [t, w] = window.planDoor(key, l, d); if (t === "x" || t === "e") return; B.push(d[2] === "h" ? { x: d[0] - w / 2, y: d[1] - (t === "o" ? 0.2 : w), w, h: t === "o" ? 0.4 : 2 * w, k: 1.2 } : { x: d[0] - (t === "o" ? 0.2 : w), y: d[1] - w / 2, w: t === "o" ? 0.4 : 2 * w, h: w, k: 1.2 }); });
+    D.levels[l].doors.forEach(d => { const [t, w] = window.planDoor(key, l, d); if (t === "x" || t === "e") return; B.push(d[2] === "h" ? { x: d[0] - w / 2, y: d[1] - (/[oc]/.test(t) ? 0.2 : w), w, h: /[oc]/.test(t) ? 0.4 : 2 * w, k: 1.2 } : { x: d[0] - (/[oc]/.test(t) ? 0.2 : w), y: d[1] - w / 2, w: /[oc]/.test(t) ? 0.4 : 2 * w, h: w, k: 1.2 }); });
     let best = null; const m = 0.12, x0 = z.x + m + lw / 2, x1 = z.x + z.w - m - lw / 2, y0 = z.y + m + lh / 2, y1 = z.y + z.h - m - lh / 2;
     const xs = x1 > x0 ? Array.from({ length: Math.floor((x1 - x0) / 0.1) + 1 }, (_, i) => x0 + i * 0.1) : [z.x + z.w / 2], ys = y1 > y0 ? Array.from({ length: Math.floor((y1 - y0) / 0.1) + 1 }, (_, i) => y0 + i * 0.1) : [z.y + z.h / 2];
     xs.forEach(px => ys.forEach(py => { let c = 0.03 * Math.hypot(px - z.x - z.w / 2, py - z.y - z.h / 2); B.forEach(b => { if (!b.k) return; const ix = Math.min(px + lw / 2, b.x + b.w) - Math.max(px - lw / 2, b.x), iy = Math.min(py + lh / 2, b.y + b.h) - Math.max(py - lh / 2, b.y); if (ix > 0 && iy > 0) c += b.k * ix * iy; }); if (!best || c < best[2]) best = [px, py, c]; }));

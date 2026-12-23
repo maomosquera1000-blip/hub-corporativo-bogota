@@ -247,7 +247,7 @@ window.BIM_DATA = {
             "dims": "4,30 × 4,60 m",
             "yes": "Escalera cerrada de 2,50 × 4,60 m con tramos de 1,20 m y descanso al fondo. El ascensor mide 1,80 m y tiene los ductos detrás.",
             "no": "",
-            "ops": "Es la salida de emergencia de los pisos 2 a 5 y la puerta siempre abre hacia afuera. Falta confirmar con el diseñador de incendios si la norma pide presurizarla."
+            "ops": "Es la salida de emergencia de los pisos 2 a 5 y la puerta abre en el sentido de la salida. Falta confirmar con el diseñador de incendios si la norma pide presurizarla."
           },
           {
             "id": "e1-garaje",
@@ -443,7 +443,7 @@ window.BIM_DATA = {
             "short": "Recepción y espera",
             "area": "28,8 m²",
             "dims": "12,00 × 2,40 m",
-            "yes": "Mesón junto al ascensor, ocho sillas lavables y 1,50 m libres para silla de ruedas o camilla. Carro de paro y pantalla de turnos.",
+            "yes": "Mesón junto al ascensor, siete sillas lavables y 1,50 m libres para silla de ruedas o camilla. Carro de paro y pantalla de turnos.",
             "no": "Telas, tapetes ni vidrios transparentes hacia los consultorios.",
             "ops": "De aquí se entra a los cuatro consultorios, los dos baños y el cuarto de aseo."
           },
@@ -702,7 +702,7 @@ window.BIM_DATA = {
             "short": "Coworking",
             "area": "62,7 m²",
             "dims": "9,80 × 6,40 m",
-            "yes": "Cuatro mesas largas de seis puestos con tomas y red, 24 sillas ergonómicas, ventanal de 9,80 m, café, 16 casilleros e impresora.",
+            "yes": "Cuatro mesas largas de seis puestos con tomas y red, 24 sillas ergonómicas, dos ventanales a la calle (7 m en total), café, 16 casilleros e impresora.",
             "no": "Mesas con dueño. Al final del día no se deja nada encima.",
             "ops": "Atiende entre 45 y 55 personas que van y vienen. No conviene pasar de 24 puestos."
           },
@@ -1017,7 +1017,7 @@ window.BIM_DATA = {
             "short": "Nuestra oficina",
             "area": "13,2 m²",
             "dims": "3,00 × 4,40 m",
-            "yes": "Ventanal a la calle de lado a lado, puerta con huella, escritorio de nogal, dos puestos de trabajo y archivo con caja fuerte.",
+            "yes": "Ventana de piso a techo a la calle, puerta con huella, escritorio de nogal, dos puestos de trabajo y archivo con caja fuerte.",
             "no": "Entrada de inquilinos ni visitantes sin autorización.",
             "ops": "Desde aquí se manejan el café, los consultorios, la fundación y los bares."
           },
@@ -2186,7 +2186,7 @@ window.BIM_DATA = {
             "name": "Garaje para dos carros",
             "short": "Garaje",
             "tone": "core",
-            "yes": "Dos cupos lado a lado para carros de hasta 1,80 m de ancho. Quedan 0,90 m junto a la puerta del primer conductor y 0,70 m entre los dos carros. Portón de 5 m.",
+            "yes": "Dos cupos lado a lado para carros de hasta 1,80 m de ancho. Quedan 0,90 m junto a la puerta del primer conductor y 0,70 m entre los dos carros. Portón de 4,40 m.",
             "no": "Bahía de ambulancia: aquí no se atienden urgencias.",
             "ops": "Los residuos salen por aquí, sin cruzar la sala de espera.",
             "area": "30,3 m²",
@@ -2233,7 +2233,7 @@ window.BIM_DATA = {
             "name": "Recepción y sala de espera",
             "short": "Recepción y espera",
             "yes": "Puerta de vidrio a nivel del andén, bajo un alero. Un solo mesón de recepción para toda la sede, con una parte baja. Diez sillas, rincón para niños y aire acondicionado.",
-            "no": "Vitrina a la calle: el vidrio es esmerilado.",
+            "no": "Vitrina a la calle: el vidrio va esmerilado, detrás de una celosía de madera.",
             "ops": "En recepción se entrega el carné y se abre el torniquete que corresponde.",
             "area": "30,0 m²",
             "dims": "10,00 × 3,00 m"
@@ -2248,7 +2248,7 @@ window.BIM_DATA = {
             "name": "Motos y bicicletas de empleados",
             "short": "Motos",
             "tone": "core",
-            "yes": "Reja propia de 2,20 m a la calle. 2 motos al fondo (entran de frente y salen en reversa por el paso central) y 4 bicis en soportes contra los muros laterales. En Neiva casi todo el personal llega en moto: hay espacio para sumar 1 más.",
+            "yes": "Reja propia de 1,45 m a la calle. 2 motos al fondo (entran de frente y salen en reversa por el paso central) y 4 bicis en soportes contra los muros laterales. En Neiva casi todo el personal llega en moto: hay espacio para sumar 1 más.",
             "no": "",
             "ops": "No pasa por el garaje ni junto a los carros. Llave o control solo para empleados.",
             "area": "13,8 m²",
@@ -2499,7 +2499,7 @@ window.BIM_DATA = {
             "dims": "3,50 × 2,80 m",
             "yes": "Banca de 2,20 m contra el ventanal con dos mesas y dos sillas: seis puestos con vista a la calle. Quedan 1,30 m libres hacia la salida.",
             "no": "Mesas frente a la puerta de emergencia, que nunca se cierra con llave cuando hay gente.",
-            "ops": "El ventanal es fijo y aísla el ruido. La puerta de emergencia abre hacia afuera con solo empujarla."
+            "ops": "El ventanal es fijo y aísla el ruido. La puerta de emergencia abre hacia afuera con solo empujarla. Al ajustar el plano al local hay que meterla unos 90 cm para que no golpee el andén."
           },
           {
             "id": "b-acc",
@@ -2529,7 +2529,7 @@ window.BIM_DATA = {
             "dims": "3,50 × 2,80 m",
             "yes": "Banca de 2,20 m contra el ventanal con dos mesas y dos sillas: seis puestos para parejas o grupos pequeños. Quedan 1,30 m libres hacia la salida.",
             "no": "Parlantes hacia el vidrio ni mesas frente a la puerta de emergencia.",
-            "ops": "La puerta de emergencia abre hacia afuera con solo empujarla."
+            "ops": "La puerta de emergencia abre hacia afuera con solo empujarla. Al ajustar el plano al local hay que meterla unos 90 cm para que no golpee el andén."
           },
           {
             "id": "b-bh",
@@ -2761,7 +2761,7 @@ window.BIM_DATA = {
             "short": "Baño",
             "area": "4,2 m²",
             "dims": "1,75 × 2,40 m",
-            "yes": "Inodoro, lavamanos y barras de apoyo, giro de silla de 1,50 m, puerta corrediza o que abre hacia afuera. Sirve a clientes y empleados.",
+            "yes": "Inodoro, lavamanos y barras de apoyo, giro de silla de 1,50 m, puerta corrediza. Sirve a clientes y empleados.",
             "no": "",
             "ops": "No se comparte con el edificio. Ventilación mecánica al patio."
           },
@@ -2807,7 +2807,7 @@ window.BIM_DATA = {
             "short": "Recibidor",
             "area": "9,9 m²",
             "dims": "1,90 × 5,20 m",
-            "yes": "Segunda puerta con llavero o reconocimiento facial, banca, espejo y cámara.",
+            "yes": "Segunda puerta con llavero, banca, espejo y cámara.",
             "no": "Recepción ni portero: con seis viviendas no hace falta.",
             "ops": "Cámaras y puertas se vigilan a distancia las 24 horas, por unos $1,2M al mes."
           },
@@ -3112,7 +3112,7 @@ window.BIM_DATA = {
             "short": "Estudio 201",
             "area": "26,4 m²",
             "dims": "6,00 × 4,40 m",
-            "yes": "Cama doble y clóset de 2 m de un lado; sofá, mesa para 2 y escritorio del otro, con ventana de 6 m a la calle.",
+            "yes": "Cama doble y clóset de 2 m de un lado; sofá, mesa para 2 y escritorio del otro, con dos ventanas de piso a techo a la calle.",
             "no": "",
             "ops": ""
           },
@@ -3158,7 +3158,7 @@ window.BIM_DATA = {
             "short": "Estudio 202",
             "area": "26,4 m²",
             "dims": "6,00 × 4,40 m",
-            "yes": "Cama doble y clóset de 2 m de un lado; sofá, mesa para 2 y escritorio del otro, con ventana de 6 m a la calle.",
+            "yes": "Cama doble y clóset de 2 m de un lado; sofá, mesa para 2 y escritorio del otro, con dos ventanas de piso a techo a la calle.",
             "no": "",
             "ops": ""
           },
@@ -3204,7 +3204,7 @@ window.BIM_DATA = {
             "short": "Estudio 203",
             "area": "35,4 m²",
             "dims": "7,70 × 4,60 m",
-            "yes": "Cama doble, clóset, sofá, mesa para 2 y escritorio, con ventanal de 7,7 m al patio verde: el más silencioso del edificio.",
+            "yes": "Cama doble, clóset, sofá, mesa para 2 y escritorio, con dos ventanas grandes al patio verde: el más silencioso del edificio.",
             "no": "",
             "ops": ""
           }
@@ -3465,7 +3465,7 @@ window.BIM_DATA = {
             "short": "Alcoba",
             "area": "13,3 m²",
             "dims": "2,90 × 4,60 m",
-            "yes": "Cama queen con cabecero alto tapizado en lino contra el muro izquierdo y luz LED cálida detrás; mesas de noche flotantes de nogal con lámparas colgantes de vidrio ámbar. Clóset de piso a techo de 1,60 m en nogal sin manijas, a la derecha al entrar. Butaca de lectura junto al ventanal de piso a techo con Cortinas gruesas y visillo; vidrio acústico. Queda un paso libre de 0,90 m al lado de la cama.",
+            "yes": "Cama queen con cabecero alto tapizado en lino contra el muro izquierdo y luz LED cálida detrás; mesas de noche flotantes de nogal con lámparas colgantes de vidrio ámbar. Clóset de piso a techo de 1,60 m en nogal sin manijas, a la derecha al entrar. Butaca de lectura junto al ventanal de piso a techo con cortinas gruesas y visillo; vidrio acústico. Queda un paso libre de 0,90 m al lado de la cama.",
             "no": "",
             "ops": "Sin mesas de noche de esquinas filosas ni tapetes que se doblen: tapete grande de lana bajo la cama."
           },
@@ -3542,7 +3542,7 @@ window.BIM_DATA = {
             "short": "Sala 302",
             "area": "12,2 m²",
             "dims": "4,70 × 2,60 m",
-            "yes": "Sala y comedor para 4 con ventanal de 4,7 m al patio verde: el lado más silencioso.",
+            "yes": "Sala y comedor para 4 con ventanal de 3,60 m al patio verde: el lado más silencioso.",
             "no": "",
             "ops": ""
           },
@@ -3766,7 +3766,7 @@ window.BIM_DATA = {
             "short": "Terraza",
             "area": "17,5 m²",
             "dims": "7,30 × 2,40 m",
-            "yes": "Terraza de 17,5 m² al frente con baranda de vidrio, jardinera, asador eléctrico, comedor exterior y pérgola de madera.",
+            "yes": "Terraza de 17,5 m² al frente con baranda de vidrio, jardinera, asador eléctrico, comedor exterior y pérgola metálica.",
             "no": "Parlantes después de las 10 p.m. (vecinos).",
             "ops": "Opcional: terraza grande en la cubierta (unos 100 m²) con escalera interna, entre $120M y $180M más."
           },

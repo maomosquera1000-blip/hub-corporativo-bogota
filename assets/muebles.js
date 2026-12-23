@@ -259,6 +259,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     g += `<rect x="${x+6 + wcW*0.08}" y="${y+5 + wcH*0.28}" width="${wcW*0.84}" height="${wcH*0.72}" rx="${wcW*0.35}" ${fl} />`;
     g += `<line x1="${x+4}" y1="${y+5}" x2="${x+4}" y2="${y+5+wcH+6}" stroke="#9a3f25" stroke-width="1.4" />`;
     g += `<line x1="${x+8+wcW}" y1="${y+5}" x2="${x+8+wcW}" y2="${y+5+wcH+6}" stroke="#9a3f25" stroke-width="1.4" stroke-dasharray="3 2" />`;
+    if (id === "e4-bh") g += `<rect x="${x+w-0.95*pm}" y="${y+1.15*pm}" width="${0.85*pm}" height="${1.1*pm}" fill="#5d9bab" fill-opacity="0.12" stroke="#5d9bab" stroke-width="1.2" stroke-dasharray="4 3" /><text x="${x+w-0.52*pm}" y="${y+1.75*pm}" text-anchor="middle" font-size="6.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Ducha</text>`;
     // Accessible washbasin
     g += `<rect x="${x+w-sinkW-5}" y="${y+6}" width="${sinkW}" height="${sinkH}" rx="3" ${st} />`;
     g += `<ellipse cx="${x+w-sinkW/2-5}" cy="${y+6+sinkH/2}" rx="${sinkW*0.3}" ry="${sinkH*0.3}" ${st} />`;
@@ -278,8 +279,8 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       // Men's: 1 WC stall + urinals
       g += `<rect x="${x+5}" y="${y+5}" width="${w-10}" height="${h*0.42}" ${st} />`;
       g += `<rect x="${x+w/2-wcW/2}" y="${y+8}" width="${wcW}" height="${wcH}" rx="4" ${fl} />`;
-      g += `<circle cx="${x+12}" cy="${y+h*0.64}" r="5.5" ${fl} />`;
-      g += `<circle cx="${x+12}" cy="${y+h*0.82}" r="5.5" ${fl} />`;
+      if (id !== "e4-bm") g += `<circle cx="${x+12}" cy="${y+h*0.64}" r="5.5" ${fl} />`;
+      if (id !== "e4-bm") g += `<circle cx="${x+12}" cy="${y+h*0.82}" r="5.5" ${fl} />`;
     }
     return g;
   }
@@ -300,6 +301,10 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     g += `<rect x="${x+20}" y="${y+82}" width="54" height="84" rx="6" ${fl} />`;
     g += `<rect x="${x+108}" y="${y+88}" width="42" height="74" rx="6" ${fl} /><circle cx="${x+158}" cy="${y+104}" r="5" ${st} />`;
     return g;
+  }
+  if (id === "f1-c2") {   // mesa redonda baja con tres sillas y espejo
+    const pm = w / wM, c = (a, b, r, k) => `<circle cx="${x + a*pm}" cy="${y + b*pm}" r="${r*pm}" ${k ? fl : st} />`;
+    return c(1.5, 1.25, 0.5, 1) + c(0.72, 1.25, 0.2) + c(1.9, 0.55, 0.2) + c(1.9, 1.95, 0.2) + `<line x1="${x + 0.5*pm}" y1="${y + 0.14*pm}" x2="${x + 2.6*pm}" y2="${y + 0.14*pm}" stroke="#5d9bab" stroke-width="2.4" />`;
   }
   if (id === "e2-c2" || id === "e2-c3" || id === "e2-c4" || id === "f1-c1" || id === "f1-c2") {
     g += `<rect x="${x+10}" y="${y+12}" width="${Math.min(54, w-24)}" height="22" ${fl} />`;
@@ -382,7 +387,11 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       g += `<line x1="${x+w-3}" y1="${y+3}" x2="${x+w-3}" y2="${y+h-3}" stroke="#9a3f25" stroke-width="3" />`;
     }
     g += `<line x1="${x+3}" y1="${y+h-3}" x2="${x+w-3}" y2="${y+h-3}" stroke="#9a3f25" stroke-width="3" />`;
-    for (let t = 0; t < 3; t++) g += `<rect x="${x + 32 + t * ((w - 92)/2.3)}" y="${y+36}" width="44" height="44" rx="4" ${fl} />`;
+    const pm = w / wM, R = (a, b, c, d, k) => `<rect x="${x + a*pm}" y="${y + b*pm}" width="${c*pm}" height="${d*pm}" rx="3" ${k ? fl : st} />`;
+    if (id === "e5-perg") {   // dos salas bajas alrededor de la fogata y una mesa de cuatro
+      [0.35, 3.15].forEach(a => { g += R(a, 0.35, 2.4, 0.75, 1) + R(a, 2.75, 2.4, 0.75, 1) + R(a + 0.65, 1.6, 1.1, 0.65); });
+      g += `<circle cx="${x + 2.95*pm}" cy="${y + 1.92*pm}" r="${0.32*pm}" stroke="#9a3f25" stroke-width="1.3" fill="#9a3f25" fill-opacity="0.1" />`;
+    } else [[0.75, 0.6], [2.95, 0.6], [0.75, 2.45], [2.95, 2.45]].forEach(p => { g += R(p[0], p[1], 0.8, 0.8, 1) + R(p[0] - 0.5, p[1] + 0.18, 0.42, 0.44) + R(p[0] + 0.88, p[1] + 0.18, 0.42, 0.44) + R(p[0] + 0.18, p[1] - 0.5, 0.44, 0.42) + R(p[0] + 0.18, p[1] + 0.88, 0.44, 0.42); });
     return g;
   }
   if (/^f[12]-(rehab|rehab-adult|cafe|espera|acceso|moto|gar|dep|tall|lab|bib|aseo|res|wcm|wch|arch)$/.test(id)) {
