@@ -1397,7 +1397,7 @@ window.BIM_DATA = {
       "short": "Cocineta",
       "area": "4,4 m²",
       "dims": "1,80 × 2,45 m",
-      "yes": "Mesón con lavaplatos, nevera pequeña, cafetera y microondas.",
+      "yes": "Mesón con lavaplatos, nevera, cafetera y microondas.",
       "no": "Estufa.",
       "ops": "La comparten las oficinas del piso."
      },
