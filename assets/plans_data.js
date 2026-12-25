@@ -23,7 +23,7 @@ window.BIM_DATA = {
       "short": "La Guarida Café",
       "area": "36,1 m²",
       "dims": "8,40 × 4,30 m",
-      "yes": "Ocupa la esquina, con vidrio de piso a techo hacia la calle y hacia la carrera. Barra de 3,30 m en piedra gris y roble, máquina de espresso, vitrina, horno eléctrico, banca verde, seis mesas y una barra en la ventana: 15 puestos.",
+      "yes": "Ocupa la esquina, con vidrio de piso a techo hacia la calle y hacia la carrera. Barra de 3,30 m en travertino, con repisas de nogal, máquina de espresso, vitrina, horno eléctrico, banca verde, seis mesas y una barra en la ventana: 15 puestos.",
       "no": "Cocina de gas, freidora ni campana, para que no suba el olor a los consultorios.",
       "ops": "Quienes trabajan en el edificio entran por una puerta interna con llavero y tienen 10% de descuento."
      },
@@ -383,7 +383,7 @@ window.BIM_DATA = {
       "short": "Recepción y espera",
       "area": "24,4 m²",
       "dims": "9,40 × 2,60 m",
-      "yes": "Mesón frente al ascensor, siete sillas lavables, vidrio esmerilado hacia la carrera y más de 1,20 m libres frente al mesón. Carro de paro y pantalla de turnos.",
+      "yes": "Mesón frente al ascensor, siete poltronas en tapizado lavable, vidrio esmerilado hacia la carrera y más de 1,20 m libres frente al mesón. Carro de paro y pantalla de turnos.",
       "no": "Telas, tapetes ni vidrios transparentes hacia los consultorios.",
       "ops": "De aquí se entra a los seis consultorios, los dos baños y el cuarto de aseo."
      },
@@ -398,7 +398,7 @@ window.BIM_DATA = {
       "short": "Consultorio 201",
       "area": "16,1 m²",
       "dims": "4,30 × 3,75 m",
-      "yes": "Vidrio a la calle de piso a techo, esmerilado hasta los 2 m. Zona para conversar separada de la zona de examen, camilla eléctrica, nevera con control de temperatura y lavamanos manos libres.",
+      "yes": "Vidrio a la calle de piso a techo, esmerilado hasta los 2 m. Zona para conversar separada con vidrio de la zona de examen, sillón eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y nevera con control de temperatura dentro del mueble cerrado.",
       "no": "Sueroterapia sin indicación médica: el Ministerio de Salud ha advertido sobre su uso estético.",
       "ops": "Se habilita como consulta externa."
      },
@@ -413,7 +413,7 @@ window.BIM_DATA = {
       "short": "Consultorio 202",
       "area": "13,5 m²",
       "dims": "3,60 × 3,75 m",
-      "yes": "Vidrio a la calle de piso a techo, esmerilado hasta los 2 m. Escritorio, camilla, zona de examen separada y lavamanos manos libres.",
+      "yes": "Vidrio a la calle de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
       "no": "Procedimientos menores: exigen habilitar una sala aparte.",
       "ops": "Se arrienda por mes, por mañanas o por tardes."
      },
@@ -428,7 +428,7 @@ window.BIM_DATA = {
       "short": "Consultorio 203",
       "area": "15,4 m²",
       "dims": "4,10 × 3,75 m",
-      "yes": "Esquina de vidrio hacia la calle y la carrera, esmerilada hasta los 2 m. Escritorio, camilla, zona de examen separada, lavamanos con sensor e internet propio.",
+      "yes": "Esquina de vidrio hacia la calle y la carrera, esmerilada hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas. Internet propio.",
       "no": "",
       "ops": "Queda listo para que un médico llegue y empiece a atender."
      },
@@ -443,7 +443,7 @@ window.BIM_DATA = {
       "short": "Consultorio 204",
       "area": "13,3 m²",
       "dims": "2,75 × 4,85 m",
-      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Escritorio, camilla, zona de examen separada y lavamanos manos libres.",
+      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
       "no": "Esterilización adentro: se usa material desechable o se contrata afuera.",
       "ops": "Es el espacio guardado para la segunda escalera."
      },
@@ -490,7 +490,7 @@ window.BIM_DATA = {
       "short": "Consultorio 205",
       "area": "14,0 m²",
       "dims": "2,80 × 5,00 m",
-      "yes": "El más silencioso, con ventana al patio. Escritorio, camilla, zona de examen separada y lavamanos manos libres.",
+      "yes": "El más silencioso, con ventana al patio. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
       "no": "",
       "ops": "Queda encima del garaje. Sirve para psicología o terapia, que necesitan silencio."
      },
@@ -505,7 +505,7 @@ window.BIM_DATA = {
       "short": "Consultorio 206",
       "area": "16,0 m²",
       "dims": "3,20 × 5,00 m",
-      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Escritorio, camilla, zona de examen separada y lavamanos manos libres.",
+      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
       "no": "",
       "ops": "Queda encima del garaje. Se arrienda por mes, por mañanas o por tardes."
      },
