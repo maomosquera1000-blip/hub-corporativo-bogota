@@ -84,7 +84,7 @@ window.PROYECTOS = {
       ["Ruido", "Límite de la zona y de la hora", "Vestíbulo doble y techo acústico", "Confirmar"]
     ],
     roof: [], heights: ["Libre: 3,60 m.", "Cielo acústico colgado bajo la placa.", "Puertas: 2,10 m.", "Los pisos de arriba no se tocan."],
-    materials: ["Ladrillo terracota con relieve, iluminado.", "Alero delgado gris perla con roble por debajo.", "Ventanas grafito con vidrio de seguridad doble, para el ruido.", "Letras sueltas iluminadas sobre la entrada.", "Dos puertas de salida que abren con solo empujarlas."],
+    materials: ["Ladrillo terracota con relieve, iluminado.", "Alero delgado gris perla con madera por debajo.", "Ventanas grafito con vidrio de seguridad doble, para el ruido.", "Letras sueltas iluminadas sobre la entrada.", "Dos puertas de salida que abren con solo empujarlas."],
     todo: ["Escoger el local y medirlo.", "Pedir el concepto de uso del suelo antes de firmar.", "Pedir los planos aprobados del edificio.", "Autorización de la copropiedad, si la hay.", "Estudio de ruido y diseño del extractor.", "Confirmar con Bomberos el máximo de 85 personas."],
     labels: {}
   },

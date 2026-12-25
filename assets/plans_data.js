@@ -1196,7 +1196,7 @@ window.BIM_DATA = {
       "short": "Oficina 401",
       "area": "18,5 m²",
       "dims": "4,30 × 4,30 m",
-      "yes": "Ventanal a la calle, puerta con código, un escritorio principal y tres puestos, mueble con llave y red propia. Caben hasta seis personas.",
+      "yes": "Ventanal a la calle, puerta con código, dos escritorios con sillas de visita, mueble con llave y red propia. Caben hasta seis personas.",
       "no": "",
       "ops": "Se arrienda con todo incluido."
      },
@@ -1242,7 +1242,7 @@ window.BIM_DATA = {
       "short": "Nuestra oficina",
       "area": "15,5 m²",
       "dims": "3,60 × 4,30 m",
-      "yes": "Ventanal a la calle, puerta con huella, escritorio de roble, dos sillas para visitas, biblioteca y archivo con caja fuerte. Queda al lado de la sala grande.",
+      "yes": "Ventanal a la calle, puerta con huella, escritorio de madera clara, dos sillas para visitas, biblioteca y archivo con caja fuerte. Queda al lado de la sala grande.",
       "no": "Entrada de inquilinos ni visitantes sin autorización.",
       "ops": "Desde aquí se manejan el café, los consultorios, la fundación y los bares."
      },
@@ -1257,7 +1257,7 @@ window.BIM_DATA = {
       "short": "Oficina 402",
       "area": "13,3 m²",
       "dims": "2,75 × 4,85 m",
-      "yes": "Ventana a la carrera, puerta con código, un escritorio principal y tres puestos, mueble con llave y red propia.",
+      "yes": "Ventana a la carrera, puerta con código, escritorio con dos sillas de visita, sofá, mueble con llave y red propia.",
       "no": "",
       "ops": "Se arrienda con contrato flexible, porque es el espacio guardado para la segunda escalera."
      },
@@ -1272,7 +1272,7 @@ window.BIM_DATA = {
       "short": "Oficina 403",
       "area": "14,0 m²",
       "dims": "2,80 × 5,00 m",
-      "yes": "Ventana al patio, puerta con código, un escritorio principal y tres puestos, mueble con llave y red propia.",
+      "yes": "Ventana al patio, puerta con código, escritorio con dos sillas de visita, sofá, mueble con llave y red propia.",
       "no": "",
       "ops": "Se arrienda con todo incluido. El muro con la 404 se puede quitar para unirlas."
      },
@@ -1287,7 +1287,7 @@ window.BIM_DATA = {
       "short": "Oficina 404",
       "area": "16,0 m²",
       "dims": "3,20 × 5,00 m",
-      "yes": "Ventana a la carrera, puerta con código, un escritorio principal y tres puestos, mueble con llave y red propia.",
+      "yes": "Ventana a la carrera, puerta con código, escritorio con dos sillas de visita, sofá, mueble con llave y red propia.",
       "no": "",
       "ops": "Se arrienda con todo incluido. El muro con la 403 se puede quitar para unirlas."
      },
@@ -3038,7 +3038,7 @@ window.BIM_DATA = {
       "short": "Barra",
       "area": "21,8 m²",
       "dims": "3,20 × 6,80 m",
-      "yes": "Barra de 6 m de largo y 1,05 m de alto, con tapa de piedra gris clara, frente de roble acanalado y luz cálida por debajo. Ocho butacos tapizados en verde, con espaldar y apoyo para los pies. Debajo hay ganchos para el bolso y tomas USB.",
+      "yes": "Barra de 6 m de largo y 1,05 m de alto, con tapa de piedra gris clara, frente de nogal acanalado y luz cálida por debajo. Ocho butacos tapizados en verde, con espaldar y apoyo para los pies. Debajo hay ganchos para el bolso y tomas USB.",
       "no": "Butacos sin espaldar o de metal sin cojín.",
       "ops": "Las botellas se pesan cada día, se sirve con medidor y las anulaciones piden clave. El agua en jarra es gratis."
      },
@@ -3115,7 +3115,7 @@ window.BIM_DATA = {
       "name": "Reservado grande para siete",
       "short": "Reservado",
       "area": "12,9 m²",
-      "dims": "4,80 × 2,50 m junto a la entrada",
+      "dims": "4,80 × 3,00 m, menos la esquina de la entrada",
       "yes": "Banca en U de 3,00 × 1,60 m con espaldar de un metro, en cuero sintético verde botella, y mesa de pata central. Caben siete. El sonido aquí es más bajo.",
       "no": "Bancas frente a la puerta de la entrada, que debe quedar libre.",
       "ops": "Se reserva para grupos y cumpleaños, con consumo mínimo."
@@ -3193,7 +3193,7 @@ window.BIM_DATA = {
       "short": "Mujeres",
       "area": "7,3 m²",
       "dims": "2,90 × 2,50 m",
-      "yes": "Dos cabinas al fondo con puerta de roble y gancho para el bolso, mesón de piedra con dos lavamanos a la derecha y espejo de cuerpo entero a la izquierda.",
+      "yes": "Dos cabinas al fondo con puerta de nogal y gancho para el bolso, mesón de piedra con dos lavamanos a la derecha y espejo de cuerpo entero a la izquierda.",
       "no": "Dispensadores de plástico.",
       "ops": "Con el baño accesible, las mujeres tienen tres sanitarios y la fila es más corta."
      },

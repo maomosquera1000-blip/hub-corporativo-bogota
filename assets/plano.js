@@ -114,8 +114,8 @@ function Plano(key) {
     // nombres, en el lugar más despejado de cada espacio
     if (!o.noLabels) L.zones.forEach(z => {
       if (/-core$/.test(z.id)) return;
-      const nm = (I.names || {})[z.id] || z.short || z.name, sz = Math.max(1.9, Math.min(2.8, (z.w * S - 2.5) / (nm.length * 0.56))), lw = Math.max(nm.length * sz * 0.56, 8.5) + 1.2, lh = 6.2;
-      const ck = [z.id, S].join(), spot = spots[ck] || (spots[ck] = freeSpot(l, z, lw / S, lh / S)), [mx, my] = spot, cx = ox + mx * S, cy = oy + my * S;
+      const nm = (I.names || {})[z.id] || z.short || z.name, sz = Math.max(1.9, Math.min(z.id === "e2-c4" ? 2.25 : 2.8, (z.w * S - 2.5) / (nm.length * 0.56))), lw = Math.max(nm.length * sz * 0.56, 8.5) + 1.2, lh = 6.2;
+      const ck = [z.id, S].join(), spot = spots[ck] || (spots[ck] = z.id === "e2-c4" ? [z.x + 1.9, z.y + 0.4] : freeSpot(l, z, lw / S, lh / S)), [mx, my] = spot, cx = ox + mx * S, cy = oy + my * S;
       g += `<rect x="${cx - lw / 2}" y="${cy - lh / 2}" width="${lw}" height="${lh}" fill="#fff" fill-opacity="0.88"/>` + text(cx, cy - 0.2, nm, sz, "middle", { b: 1 }) + text(cx, cy + 2.5, z.area, Math.min(2.3, sz), "middle", { c: "#4d5852" });
     });
     // cotas y ejes
