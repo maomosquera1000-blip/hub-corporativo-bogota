@@ -2753,7 +2753,7 @@ window.BIM_DATA = {
       "kind": "mini_cowork",
       "name": "Coordinación y empleo",
       "short": "Coordinación",
-      "yes": "2 puestos de trabajo (coordinador de la sede y asesora de Primer Empleo), archivo con llave y claraboya.",
+      "yes": "2 puestos de trabajo (coordinador de la sede y asesora de empleo), archivo con llave y claraboya.",
       "no": "",
       "ops": "",
       "area": "18,2 m²",
@@ -3395,7 +3395,7 @@ window.BIM_DATA = {
       "short": "La Guarida Café",
       "area": "16,1 m²",
       "dims": "3,50 × 4,60 m",
-      "yes": "Barra de 2,70 m con frente de roble acanalado y tapa de piedra, máquina de espresso y vitrina. Atrás, repisas y 80 cm para trabajar. Al frente, repisa con cuatro butacos y un metro libre de paso. Afuera, dos mesas en el antejardín. Puerta de vidrio propia a la calle. Con baño y trastienda, el local mide 24,5 m².",
+      "yes": "Barra de 2,70 m con frente de roble claro liso y tapa de piedra, máquina de espresso y vitrina. Atrás, repisas y 80 cm para trabajar. Al frente, repisa con cuatro butacos y un metro libre de paso. Afuera, dos mesas en el antejardín. Puerta de vidrio propia a la calle. Con baño y trastienda, el local mide 24,5 m².",
       "no": "Puerta hacia el edificio, cocina de gas, frituras ni licor de noche, por el olor y el ruido para los apartamentos.",
       "ops": "Se puede manejar directamente o arrendar en unos $2,5M al mes. Hay que verificar en SINUPOT que el predio permita comercio."
      },

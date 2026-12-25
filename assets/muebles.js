@@ -566,7 +566,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       for (let c = 0; c < 5; c++) for (let r = 0; r < 2; r++) g += R(1.45 + c*1.1, 0.6 + r*2.2, 0.5, 1.4, true) + C(2.17 + c*1.1, 0.95 + r*2.2, 0.18) + C(2.17 + c*1.1, 1.65 + r*2.2, 0.18);
     } else if (id === "f2-lab") {       // 7,00 × 4,50 m: 12 PCs contra muros + mesa central
       for (let k = 0; k < 6; k++) { g += R(0.4 + k*1.05, 0.1, 1.05, 0.55, true) + R(0.4 + k*1.05, 3.85, 1.05, 0.55, true) + C(0.92 + k*1.05, 0.86, 0.19) + C(0.92 + k*1.05, 3.64, 0.19); }
-      g += R(1.6, 1.75, 4.0, 1.0, false); for (let k = 0; k < 4; k++) g += C(2.1 + k, 1.56, 0.18) + C(2.1 + k, 2.94, 0.18);
+      g += R(1.6, 1.85, 4.0, 0.8, false); for (let k = 0; k < 4; k++) g += C(2.1 + k, 1.72, 0.18) + C(2.1 + k, 2.78, 0.18);
     } else if (id === "f2-bib") {       // 7,00 × 3,30 m: estantería, 2 mesas de 4 y barra con 4 puestos
       g += R(6.44, 0.1, 0.4, 3.1, true);
       [1.0, 3.6].forEach(a => { g += R(a, 0.7, 1.4, 0.8, false); [0.35, 1.05].forEach(b => g += C(a + b, 0.5, 0.18) + C(a + b, 1.7, 0.18)); });

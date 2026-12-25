@@ -55,7 +55,7 @@ window.PROYECTOS = {
       ["Uso y ocupación del lote", "POT de Neiva, según el predio", "Un piso; ocupa el 82%", "Confirmar"],
       ["Retiros de frente y fondo", "POT de Neiva, según el predio", "0 al frente y 5,00 m atrás", "Confirmar"],
       ["Entrada", "Sin escalones y sin abrir sobre el andén", "A nivel y metida 95 cm", "Cumple"],
-      ["Baño accesible", "Al menos uno", "Uno, de 2,50 × 2,50 m", "Cumple"],
+      ["Baño accesible", "Al menos uno", "Tres, de 2,50 × 2,50 m", "Cumple"],
       ["Salidas", "Según el número de personas", "Una a la calle y tres al patio", "Confirmar"],
       ["Servicios de salud", "Habilitación con la Secretaría de Salud", "Sin urgencias", "Confirmar"],
       ["Aulas", "Convenio y visita del SENA", "Dos aulas y sala de estudio", "Confirmar"]
