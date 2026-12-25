@@ -67,8 +67,10 @@ function Plano(key) {
     if (k === "r") return rect(x, y - T / 2, w, T, "#fff", "none", 0) + line(x, y, x + w, y, 0.5, INK, "1 0.5");
     return rect(x, y - T / 2, w, T, "#fff", INK, 0.2) + line(x, y - T / 7, x + w, y - T / 7, 0.18, GLASS) + line(x, y + T / 7, x + w, y + T / 7, 0.18, GLASS);
   }
+  const sideSym = (a, ox, oy, S, T, at = W * S - T / 2) => `<g transform="translate(${ox + at} ${oy}) rotate(90)">${winSym(a, 0, 0, S, T * 1.08)}</g>`;
   const furn = (l, ox, oy, S) => `<g transform="translate(${ox} ${oy}) scale(${S / 45})">` + D.levels[l].zones.map(z => drawRoomFurniture(z.id, z.x * 45, z.y * 45, z.w * 45, z.h * 45, z.w, z.h)).join("").replace(/Tuyo (arriba|abajo)/g, "Piso 4 $1").replace(/font-size="[\d.]+"/g, m => `font-size="${Math.max(6.4, parseFloat(m.slice(11)))}"`) + `</g>`;
-  const openAir = z => /^(e5-perg|e5-mir|r4-terr)$/.test(z.id);
+  const rec = l => (X.recess || {})[l] || [], inRec = (l, m) => (rec(l).find(r => m > r[0] && m < r[1]) || [0, 0, 0])[2];
+  const openAir = z => /^(e1-patio|e5-perg|e5-mir|r4-terr)$/.test(z.id);
 
   const spots = {};
   // busca dónde cabe el nombre sin tapar muebles, puertas ni textos
@@ -87,22 +89,28 @@ function Plano(key) {
   function plan(l, ox, oy, S, o = {}) {
     const L = D.levels[l], T = 0.15 * S, t = 0.12 * S; let g = "";
     g += rect(ox, oy, W * S, H * S, "#fff", "none", 0);
-    L.zones.forEach(z => { g += rect(ox + z.x * S, oy + z.y * S, z.w * S, z.h * S, openAir(z) ? "#eef3ee" : z.tone === "core" ? "#f3f5f3" : "none", "#aab3ad", 0.12, "1.2 0.9"); });
+    L.zones.forEach(z => { g += rect(ox + z.x * S, oy + z.y * S, z.w * S, z.h * S, openAir(z) ? "#eef3ee" : z.tone === "core" ? "#f3f5f3" : z.over ? "#fff" : "none", "#aab3ad", 0.12, "1.2 0.9"); });
     g += furn(l, ox, oy, S);
     // muros
     const ext = `<path d="M${ox} ${oy} h${W * S} v${H * S} h${-W * S} Z M${ox + T} ${oy + T} v${H * S - 2 * T} h${W * S - 2 * T} v${-(H * S - 2 * T)} Z" fill="${INK}" fill-rule="evenodd"/>`;
-    if (key === "edif" && l === 5) {
-      const y6 = 6 * S;
-      g += `<path d="M${ox} ${oy} h${W * S} v${H * S} h${-W * S} Z M${ox + T} ${oy + T} v${H * S - 2 * T} h${W * S - 2 * T} v${-(H * S - 2 * T)} Z" fill="#8c9690" fill-rule="evenodd"/>` + rect(ox, oy, W * S, T, INK, "none", 0) + rect(ox, oy, T, y6, INK, "none", 0) + rect(ox + W * S - T, oy, T, y6, INK, "none", 0);
+    if (X.wing) {   // esquina: planta en L, con el patio en el rincón de adentro
+      const d = X.wing.d, a = X.wing.x0, P = q => "M" + q.map(c => `${ox + c[0] * S} ${oy + c[1] * S}`).join(" L") + " Z", e = 0.15, out = [[a, -d], [W, -d], [W, H], [0, H], [0, 0], [a, 0]], inn = [[a + e, e - d], [W - e, e - d], [W - e, H - e], [e, H - e], [e, e], [a + e, e]];
+      g += rect(ox, oy - d * S, a * S, 0.1 * S, "#8c9690", "none", 0) + rect(ox, oy - d * S, 0.1 * S, d * S, "#8c9690", "none", 0) + (l > 1 ? text(ox + a / 2 * S, oy - d / 2 * S, "Patio abajo", 2.4, "middle", { c: GRY }) : "") + `<path d="${P(out)} ${P(inn)}" fill="${l === 5 ? "#8c9690" : INK}" fill-rule="evenodd"/>`;
+      if (l === 5) g += `<path d="${P([[0, 0], [a, 0], [a, -d], [W, -d], [W, 6.9], [W - e, 6.9], [W - e, e - d], [a + e, e - d], [a + e, e], [e, e], [e, H - e], [2.6, H - e], [2.6, H], [0, H]])}" fill="${INK}"/>`;
     } else if (key === "res" && l === 4) {
       g += `<path d="M${ox} ${oy} h${W * S} v${H * S} h${-4.7 * S} v${-T} h${4.7 * S - T} v${-(H * S - 2 * T)} h${-(W * S - 2 * T)} v${10.6 * S - T} h${-T} Z" fill="${INK}"/>` + rect(ox, oy + 10.6 * S, T, 2.4 * S, "#8c9690", "none", 0) + rect(ox, oy + H * S - T, 7.3 * S, T, "#8c9690", "none", 0);
     } else g += ext;
     L.walls.forEach(w => { const h = w[1] === w[3]; g += h ? rect(ox + Math.min(w[0], w[2]) * S - t / 2, oy + w[1] * S - t / 2, Math.abs(w[2] - w[0]) * S + t, t, INK, "none", 0) : rect(ox + w[0] * S - t / 2, oy + Math.min(w[1], w[3]) * S - t / 2, t, Math.abs(w[3] - w[1]) * S + t, INK, "none", 0); });
+    // nichos: el piso queda afuera y el muro se devuelve
+    rec(l).forEach(r => { const e = 0.12, yb = oy + (H - r[2]) * S; g += rect(ox + (r[0] - (r[0] < 0.2 ? 0 : e)) * S, yb - T, (r[1] - r[0] + (r[0] < 0.2 || r[1] > W - 0.2 ? 1 : 2) * e) * S, r[2] * S + T, INK, "none", 0) + rect(ox + r[0] * S, yb, (r[1] - r[0]) * S, r[2] * S + 0.3, "#eef0ee", "none", 0); if (r[0] < 0.2) g += rect(ox, yb - T, T, r[2] * S + T, INK, "none", 0); if (r[1] > W - 0.2) g += rect(ox + W * S - T, yb - T, T, r[2] * S + T, INK, "none", 0); });
     // ventanas y puertas
-    ((X.front || {})[l] || []).forEach(a => { g += winSym(a, oy + H * S - T / 2, ox, S, T * 1.08); });
+    ((X.front || {})[l] || []).forEach(a => { g += winSym(a, oy + (H - inRec(l, (a[0] + a[1]) / 2)) * S - T / 2, ox, S, T * 1.08); });
     ((X.rear || {})[l] || []).forEach(a => { g += winSym(a, oy + T / 2, ox, S, T * 1.08); });
+    ((X.side || {})[l] || []).forEach(a => { g += sideSym(a, ox, oy, S, T); });
+    ((X.patio || {})[l] || []).forEach(a => { g += sideSym(a, ox, oy, S, T, X.wing.x0 * S + T / 2); });
     ((X.inner || {})[l] || []).forEach(a => { g += winSym(a, oy + 10.6 * S, ox, S, t * 1.15); });
-    L.doors.forEach(d => { const dd = d[1] >= H - 0.01 && d[2] === "h" ? [d[0], d[1] - 0.075, "h"] : d[1] <= 0.01 && d[2] === "h" ? [d[0], 0.075, "h"] : d; const k = window.planDoor(key, l, d); const keep = window.planDoor; window.planDoor = () => k; g += doorSym(l, dd, ox, oy, S); window.planDoor = keep; });
+    L.doors.forEach(d => { const dd = d[1] >= H - 0.01 && d[2] === "h" ? [d[0], d[1] - 0.075, "h"] : d[1] <= 0.01 && d[2] === "h" ? [d[0], d[1] < 0 ? d[1] : 0.075, "h"] : d[2] === "v" && d[0] >= W - 0.01 ? [W - 0.075, d[1], "v"] : d; const k = window.planDoor(key, l, d); const keep = window.planDoor; window.planDoor = () => k; g += doorSym(l, dd, ox, oy, S); window.planDoor = keep; });
+    if (X.reserve && !o.noLabels) { const r = X.reserve; g += rect(ox + (r.x + 0.1) * S, oy + (r.y + 0.19) * S, (r.w - 0.29) * S, (r.h - 0.29) * S, "none", GRN, 0.5, "2 1.2"); }
     // nombres, en el lugar más despejado de cada espacio
     if (!o.noLabels) L.zones.forEach(z => {
       if (/-core$/.test(z.id)) return;
@@ -112,15 +120,16 @@ function Plano(key) {
     });
     // cotas y ejes
     if (!o.noDims) {
-      const top = uniq([0, W, ...L.walls.filter(w => w[0] === w[2] && Math.min(w[1], w[3]) < 0.01).map(w => w[0])]);
+      const top = uniq([0, W, ...L.walls.filter(w => w[0] === w[2] && Math.abs(Math.min(w[1], w[3])) < 0.01).map(w => w[0])]);
       const bot = uniq([0, W, ...L.walls.filter(w => w[0] === w[2] && Math.max(w[1], w[3]) > H - 0.01).map(w => w[0])]);
       const lef = uniq([0, H, ...L.walls.filter(w => w[1] === w[3] && Math.min(w[0], w[2]) < 0.01).map(w => w[1])]);
-      const rig = uniq([0, H, ...L.walls.filter(w => w[1] === w[3] && Math.max(w[0], w[2]) > W - 0.01).map(w => w[1])]);
-      const x0 = ox, x1 = ox + W * S, y0 = oy, y1 = oy + H * S;
-      g += dimH(ox, S, y0 - 5, top, y0 - 1) + dimH(ox, S, y1 + 5.5, bot, y1 + 1) + dimH(ox, S, y1 + 11, [0, W], y1 + 6, 2.6);
-      g += dimV(oy, S, x0 - 5, lef, x0 - 1) + dimV(oy, S, x0 - 10.5, [0, H], x0 - 6, 2.6) + dimV(oy, S, x1 + 6, rig, x1 + 1);
+      const rig = uniq([0, H, ...L.walls.filter(w => w[1] === w[3] && Math.max(w[0], w[2]) > W - 0.01).map(w => w[1] === 0.06 ? 0 : w[1])]);
+      const wd = X.wing ? X.wing.d : 0, x0 = ox, x1 = ox + W * S, y0 = oy - wd * S, y1 = oy + H * S;
+      if (wd) { lef.unshift(-wd); rig.unshift(-wd); }
+      g += (wd ? dimH(ox, S, y0 - 5, uniq([0, X.wing.x0, W, ...L.walls.filter(w => w[0] === w[2] && Math.min(w[1], w[3]) < -5).map(w => w[0])]), y0 - 1) + dimH(ox, S, y0 - 10, top, y0 - 6) : dimH(ox, S, y0 - 5, top, y0 - 1)) + (bot.length > 2 ? dimH(ox, S, y1 + 5.5, bot, y1 + 1) : "") + dimH(ox, S, y1 + 11, [0, W], y1 + 6, 2.6);
+      g += dimV(oy, S, x0 - 5, lef, x0 - 1) + dimV(oy, S, x0 - 10.5, wd ? [-wd, 0, H] : [0, H], x0 - 6, 2.6) + dimV(oy, S, x1 + 6, rig, x1 + 1);
       if (o.page) return g;
-      I.axes[0].forEach((a, i) => { const x = ox + a * S; g += line(x, y0 - 6.5, x, y0 - 10, 0.12, GRY) + bubble(x, y0 - 12.6, String.fromCharCode(65 + i)); });
+      I.axes[0].forEach((a, i) => { const x = ox + a * S; const e = wd ? 5 : 0; g += line(x, y0 - 6.5 - e, x, y0 - 10 - e, 0.12, GRY) + bubble(x, y0 - 12.6 - e, String.fromCharCode(65 + i)); });
       I.axes[1].forEach((a, i) => { const y = oy + a * S; g += line(x0 - 12, y, x0 - 15.5, y, 0.12, GRY) + bubble(x0 - 18.2, y, String(i + 1)); });
       // líneas de corte
       const cx = ox + I.cut.x * S, cy = oy + I.cut.y * S;
@@ -140,32 +149,57 @@ function Plano(key) {
     if (k === "c") { g += rect(L0, y, w, h, "#efe6da", INK, 0.2); for (let i = 1; i < h / 1.3; i++) g += line(L0, y + i * 1.3, L0 + w, y + i * 1.3, 0.35, "#8a5a3c"); return g; }
     if (k === "p") return rect(L0, y, w, h, st.door || "#6b3f28", INK, 0.25) + `<circle cx="${L0 + w * 0.85}" cy="${y + h * 0.55}" r="0.35" fill="#fff"/>`;
     g += rect(L0, y, w, h, lit, INK, 0.35);
-    const parts = Math.max(1, Math.round((o[1] - o[0]) / 0.85)); for (let i = 1; i < parts; i++) g += line(L0 + w * i / parts, y, L0 + w * i / parts, y + h, 0.25);
-    if (h > 12) g += line(L0, y + h * 0.28, L0 + w, y + h * 0.28, 0.18);
+    const parts = Math.max(1, Math.round((o[1] - o[0]) / (st.pane || 0.85))); for (let i = 1; i < parts; i++) g += line(L0 + w * i / parts, y, L0 + w * i / parts, y + h, 0.25);
+    if (o[5]) { const fh = o[5] === "E" ? h : Math.min(h, (2 - o[2]) * S); g += rect(L0 + 0.15, y + h - fh, w - 0.3, fh - 0.15, "#ffffff", "none", 0).replace('fill="#ffffff"', 'fill="#ffffff" fill-opacity="0.78"') + (o[5] === "e" ? line(L0, y + h - fh, L0 + w, y + h - fh, 0.18, GRY) : ""); }
+    else if (h > 12 && !st.clean) g += line(L0, y + h * 0.28, L0 + w, y + h * 0.28, 0.18);
     return g;
   }
   function brick(x, y, w, h, base, joint) { let g = rect(x, y, w, h, base, "none", 0); for (let i = 1; i < h / 1.15; i++) g += line(x, y + i * 1.15, x + w, y + i * 1.15, 0.06, joint); return g; }
-  function elev(side, ox, gy, S, o = {}) {   // ox = borde izquierdo, gy = y del andén
+  // Edificio en esquina. front: calle; side: carrera; rear: patio. o.grow = pisos que se le suman después
+  function elevEdif(side, ox, gy, S, o = {}) {
+    const n = o.grow || 0, len = side === "side" ? H : W, F = X.floors.concat(Array.from({ length: n }, (_, i) => +(16 + i * 3.2).toFixed(2))), top = +(X.top + n * 3.2).toFixed(2), over = +(X.over + n * 3.2).toFixed(2), t = F[F.length - 1], N = F.length;
+    const x = m => ox + (side === "front" ? m : len - m) * S, Y = m => gy - m * S, st = { lit: "#dce8ea", gate: "#c9cdcb", pane: 1.2, clean: 1 }, BR = "#c4785a", J = "#a4614a", GR = "#e3e6e4", STN = "#d9dcd9", OAK = "#c9a273"; let g = "";
+    const wd = X.wing.d, a0 = side === "side" ? -wd : 0, box = (a, b, f, h, c, sw = 0.2) => rect(Math.min(x(a), x(b)), Y(f + h), Math.abs(b - a) * S, h * S, c, INK, sw), br = (a, b, f, h) => brick(Math.min(x(a), x(b)), Y(f + h), Math.abs(b - a) * S, h * S, BR, J) + box(a, b, f, h, "none", 0.15);
+    const eave = (a, b, f) => box(a, b, f, 0.1, OAK, 0.12) + box(a, b, f + 0.1, 0.22, GR, 0.2);   // alero: roble por debajo, gris perla en el canto
+    const E0 = side === "side" ? -4.6 : 1.1, E1 = len + 0.5, B0 = side === "side" ? -wd : 0, B1 = side === "side" ? -3.15 : 2.1;
+    if (!o.bare) { const nb = (px, w, t) => rect(px, Y(6.6), w, 6.6 * S, "#eceeec", "#c4ccc6", 0.15) + text(px + w / 2, Y(1.4), t, 2.3, "middle", { c: GRY }); if (side === "front") g += nb(ox - 26, 26, "Vecino") + text(ox + W * S + 11, gy - 1.4, "Carrera", 2.4, "middle", { c: GRY }); if (side === "side") g += nb(x(-6.3), 14, "Vecino") + text(ox - 11, gy - 1.4, "Calle", 2.4, "middle", { c: GRY }); if (side === "rear") g += nb(ox + W * S, 20, "Vecino") + text(ox - 11, gy - 1.4, "Carrera", 2.4, "middle", { c: GRY }); }
+    g += side === "side" ? box(0, 4.85, t, over - t, STN) : box(0, 4.3, t, over - t, STN);
+    // terraza: atrás lo cubierto; adelante barra, pérgola, jardinera de piedra y vidrio
+    const rail = (a, b) => { let r = box(a, b, t, 1.8, "#cfe3e8", 0.2).replace('fill="#cfe3e8"', 'fill="#cfe3e8" fill-opacity="0.45"') + line(x(a), Y(t + 1.8), x(b), Y(t + 1.8), 0.35, GLASS); const k = Math.round((b - a) * 2); for (let i = 0; i < k; i++) r += `<circle cx="${x(a + (i + 0.5) * (b - a) / k)}" cy="${Y(t + 0.98)}" r="${0.12 * S}" fill="#5d8264"/>`; return r + box(a, b, t, 0.9, STN); };
+    if (side === "front") {
+      g += box(2.6, 12, t, top - t, "#f0f2f0", 0.15) + openEl([5.3, 11.6, 0.05, 2.6, "vp"], x, Y(t), S, st);
+      [2.75, 7.3].forEach(m => g += line(x(m), Y(t), x(m), Y(top - 0.2), 0.7)); for (let i = 0; i < 9; i++) g += line(x(2.9 + i * 0.54), Y(top - 0.2), x(2.9 + i * 0.54), Y(top - 0.34), 0.5, OAK);
+      g += rail(2.6, 12) + eave(E0, E1, top - 0.2) + br(0, 2.1, t, top + 0.45 - t) + box(2.1, 2.6, t, 1.05, STN);
+    } else if (side === "side") {
+      g += rail(6.9, 11.2) + box(B1, 6.9, t, top - t, STN) + (X.side[5] || []).map(a => openEl(a, x, Y(t), S, st)).join("") + eave(E0, E1, top - 0.2) + br(B0, B1, t, top + 0.45 - t);
+    } else g += br(0, 12, t, top - t) + box(0, 12, top - 0.2, 0.35, GR) + X.rear[5].map(a => openEl(a, x, Y(t), S, st)).join("");
+    // pisos
+    const A = X[side];
+    for (let l = N - 1; l >= 1; l--) {
+      const f = F[l - 1], h = F[l] - f, src = l <= 4 ? l : side === "rear" ? 2 : 3;
+      g += side === "rear" ? br(a0, len, f, h) : box(a0, len, f, h, STN);
+      (A[src] || []).forEach(a => g += openEl(a, x, Y(f), S, st));
+      if (side === "rear") g += box(a0, len, f + h - 0.2, 0.35, GR, 0.18);
+      else { if (l > 1) g += br(B0, B1, f, h); g += l > 1 ? eave(E0, E1, f + h - 0.22) : eave(a0, E1, f + h - 0.22); }
+    }
+    if (side === "front") g += openEl([5.4, 7, 0, 2.3, "vp"], x, gy, S, st) + openEl([1, 2.6, 0, 2.3, "vp"], x, gy, S, st) + text(x(9.3), Y(2.6), "LA GUARIDA CAFÉ", 0.34 * S, "middle", { b: 1 });
+    if (side === "side") g += openEl([3.12, 4.08, 0, 2.2, "p"], x, gy, S, { door: "#c9cdcb" }) + text(x(7.2), Y(2.05), "LA GUARIDA", 0.36 * S, "start", { b: 1 }) + text(x(7.2), Y(1.62), "CAFÉ", 0.36 * S, "start", { b: 1 });
+    if (side === "rear") {
+      g += [[5.2, "p"]].map(d => openEl([d[0] - 0.45, d[0] + 0.45, 0, 2.1, "p"], x, gy, S, { door: "#8c9690" })).join("") + box(6, 12, 0, top, "#eef0ee") + [...F.slice(1), top].map(f => box(6, 12, f - 0.2, 0.35, GR, 0.18)).join("") + text(x(9), Y(7.8), "Muro contra el predio de atrás", 2.6, "middle", { b: 1, halo: 1 });
+    }
+    const e0 = side === "side" ? x(0) + 6.3 * S : ox + W * S; g += line(ox - (side === "front" && !o.bare ? 26 : 6), gy, e0 + (o.bare ? 6 : 14), gy, 0.6);
+    if (!o.bare) {
+      const xd = e0 + 24, hs = uniq([0, ...F, top, over]).reverse(); g += dimV(gy, S, xd, hs.map(v => -v), xd - 3); F.forEach(f => g += tri(xd + 3.5, Y(f), "N " + (f ? "+" : "±") + n2(f)));
+      I.axes[side === "side" ? 1 : 0].forEach((a, i) => { g += line(x(a), gy + 1, x(a), gy + 4.5, 0.12, GRY) + bubble(x(a), gy + 7.2, side === "side" ? String(i + 1) : String.fromCharCode(65 + i)); });
+      g += dimH(ox, S, gy + 14, side === "side" ? [0, H, H + 6.3] : [0, W], gy + 11, 2.6);
+    }
+    return g;
+  }
+  function elev(side, ox, gy, S, o = {}) {
+    if (key === "edif") return elevEdif(side, ox, gy, S, o);   // ox = borde izquierdo, gy = y del andén
     const mir = side === "rear", x = m => ox + (mir ? W - m : m) * S, Y = m => gy - m * S, A = side === "rear" ? X.rear : X.front, F = X.floors, top = X.top; let g = "";
     const tops = l => l < F.length ? F[l] : top;
     if (!o.bare) { g += rect(ox - 26, Y(key === "fund" ? 3.2 : 6.6), 26, (key === "fund" ? 3.2 : 6.6) * S, "#eceeec", "#c4ccc6", 0.15) + text(ox - 13, Y(1.4), "Vecino", 2.3, "middle", { c: GRY }) + rect(ox + W * S, Y(key === "fund" ? 3.2 : 6.6), 20, (key === "fund" ? 3.2 : 6.6) * S, "#eceeec", "#c4ccc6", 0.15) + text(ox + W * S + 10, Y(1.4), "Vecino", 2.3, "middle", { c: GRY }); }
-    if (key === "edif") {
-      const st = { lit: "#f6ecd2", gate: "#39403c" };
-      g += rect(x(mir ? 7.3 : 3), Y(X.over), 4.3 * S, (X.over - F[4]) * S, "#d5d8d4", INK, 0.2);
-      if (mir) { g += brick(ox, Y(top), W * S, (top - F[4]) * S, "#c98566", "#a9674b") + rect(ox, Y(top), W * S, top * S * 0 + 1.6, "#b8bdb8", INK, 0.2); }
-      else {
-        g += rect(ox, Y(top), W * S, (top - F[4]) * S, "#e4e6e2", INK, 0.15);
-        for (let i = 0; i < 9; i++) g += line(x(0.3 + i * 0.68), Y(F[4] + 2.7), x(0.3 + i * 0.68), Y(F[4] + 2.55), 0.5); g += line(x(0.2), Y(F[4] + 2.7), x(6), Y(F[4] + 2.7), 0.7); [0.25, 3.1, 5.95].forEach(m => g += line(x(m), Y(F[4]), x(m), Y(F[4] + 2.7), 0.7));
-        g += rect(ox, Y(F[4] + 2.1), W * S, 1.5 * S, "#cfe3e8", GLASS, 0.2).replace('fill="#cfe3e8"', 'fill="#cfe3e8" fill-opacity="0.45"');
-        for (let i = 0; i < 24; i++) g += `<circle cx="${ox + (i + 0.5) * W * S / 24}" cy="${Y(F[4] + 0.98)}" r="${0.11 * S}" fill="#5d8264"/>`;
-        g += brick(ox, Y(F[4] + 0.9), W * S, 0.9 * S, "#c98566", "#a9674b") + rect(ox, Y(F[4] + 0.9), W * S, 0.9 * S, "none", INK, 0.2);
-      }
-      for (let l = 4; l >= 1; l--) { g += l === 1 && !mir ? rect(ox, Y(F[1]), W * S, F[1] * S, "#c9ccc8", INK, 0.2) : brick(ox, Y(tops(l)), W * S, (tops(l) - F[l - 1]) * S, "#c98566", "#a9674b"); g += rect(ox, Y(tops(l) + 0.15), W * S, 0.35 * S, "#b8bdb8", INK, 0.18); }
-      if (!mir) { [0, 3.55, 5.8, 11.8].forEach(m => g += rect(x(m), Y(F[1]), 0.2 * S + 0.3, F[1] * S, "#b8bdb8", INK, 0.18)); [[0.35, 1.35], [2.65, 3.65], [5.5, 6.5], [8.35, 9.3], [10.65, 11.65]].forEach(c => { g += rect(x(c[0]), Y(F[3] + 2.7), (c[1] - c[0]) * S, 2.6 * S, "#a9674b", INK, 0.12); for (let a = 0; a < 6; a++) for (let b = 0; b < 15; b++) if ((a + b) % 2) g += rect(x(c[0] + 0.08 + a * 0.15), Y(F[3] + 2.62 - b * 0.168), 0.09 * S, 0.1 * S, "#3c241a", "none", 0); }); }
-      lvls.forEach(l => (A[l] || []).forEach(a => g += openEl(a, x, Y(F[l - 1]), S, st)));
-      D.levels[1].doors.filter(d => mir && d[1] === 0).forEach(d => g += openEl([d[0] - 0.45, d[0] + 0.45, 0, 2.1, "p"], x, gy, S, { door: "#8c9690" }));
-      if (!mir) g += rect(x(0.3), Y(2.95), 3.1 * S, 0.5 * S, INK, "none", 0) + text(x(1.85), Y(2.6), "LA GUARIDA CAFÉ", 2.7, "middle", { c: "#fff", b: 1 });
-    }
     if (key === "res") {
       const st = { lit: "#f6ecd2", gate: "#7a4b32", slats: 1 };
       g += rect(x(mir ? 4.3 : 0), Y(X.over), 4.3 * S, (X.over - F[3]) * S, "#d5d8d4", INK, 0.2);
@@ -193,12 +227,16 @@ function Plano(key) {
       if (!mir) g += text(x(10.5), Y(3.17), "FUNDACIÓN PASOS FUTUROS", 2.7, "middle", { b: 1, c: GRN });
     }
     if (key === "bar") {
-      const st = { lit: "#f3dfb8", gate: "#39403c", door: "#24292a" };
-      g += rect(ox, Y(7.4), W * S, 3.8 * S, "#eceeec", "#9aa39d", 0.2, "1.6 1") + text(ox + W * S / 2, Y(5.4), "Pisos de arriba del edificio existente (no se tocan)", 2.4, "middle", { c: GRY });
-      g += brick(ox, Y(3.6), W * S, 3.6 * S, "#8d5a49", "#6f4436") + rect(ox, Y(3.6), W * S, 3.6 * S, "none", INK, 0.25) + rect(ox, Y(3.75), W * S, 0.3 * S, "#24292a", "none", 0);
-      A[1].forEach(a => g += openEl(a, x, gy, S, st)); g += rect(x(3.7), Y(3.45), 2.6 * S, 0.6 * S, "#24292a", INK, 0.2) + text(x(5), Y(3.02), "LA GUARIDA", 3.4, "middle", { b: 1, c: "#f1c27a" });
+      const st = { lit: "#f3dfb8", gate: "#39403c", door: "#4a4e51" };
+      g += rect(ox, Y(7.4), W * S, 3.8 * S, "#eceeec", "#9aa39d", 0.2, "1.6 1") + text(ox + W * S / 2, Y(5.6), "Pisos de arriba del edificio existente (no se tocan)", 2.4, "middle", { c: GRY });
+      g += brick(ox, Y(3.6), W * S, 3.6 * S, "#bd7256", "#9a5640");
+      [[1.25, 1.5], [3.4, 4], [6, 6.6], [8.5, 8.75]].forEach(p => { for (let r = 0; r < 11; r++) for (let c = 0; c < (p[1] - p[0]) / 0.2 - 0.3; c++) g += rect(x(p[0] + 0.04 + c * 0.2 + (r % 2) * 0.05), Y(3.0 - r * 0.25), 0.1 * S, 0.09 * S, "#d99a7c", "none", 0); });   // ladrillo con relieve
+      g += rect(ox, Y(0.14), W * S, 0.14 * S, "#ddd8cd", INK, 0.12) + rect(ox, Y(3.6), W * S, 3.6 * S, "none", INK, 0.25);
+      A[1].forEach(a => g += openEl(a, x, gy, S, st));
+      g += rect(ox, Y(3.42), W * S, 0.06 * S, "#c79a68", "none", 0) + rect(ox, Y(3.62), W * S, 0.2 * S, "#d8dad8", INK, 0.22) + text(x(5), Y(3.76), "LA GUARIDA", 4.2, "middle", { b: 1 });
       [0.6, 9.4].forEach(m => g += rect(x(m) - 2, Y(2.62), 4, 1.7, GRN, "none", 0) + text(x(m), Y(2.62) + 1.35, "SALIDA", 1.2, "middle", { c: "#fff", b: 1 }));
     }
+    if (!mir) rec(1).forEach(r => g += `<rect x="${x(r[0])}" y="${Y(2.7)}" width="${(r[1] - r[0]) * S}" height="${0.3 * S}" fill="#18201c" fill-opacity="0.38"/>` + line(x(r[0]), Y(2.7), x(r[0]), gy, 0.35) + line(x(r[1]), Y(2.7), x(r[1]), gy, 0.35));
     g += line(ox - 26, gy, ox + W * S + 20, gy, 0.6);
     if (!o.bare) {
       const hs = uniq([0, ...F, top, ...(X.over > top && key !== "fund" && key !== "bar" ? [X.over] : [])]).reverse(), xd = ox + W * S + 24;
@@ -211,14 +249,15 @@ function Plano(key) {
   }
 
   /* ---------- cortes ---------- */
-  function covered(l, axis, at) { if (key === "edif" && l === 5) return axis === "x" ? [0, 6] : at < 6 ? [0, W] : null; if (key === "res" && l === 4) return axis === "x" ? (at < 7.3 ? [0, 10.6] : [0, H]) : at < 10.6 ? [0, W] : [7.3, W]; return axis === "x" ? [0, H] : [0, W]; }
+  function covered(l, axis, at) { if (key === "edif") { const r = at > X.wing.x0 ? -X.wing.d : 0; return axis === "x" ? [r, l === 5 && at > 2.6 ? 6.9 : H] : l === 5 && at > 6.9 ? [0, 2.6] : [0, W]; } if (key === "res" && l === 4) return axis === "x" ? (at < 7.3 ? [0, 10.6] : [0, H]) : at < 10.6 ? [0, W] : [7.3, W]; return axis === "x" ? [0, H] : [0, W]; }
   function section(axis, at, ox, gy, S) {
     const len = axis === "x" ? H : W, F = X.floors, Y = m => gy - m * S, P = m => ox + m * S; let g = "";
     const ext0 = axis === "x" ? -X.lot.rear : -1.6, ext1 = axis === "x" ? H + X.lot.front + (X.lot.front > 2 ? 1.5 : 3) : W + 1.6;
     g += rect(P(ext0), gy, (ext1 - ext0) * S, 1.6, "#d9ddd9", "none", 0) + line(P(ext0), gy, P(ext1), gy, 0.55);
     F.forEach((f, i) => {
       const l = i + 1, L = D.levels[l], nxt = i + 1 < F.length ? F[i + 1] : X.top, cov = covered(l, axis, at);
-      g += rect(P(0), Y(f), len * S, 0.28 * S, INK, "none", 0);
+      const b0 = cov && axis === "x" ? Math.min(0, cov[0]) : 0;
+      g += rect(P(b0), Y(f), (len - b0) * S, 0.28 * S, INK, "none", 0);
       if (cov) {
         if (l === F.length) g += rect(P(cov[0]), Y(nxt), (cov[1] - cov[0]) * S, 0.28 * S, INK, "none", 0);
         const ceil = nxt - 0.28;
@@ -228,23 +267,24 @@ function Plano(key) {
         };
         const wallsOn = L.walls.filter(w => axis === "x" ? w[1] === w[3] && Math.min(w[0], w[2]) <= at && Math.max(w[0], w[2]) >= at : w[0] === w[2] && Math.min(w[1], w[3]) <= at && Math.max(w[1], w[3]) >= at);
         wallsOn.forEach(w => {
-          const p = axis === "x" ? w[1] : w[0], d = L.doors.find(d => axis === "x" ? d[2] === "h" && Math.abs(d[1] - p) < 0.01 && Math.abs(d[0] - at) < window.planDoor(key, l, d)[1] / 2 : d[2] === "v" && Math.abs(d[0] - p) < 0.01 && Math.abs(d[1] - at) < window.planDoor(key, l, d)[1] / 2);
+          const p = axis === "x" ? w[1] : w[0], d = L.doors.find(d => axis === "x" ? d[2] === "h" && Math.abs(d[1] - p) < 0.07 && Math.abs(d[0] - at) < window.planDoor(key, l, d)[1] / 2 : d[2] === "v" && Math.abs(d[0] - p) < 0.01 && Math.abs(d[1] - at) < window.planDoor(key, l, d)[1] / 2);
           const inn = axis === "x" && ((X.inner || {})[l] || []).find(a => Math.abs(p - 10.6) < 0.01 && at > a[0] && at < a[1]);
           g += seg(p, 0.12, d ? [[0, 2.1]] : inn ? [[inn[2], inn[3]]] : []);
         });
         if (axis === "x") {
           const fo = ((X.front || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]), re = ((X.rear || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]);
-          g += seg(0.075, 0.15, re); if (cov[1] === H) g += seg(H - 0.075, 0.15, fo);
-        } else g += (cov[0] === 0 ? seg(0.075, 0.15, []) : "") + seg(W - 0.075, 0.15, []);
+          g += seg(b0 + 0.075, 0.15, b0 ? [] : re); if (cov[1] === H) g += seg(H - inRec(l, at) - 0.075, 0.15, fo);
+        } else g += (cov[0] === 0 ? seg(0.075, 0.15, []) : "") + (key === "edif" && cov[1] < W ? "" : seg(W - 0.075, 0.15, cov[1] === W ? ((X.side || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]) : [])); if (axis === "y" && cov[1] < W) g += seg(cov[1], 0.12, [[1.05, 2.6]]);
       }
-      if (key === "edif" && l === 5 && axis === "x") g += rect(P(H - 1.05), Y(f + 0.9), 1.0 * S, 0.9 * S, "#c98566", INK, 0.2) + line(P(H - 0.02), Y(f), P(H - 0.02), Y(f + 2.1), 0.45, GLASS) + line(P(6.1), Y(f + 2.7), P(H - 1.1), Y(f + 2.7), 0.6) + line(P(H - 1.2), Y(f), P(H - 1.2), Y(f + 2.7), 0.4);
+      if (key === "edif" && l === 5 && axis === "y" && at > 6.9) g += rect(P(W - 0.75), Y(f + 0.9), 0.7 * S, 0.9 * S, "#d9dcd9", INK, 0.2) + line(P(W - 0.02), Y(f), P(W - 0.02), Y(f + 1.8), 0.45, GLASS) + line(P(2.7), Y(f + 2.7), P(7.4), Y(f + 2.7), 0.6) + [5, 7.3].map(m => line(P(m), Y(f), P(m), Y(f + 2.7), 0.4)).join("");
+      if (key === "edif" && l === 5 && axis === "x" && at > 2.6) g += rect(P(H - 1.05), Y(f + 0.9), 1.0 * S, 0.9 * S, "#d9dcd9", INK, 0.2) + line(P(H - 0.02), Y(f), P(H - 0.02), Y(f + 1.8), 0.45, GLASS) + (at < 7.4 ? line(P(7), Y(f + 2.7), P(H - 1.1), Y(f + 2.7), 0.6) + line(P(H - 1.2), Y(f), P(H - 1.2), Y(f + 2.7), 0.4) : "");
       if (key === "res" && l === 4 && axis === "x" && at < 7.3) g += line(P(H - 0.06), Y(f), P(H - 0.06), Y(f + 1.1), 0.35, GLASS) + line(P(10.7), Y(X.top), P(H), Y(X.top), 0.6, "#4c4844");
       // escalera
       const core = L.zones.find(z => /-core$/.test(z.id));
       if (core && axis === "x" && at < core.x + 2.5 && at > core.x && l < F.length) {
-        const n = Math.round((nxt - f) / 0.178) + ((nxt - f) / Math.round((nxt - f) / 0.178) > 0.18 ? 1 : 0), half = Math.round(n / 2), tr = half - 1, c = (nxt - f) / n, run = 0.28, y0 = Math.min(1.2, 0.15 + (core.h - 0.21 - tr * run) / 2), yb = y0 + tr * run;
+        const n = Math.round((nxt - f) / 0.178) + ((nxt - f) / Math.round((nxt - f) / 0.178) > 0.18 ? 1 : 0), corner = key === "res" && l === 1 ? 2 : 0, half = Math.round((n - corner) / 2), tr = half - 1, c = (nxt - f) / n, run = 0.28, y0 = 0.15 + (core.h - 0.21 - tr * run) / 2, yb = y0 + tr * run, mid = half + corner;
         let a = `M${P(yb)} ${Y(f)}`; for (let k = 0; k < half; k++) a += ` V${Y(f + (k + 1) * c)}` + (k < tr ? ` H${P(yb - (k + 1) * run)}` : ` H${P(0.15)}`);
-        let b = `M${P(0.15)} ${Y(f + half * c)} H${P(y0)}`; for (let k = 0; k < n - half; k++) b += ` V${Y(f + (half + k + 1) * c)}` + (k < n - half - 1 ? ` H${P(y0 + (k + 1) * run)}` : "");
+        let b = `M${P(0.15)} ${Y(f + mid * c)} H${P(y0)}`; for (let k = 0; k < n - mid; k++) b += ` V${Y(f + (mid + k + 1) * c)}` + (k < n - mid - 1 ? ` H${P(y0 + (k + 1) * run)}` : "");
         g += `<path d="${a}" fill="none" stroke="${INK}" stroke-width="0.4"/><path d="${b}" fill="none" stroke="${GRY}" stroke-width="0.22"/>` + text(P(2.3), Y(f + 0.25), `${n} de ${n1(c * 100)} cm`, 1.8, "start", { halo: 1 });
       }
       // nombres
@@ -255,13 +295,13 @@ function Plano(key) {
     });
     // cubierta, remate del ascensor, foso, cimientos
     const Ft = F[F.length - 1];
-    if (key === "edif" || key === "res") { if (axis === "x") g += rect(P(0), Y(X.over), 4.6 * S, (X.over - X.top) * S, "#e9ece9", INK, 0.22) + text(P(2.3), Y(X.top + 0.35), "Remate de escalera y ascensor", 1.8); else { const cc = D.levels[1].zones.find(z => /-core$/.test(z.id)); g += rect(P(cc.x), Y(X.over), cc.w * S, (X.over - X.top) * S, "none", GRY, 0.2, "1.2 0.8"); } }
+    if (key === "edif" || key === "res") { if (axis === "x") g += rect(P(0), Y(X.over), (key === "edif" ? 4.85 : 4.6) * S, (X.over - X.top) * S, "#e9ece9", INK, 0.22) + text(P(2.3), Y(X.top + 0.35), "Remate de escalera y ascensor", 1.8); else { const cc = D.levels[1].zones.find(z => /-core$/.test(z.id)); g += rect(P(cc.x), Y(X.over), cc.w * S, (X.over - X.top) * S, "none", GRY, 0.2, "1.2 0.8"); } }
     if (key === "fund") { const c = X.domes.filter(d => Math.abs((axis === "x" ? d[0] : d[1]) - at) < 1.2); uniq(c.map(d => axis === "x" ? d[1] : d[0])).forEach(m => { g += rect(P(m) - 0.35 * S, Y(3.6), 0.7 * S, 0.3 * S, "#fff", INK, 0.18) + `<path d="M${P(m) - 0.4 * S} ${Y(3.6)} a${0.4 * S} ${0.22 * S} 0 0 1 ${0.8 * S} 0" fill="#dfeef1" stroke="${INK}" stroke-width="0.2"/>`; }); [0, len].forEach(m => g += rect(P(m) - (m ? 0.15 * S : 0), Y(4.2), 0.15 * S, 0.6 * S, INK, "none", 0)); }
     if (key === "bar") g += rect(P(0), Y(3.9) - 6, len * S, 6, "none", "#9aa39d", 0.2, "1.6 1") + text(P(len / 2), Y(3.9) - 2, "Edificio existente", 2.2, "middle", { c: GRY });
     if (key === "res" && axis === "y") g += rect(P(6.65), gy, 5.2 * S, 2.0 * S, "#fff", INK, 0.9) + text(P(9.25), gy + 1.2 * S, "Foso de las plataformas, 2,00 m", 2.2) + [6.8, 9.4].map(m => rect(P(m + 0.3), Y(0.05) - 1.55 * S, 1.85 * S, 1.45 * S, "#e4e7e4", GRY, 0.2) + rect(P(m + 0.3), gy + 0.35 * S, 1.85 * S, 1.45 * S, "none", GRY, 0.2, "1 0.7")).join("");
-    if (key !== "bar") { const zs = axis === "x" ? I.axes[1] : I.axes[0]; zs.forEach(a => { if (key === "res" && axis === "y" && a > 6.6 && a < 11.9) return; g += rect(P(Math.min(len - 0.6, Math.max(0, a - 0.3))), gy + 1.2 * S, 0.6 * S, 0.35 * S, "none", GRY, 0.2, "1 0.7"); }); g += text(P(ext0), gy + 1.85 * S + (key === "res" && axis === "y" ? 5 : 0), "Cimentación según el estudio de suelos y el diseño estructural", 2, "start", { c: GRY }); }
+    if (key !== "bar") { const zs = axis === "x" ? I.axes[1] : I.axes[0]; (X.wing && axis === "x" && at > X.wing.x0 ? [-X.wing.d, ...zs] : zs).forEach(a => { if (key === "res" && axis === "y" && a > 6.6 && a < 11.9) return; g += rect(P(Math.min(len - 0.6, Math.max(a < 0 ? a : 0, a - 0.3))), gy + 1.2 * S, 0.6 * S, 0.35 * S, "none", GRY, 0.2, "1 0.7"); }); g += text(P(ext0), gy + 1.85 * S + (key === "res" && axis === "y" ? 5 : 0), "Cimentación según el estudio de suelos y el diseño estructural", 2, "start", { c: GRY }); }
     if (axis === "x") {
-      if (X.lot.rear) g += dimH(ox, S, gy + 2.4 * S + 3, [-X.lot.rear, 0, H, ...(X.lot.front ? [H + X.lot.front] : [])], gy + 2.0 * S) + text(P(-X.lot.rear / 2), Y(0.5), "Patio", 2.4) + (X.lot.front > 2 ? text(P(H + X.lot.front / 2), Y(0.5), "Antejardín", 2.2) : "") + line(P(-X.lot.rear), gy, P(-X.lot.rear), Y(3), 0.6);
+      if (X.lot.rear) g += dimH(ox, S, gy + 2.4 * S + 3, [-X.lot.rear, 0, H, ...(X.lot.front ? [H + X.lot.front] : [])], gy + 2.0 * S) + (X.wing ? "" : text(P(-X.lot.rear / 2), Y(0.5), "Patio", 2.4)) + (X.lot.front > 2 ? text(P(H + X.lot.front / 2), Y(0.5), "Antejardín", 2.2) : "") + line(P(-X.lot.rear), gy, P(-X.lot.rear), Y(3), 0.6);
       else g += dimH(ox, S, gy + 8, [0, H], gy + 4);
       g += text(P(H + X.lot.front + (X.lot.front > 2 ? 0.8 : 1.5)), Y(0.35), "Andén", 2.2);
     } else g += dimH(ox, S, gy + (key === "bar" ? 8 : 2.4 * S + 3), I.axes[0], gy + (key === "bar" ? 4 : 2.0 * S));
@@ -275,9 +315,10 @@ function Plano(key) {
     const bj = (mx, my) => `<circle cx="${ox + mx * S}" cy="${oy + my * S}" r="1.1" fill="#fff" stroke="${INK}" stroke-width="0.25"/><circle cx="${ox + mx * S}" cy="${oy + my * S}" r="0.35" fill="${INK}"/>`;
     g += rect(ox + 0.2 * S, oy + 0.2 * S, (W - 0.4) * S, (H - 0.4) * S, "none", GRY, 0.15);
     if (key === "edif") {
-      g += rect(ox, oy, W * S, 6 * S, "#eef1ee", INK, 0.4) + rect(ox + 3 * S, oy, 4.3 * S, 4.6 * S, "#dde1dd", INK, 0.3) + text(ox + 5.15 * S, oy + 2.4 * S, "Escalera y ascensor", 2.4, "middle", { b: 1 }) + text(ox + 5.15 * S, oy + 2.4 * S + 3.2, "N +" + n2(X.over), 2.2);
-      for (let i = 0; i < 13; i++) g += line(ox + 0.15 * S, oy + (6.2 + i * 0.37) * S, ox + 5.9 * S, oy + (6.2 + i * 0.37) * S, 0.35, "#8a8f8b"); g += rect(ox + 0.1 * S, oy + 6.1 * S, 5.85 * S, 4.7 * S, "none", INK, 0.35) + text(ox + 3 * S, oy + 8.6 * S, "Pérgola de acero", 2.6, "middle", { b: 1, halo: 1 }) + text(ox + 9 * S, oy + 8.6 * S, "Terraza descubierta", 2.6, "middle", { b: 1 }) + text(ox + 9 * S, oy + 8.6 * S + 3.4, "N +" + n2(12.8), 2.2);
-      g += rect(ox + 7.8 * S, oy + 0.6 * S, 3.7 * S, 1.6 * S, "#fff", GRY, 0.2, "1.2 0.8") + text(ox + 9.65 * S, oy + 1.5 * S, "Tanque de agua y equipos", 2.1) + arrow(ox + 11.2 * S, oy + 3 * S, 0, 2.2 * S, "2%") + arrow(ox + 1.4 * S, oy + 1 * S, 0, 3.6 * S, "2%") + arrow(ox + 7 * S, oy + 9.8 * S, 3.6 * S, 0, "1,5%") + bj(0.35, 5.7) + bj(11.65, 5.7) + bj(11.65, 10.6) + bj(0.35, 10.6);
+      const w = X.wing, gx = ox + w.x0 * S, gy = oy - w.d * S; g += rect(ox, gy, w.x0 * S, w.d * S, "#eef3ee", INK, 0.25) + text(ox + 3 * S, oy - 3.1 * S, "Patio", 2.8, "middle", { b: 1 }) + text(ox + 3 * S, oy - 3.1 * S + 3.6, "N ±0,00", 2.2) + rect(gx, gy, 6 * S, w.d * S, "#eef1ee", INK, 0.4) + text(gx + 3 * S, oy - 3.4 * S, "Placa de atrás", 2.6, "middle", { b: 1 }) + text(gx + 3 * S, oy - 3.4 * S + 3.6, "N +" + n2(X.top), 2.2) + text(gx + 3 * S, oy - 3.4 * S + 7.4, "Espacio para paneles solares", 2.1) + arrow(gx + 1 * S, oy - 5.6 * S, 0, 3 * S, "2%") + bj(11.65, -0.4);
+      g += rect(ox, oy, W * S, 6.9 * S, "#eef1ee", INK, 0.4) + rect(ox, oy + 6.9 * S, 2.6 * S, 4.3 * S, "#eef1ee", INK, 0.4) + text(ox + 1.3 * S, oy + 9.2 * S, "Techo de la barra", 2, "middle", { b: 1 }) + rect(ox, oy, 4.3 * S, 4.85 * S, "#dde1dd", INK, 0.3) + text(ox + 2.15 * S, oy + 2.4 * S, "Escalera y ascensor", 2.4, "middle", { b: 1 }) + text(ox + 2.15 * S, oy + 2.4 * S + 3.4, "N +" + n2(X.over), 2.2);
+      for (let i = 0; i < 11; i++) g += line(ox + 2.75 * S, oy + (7.1 + i * 0.36) * S, ox + 7.3 * S, oy + (7.1 + i * 0.36) * S, 0.35, "#8a8f8b"); g += rect(ox + 2.7 * S, oy + 7 * S, 4.65 * S, 3.95 * S, "none", INK, 0.35) + text(ox + 5 * S, oy + 9.1 * S, "Pérgola desmontable", 2.5, "middle", { b: 1, halo: 1 }) + text(ox + 9.6 * S, oy + 9 * S, "Terraza descubierta", 2.5, "middle", { b: 1 }) + text(ox + 9.6 * S, oy + 9 * S + 3.6, "N +12,80", 2.2) + rect(ox + 7.35 * S, oy + 10.6 * S, 5.15 * S, 1.1 * S, "#e3e6e4", INK, 0.3) + rect(ox + 11.4 * S, oy + 6.9 * S, 1.1 * S, 3.7 * S, "#e3e6e4", INK, 0.3) + text(ox + 9.4 * S, oy + 11.28 * S, "Marco de la terraza", 2.1, "middle", { b: 1 });
+      g += rect(ox + 5.2 * S, oy + 0.7 * S, 3.4 * S, 1.6 * S, "#fff", GRY, 0.2, "1.2 0.8") + text(ox + 6.9 * S, oy + 1.6 * S, "Tanque de agua y equipos", 2.1) + rect(ox + 9.25 * S, oy + 0.1 * S, 2.65 * S, 4.75 * S, "none", GRN, 0.5, "2 1.2") + text(ox + 10.6 * S, oy + 1.5 * S, "Espacio de la", 2, "middle", { c: GRN }) + text(ox + 10.6 * S, oy + 1.5 * S + 3, "segunda escalera", 2, "middle", { c: GRN }) + arrow(ox + 8.9 * S, oy + 3 * S, 0, 2.8 * S, "2%") + arrow(ox + 3.4 * S, oy + 5.2 * S, 0, 1.3 * S, "2%") + arrow(ox + 8.2 * S, oy + 10.2 * S, 2.6 * S, 0, "1,5%") + bj(0.35, 6.4) + bj(11.65, 6.4) + bj(11.65, 10.5) + bj(2.9, 10.8);
     }
     if (key === "res") {
       g += rect(ox, oy + 10.6 * S, 7.3 * S, 2.4 * S, "#e6ede7", INK, 0.35); for (let i = 0; i < 22; i++) g += line(ox + (1.6 + i * 0.26) * S, oy + 10.7 * S, ox + (1.6 + i * 0.26) * S, oy + 12.9 * S, 0.3, "#8a8f8b"); g += text(ox + 3.6 * S, oy + 11.9 * S, "Terraza con pérgola", 2.5, "middle", { b: 1, halo: 1 });
@@ -287,9 +328,9 @@ function Plano(key) {
     if (key === "fund") {
       g += line(ox + 9 * S, oy + 0.2 * S, ox + 9 * S, oy + (H - 0.2) * S, 0.3) + text(ox + 9 * S + 1.4, oy + 1.7 * S, "Caballete", 2.1, "start"); [5.6, 10.7, 17.6].forEach(m => { g += arrow(ox + 7.6 * S, oy + m * S, -4.2 * S, 0, "8%") + arrow(ox + 10.4 * S, oy + m * S, 4.2 * S, 0, "8%"); });
       X.domes.forEach(d => g += `<circle cx="${ox + d[0] * S}" cy="${oy + d[1] * S}" r="${0.4 * S}" fill="#dfeef1" stroke="${INK}" stroke-width="0.25"/><circle cx="${ox + d[0] * S}" cy="${oy + d[1] * S}" r="${0.28 * S}" fill="none" stroke="${GLASS}" stroke-width="0.2"/>`);
-      [0.35, 17.65].forEach(a => [0.6, 8, 16, 23].forEach(b => g += bj(a, b))); g += rect(ox - 0.15 * S, oy + H * S, (W + 0.3) * S, 0.9 * S, "#fff", INK, 0.3) + text(ox + 9 * S, oy + (H + 0.55) * S, "Alero sobre la entrada, 0,90 m", 2.2);
+      [0.35, 17.65].forEach(a => [0.6, 8, 16, 23].forEach(b => g += bj(a, b))); g += rect(ox - 0.15 * S, oy + H * S, (W + 0.3) * S, 0.9 * S, "#fff", INK, 0.3) + text(ox + 9 * S, oy + (H + 0.55) * S, "Alero, 0,90 m", 2.2);
     }
-    g += dimH(ox, S, oy - 5, [0, W], oy - 1, 2.6) + dimV(oy, S, ox - 5, [0, H], ox - 1, 2.6); I.axes[0].forEach((a, i) => g += bubble(ox + a * S, oy - 11, String.fromCharCode(65 + i))); I.axes[1].forEach((a, i) => g += bubble(ox - 12, oy + a * S, String(i + 1)));
+    const wd = X.wing ? X.wing.d : 0, yt = oy - wd * S; g += dimH(ox, S, yt - 5, wd ? [0, X.wing.x0, W] : [0, W], yt - 1, 2.6) + dimV(oy, S, ox - 5, wd ? [-wd, 0, H] : [0, H], ox - 1, 2.6); I.axes[0].forEach((a, i) => g += bubble(ox + a * S, yt - 11, String.fromCharCode(65 + i))); I.axes[1].forEach((a, i) => g += bubble(ox - 12, oy + a * S, String(i + 1)));
     return g;
   }
 
@@ -297,17 +338,18 @@ function Plano(key) {
   function site(ox, oy, S) {   // oy = lindero de atrás
     const L = X.lot, dep = L.rear + H + L.front, x1 = ox + W * S, fy = oy + L.rear * S, by = fy + H * S, ly = oy + dep * S; let g = "";
     const nb = (x, y, w, h, t) => rect(x, y, w, h, "#eef0ee", "#b9c2bc", 0.15) + text(x + w / 2, y + h / 2, t, 2.3, "middle", { c: GRY, r: w < 24 ? -90 : 0 });
-    g += nb(ox - 16, oy, 16, (L.rear + H) * S, "Predio vecino") + nb(x1, oy, 16, (L.rear + H) * S, "Predio vecino");
-    if (L.rear) g += nb(ox - 16, oy - 9, W * S + 32, 9, "Predio vecino de atrás") + rect(ox, oy, W * S, L.rear * S, "#e6ede7", INK, 0.2) + text(ox + W * S / 2, oy + L.rear * S / 2, `Patio de atrás, ${n2(W * L.rear)} m²`, 2.7, "middle", { b: 1 });
+    g += nb(ox - 16, oy, 16, (L.rear + H) * S, "Predio vecino") + (X.wing ? rect(x1, oy - 9, 1.6 * S, dep * S + 9 + 1.6 * S, "#f4f1ea", "#b9c2bc", 0.15) + text(x1 + 0.8 * S, oy + 1.6 * S, "Andén", 2.3, "middle", { c: GRY, r: -90 }) + rect(x1 + 1.6 * S, oy - 9, 1.6 * S, dep * S + 9 + 3 * S, "#e2e4e2", "#b9c2bc", 0.15) + text(x1 + 2.5 * S, oy + 9 * S, "Carrera", 2.6, "middle", { b: 1, r: -90 }) : nb(x1, oy, 16, (L.rear + H) * S, "Predio vecino"));
+    if (L.rear) g += nb(ox - 16, oy - 9, W * S + (X.wing ? 16 : 32), 9, "Predio vecino de atrás") + rect(ox, oy, W * S, L.rear * S, "#e6ede7", INK, 0.2) + text(ox + W * S / 2, oy + L.rear * S / 2, X.wing ? "" : `Patio de atrás, ${n2(W * L.rear)} m²`, 2.7, "middle", { b: 1 });
+    if (X.wing) { const w = X.wing; g += text(ox + w.x0 / 2 * S, oy + w.d * S / 2, `Patio, ${n2(w.x0 * w.d)} m²`, 2.7, "middle", { b: 1 }) + rect(ox + w.x0 * S, oy, (w.x1 - w.x0) * S, w.d * S, "#dfe3df", INK, 0.5) + text(ox + (w.x0 + 3) * S, oy + w.d * S / 2 - 1, "Sube los 5 pisos", 2.6, "middle", { b: 1 }) + text(ox + (w.x0 + 3) * S, oy + w.d * S / 2 + 2.8, "Garaje abajo", 2.2); (I.entries2 || []).forEach(e => { const y = oy + (L.rear + e[0]) * S; g += `<path d="M${x1 + 0.2 * S} ${y} l3 -1.7 v3.4 Z" fill="${RED}"/>` + text(x1 + 0.95 * S, y + 4.4, e[1], 2.1, "middle", { c: RED, halo: 1 }); }); }
     if (L.front) g += rect(ox, by, W * S, L.front * S, "#e6ede7", INK, 0.2) + text(ox + W * S * 0.32, by + L.front * S / 2 + 1, `Antejardín, ${n2(W * L.front)} m²`, 2.5, "middle", { b: 1 });
-    g += rect(ox, fy, W * S, H * S, "#dfe3df", INK, 0.5);
-    if (key === "edif") g += rect(ox, fy + 6 * S, W * S, 5 * S, "#eef1ee", INK, 0.2) + text(ox + W * S / 2, fy + 8.6 * S, "Terraza en el piso 5", 2.3);
+    g += rect(ox, fy, W * S, H * S, "#dfe3df", INK, 0.5) + (X.wing ? line(ox + (X.wing.x0 + 0.1) * S, fy, x1 - 0.1 * S, fy, 1, "#dfe3df") : "");
+    if (key === "edif") g += rect(ox + 2.6 * S, fy + 6.9 * S, 9.4 * S, 4.3 * S, "#eef1ee", INK, 0.2) + text(ox + 7.3 * S, fy + 9.1 * S, "Terraza en el piso 5", 2.3);
     if (key === "res") g += rect(ox, fy + 10.6 * S, 7.3 * S, 2.4 * S, "#eef1ee", INK, 0.2) + text(ox + 3.65 * S, fy + 11.9 * S, "Terraza del piso 4", 2.2);
-    g += text(ox + W * S / 2, fy + H * S * 0.33, I.foot[0], 3.2, "middle", { b: 1 }) + text(ox + W * S / 2, fy + H * S * 0.33 + 4, I.foot[1], 2.5) + text(ox + W * S / 2, fy + H * S * 0.33 + 7.6, `Huella ${n2(W * H)} m²`, 2.5);
+    g += text(ox + W * S / 2, fy + H * S * 0.33, I.foot[0], 3.2, "middle", { b: 1 }) + text(ox + W * S / 2, fy + H * S * 0.33 + 4, I.foot[1], 2.5) + text(ox + W * S / 2, fy + H * S * 0.33 + 7.6, `Huella ${n2(W * H + (X.wing ? X.wing.d * (X.wing.x1 - X.wing.x0) : 0))} m²`, 2.5);
     g += `<rect x="${ox}" y="${oy}" width="${W * S}" height="${dep * S}" fill="none" stroke="${RED}" stroke-width="0.6" stroke-dasharray="4 1 0.8 1"/>`;
-    g += rect(ox - 16, ly, W * S + 32, 1.6 * S, "#f4f1ea", "#b9c2bc", 0.15) + text(ox - 14, ly + 1 * S, "Andén", 2.3, "start", { c: GRY }) + rect(ox - 16, ly + 1.6 * S, W * S + 32, 1.4 * S, "#e2e4e2", "#b9c2bc", 0.15) + text(ox - 14, ly + 2.5 * S, "Calle", 2.6, "start", { b: 1 });
+    g += rect(ox - 16, ly, W * S + 16 + (X.wing ? 1.6 * S : 16), 1.6 * S, "#f4f1ea", "#b9c2bc", 0.15) + text(ox - 14, ly + 1 * S, "Andén", 2.3, "start", { c: GRY }) + rect(ox - 16, ly + 1.6 * S, W * S + 16 + (X.wing ? 3.2 * S : 16), 1.4 * S, "#e2e4e2", "#b9c2bc", 0.15) + text(ox - 14, ly + 2.5 * S, "Calle", 2.6, "start", { b: 1 });
     (I.entries || []).forEach(e => { const x = ox + e[0] * S; g += `<path d="M${x} ${ly - 0.2 * S} l-1.7 3 h3.4 Z" fill="${RED}"/>` + text(x, ly + 0.95 * S + (e[2] || 0), e[1], 2.1, "middle", { c: RED, halo: 1 }); });
-    const ys = uniq([0, L.rear, L.rear + H, dep]); g += dimV(oy, S, ox - 21, ys, ox - 16.5) + (ys.length > 2 ? dimV(oy, S, ox - 27, [0, dep], ox - 22, 2.6) : "") + dimH(ox, S, oy - (L.rear ? 14 : 5), [0, W], oy - (L.rear ? 10 : 1), 2.6) + north(x1 + 27, oy + 8);
+    const ys = uniq([0, L.rear, L.rear + H, dep]); g += dimV(oy, S, ox - 21, ys, ox - 16.5) + (ys.length > 2 ? dimV(oy, S, ox - 27, [0, dep], ox - 22, 2.6) : "") + dimH(ox, S, oy - (L.rear ? 14 : 5), [0, W], oy - (L.rear ? 10 : 1), 2.6) + (X.wing ? north(ox - 24, oy - 22) : north(x1 + 27, oy + 8));
     return g;
   }
 

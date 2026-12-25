@@ -46,9 +46,9 @@ ul { margin: 0; padding-left: 4.6mm; } li { margin-bottom: 1.2mm; }
   const key = new URLSearchParams(location.search).get("p") || "edif", F = window.FICHAS[key], P = Plano(key), a = f => "../assets/" + f;
   document.title = "Ficha: " + F.name;
   const one = P.lvls.length === 1, S = 10, dims = { noDims: 1, noLabels: !one };
-  const svg = l => { const m = l === 1 && !one && (key === "edif" || key === "res") ? 1 : 1; return `<svg viewBox="-1 -1 ${P.W * S + 2} ${P.H * S + 9}" font-family="Archivo, Helvetica, Arial, sans-serif">${P.plan(l, 0, 0, S, dims).replace(one ? /$^/ : /<text[^]*?<[/]text>/g, "")}</svg>`; };
-  const cols = one ? "" : P.lvls.length === 5 ? "grid-template-columns:repeat(3,1fr);padding:0 14mm" : "grid-template-columns:repeat(4,1fr)";
-  const front = `<div><svg style="width:auto;height:${P.lvls.length === 5 ? 73 : 60}mm" viewBox="-1 0 ${P.W * S + 2} ${P.X.over * S + 4}">${P.elev("front", 0, P.X.over * S + 1, S, { bare: 1 })}</svg><b>Fachada</b></div>`;
+  const svg = l => { const m = l === 1 && !one && (key === "edif" || key === "res") ? 1 : 1; const wd = P.X.wing ? P.X.wing.d * S : 0; return `<svg${P.X.wing ? ` style="height:64mm;width:auto;max-width:100%"` : ""} viewBox="-1 ${-1 - wd} ${P.W * S + 2} ${P.H * S + 3 + wd}" font-family="Archivo, Helvetica, Arial, sans-serif">${P.plan(l, 0, 0, S, dims).replace(one ? /$^/ : /<text[^]*?<[/]text>/g, "")}</svg>`; };
+  const cols = one ? "" : P.lvls.length === 5 ? "grid-template-columns:repeat(3,1fr);padding:0 26mm" : "grid-template-columns:repeat(4,1fr)";
+  const front = `<div><svg style="width:auto;height:${P.lvls.length === 5 ? 63 : 60}mm" viewBox="-1 0 ${P.W * S + 2} ${P.X.over * S + 4}">${P.elev("front", 0, P.X.over * S + 1, S, { bare: 1 })}</svg><b>Fachada</b></div>`;
   const table = (t, soft) => `<div${soft ? ' class="soft"' : ""}><h3>${t[0]}</h3><table>${t[2] ? `<tr><th></th>${t[2].map(x => `<th>${x}</th>`).join("")}</tr>` : ""}${t[1].map(r => `<tr${r[2] ? ' class="sum"' : ""}><td>${r[0]}</td><td>${r[1]}</td>${r[3] ? `<td>${r[3]}</td>` : ""}</tr>`).join("")}</table></div>`;
   const rooms = `<table>${P.I.areas.map(r => `<tr${r[2] ? ' class="sum"' : ""}><td>${r[0]}</td><td>${r[1]}${/ndice/.test(r[0]) ? "" : " m²"}</td></tr>`).join("")}</table>`;
   document.body.insertAdjacentHTML("beforeend", `
