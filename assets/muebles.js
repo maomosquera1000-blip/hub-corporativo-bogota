@@ -11,21 +11,21 @@ function mueblesOficinas(id, x, y, w, h, m) {
   const bano = (W) => wc(0.35, 0.22) + N(0.13, 0.2, 0.13, 1.0, "#9a3f25", 1.6) + lav(W - 0.58, 0.9) + giro(W / 2, 1.95);        // accesible, 4,85 m de fondo
   const pasillo = (a, b, c, d) => N(a, b, c, d, "#1f5a43", 1.3, "5 4");
   const silla4 = (a, b) => R(a - 0.35, b - 0.35, 0.7, 0.7, 1) + C(a - 0.58, b, 0.19) + C(a + 0.58, b, 0.19);
-  const oficina = (dx, W, H, up) => { const yb = up ? 0.8 : H - 1.45; return R(dx, yb, 1.6, 0.7, 1) + C(dx + 0.8, up ? yb - 0.2 : yb + 0.95, 0.22) + C(dx + 0.45, up ? yb + 0.95 : yb - 0.25) + C(dx + 1.15, up ? yb + 0.95 : yb - 0.25); };
+  const oficina = (dx, W, H, up) => { const yb = up ? 1.0 : H - 1.62; return R(dx, yb, 1.6, 0.7, 1) + C(dx + 0.8, up ? yb - 0.27 : yb + 0.97, 0.22) + C(dx + 0.45, up ? yb + 0.95 : yb - 0.25) + C(dx + 1.15, up ? yb + 0.95 : yb - 0.25); };
   switch (id) {
     case "e1-cafe": {      // barra contra el muro de atrás, banca verde y mesas junto a los vidrios
       let g = R(0.9, 0.1, 3.3, 0.55, 1) + R(0.9, 1.55, 3.3, 0.65, 1) + R(1.2, 1.62, 0.8, 0.5) + R(2.6, 1.62, 1.2, 0.5) + T(2.55, 1.25, "Barra");
       g += green(7.75, 1.2, 0.5, 2.8); [1.6, 2.6, 3.55].forEach(b => g += R(6.95, b - 0.3, 0.6, 0.6, 1) + C(6.65, b, 0.19));
       [[5.2, 1.5], [5.2, 2.6]].forEach(q => g += silla4(q[0], q[1]));
-      g += silla4(0.95, 3.75) + R(4.75, 3.82, 1.75, 0.3, 1); [5.05, 5.62, 6.19].forEach(a => g += C(a, 3.58, 0.17));
+      g += R(0.6, 3.4, 0.7, 0.7, 1) + C(1.53, 3.75, 0.19) + C(0.95, 3.17, 0.19) + R(4.75, 3.82, 1.75, 0.3, 1); [5.05, 5.62, 6.19].forEach(a => g += C(a, 3.58, 0.17));
       return g; }
     case "e1-aseo": return R(0.12, 0.15, 0.55, 0.5) + R(0.1, 0.95, 0.28, 0.95, 1) + R(1.05, 0.12, 0.42, 0.9, 1);
     case "e1-bano": return wc(0.25, 0.12) + N(0.13, 0.15, 0.13, 0.95, "#9a3f25", 1.6) + lav(1.95, 0.12) + giro(1.42, 1.12);
-    case "e1-rec": { let g = R(0.06, 0.2, 0.08, 3.6, 1) + R(2.65, 1.2, 0.6, 1.9, 1, 10) + C(3.38, 2.1, 0.17); for (let i = 0; i < 4; i++) g += R(0.5 + i * 0.68, 0.45, 0.13, 0.75, 1); return g + T(0.62, 3.1, "Directorio") + pasillo(1.45, 3.9, 1.45, 1.3); }
+    case "e1-rec": { let g = R(0.06, 0.2, 0.08, 3.6, 1) + R(2.2, 1.2, 0.5, 1.72, 1, 10) + C(3.15, 2.0, 0.22); for (let i = 0; i < 3; i++) g += R(0.32 + i * 0.93, 0.45, 0.13, 0.75, 1); return g + T(0.62, 3.1, "Directorio") + pasillo(1.6, 3.9, 1.6, 1.3); }
     case "e1-vest": return pasillo(1.25, 0.9, 1.25, 1.9) + pasillo(3.4, 0.5, 1.8, 1.5);
     case "e1-paso": return pasillo(0.3, 1.05, 3.1, 1.05);
     case "e1-resid": { let g = ""; for (let c = 0; c < 3; c++) g += R(0.15 + c * 0.53, 0.12, 0.45, 0.5); return g + `<rect x="${x + 0.12*m}" y="${y + 0.85*m}" width="${0.75*m}" height="${0.9*m}" fill="#9a3f25" fill-opacity="0.12" stroke="#9a3f25" stroke-opacity="0.6" stroke-dasharray="3 2" />`; }
-    case "e1-tec": return R(0.12, 1.75, 1.6, 0.4, 1) + C(0.45, 0.55, 0.25) + C(1.55, 1.2, 0.18);
+    case "e1-tec": return R(0.12, 1.75, 1.6, 0.4, 1) + C(0.38, 1.32, 0.25) + C(1.55, 1.32, 0.18);
     case "e1-bici": { let g = ""; for (let i = 0; i < 6; i++) { const b = 0.45 + i * 0.6; g += N(1.85, b, 3.0, b, "#18201c", 2) + C(2.05, b, 0.17) + C(2.75, b, 0.17); } return g + pasillo(0.85, 4.5, 0.85, 0.4); }
     case "e1-moto": { let g = ""; [0.45, 1.5].forEach(b => g += `<rect x="${x + 0.12*m}" y="${y + b*m}" width="${2.5*m}" height="${1.0*m}" fill="none" stroke="#18201c" stroke-opacity="0.5" stroke-dasharray="4 3" />` + R(0.4, b + 0.33, 1.9, 0.34, 1, 6)); return g + pasillo(0.4, 4.3, 2.4, 3.65); }
     case "e1-garaje": {    // entra por la derecha (carrera); el accesible queda junto al edificio
@@ -33,7 +33,7 @@ function mueblesOficinas(id, x, y, w, h, m) {
       g += N(0.2, 2.55, 5.8, 2.55, "#9aa3a0", 1.5) + `<rect x="${x + 0.25*m}" y="${y + 4.95*m}" width="${5.4*m}" height="${1.25*m}" fill="#d4933b" fill-opacity="0.14" stroke="#9a3f25" stroke-opacity="0.55" stroke-dasharray="4 3" />`; for (let i = 0; i < 12; i++) g += N(0.35 + i * 0.44, 6.1, 0.6 + i * 0.44, 5.05, "#9a3f25", 1);
       return g; }
     case "e1-patio": return green(0.3, 0.3, 5.0, 0.9) + green(0.3, 1.2, 0.9, 4.2) + C(3.4, 3.2, 0.95) + C(3.4, 3.2, 0.12, 1) + R(1.6, 5.1, 1.6, 0.42, 1);
-    case "e2-rec": { let g = R(1.75, 1.45, 2.3, 0.5, 1, 6) + C(2.5, 2.2) + C(3.4, 2.2); [6.68, 7.18, 7.68, 8.18].forEach(a => g += R(a, 2.0, 0.46, 0.46, 0, 4)); [0.45, 1.0, 1.55].forEach(b => g += R(8.78, b, 0.46, 0.46, 0, 4)); return g + pasillo(0.3, 0.72, 8.3, 0.72); }
+    case "e2-rec": { let g = R(1.75, 1.22, 2.3, 0.5, 1, 6) + C(2.5, 2.15) + C(3.4, 2.15); [6.68, 7.18, 7.68, 8.18].forEach(a => g += R(a, 2.0, 0.46, 0.46, 0, 4)); [0.45, 1.0, 1.55].forEach(b => g += R(8.78, b, 0.46, 0.46, 0, 4)); return g + pasillo(0.3, 0.72, 8.3, 0.72); }
     case "e2-c1": return R(2.2, 2.0, 1.5, 0.65, 1) + C(2.95, 3.05, 0.23) + C(2.6, 1.7) + C(3.3, 1.7) + N(1.92, 1.5, 1.92, 3.62, "#5f9aa8", 2.4) + R(1.12, 1.6, 0.65, 1.8, 1, 6) + R(0.12, 1.75, 0.72, 0.75, 0, 5) + R(0.12, 2.75, 0.72, 0.75, 0, 5) + R(0.1, 0.12, 0.5, 1.4, 1) + C(0.35, 0.5, 0.13);
     case "e2-c5": return R(0.3, 0.3, 1.85, 0.7, 1, 6) + lav(2.2, 0.15) + N(0.12, 1.4, 1.7, 1.4, "#5f9aa8", 2.4) + R(0.7, 2.4, 1.5, 0.65, 1) + C(1.45, 2.05, 0.23) + C(1.1, 3.35) + C(1.8, 3.35);
     case "e2-c6": return R(1.15, 0.3, 1.85, 0.7, 1, 6) + lav(0.15, 0.15) + N(1.5, 1.4, 3.08, 1.4, "#5f9aa8", 2.4) + R(1.0, 2.4, 1.5, 0.65, 1) + C(1.75, 2.05, 0.23) + C(1.4, 3.35) + C(2.1, 3.35);
@@ -46,14 +46,17 @@ function mueblesOficinas(id, x, y, w, h, m) {
     case "e2-pas": case "e3-pas": case "e4-pas": case "e5-pas": return pasillo(0.68, 4.5, 0.68, 0.3);
     case "e2-pgir_": { let g = R(0.15, 3.0, 0.5, 0.5); for (let i = 0; i < 4; i++) g += R(0.15, 0.25 + i * 0.52, 0.42, 0.42); return g + R(0.78, 0.25, 0.34, 1.6, 1); }
     case "e2-bpmr": case "e2-bh": return bano(1.8);
-    case "e3-bpmr": case "e5-bano": return wc(0.25, 0.15) + N(0.13, 0.15, 0.13, 0.95, "#9a3f25", 1.6) + lav(1.15, 0.15) + giro(0.9, 1.5);
+    case "e3-bpmr": case "e5-bano": return wc(0.25, 0.15) + N(0.13, 0.15, 0.13, 0.95, "#9a3f25", 1.6) + lav(1.15, 0.15) + giro(0.9, 1.27);
     case "e4-bh": return bano(1.8) + R(0.12, 3.0, 1.0, 1.1) + T(0.62, 3.6, "Ducha");
     case "e4-coc": return R(0.12, 0.15, 1.5, 0.55, 1) + R(0.9, 0.22, 0.5, 0.4) + R(0.12, 0.8, 0.55, 0.6);
     case "e4-bh_": return `<rect x="${x + 0.95*m}" y="${y + 0.2*m}" width="${0.98*m}" height="${1.1*m}" fill="#5d9bab" fill-opacity="0.12" stroke="#5d9bab" stroke-width="1.2" stroke-dasharray="4 3" />` + giro(1.0, 1.55) + T(1.45, 0.8, "Ducha");
     case "e4-bm": return wc(0.25, 0.12) + lav(1.18, 0.12);
-    case "e3-bh": return wc(0.22, 0.12) + N(0.85, 0.1, 0.85, 1.25) + R(1.38, 0.2, 0.32, 0.32, 1) + lav(1.2, 1.3);
-    case "e5-bh": return wc(0.22, 0.12) + N(0.85, 0.1, 0.85, 1.25) + R(1.38, 0.12, 0.32, 0.32, 1) + R(1.38, 0.72, 0.32, 0.32, 1) + lav(1.2, 1.3);
-    case "e3-bm": case "e5-bm": return wc(0.25, 0.22) + N(0.92, 0.15, 0.92, 1.6) + wc(1.2, 0.22) + N(0.1, 1.6, 0.25, 1.6) + N(0.75, 1.6, 1.15, 1.6) + N(1.65, 1.6, 1.85, 1.6) + N(1.87, 0.15, 1.87, 1.6) + lav(0.35, 1.98) + lav(1.15, 1.98);
+    case "e3-bh": case "e5-bh": {   // dos cabinas al fondo y mesón de pared a pared con dos lavamanos
+      let g = wc(0.27, 0.14) + wc(1.11, 0.14) + N(0.9, 0.12, 0.9, 1.42) + R(0.06, 2.24, 1.68, 0.45) + C(0.5, 2.46, 0.14) + C(1.3, 2.46, 0.14) + N(0.12, 2.68, 1.68, 2.68, "#5f9aa8", 2.4);
+      [[0.06, 0.18], [0.78, 1.02], [1.62, 1.74]].forEach(q => g += N(q[0], 1.42, q[1], 1.42)); return g; }
+    case "e3-bm": case "e5-bm": {   // dos cabinas al fondo y mesón de 2,40 m con tres lavamanos
+      let g = wc(0.27, 0.16) + wc(1.11, 0.16) + N(0.9, 0.12, 0.9, 1.55) + R(0.06, 2.0, 0.48, 2.4) + [2.4, 3.2, 4.0].map(b => C(0.3, b, 0.14)).join("") + N(0.08, 2.05, 0.08, 4.35, "#5f9aa8", 2.4);
+      [[0.06, 0.18], [0.78, 1.02], [1.62, 1.74]].forEach(q => g += N(q[0], 1.55, q[1], 1.55)); return g; }
     case "e2-vest": case "e3-vest": case "e4-vest": case "e5-vest": { const b = h / m; return `<rect x="${x + 0.15*m}" y="${y + (b - 0.95)*m}" width="${1.2*m}" height="${0.8*m}" fill="#1f5a43" fill-opacity="0.08" stroke="#1f5a43" stroke-opacity="0.6" stroke-dasharray="3 2" />` + pasillo(2.4, b - 1.0, 1.3, 0.4); }
     case "e3-open": { let g = ""; [0.95, 4.05, 7.15].forEach(a => { g += R(a + 0.45, 0.35, 1.2, 3.2, 1); for (let i = 0; i < 4; i++) g += C(a + 0.2, 0.75 + i * 0.8, 0.2) + C(a + 1.9, 0.75 + i * 0.8, 0.2); }); return g; }
     case "e3-lob": { let g = R(3.12, 0.1, 0.72, 0.5, 1); [6.78, 7.14, 8.52, 8.88].forEach(a => g += R(a, 0.1, 0.34, 0.45)); return g + pasillo(0.3, 1.25, 8.9, 1.25); }
@@ -68,10 +71,10 @@ function mueblesOficinas(id, x, y, w, h, m) {
     case "e4-corr": return pasillo(0.3, 1.0, 8.2, 1.0) + R(8.6, 0.3, 0.6, 0.6, 0, 4) + R(8.6, 1.15, 0.6, 0.6, 0, 4);
     case "e4-ante": return pasillo(0.5, 1.8, 0.5, 0.35);
     case "e5-salon": { let g = ""; const mesa = (a, b) => R(a, b, 0.75, 0.75, 1) + R(a - 0.46, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.79, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.16, b - 0.46, 0.42, 0.42, 0, 4) + R(a + 0.16, b + 0.79, 0.42, 0.42, 0, 4); [0.8, 2.62, 4.45].forEach(a => [0.7, 2.6].forEach(b => g += mesa(a, b))); return g; }
-    case "e5-hall": { let g = pasillo(0.3, 0.75, 6.2, 0.75); [5.35, 6.95, 8.5].forEach(a => g += silla4(a, 1.5)); return g; }
+    case "e5-hall": { let g = pasillo(0.3, 0.75, 6.2, 0.75); [4.85, 6.63, 8.4].forEach(a => g += silla4(a, 1.5)); return g; }
     case "e5-bar": { let g = R(0.15, 0.15, 0.55, 3.9, 1) + R(1.75, 0.25, 0.65, 3.8, 1); return g; }
-    case "e5-perg": { let g = ""; [0, 1, 2, 3, 4].forEach(i => g += C(0.28, 0.4 + i * 0.68, 0.19)); g += R(1.2, 0.25, 2.5, 0.75, 1, 6) + R(1.2, 2.5, 2.5, 0.75, 1, 6) + R(3.9, 1.1, 0.7, 1.3, 1, 6) + R(1.75, 1.4, 1.3, 0.7); g += `<circle cx="${x + 2.4*m}" cy="${y + 1.75*m}" r="${0.26*m}" stroke="#9a3f25" stroke-width="1.3" fill="#9a3f25" fill-opacity="0.12" />`; return g + green(0.05, 3.5, 4.75, 0.65) + N(0, 4.24, 4.8, 4.24, "#5f9aa8", 3) + N(2.7, 0, 4.8, 0, "#5f9aa8", 3); }
-    case "e5-mir": { let g = ""; const mesa = (a, b) => R(a, b, 0.75, 0.75, 1) + R(a - 0.48, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.81, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.16, b - 0.46, 0.42, 0.4, 0, 4) + R(a + 0.16, b + 0.81, 0.42, 0.4, 0, 4); [[0.68, 0.52], [2.6, 0.52], [0.68, 2.2], [2.6, 2.2]].forEach(q => g += mesa(q[0], q[1])); return g + green(0, 3.5, 4.45, 0.65) + green(3.95, 0.05, 0.5, 3.45) + N(0, 4.24, 4.54, 4.24, "#5f9aa8", 3) + N(4.54, 0, 4.54, 4.24, "#5f9aa8", 3) + N(0, 0, 4.54, 0, "#5f9aa8", 3); }
+    case "e5-perg": { let g = ""; [0, 1, 2, 3, 4].forEach(i => g += C(0.28, 0.4 + i * 0.68, 0.19)); g += R(1.2, 0.25, 2.5, 0.75, 1, 6) + R(1.2, 2.5, 2.5, 0.75, 1, 6) + R(3.9, 1.1, 0.7, 1.3, 1, 6) + R(1.75, 1.4, 1.3, 0.7); g += `<circle cx="${x + 2.4*m}" cy="${y + 1.75*m}" r="${0.26*m}" stroke="#9a3f25" stroke-width="1.3" fill="#9a3f25" fill-opacity="0.12" />`; return g + green(0.05, 3.7, 4.75, 0.45) + N(0, 4.24, 4.8, 4.24, "#5f9aa8", 3) + N(2.7, 0, 4.8, 0, "#5f9aa8", 3); }
+    case "e5-mir": { let g = ""; const mesa = (a, b) => R(a, b, 0.75, 0.75, 1) + R(a - 0.48, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.81, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.16, b - 0.46, 0.42, 0.4, 0, 4) + R(a + 0.16, b + 0.81, 0.42, 0.4, 0, 4); [[0.68, 0.52], [2.6, 0.52], [0.68, 2.42], [2.6, 2.42]].forEach(q => g += mesa(q[0], q[1])); return g + green(0, 3.7, 4.45, 0.45) + green(3.95, 0.05, 0.5, 3.65) + N(0, 4.24, 4.54, 4.24, "#5f9aa8", 3) + N(4.54, 0, 4.54, 4.24, "#5f9aa8", 3) + N(0, 0, 4.54, 0, "#5f9aa8", 3); }
     case "e5-bod": return R(0.12, 0.2, 2.45, 0.6, 1) + R(0.35, 0.28, 0.6, 0.42) + R(1.7, 0.25, 0.6, 0.5) + R(0.12, 0.8, 0.6, 1.5, 1) + R(2.05, 1.6, 0.55, 2.2, 1);
   }
   return null;
@@ -129,7 +132,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     } else if (id === "r4-vest") {
       g += R(0.05, 0.1, 0.6, 1.8, "f") + R(2.85, 0.1, 0.6, 1.8, "f");          // clósets a los dos lados
       for (let i = 0; i < 6; i++) { g += `<line x1="${x + 0.12*pm}" y1="${y + (0.25 + i*0.28)*pm}" x2="${x + 0.58*pm}" y2="${y + (0.25 + i*0.28)*pm}" stroke="#18201c" stroke-opacity="0.3" />`; g += `<line x1="${x + 2.92*pm}" y1="${y + (0.25 + i*0.28)*pm}" x2="${x + 3.38*pm}" y2="${y + (0.25 + i*0.28)*pm}" stroke="#18201c" stroke-opacity="0.3" />`; }
-      g += C(1.75, 1.0, 0.22);                                     // puf central
+      g += C(1.75, 0.8, 0.22);                                     // puf central
     } else if (id === "r4-bano") {
       g += R(0.08, 1.45, 1.4, 0.5, "f") + C(0.45, 1.7, 0.15) + C(1.1, 1.7, 0.15);   // doble lavamanos
       g += R(0.1, 0.1, 0.42, 0.65, "s", 6);                       // sanitario
@@ -157,10 +160,10 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       g += R(1.35, 1.1, 0.9, 2.0, "f") + T(1.8, 2.15, "Isla");     // isla
       for (let i = 0; i < 3; i++) g += C(2.55, 1.45 + i * 0.65, 0.18);   // butacos
     } else if (id === "r4-sala") {
-      g += R(0.35, 0.45, 1.8, 0.9, "f", 3);                        // comedor 6 puestos
-      [[0.65, 0.25], [1.25, 0.25], [1.85, 0.25], [0.65, 1.55], [1.25, 1.55], [1.85, 1.55]].forEach(([cx, cy]) => g += C(cx, cy, 0.17));
-      g += R(1.9, 2.0, 2.2, 0.85, "s", 6);                         // sofá mirando a la terraza
-      g += R(2.5, 3.1, 1.0, 0.5, "f", 3);                          // mesa de centro
+      g += R(0.35, 0.7, 1.8, 0.9, "f", 3);                        // comedor 6 puestos
+      [[0.65, 0.48], [1.25, 0.48], [1.85, 0.48], [0.65, 1.82], [1.25, 1.82], [1.85, 1.82]].forEach(([cx, cy]) => g += C(cx, cy, 0.17));
+      g += R(1.9, 2.25, 2.2, 0.85, "s", 6);                         // sofá mirando a la terraza
+      g += R(2.5, 3.35, 1.0, 0.45, "f", 3);                          // mesa de centro
       g += C(3.9, 1.3, 0.35);                                      // poltrona
     }
     return g;
@@ -211,9 +214,9 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     const pm = w / wM;
     g += `<rect x="${x+3}" y="${y+1.0*pm}" width="${0.38*pm}" height="${2.7*pm}" ${fl} />`;
     for (let i = 0; i < 4; i++) g += `<circle cx="${x+0.68*pm}" cy="${y+(1.35+i*0.67)*pm}" r="${0.18*pm}" ${st} />`;
-    g += `<rect x="${x+w-50}" y="${y+38}" width="36" height="${h-92}" rx="4" ${fl} />`;
-    g += `<rect x="${x+w-44}" y="${y+50}" width="22" height="24" ${st} />`;
-    g += `<rect x="${x+w-44}" y="${y+h-92}" width="22" height="30" ${st} />`;
+    const R = (a, b, c, d, s, r) => `<rect x="${x + a*pm}" y="${y + b*pm}" width="${c*pm}" height="${d*pm}" rx="${r || 0}" ${s} />`;
+    g += R(1.8, 1.0, 0.55, 2.7, fl, 3) + R(1.85, 1.25, 0.45, 0.75, st) + R(1.85, 2.5, 0.45, 0.9, st);   // barra de 2,70 m: máquina y vitrina; atrás 0,80 m para trabajar
+    g += R(3.15, 0.95, 0.29, 2.9, fl);
     return g;
   }
   if (id === "r1-lobby") {
@@ -312,9 +315,22 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     g += `<line x1="${x+6}" y1="${y+6}" x2="${x+w-6}" y2="${y+h-6}" stroke="#18201c" stroke-opacity="0.3" /><line x1="${x+w-6}" y1="${y+6}" x2="${x+6}" y2="${y+h-6}" stroke="#18201c" stroke-opacity="0.3" />`;
     return g;
   }
+  if (id === "r2-c-bano" || id === "r3-b-bano") {
+    // 2,00 × 1,80 m. 203: puerta arriba, ducha abajo a la derecha. 302: puerta a la izquierda, ducha al fondo.
+    const pm = w / wM; const R = (a, b, c, d, s, r) => `<rect x="${x + a*pm}" y="${y + b*pm}" width="${c*pm}" height="${d*pm}" rx="${r || 0}" ${s} />`;
+    const c = id === "r2-c-bano", sx = 1.02, sy = c ? 0.8 : 0.09;
+    g += R(sx, sy, 0.9, c ? 0.92 : 1.62, fl) + `<line x1="${x + sx*pm}" y1="${y + sy*pm}" x2="${x + (sx + 0.9)*pm}" y2="${y + (sy + (c ? 0.92 : 1.62))*pm}" stroke="#18201c" stroke-opacity="0.35" stroke-width="0.9" />`;
+    g += c ? R(0.1, 1.12, 0.62, 0.4, st, 6) + R(0.09, 0.12, 0.42, 0.55, st, 4) : R(0.52, 0.09, 0.4, 0.55, st, 6) + R(0.45, 1.3, 0.52, 0.4, st, 4);
+    return g;
+  }
   if (id === "r4-bano" || /^r[23]-[abc]-bano$/.test(id)) {
     // Baño de apartamento: ducha 0,90 × 1,20 m, sanitario y lavamanos (sin círculo PMR: es privado)
-    const shW = Math.min(0.9*pm, w*0.45), shH = Math.min(1.2*pm, h - 8);
+    const shW = Math.min(0.9*pm, w*0.45), shH = Math.min(1.05*pm, h - 8);
+    if (id === "r2-b-bano") {   // espejo del 201: la ducha queda del lado de la puerta y el lavamanos al frente, libre del giro
+      g += `<rect x="${x + 4}" y="${y + 4}" width="${shW}" height="${shH}" ${fl} /><line x1="${x + 4 + shW}" y1="${y + 4}" x2="${x + 4}" y2="${y + 4 + shH}" stroke="#18201c" stroke-opacity="0.35" stroke-width="0.9" />`;
+      g += `<rect x="${x + w - 5 - 0.4*pm}" y="${y + 5}" width="${0.4*pm}" height="${0.55*pm}" rx="6" ${st} /><rect x="${x + w - 5 - 0.55*pm}" y="${y + h - 0.5*pm - 5}" width="${0.55*pm}" height="${0.45*pm}" rx="4" ${st} />`;
+      return g;
+    }
     g += `<rect x="${x + w - shW - 4}" y="${y + 4}" width="${shW}" height="${shH}" ${fl} />`;
     g += `<line x1="${x + w - shW - 4}" y1="${y + 4}" x2="${x + w - 4}" y2="${y + 4 + shH}" stroke="#18201c" stroke-opacity="0.35" stroke-width="0.9" />`;
     g += `<rect x="${x + 5}" y="${y + 5}" width="${0.4*pm}" height="${0.55*pm}" rx="6" ${st} />`;
@@ -335,6 +351,8 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     g += `<line x1="${x+4}" y1="${y+5}" x2="${x+4}" y2="${y+5+wcH+6}" stroke="#9a3f25" stroke-width="1.4" />`;
     g += `<line x1="${x+8+wcW}" y1="${y+5}" x2="${x+8+wcW}" y2="${y+5+wcH+6}" stroke="#9a3f25" stroke-width="1.4" stroke-dasharray="3 2" />`;
     if (id === "e4-bh") g += `<rect x="${x+w-0.95*pm}" y="${y+1.15*pm}" width="${0.85*pm}" height="${1.1*pm}" fill="#5d9bab" fill-opacity="0.12" stroke="#5d9bab" stroke-width="1.2" stroke-dasharray="4 3" /><text x="${x+w-0.52*pm}" y="${y+1.75*pm}" text-anchor="middle" font-size="6.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Ducha</text>`;
+    if (id === "f1-bpmr") g += `<rect x="${x+w-0.22*pm}" y="${y+0.75*pm}" width="${0.14*pm}" height="${1.3*pm}" rx="1.5" ${fl} /><text transform="translate(${x+w-0.27*pm} ${y+1.4*pm}) rotate(-90)" text-anchor="middle" font-size="5.6" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Cambiador</text>`;
+    if (id === "e1-bano") g += `<rect x="${x+0.07*pm}" y="${y+1.12*pm}" width="${0.14*pm}" height="${0.75*pm}" rx="1.5" ${fl} /><text x="${x+0.27*pm}" y="${y+1.92*pm}" font-size="5.6" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Cambiador</text>`;
     // Accessible washbasin
     g += `<rect x="${x+w-sinkW-5}" y="${y+6}" width="${sinkW}" height="${sinkH}" rx="3" ${st} />`;
     g += `<ellipse cx="${x+w-sinkW/2-5}" cy="${y+6+sinkH/2}" rx="${sinkW*0.3}" ry="${sinkH*0.3}" ${st} />`;
@@ -383,11 +401,15 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     g += `<rect x="${x+108}" y="${y+88}" width="42" height="74" rx="6" ${fl} /><circle cx="${x+158}" cy="${y+104}" r="5" ${st} />`;
     return g;
   }
+  if (id === "f1-c1") {   // 5,50 × 2,40 m: escritorio con dos sillas de visita, camilla, lavamanos y báscula
+    const pm = w / wM, R = (a, b, c, d, k) => `<rect x="${x + a*pm}" y="${y + b*pm}" width="${c*pm}" height="${d*pm}" rx="3" ${k ? fl : st} />`, C = (a, b, r) => `<circle cx="${x + a*pm}" cy="${y + b*pm}" r="${r*pm}" ${st} />`;
+    return R(0.95, 0.55, 0.65, 1.3, 1) + C(0.6, 1.2, 0.22) + C(1.88, 0.88, 0.2) + C(1.88, 1.52, 0.2) + R(2.5, 1.6, 1.85, 0.7, 1) + R(3.6, 0.1, 0.5, 0.4) + C(3.85, 0.3, 0.12) + R(2.75, 0.1, 0.4, 0.4);
+  }
   if (id === "f1-c2") {   // mesa redonda baja con tres sillas y espejo
     const pm = w / wM, c = (a, b, r, k) => `<circle cx="${x + a*pm}" cy="${y + b*pm}" r="${r*pm}" ${k ? fl : st} />`;
     return c(1.5, 1.25, 0.5, 1) + c(0.72, 1.25, 0.2) + c(1.9, 0.55, 0.2) + c(1.9, 1.95, 0.2) + `<line x1="${x + 0.5*pm}" y1="${y + 0.14*pm}" x2="${x + 2.6*pm}" y2="${y + 0.14*pm}" stroke="#5d9bab" stroke-width="2.4" />`;
   }
-  if (id === "e2-c2" || id === "e2-c3" || id === "e2-c4" || id === "f1-c1" || id === "f1-c2") {
+  if (id === "e2-c2" || id === "e2-c3" || id === "e2-c4") {
     g += `<rect x="${x+10}" y="${y+12}" width="${Math.min(54, w-24)}" height="22" ${fl} />`;
     // la camilla queda siempre fuera del giro de la puerta
     g += id === "e2-c4" ? `<rect x="${x+w-42}" y="${y+58}" width="34" height="82" rx="4" ${fl} />` : /^f1/.test(id) ? `<rect x="${x+100}" y="${y+h-40}" width="82" height="32" rx="4" ${fl} />` : `<rect x="${x+w-Math.min(72, w-18)}" y="${y+h-56}" width="${Math.min(60, w-20)}" height="38" rx="4" ${fl} />`;
@@ -433,7 +455,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       g += `<circle cx="${x + 2.55*pm}" cy="${y + 1.3*pm}" r="${0.5*pm}" ${fl} />` + C(1.85, 1.3) + C(3.25, 1.3) + C(2.55, 0.6) + C(2.55, 2.0);
       g += R(5.2, 0.55, 0.7, 1.5, 1) + C(6.3, 1.3, 0.22) + C(4.8, 0.95) + C(4.8, 1.65) + R(6.55, 0.2, 0.36, 0.5, 1);
     } else {   // coordinación: dos puestos y archivo con llave
-      [2.1, 4.1].forEach(a => { g += R(a, 0.12, 1.5, 0.7, 1) + C(a + 0.75, 1.05, 0.22) + C(a + 0.35, 1.85) + C(a + 1.15, 1.85); });
+      [2.1, 4.3].forEach(a => { g += R(a, 0.95, 1.5, 0.7, 1) + C(a + 0.75, 0.62, 0.22) + C(a + 0.4, 1.95) + C(a + 1.1, 1.95); });
       g += R(6.42, 0.4, 0.5, 1.8, 1);
     }
     return g;
@@ -495,7 +517,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     const bar = (x1, y1, x2, y2) => `<line x1="${x + x1*pm}" y1="${y + y1*pm}" x2="${x + x2*pm}" y2="${y + y2*pm}" stroke="#18201c" stroke-width="2" stroke-opacity="0.55" />`;
     const ln = (x1, y1, x2, y2, c, d) => `<line x1="${x + x1*pm}" y1="${y + y1*pm}" x2="${x + x2*pm}" y2="${y + y2*pm}" stroke="${c || "#18201c"}" stroke-opacity="0.6" stroke-width="2" ${d ? `stroke-dasharray="${d}"` : ""} />`;
     if (id === "f1-rehab") {            // 5,50 × 5,30 m: colchonetas, barras paralelas bajas, escalera de marcha, pelotas; puerta al patio
-      g += R(3.45, 0.35, 1.9, 0.7, true, 3) + R(1.0, 0.4, 0.55, 1.2, false, 3) + R(0.08, 1.0, 0.45, 0.5, false, 3);
+      g += R(3.6, 0.35, 1.8, 0.7, true, 3) + R(1.0, 0.4, 0.55, 1.2, false, 3) + R(0.08, 1.0, 0.45, 0.5, false, 3);
       g += R(0.08, 2.3, 0.5, 1.9, true) + R(0.08, 4.35, 0.45, 0.8, false);
       g += R(2.2, 1.55, 2.2, 1.5, true) + C(4.55, 1.35, 0.2) + C(4.75, 1.75, 0.22);
       g += bar(2.6, 3.5, 4.6, 3.5) + bar(2.6, 4.1, 4.6, 4.1);
@@ -503,17 +525,17 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     } else if (id === "f1-rehab-adult") { // 5,50 × 5,30 m: barras paralelas 3 m, 2 camillas, bici, mesa TO
       g += bar(0.5, 0.5, 0.5, 3.5) + bar(1.2, 0.5, 1.2, 3.5);
       g += R(2.0, 0.4, 0.7, 1.9, true) + R(3.0, 0.4, 0.7, 1.9, true);
-      g += R(4.3, 0.4, 0.6, 1.2, false) + R(2.0, 3.4, 1.8, 0.9, true) + T(2.9, 3.95, "Terapia");
+      g += R(4.3, 0.4, 0.6, 1.2, false) + R(2.0, 3.4, 1.8, 0.9, true) + T(2.9, 3.95, "Terapia") + C(2.45, 3.15, 0.18) + C(3.35, 3.15, 0.18) + C(2.45, 4.55, 0.18) + C(3.35, 4.55, 0.18);
     } else if (id === "f1-cafe") {      // 4,50 × 2,50 m: barra de 2,40 m, copias, 4 butacos; abierta solo a la espera
-      g += R(0.2, 0.15, 2.4, 0.6, true) + R(3.5, 0.15, 0.8, 0.8, false) + T(3.9, 1.25, "Copias");
-      for (let k = 0; k < 4; k++) g += C(0.5 + k*0.6, 1.1, 0.18);
+      g += R(0.2, 0.1, 3.1, 0.5, false) + R(0.2, 1.42, 2.4, 0.45, true) + R(3.5, 0.15, 0.8, 0.8, false) + T(3.9, 1.25, "Copias");
+      for (let k = 0; k < 4; k++) g += C(0.5 + k*0.6, 2.1, 0.18);
     } else if (id === "f1-acceso") {    // 5,50 × 2,50 m: 2 torniquetes con puerta PMR y lector (izq. terapias, der. formación)
       [0.75, 4.75].forEach(tx => { g += R(tx - 0.55, 0.05, 0.12, 0.6, true) + R(tx + 0.43, 0.05, 0.12, 0.6, true) + `<line x1="${x + (tx-0.43)*pm}" y1="${y + 0.35*pm}" x2="${x + (tx+0.1)*pm}" y2="${y + 0.35*pm}" stroke="#9a3f25" stroke-width="2" />`; });
       g += T(0.9, 1.1, "▲ Terapias", "#9a3f25") + T(4.6, 1.1, "▲ Formación", "#9a3f25") + T(2.75, 1.1, "Archivo", "#9aa3a0");
     } else if (id === "f1-espera") {    // 10,00 × 3,00 m: puerta en x 5,0; recepción a la derecha; 10 sillas + rincón infantil
-      g += R(6.2, 0.35, 1.9, 0.55, true) + C(7.15, 1.2, 0.22) + T(7.15, 1.75, "Recepción");
-      for (let k = 0; k < 5; k++) g += R(0.08, 0.1 + k*0.34, 0.45, 0.31, false);
-      g += R(4.0, 2.0, 0.45, 0.45, false);
+      g += R(6.25, 0.7, 0.55, 0.8, true) + R(6.25, 1.5, 0.55, 0.45, false) + R(6.8, 0.7, 0.9, 0.4, true) + C(7.2, 1.55, 0.22) + T(7.2, 0.95, "Recepción");
+      for (let k = 0; k < 4; k++) g += R(0.08, 0.05 + k*0.47, 0.45, 0.45, false);
+      for (let k = 0; k < 2; k++) g += R(1.8 + k*0.5, 2.42, 0.45, 0.45, false);
       for (let k = 0; k < 4; k++) g += R(7.8 + k*0.53, 2.0, 0.45, 0.45, false);
       g += R(0.25, 1.95, 1.3, 0.75, false) + T(0.9, 2.38, "Niños");
       g += `<line x1="${x + 0.1*pm}" y1="${y + h - 2}" x2="${x + 4.4*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />` + `<line x1="${x + 5.6*pm}" y1="${y + h - 2}" x2="${x + 9.9*pm}" y2="${y + h - 2}" stroke="#9aa3a0" stroke-width="3" />`;
@@ -529,13 +551,13 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       g += R(1.85, 0.15, 0.5, 2.7, false) + R(0.95, 0.25, 0.75, 0.75, false) + R(0.95, 1.15, 0.75, 0.75, false) + R(0.95, 2.05, 0.75, 0.75, false);
     } else if (id === "f2-tall") {      // 7,00 × 5,00 m: 10 mesas de 2 (20 puestos) mirando al tablero del muro izquierdo
       g += ln(0.2, 1.4, 0.2, 4.5, "#9a3f25");
-      for (let c = 0; c < 5; c++) for (let r = 0; r < 2; r++) g += R(1.7 + c*1.1, 0.6 + r*2.2, 0.5, 1.4, true);
+      for (let c = 0; c < 5; c++) for (let r = 0; r < 2; r++) g += R(1.45 + c*1.1, 0.6 + r*2.2, 0.5, 1.4, true) + C(2.17 + c*1.1, 0.95 + r*2.2, 0.18) + C(2.17 + c*1.1, 1.65 + r*2.2, 0.18);
     } else if (id === "f2-lab") {       // 7,00 × 4,50 m: 12 PCs contra muros + mesa central
-      for (let k = 0; k < 6; k++) { g += R(0.4 + k*1.05, 0.1, 0.7, 0.55, true) + R(0.4 + k*1.05, 3.85, 0.7, 0.55, true); }
-      g += R(1.5, 1.5, 4.0, 1.5, false);
+      for (let k = 0; k < 6; k++) { g += R(0.4 + k*1.05, 0.1, 1.05, 0.55, true) + R(0.4 + k*1.05, 3.85, 1.05, 0.55, true) + C(0.92 + k*1.05, 0.86, 0.19) + C(0.92 + k*1.05, 3.64, 0.19); }
+      g += R(1.6, 1.75, 4.0, 1.0, false); for (let k = 0; k < 4; k++) g += C(2.1 + k, 1.56, 0.18) + C(2.1 + k, 2.94, 0.18);
     } else if (id === "f2-bib") {       // 7,00 × 3,30 m: estantería, 2 mesas de 4 y barra con 4 puestos
       g += R(6.5, 0.1, 0.4, 3.1, true);
-      g += R(1.0, 0.4, 1.4, 0.9, false) + R(3.4, 0.4, 1.4, 0.9, false);
+      [1.0, 3.6].forEach(a => { g += R(a, 0.7, 1.4, 0.8, false); [0.35, 1.05].forEach(b => g += C(a + b, 0.5, 0.18) + C(a + b, 1.7, 0.18)); });
       g += R(0.8, 2.75, 4.8, 0.45, true);
       for (let k = 0; k < 4; k++) g += C(1.4 + k*1.2, 2.4, 0.18);
     } else if (id === "f1-aseo") {      // 5,50 × 1,30 m: poceta + estante + carro
@@ -544,7 +566,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       for (let k = 0; k < 4; k++) g += R(0.3 + k*0.55, 0.1, 0.45, 0.45, false);
       g += C(2.75, 0.35, 0.12) + T(4.2, 0.75, "▼ Garaje", "#9a3f25");
     } else if (id === "f2-wcm" || id === "f2-wch") { // 2,50 × 1,80 m: cabina a la izquierda, lavamanos junto a la puerta (derecha)
-      g += ln(1.1, 0.05, 1.1, 1.75) + R(0.33, 0.95, 0.45, 0.65, true) + R(1.6, 0.08, 0.5, 0.42, false);
+      g += ln(1.1, 0.05, 1.1, 0.12) + ln(1.1, 0.78, 1.1, 1.75) + ln(1.1, 0.78, 0.45, 0.72, "#9a3f25") + R(0.33, 0.95, 0.45, 0.65, true) + R(1.6, 0.06, 0.5, 0.36, false);
       if (id === "f2-wch") g += R(1.65, 1.45, 0.35, 0.3, false);
     } else if (id === "f2-aseo") {      // 2,50 × 1,50 m: poceta y estantes
       g += R(0.1, 0.1, 0.6, 0.5, false) + R(0.1, 0.95, 1.5, 0.4, true);
@@ -559,9 +581,9 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     const C = (cx, cy, r, kind) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${kind === "f" ? fl : st} />`;
     const T = (tx, ty, t) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#6d7872">${t}</text>`;
     const chair = (cx, cy) => R(cx - 0.22, cy - 0.22, 0.44, 0.44, "s", 4);
-    if (id === "b-barra") {            // 3,20 × 6,80 m: contrabarra, paso del bartender 1,0 m, barra de 6,0 m a 1,05 m, 8 butacos a 0,80 m
+    if (id === "b-barra") {            // 3,20 × 6,80 m: contrabarra, paso del bartender 1,0 m, barra de 6,0 m a 1,05 m, 8 butacos a 0,75 m
       g += R(0, 0.5, 0.5, 6.3, "f") + R(1.5, 0.8, 0.7, 6.0, "f");
-      for (let i = 0; i < 8; i++) { const cy = 1.1 + i * 0.8; g += C(2.55, cy, 0.21) + `<path d="M ${x + 2.78*pm} ${y + (cy - 0.17)*pm} Q ${x + 2.9*pm} ${y + cy*pm} ${x + 2.78*pm} ${y + (cy + 0.17)*pm}" stroke="#18201c" stroke-opacity="0.6" stroke-width="1.6" fill="none" />`; }
+      for (let i = 0; i < 8; i++) { const cy = 1.175 + i * 0.75; g += C(2.55, cy, 0.21) + `<path d="M ${x + 2.78*pm} ${y + (cy - 0.17)*pm} Q ${x + 2.9*pm} ${y + cy*pm} ${x + 2.78*pm} ${y + (cy + 0.17)*pm}" stroke="#18201c" stroke-opacity="0.6" stroke-width="1.6" fill="none" />`; }
       g += T(1.0, 5.4, "Barra 6,0 m");
     } else if (id === "b-coc") {        // 2,20 × 1,90 m: mesón inox en L, nevera bajo mesón, hornito, lavaplatos 2 pozos, lavamanos
       g += R(0, 0, 0.6, 1.9, "f") + R(0.6, 1.3, 1.6, 0.6, "f") + R(0.08, 0.15, 0.44, 0.5) + R(1.5, 1.38, 0.62, 0.44) + C(0.3, 1.25, 0.12);
@@ -572,8 +594,8 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) g += C(0.4 + c * 0.55, 0.4 + r * 0.55, 0.22, "f");
       g += R(2.0, 0.1, 1.2, 0.6, "s", 2) + T(2.6, 0.48, "Clóset");
     } else if (id === "b-fut") {        // 6,80 × 5,70 m: 3 reservados con banca al muro derecho + 2 mesas de 4; pasillo 1,70 m junto a la barra
-      g += R(6.25, 1.5, 0.55, 4.2, "v", 3);
-      [2.2, 3.6, 5.0].forEach(cy => { g += R(5.5, cy - 0.35, 0.7, 0.7, "f", 3) + chair(5.1, cy - 0.25) + chair(5.1, cy + 0.25); });
+      g += R(6.2, 1.5, 0.52, 4.2, "v", 3);
+      [2.2, 3.6, 5.0].forEach(cy => { g += R(5.47, cy - 0.35, 0.7, 0.7, "f", 3) + chair(5.1, cy - 0.25) + chair(5.1, cy + 0.25); });
       [2.05, 4.15].forEach(cy => { g += R(2.25, cy - 0.4, 0.8, 0.8, "f", 3) + chair(1.95, cy) + chair(3.35, cy) + chair(2.65, cy - 0.7) + chair(2.65, cy + 0.7); });
       g += `<rect x="${x + 1.75*pm}" y="${y + 1.15*pm}" width="${3.05*pm}" height="${3.95*pm}" rx="6" fill="#9a3f25" fill-opacity="0.04" stroke="#9a3f25" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="6 4" />`;
       g += T(3.3, 5.0, "Pista, jue a sáb 9 p.m.") + T(0.85, 3.2, "Pasillo") + T(0.85, 3.55, "1,70 m") + T(2.65, 0.6, "1,00 m libre");
@@ -581,7 +603,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
       g += R(1.4, 1.89, 3.0, 0.55, "v", 3) + R(1.4, 0.84, 0.55, 1.05, "v", 3) + R(3.85, 0.84, 0.55, 1.05, "v", 3) + R(2.0, 1.04, 1.8, 0.75, "f", 3);
       g += T(0.75, 1.9, "Entrada ▲");
     } else if (id === "b-dj") {         // 2,00 × 3,00 m: consola contra el muro derecho, antepecho, paso de 1,00 m al costado
-      g += R(1.4, 0.4, 0.6, 2.2, "d", 2) + R(0.6, 0.4, 0.08, 2.2, "f", 1) + C(1.1, 1.5, 0.2);
+      g += R(1.32, 0.4, 0.6, 2.2, "d", 2) + R(0.6, 0.4, 0.08, 2.2, "f", 1) + C(1.1, 1.5, 0.2);
       g += T(0.3, 2.9, "1,00");
     } else if (id === "b-acc") {        // esclusa: puerta de la calle al centro, interior corrida a la izquierda
       g += R(2.55, 0.15, 0.3, 0.3, "s", 6) + T(1.9, 1.75, "2,10 m entre puertas");
@@ -598,9 +620,12 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     for (let r = 0; r < 5; r++) g += `<rect x="${x+4}" y="${y+8+r*13}" width="11" height="13" ${st} />`;
     return g;
   }
-  if (id === "r1-cafe-t") {
-    g += `<rect x="${x+6}" y="${y+6}" width="${w-12}" height="12" ${fl} />`;
-    g += `<rect x="${x+6}" y="${y+h-26}" width="20" height="20" ${st} />`;
+  if (id === "r1-cafe-t") {   // 1,70 × 2,40 m: estantería y nevera al fondo, poceta fuera del giro de la puerta
+    const pm = w / wM, R = (a, b, c, d, s) => `<rect x="${x + a*pm}" y="${y + b*pm}" width="${c*pm}" height="${d*pm}" rx="2" ${s} />`;
+    return R(0.1, 0.1, 0.9, 0.4, fl) + R(1.02, 0.1, 0.58, 0.6, st) + R(0.1, 0.85, 0.45, 0.45, st) + `<text x="${x + 1.31*pm}" y="${y + 0.45*pm}" text-anchor="middle" font-size="5.2" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Nevera</text>`;
+  }
+  if (id === "r1-bas") {   // cuatro canecas en fila contra el muro de la escalera
+    const pm = w / wM; for (let i = 0; i < 4; i++) g += `<rect x="${x + 0.1*pm}" y="${y + (0.95 + i*0.62)*pm}" width="${0.55*pm}" height="${0.55*pm}" rx="2" ${st} />`;
     return g;
   }
   if (/^r2-[abc]-coc$/.test(id)) {
@@ -613,7 +638,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     g += `<rect x="${X0}" y="${cy}" width="${X1 - X0}" height="${dep}" ${fl} />`;
     g += `<rect x="${X0 + 0.12*pm}" y="${cy + 5}" width="${0.5*pm}" height="${dep - 10}" rx="3" ${st} />`;
     for (let i = 0; i < 2; i++) g += `<circle cx="${X1 - 0.35*pm - i*0.3*pm}" cy="${cy + dep/2}" r="${0.1*pm}" ${st} />`;
-    g += `<text x="${(X0 + X1)/2}" y="${cy + dep/2 + 2}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Nevera y lavadora</text>`;
+    g += `<text x="${(X0 + X1)/2}" y="${atTop ? cy + dep + 8 : cy - 4}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#4d5852">Nevera y lavadora</text>`;
     if (id === "r2-b-coc") g += `<rect x="${X1 - dep}" y="${cy + dep}" width="${dep}" height="${0.5*pm}" ${fl} />`;
     return g;
   }
@@ -732,6 +757,10 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
   }
   if (id === "r1-vest" || id === "r2-hall" || id === "r3-hall" || id === "r4-hall" || id === "r3-pas" || id === "r4-pas" || id === "r4-pasi" || id === "r2-a-pas" || id === "r2-b-pas" || id === "r3-a-pas" || id === "r3-b-pas" || id === "r1-paso") {
     g += `<line x1="${x+10}" y1="${y+h/2}" x2="${x+w-10}" y2="${y+h/2}" stroke="#1f5a43" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4" />`;
+    if (id === "r3-a-pas" || id === "r3-b-pas" || id === "r4-hall") {   // clóset con lavadora-secadora; en el piso 4, mueble de llaves y clóset de abrigos
+      const pm = w / wM; const R = (a, b, c, d, s, r) => `<rect x="${x + a*pm}" y="${y + b*pm}" width="${c*pm}" height="${d*pm}" rx="${r || 0}" ${s} />`;
+      g += id === "r3-a-pas" ? R(0.45, 0.07, 2.4, 0.6, fl) + R(0.55, 0.13, 0.55, 0.48, st) : id === "r3-b-pas" ? R(1.0, 1.13, 2.6, 0.6, fl) + R(1.1, 1.19, 0.55, 0.48, st) : R(0.08, 0.2, 0.35, 1.2, fl);
+    }
     return g;
   }
   if (id === "r2-e1") {
@@ -792,13 +821,10 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
   }
   if (id === "r4-terr") {
     // Terraza 7,30 × 2,40 m: jardinera + baranda de vidrio a la calle, sala exterior bajo pérgola y BBQ
-    const jh = Math.min(20, h * 0.2);
-    g += `<rect x="${x+4}" y="${y+h-jh-6}" width="${w-8}" height="${jh}" fill="#1f5a43" fill-opacity="0.18" stroke="#1f5a43" stroke-dasharray="3 2" />`;
-    g += `<line x1="${x+3}" y1="${y+h-3}" x2="${x+w-3}" y2="${y+h-3}" stroke="#9a3f25" stroke-width="3" />`;
-    const ih = Math.max(8, h - jh - 30);
-    g += `<rect x="${x+14}" y="${y+12}" width="${w*0.42}" height="${ih}" rx="5" ${st} />`;
-    g += `<rect x="${x+w*0.55}" y="${y+12}" width="${w*0.22}" height="${ih}" rx="${ih/2}" ${st} />`;
-    g += `<rect x="${x+w-30}" y="${y+12}" width="22" height="${Math.min(22, ih)}" ${fl} />`;
+    const pm = w / wM; const R = (a, b, c, d, s, r) => `<rect x="${x + a*pm}" y="${y + b*pm}" width="${c*pm}" height="${d*pm}" rx="${r || 0}" ${s} />`;
+    g += R(0.08, 1.88, 7.14, 0.42, 'fill="#1f5a43" fill-opacity="0.18" stroke="#1f5a43" stroke-dasharray="3 2"') + `<line x1="${x+3}" y1="${y+h-3}" x2="${x+w-3}" y2="${y+h-3}" stroke="#9a3f25" stroke-width="3" />`;
+    g += R(0.25, 0.14, 2.1, 0.8, st, 5) + R(0.25, 0.14, 2.1, 0.22, st, 4) + R(0.85, 1.15, 0.9, 0.45, fl, 3) + R(6.6, 0.12, 0.6, 0.55, fl, 2);
+    g += `<circle cx="${x+4.7*pm}" cy="${y+0.98*pm}" r="${0.45*pm}" ${fl} />` + [[4.02, 0.98], [5.38, 0.98], [4.7, 0.32], [4.7, 1.62]].map(c => `<circle cx="${x+c[0]*pm}" cy="${y+c[1]*pm}" r="${0.2*pm}" ${st} />`).join("");
     return g;
   }
   if (id === "r3-alc2" || id === "r3-alc3" || id === "r4-alc3" || id === "r2-a-alc1" || id === "r2-a-alc2" || id === "r2-b-alc1" || id === "r3-a-alc1" || id === "r3-a-alc2" || id === "r3-b-alc1") {

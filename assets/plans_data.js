@@ -70,7 +70,7 @@ window.BIM_DATA = {
       "short": "Recepción",
       "area": "15,5 m²",
       "dims": "3,60 × 4,30 m",
-      "yes": "Puerta de vidrio de piso a techo, piso de piedra clara, muro de roble con el directorio de los cinco pisos en latón, mesón curvo de piedra gris y torniquetes que se abren solos si suena la alarma.",
+      "yes": "Puerta de vidrio de piso a techo, piso de piedra clara, muro de travertino con el directorio de los cinco pisos en latón, mesón curvo de piedra gris y torniquetes que se abren solos si suena la alarma.",
       "no": "Motos, bicicletas ni clientes del café.",
       "ops": "Una recepcionista de día y una persona más en la puerta cuando abre el rooftop."
      },
@@ -302,7 +302,7 @@ window.BIM_DATA = {
       "v"
      ],
      [
-      1.8,
+      1.3,
       6.9,
       "h"
      ],
@@ -928,32 +928,32 @@ window.BIM_DATA = {
      },
      {
       "id": "e3-bh",
-      "x": 4.3,
-      "y": 2.45,
+      "x": 6.1,
+      "y": 0,
       "w": 1.8,
-      "h": 2.4,
+      "h": 2.75,
       "kind": "wc_men_corp",
       "tone": "core",
       "name": "Baño de hombres",
       "short": "Hombres",
-      "area": "4,3 m²",
-      "dims": "1,80 × 2,40 m",
-      "yes": "Un sanitario, un orinal con sensor y lavamanos, con extractor al ducto.",
+      "area": "5,0 m²",
+      "dims": "1,80 × 2,75 m",
+      "yes": "Dos cabinas cerradas de piso a techo y mesón de piedra de pared a pared con dos lavamanos, espejo iluminado y extractor al ducto. Se entra por el pasillo, sin puerta.",
       "no": "",
       "ops": ""
      },
      {
       "id": "e3-bpmr",
       "x": 6.1,
-      "y": 2.45,
+      "y": 2.75,
       "w": 1.8,
-      "h": 2.4,
+      "h": 2.1,
       "kind": "wc_women_corp",
       "tone": "core",
       "name": "Baño accesible",
       "short": "Accesible",
-      "area": "4,3 m²",
-      "dims": "1,80 × 2,40 m",
+      "area": "3,8 m²",
+      "dims": "1,80 × 2,10 m",
       "yes": "Giro libre de 1,50 m, puerta de 0,95 m hacia afuera, barras de apoyo y extractor.",
       "no": "",
       "ops": ""
@@ -962,17 +962,17 @@ window.BIM_DATA = {
       "id": "e3-bm",
       "x": 4.3,
       "y": 0,
-      "w": 3.6,
-      "h": 2.45,
+      "w": 1.8,
+      "h": 4.85,
       "kind": "wc_women_corp",
       "tone": "core",
       "name": "Baño de mujeres",
       "short": "Mujeres",
-      "area": "8,8 m²",
-      "dims": "3,60 × 2,45 m",
-      "yes": "Dos cabinas con puerta de piso a techo, dos lavamanos, espejo y ventana al patio.",
+      "area": "8,7 m²",
+      "dims": "1,80 × 4,85 m",
+      "yes": "Dos cabinas cerradas de piso a techo, mesón de piedra de 2,40 m con tres lavamanos, espejo iluminado de lado a lado y ventana al patio.",
       "no": "",
-      "ops": "Con los otros baños hay cuatro sanitarios y un orinal para unas 50 personas. La norma pide uno por cada 15."
+      "ops": "Con el de hombres y el accesible hay cinco sanitarios para unas 50 personas. La norma pide uno por cada 15."
      },
      {
       "id": "e3-vest",
@@ -1045,14 +1045,14 @@ window.BIM_DATA = {
       4.85
      ],
      [
-      4.3,
-      2.45,
+      6.1,
+      2.75,
       7.9,
-      2.45
+      2.75
      ],
      [
       6.1,
-      2.45,
+      0,
       6.1,
       4.85
      ],
@@ -1121,7 +1121,7 @@ window.BIM_DATA = {
      ],
      [
       7.9,
-      1.2,
+      1.84,
       "v"
      ],
      [
@@ -1768,32 +1768,32 @@ window.BIM_DATA = {
      },
      {
       "id": "e5-bh",
-      "x": 4.3,
-      "y": 2.45,
+      "x": 6.1,
+      "y": 0,
       "w": 1.8,
-      "h": 2.4,
+      "h": 2.75,
       "kind": "wc_vandal",
       "tone": "core",
       "name": "Baño de hombres",
       "short": "Hombres",
-      "area": "4,3 m²",
-      "dims": "1,80 × 2,40 m",
-      "yes": "Un sanitario, dos orinales y lavamanos, con extractor al ducto.",
+      "area": "5,0 m²",
+      "dims": "1,80 × 2,75 m",
+      "yes": "Dos cabinas cerradas de piso a techo y mesón de piedra de pared a pared con dos lavamanos, espejo iluminado y extractor al ducto. Se entra por el pasillo, sin puerta.",
       "no": "",
       "ops": ""
      },
      {
       "id": "e5-bano",
       "x": 6.1,
-      "y": 2.45,
+      "y": 2.75,
       "w": 1.8,
-      "h": 2.4,
+      "h": 2.1,
       "kind": "wc_vandal",
       "tone": "core",
       "name": "Baño accesible",
       "short": "Accesible",
-      "area": "4,3 m²",
-      "dims": "1,80 × 2,40 m",
+      "area": "3,8 m²",
+      "dims": "1,80 × 2,10 m",
       "yes": "Giro libre de 1,50 m, puerta de 0,95 m hacia afuera, barras de apoyo y extractor.",
       "no": "",
       "ops": ""
@@ -1802,17 +1802,17 @@ window.BIM_DATA = {
       "id": "e5-bm",
       "x": 4.3,
       "y": 0,
-      "w": 3.6,
-      "h": 2.45,
+      "w": 1.8,
+      "h": 4.85,
       "kind": "wc_vandal",
       "tone": "core",
       "name": "Baño de mujeres",
       "short": "Mujeres",
-      "area": "8,8 m²",
-      "dims": "3,60 × 2,45 m",
-      "yes": "Dos cabinas con puerta de piso a techo, dos lavamanos, espejo y ventana al patio.",
+      "area": "8,7 m²",
+      "dims": "1,80 × 4,85 m",
+      "yes": "Dos cabinas cerradas de piso a techo, mesón de piedra de 2,40 m con tres lavamanos, espejo iluminado de lado a lado y ventana al patio.",
       "no": "",
-      "ops": "Con el accesible, las mujeres tienen tres sanitarios y los hombres uno y dos orinales."
+      "ops": "En el piso hay cinco sanitarios para máximo 60 personas."
      },
      {
       "id": "e5-vest",
@@ -1879,14 +1879,14 @@ window.BIM_DATA = {
       4.85
      ],
      [
-      4.3,
-      2.45,
+      6.1,
+      2.75,
       7.9,
-      2.45
+      2.75
      ],
      [
       6.1,
-      2.45,
+      0,
       6.1,
       4.85
      ],
@@ -1949,7 +1949,7 @@ window.BIM_DATA = {
      ],
      [
       7.9,
-      1.2,
+      1.84,
       "v"
      ],
      [
@@ -2319,7 +2319,7 @@ window.BIM_DATA = {
       11,
       18,
       11,
-      20.5
+      19.8
      ],
      [
       15.5,
@@ -2866,7 +2866,7 @@ window.BIM_DATA = {
       "kind": "kitchen_bpm",
       "name": "La Guarida Café, interno",
       "short": "Café interno",
-      "yes": "Barra de 2,40 m con vitrina de pan, máquina de café, nevera, punto de copias y cuatro butacos. Queda detrás de la sala de espera.",
+      "yes": "Barra de 2,40 m con cuatro butacos y, detrás, 80 cm para quien atiende y un mesón con máquina de café, vitrina de pan y nevera. Al lado, el punto de copias. Queda detrás de la recepción.",
       "no": "Puerta, vitrina ni letrero a la calle. Tampoco licor ni cocina caliente: solo café, bebidas sin alcohol, snacks y copias.",
       "ops": "Lo atiende un joven del programa de primer empleo.",
       "area": "11,3 m²",
@@ -3021,7 +3021,7 @@ window.BIM_DATA = {
       "h"
      ],
      [
-      1,
+      1.15,
       9.3,
       "h"
      ]
@@ -3411,7 +3411,7 @@ window.BIM_DATA = {
       "short": "La Guarida Café",
       "area": "16,1 m²",
       "dims": "3,50 × 4,60 m",
-      "yes": "Barra de espresso con vitrina, repisa con cuatro butacos y paso libre en el centro. Afuera, dos mesas en el antejardín. Puerta de vidrio propia a la calle. Con baño y trastienda, el local mide 24,5 m².",
+      "yes": "Barra de 2,70 m con frente de roble acanalado y tapa de piedra, máquina de espresso y vitrina. Atrás, repisas y 80 cm para trabajar. Al frente, repisa con cuatro butacos y un metro libre de paso. Afuera, dos mesas en el antejardín. Puerta de vidrio propia a la calle. Con baño y trastienda, el local mide 24,5 m².",
       "no": "Puerta hacia el edificio, cocina de gas, frituras ni licor de noche, por el olor y el ruido para los apartamentos.",
       "ops": "Se puede manejar directamente o arrendar en unos $2,5M al mes. Hay que verificar en SINUPOT que el predio permita comercio."
      },
@@ -3443,7 +3443,7 @@ window.BIM_DATA = {
       "short": "Trastienda",
       "area": "4,2 m²",
       "dims": "1,75 × 2,40 m",
-      "yes": "Poceta, nevera vertical, estantería de insumos y casillero del personal.",
+      "yes": "Poceta, nevera vertical y estantería de insumos.",
       "no": "",
       "ops": "Sin salida al hall del ascensor: la basura del café sale por la calle en el horario de recolección. Res. 2674/2013 (manipulación de alimentos)."
      },
@@ -3458,7 +3458,7 @@ window.BIM_DATA = {
       "short": "Entrada",
       "area": "4,5 m²",
       "dims": "1,90 × 2,35 m",
-      "yes": "El visitante toca el apartamento en la pantalla, suena arriba y en el celular, y le abren sin bajar. Buzones para las seis viviendas y casilleros para paquetes.",
+      "yes": "El visitante toca el apartamento en la pantalla, suena arriba y en el celular, y le abren sin bajar. Ocho buzones, para las seis viviendas, el café y la administración, y debajo casilleros para paquetes.",
       "no": "Mensajeros más allá de esta zona sin autorización.",
       "ops": "La puerta de la calle abre con llavero, clave o desde el apartamento, y queda en cámara."
      },
