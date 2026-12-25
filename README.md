@@ -6,9 +6,9 @@ https://maomosquera1000-blip.github.io/hub-corporativo-bogota/
 
 | Proyecto | Ciudad | Planos |
 |---|---|---|
-| Edificio de oficinas | Bogotá | 5 pisos, 74 espacios |
+| Edificio de oficinas | Bogotá | 5 pisos, 75 espacios |
 | Fundación Pasos Futuros | Neiva | 1 piso, 27 espacios |
-| Bares La Guarida | Neiva y Bogotá | 1 piso, 13 espacios |
+| Bares Casa Tardeo | Neiva y Bogotá | 1 piso, 13 espacios |
 | Casa y renta | Bogotá | 4 pisos, 51 espacios |
 | Tienda Urban Style | Bogotá | 1 piso, 15 espacios |
 

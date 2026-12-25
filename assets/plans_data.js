@@ -8,7 +8,7 @@ window.BIM_DATA = {
   "levels": {
    "1": {
     "title": "Piso 1",
-    "sub": "La Guarida Café en la esquina, la entrada por la calle y los carros por la carrera.",
+    "sub": "Casa Tardeo Café en la esquina, la entrada por la calle y los carros por la carrera.",
     "botSub": "",
     "zones": [
      {
@@ -18,8 +18,8 @@ window.BIM_DATA = {
       "w": 8.4,
       "h": 4.3,
       "kind": "cafeto",
-      "name": "La Guarida Café",
-      "short": "La Guarida Café",
+      "name": "Casa Tardeo Café",
+      "short": "Casa Tardeo Café",
       "area": "36,1 m²",
       "dims": "8,40 × 4,30 m",
       "yes": "Ocupa la esquina, con vidrio de piso a techo hacia la calle y hacia la carrera. Barra de 3,30 m en travertino, con repisas de roble claro, máquina de espresso, vitrina, horno eléctrico, banca verde, seis mesas y una barra en la ventana: 15 puestos.",
@@ -1606,7 +1606,7 @@ window.BIM_DATA = {
    },
    "5": {
     "title": "Piso 5",
-    "sub": "La Guarida Rooftop, con terraza, zona cubierta y salón. Máximo 60 personas.",
+    "sub": "Casa Tardeo Rooftop, con terraza, zona cubierta y salón. Máximo 60 personas.",
     "zones": [
      {
       "id": "e5-perg",
@@ -1619,9 +1619,9 @@ window.BIM_DATA = {
       "short": "Pérgola",
       "area": "20,6 m²",
       "dims": "4,80 × 4,30 m",
-      "yes": "Pérgola de acero atornillada, que se puede desmontar, con vigas de madera clara y vidrio encima. Sofás de exterior, fogata de bioetanol, calentadores y mantas. En Bogotá hace entre 8 y 12 grados de noche y sin calor la gente se va temprano.",
+      "yes": "Pérgola de acero atornillada, que se puede desmontar, con vigas de madera clara y vidrio encima. Sofás de exterior, fogata de bioetanol, calentadores y mantas. Entre los butacos de la barra y los sofás queda un pasillo de 1,20 m o más, y otro de 1,00 m lleva a la terraza. En Bogotá hace entre 8 y 12 grados de noche y sin calor la gente se va temprano.",
       "no": "Gas ni llama bajo la pérgola sin visto bueno de Bomberos. Tampoco sillas altas junto al borde.",
-      "ops": "De día es para los miembros. De jueves a sábado, de 4:30 a 11:30 p.m., es La Guarida Rooftop. Las otras noches y los domingos se alquila para eventos."
+      "ops": "De día es para los miembros. De jueves a sábado, de 4:30 a 11:30 p.m., es Casa Tardeo Rooftop. Las otras noches y los domingos se alquila para eventos."
      },
      {
       "id": "e5-mir",
@@ -1686,17 +1686,32 @@ window.BIM_DATA = {
      {
       "id": "e5-salon",
       "x": 6,
-      "y": -6.3,
+      "y": -5.3,
       "w": 6,
-      "h": 5,
+      "h": 4,
       "kind": "lounge",
       "name": "Salón cubierto",
       "short": "Salón",
-      "area": "30,0 m²",
-      "dims": "6,00 × 5,00 m",
-      "yes": "Banca corrida al fondo con cuatro mesas para dos, y dos mesas de cuatro. Son 16 puestos con paso cómodo entre sillas. Ventanas a la carrera y al patio, puerta doble y techo que absorbe el ruido. Para noches de lluvia, almuerzos y eventos pequeños.",
+      "area": "24,0 m²",
+      "dims": "6,00 × 4,00 m",
+      "yes": "Vidrio de piso a techo hacia el jardín del fondo, el patio y la carrera. Banca con dos mesas para dos bajo el letrero, dos mesas para dos junto al patio y dos mesas de cuatro: 16 puestos. El techo absorbe el ruido. Para noches de lluvia, almuerzos y eventos pequeños.",
       "no": "Música alta: es un sitio para conversar.",
       "ops": "De día sirve para reuniones y talleres. Se alquila solo, sin cerrar la terraza."
+     },
+     {
+      "id": "e5-jar",
+      "x": 6,
+      "y": -6.3,
+      "w": 6,
+      "h": 1,
+      "kind": "patio",
+      "name": "Jardín de luz",
+      "short": "Jardín",
+      "area": "6,0 m²",
+      "dims": "6,00 × 1,00 m",
+      "yes": "Franja angosta con techo de vidrio, piedra clara y pocas matas de sombra. Le da luz natural al fondo del salón. Una hoja del vidrio corre para regar y limpiar.",
+      "no": "Ventanas en el muro del fondo: ahí empieza el predio vecino y la ley no deja abrir vista hacia él.",
+      "ops": "Si el edificio sube, esta franja se deja libre en los pisos nuevos para que siga entrando la luz."
      },
      {
       "id": "e5-pas",
@@ -2859,7 +2874,7 @@ window.BIM_DATA = {
       "w": 4.5,
       "h": 2.5,
       "kind": "kitchen_bpm",
-      "name": "La Guarida Café, interno",
+      "name": "Casa Tardeo Café, interno",
       "short": "Café interno",
       "yes": "Barra de 2,40 m con cuatro butacos y, detrás, 80 cm para quien atiende y un mesón con máquina de café, vitrina de pan y nevera. Al lado, el punto de copias. Queda detrás de la recepción.",
       "no": "Puerta, vitrina ni letrero a la calle. Tampoco licor ni cocina caliente: solo café, bebidas sin alcohol, snacks y copias.",
@@ -3391,8 +3406,8 @@ window.BIM_DATA = {
       "w": 3.5,
       "h": 4.6,
       "kind": "cafeto",
-      "name": "La Guarida Café",
-      "short": "La Guarida Café",
+      "name": "Casa Tardeo Café",
+      "short": "Casa Tardeo Café",
       "area": "16,1 m²",
       "dims": "3,50 × 4,60 m",
       "yes": "Barra de 2,70 m con frente de roble claro liso y tapa de piedra, máquina de espresso y vitrina. Atrás, repisas y 80 cm para trabajar. Al frente, repisa con cuatro butacos y un metro libre de paso. Afuera, dos mesas en el antejardín. Puerta de vidrio propia a la calle. Con baño y trastienda, el local mide 24,5 m².",

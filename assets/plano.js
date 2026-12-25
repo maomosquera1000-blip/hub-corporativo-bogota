@@ -127,7 +127,7 @@ function Plano(key) {
       const lef = uniq([0, H, ...L.walls.filter(w => w[1] === w[3] && Math.min(w[0], w[2]) < 0.01).map(w => w[1])]);
       const rig = uniq([0, H, ...L.walls.filter(w => w[1] === w[3] && Math.max(w[0], w[2]) > W - 0.01).map(w => w[1] === 0.06 ? 0 : w[1])]);
       const wd = X.wing ? X.wing.d : 0, x0 = ox, x1 = ox + W * S, y0 = oy - wd * S, y1 = oy + H * S;
-      if (wd) { lef.unshift(-wd); rig.unshift(-wd); }
+      if (wd) { const jar = ((X.glass || {})[l] || []).filter(a => a[1] < -5 && a[2] > W - 0.2).map(a => a[1]); lef.unshift(-wd); rig.unshift(-wd, ...jar); }
       g += (wd ? dimH(ox, S, y0 - 5, uniq([0, X.wing.x0, W, ...L.walls.filter(w => w[0] === w[2] && Math.min(w[1], w[3]) < -5).map(w => w[0])]), y0 - 1) + dimH(ox, S, y0 - 10, top, y0 - 6) : dimH(ox, S, y0 - 5, top, y0 - 1)) + (bot.length > 2 ? dimH(ox, S, y1 + 5.5, bot, y1 + 1) : "") + dimH(ox, S, y1 + 11, [0, W], y1 + 6, 2.6);
       g += dimV(oy, S, x0 - 5, lef, x0 - 1) + dimV(oy, S, x0 - 10.5, wd ? [-wd, 0, H] : [0, H], x0 - 6, 2.6) + dimV(oy, S, x1 + 6, rig, x1 + 1);
       if (o.page) return g;
@@ -184,8 +184,8 @@ function Plano(key) {
       if (side === "rear") g += box(a0, len, f + h - 0.2, 0.35, GR, 0.18);
       else { if (l > 1) g += br(B0, B1, f, h); g += l > 1 ? eave(E0, E1, f + h - 0.22) : eave(a0, E1, f + h - 0.22); }
     }
-    if (side === "front") g += openEl([5.4, 7, 0, 2.3, "vp"], x, gy, S, st) + openEl([1, 2.6, 0, 2.3, "vp"], x, gy, S, st) + text(x(9.3), Y(2.6), "LA GUARIDA CAFÉ", 0.34 * S, "middle", { b: 1 });
-    if (side === "side") g += openEl([3.12, 4.08, 0, 2.2, "p"], x, gy, S, { door: "#c9cdcb" }) + text(x(7.2), Y(2.05), "LA GUARIDA", 0.36 * S, "start", { b: 1 }) + text(x(7.2), Y(1.62), "CAFÉ", 0.36 * S, "start", { b: 1 });
+    if (side === "front") g += openEl([5.4, 7, 0, 2.3, "vp"], x, gy, S, st) + openEl([1, 2.6, 0, 2.3, "vp"], x, gy, S, st) + text(x(9.3), Y(2.6), "CASA TARDEO CAFÉ", 0.34 * S, "middle", { b: 1 });
+    if (side === "side") g += openEl([3.12, 4.08, 0, 2.2, "p"], x, gy, S, { door: "#c9cdcb" }) + text(x(7.2), Y(2.05), "CASA TARDEO", 0.36 * S, "start", { b: 1 }) + text(x(7.2), Y(1.62), "CAFÉ", 0.36 * S, "start", { b: 1 });
     if (side === "rear") {
       g += [[5.2, "p"]].map(d => openEl([d[0] - 0.45, d[0] + 0.45, 0, 2.1, "p"], x, gy, S, { door: "#8c9690" })).join("") + box(6, 12, 0, top, "#eef0ee") + [...F.slice(1), top].map(f => box(6, 12, f - 0.2, 0.35, GR, 0.18)).join("") + text(x(9), Y(7.8), "Muro contra el predio de atrás", 2.6, "middle", { b: 1, halo: 1 });
     }
@@ -217,7 +217,7 @@ function Plano(key) {
         [[3.35, 4.0], [5.68, 6.35], [8.1, 8.75]].forEach(c => { for (let i = 0; i < (c[1] - c[0]) * S / 0.9; i++) g += line(x(c[0]) + i * 0.9 + 0.4, Y(F[2] + 0.28), x(c[0]) + i * 0.9 + 0.4, Y(F[2] + 2.5), 0.5, "#8a5a3c"); });
       }
       lvls.forEach(l => (A[l] || []).forEach(a => g += openEl(a, x, Y(F[l - 1]), S, st)));
-      if (!mir) { g += `<path d="M${x(0.1)} ${Y(3.15)} H${x(3.45)} L${x(3.6)} ${Y(2.75)} H${x(-0.05)} Z" fill="#24292a"/>` + text(x(1.75), Y(2.88), "La Guarida Café", Math.min(3.2, 0.24 * S), "middle", { b: 1, c: "#fff" }); [[0.2, 2.1], [10, 11.9]].forEach(b => { for (let i = 0; i < 14; i++) g += `<circle cx="${x(b[0] + 0.1 + i * (b[1] - b[0] - 0.2) / 13)}" cy="${Y(F[1] + 0.32)}" r="1.3" fill="#5d8264"/>`; }); }
+      if (!mir) { g += `<path d="M${x(0.1)} ${Y(3.15)} H${x(3.45)} L${x(3.6)} ${Y(2.75)} H${x(-0.05)} Z" fill="#24292a"/>` + text(x(1.75), Y(2.88), "Casa Tardeo Café", Math.min(3.2, 0.24 * S), "middle", { b: 1, c: "#fff" }); [[0.2, 2.1], [10, 11.9]].forEach(b => { for (let i = 0; i < 14; i++) g += `<circle cx="${x(b[0] + 0.1 + i * (b[1] - b[0] - 0.2) / 13)}" cy="${Y(F[1] + 0.32)}" r="1.3" fill="#5d8264"/>`; }); }
     }
     if (key === "fund") {
       const st = { lit: "#dfeaea", gate: "#1f5a43" };
@@ -242,7 +242,7 @@ function Plano(key) {
       [[1.25, 1.5], [3.4, 4], [6, 6.6], [8.5, 8.75]].forEach(p => { for (let r = 0; r < 11; r++) for (let c = 0; c < (p[1] - p[0]) / 0.2 - 0.3; c++) g += rect(x(p[0] + 0.04 + c * 0.2 + (r % 2) * 0.05), Y(3.0 - r * 0.25), 0.1 * S, 0.09 * S, "#d99a7c", "none", 0); });   // ladrillo con relieve
       g += rect(ox, Y(0.14), W * S, 0.14 * S, "#ddd8cd", INK, 0.12) + rect(ox, Y(3.6), W * S, 3.6 * S, "none", INK, 0.25);
       A[1].forEach(a => g += openEl(a, x, gy, S, st));
-      g += rect(ox, Y(3.42), W * S, 0.06 * S, "#c79a68", "none", 0) + rect(ox, Y(3.62), W * S, 0.2 * S, "#d8dad8", INK, 0.22) + text(x(5), Y(3.76), "LA GUARIDA", 4.2, "middle", { b: 1 });
+      g += rect(ox, Y(3.42), W * S, 0.06 * S, "#c79a68", "none", 0) + rect(ox, Y(3.62), W * S, 0.2 * S, "#d8dad8", INK, 0.22) + text(x(5), Y(3.76), "CASA TARDEO", 4.2, "middle", { b: 1 });
       [0.6, 9.4].forEach(m => g += rect(x(m) - 2, Y(2.62), 4, 1.7, GRN, "none", 0) + text(x(m), Y(2.62) + 1.35, "SALIDA", 1.2, "middle", { c: "#fff", b: 1 }));
     }
     if (!mir) rec(1).forEach(r => g += `<rect x="${x(r[0])}" y="${Y(2.7)}" width="${(r[1] - r[0]) * S}" height="${0.3 * S}" fill="#18201c" fill-opacity="0.38"/>` + line(x(r[0]), Y(2.7), x(r[0]), gy, 0.35) + line(x(r[1]), Y(2.7), x(r[1]), gy, 0.35));
@@ -259,6 +259,8 @@ function Plano(key) {
 
   /* ---------- cortes ---------- */
   function covered(l, axis, at) { if (key === "edif") { const r = at > X.wing.x0 ? -X.wing.d : 0; return axis === "x" ? [r, l === 5 && at > 2.6 ? 6.9 : H] : l === 5 && at > 6.9 ? [0, 2.6] : [0, W]; } if (key === "res" && l === 4) return axis === "x" ? (at < 7.3 ? [0, 10.6] : [0, H]) : at < 10.6 ? [0, W] : [7.3, W]; return axis === "x" ? [0, H] : [0, W]; }
+  const seg5 = (P, Y, S, f, at) => rect(P(-5.3) - 0.06 * S, Y(X.top - 0.28), 0.12 * S, 0.12 * S, INK, "none", 0) + line(P(-5.3), Y(f), P(-5.3), Y(X.top - 0.4), 0.3, GLASS)
+    + rect(P(-6.15), Y(X.top) - 0.2, 0.79 * S, 0.28 * S + 0.4, "#fff", "none", 0) + rect(P(-6.15), Y(X.top), 0.79 * S, 0.1 * S, "#dfeef1", GLASS, 0.25) + line(P(6.9), Y(f), P(6.9), Y(X.top - 0.28), 0.3, GLASS);
   function section(axis, at, ox, gy, S) {
     const len = axis === "x" ? H : W, F = X.floors, Y = m => gy - m * S, P = m => ox + m * S; let g = "";
     const ext0 = axis === "x" ? -X.lot.rear : -1.6, ext1 = axis === "x" ? H + X.lot.front + (X.lot.front > 2 ? 1.5 : 3) : W + 1.6;
@@ -278,13 +280,15 @@ function Plano(key) {
         wallsOn.forEach(w => {
           const p = axis === "x" ? w[1] : w[0], d = L.doors.find(d => axis === "x" ? d[2] === "h" && Math.abs(d[1] - p) < 0.07 && Math.abs(d[0] - at) < window.planDoor(key, l, d)[1] / 2 : d[2] === "v" && Math.abs(d[0] - p) < 0.01 && Math.abs(d[1] - at) < window.planDoor(key, l, d)[1] / 2);
           const inn = axis === "x" && ((X.inner || {})[l] || []).find(a => Math.abs(p - 10.6) < 0.01 && at > a[0] && at < a[1]);
-          g += seg(p, 0.12, d ? [[0, 2.1]] : inn ? [[inn[2], inn[3]]] : []);
+          const gl = axis === "x" && ((X.glass || {})[l] || []).some(a => Math.abs(p - a[1]) < 0.01 && at > a[0] && at < a[2]);
+          g += seg(p, 0.12, gl ? [[0, 2.6]] : d ? [[0, 2.1]] : inn ? [[inn[2], inn[3]]] : []);
         });
         if (axis === "x") {
           const fo = ((X.front || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]), re = ((X.rear || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]);
           g += seg(b0 + 0.075, 0.15, b0 ? [] : re); if (cov[1] === H) g += seg(H - inRec(l, at) - 0.075, 0.15, fo);
         } else g += (cov[0] === 0 ? seg(0.075, 0.15, []) : "") + (key === "edif" && cov[1] < W ? "" : seg(W - 0.075, 0.15, cov[1] === W ? ((X.side || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]) : [])); if (axis === "y" && cov[1] < W) g += seg(cov[1], 0.12, [[1.05, 2.6]]);
       }
+      if (key === "edif" && l === 5 && axis === "x" && at > X.wing.x0) g += seg5(P, Y, S, f, at);   // vidrio del salón, techo de vidrio del jardín y vidrio hacia la terraza
       if (key === "edif" && l === 5 && axis === "y" && at > 6.9) g += rect(P(W - 0.75), Y(f + 0.9), 0.7 * S, 0.9 * S, "#d9dcd9", INK, 0.2) + line(P(W - 0.02), Y(f), P(W - 0.02), Y(f + 1.8), 0.45, GLASS) + line(P(2.7), Y(f + 2.7), P(7.4), Y(f + 2.7), 0.6) + [5, 7.3].map(m => line(P(m), Y(f), P(m), Y(f + 2.7), 0.4)).join("");
       if (key === "edif" && l === 5 && axis === "x" && at > 2.6) g += rect(P(H - 1.05), Y(f + 0.9), 1.0 * S, 0.9 * S, "#d9dcd9", INK, 0.2) + line(P(H - 0.02), Y(f), P(H - 0.02), Y(f + 1.8), 0.45, GLASS) + (at < 7.4 ? line(P(7), Y(f + 2.7), P(H - 1.1), Y(f + 2.7), 0.6) + line(P(H - 1.2), Y(f), P(H - 1.2), Y(f + 2.7), 0.4) : "");
       if (key === "res" && l === 4 && axis === "x" && at < 7.3) g += line(P(H - 0.06), Y(f), P(H - 0.06), Y(f + 1.1), 0.35, GLASS) + line(P(10.7), Y(X.top), P(H), Y(X.top), 0.6, "#4c4844");
@@ -324,7 +328,7 @@ function Plano(key) {
     const bj = (mx, my) => `<circle cx="${ox + mx * S}" cy="${oy + my * S}" r="1.1" fill="#fff" stroke="${INK}" stroke-width="0.25"/><circle cx="${ox + mx * S}" cy="${oy + my * S}" r="0.35" fill="${INK}"/>`;
     g += rect(ox + 0.2 * S, oy + 0.2 * S, (W - 0.4) * S, (H - 0.4) * S, "none", GRY, 0.15);
     if (key === "edif") {
-      const w = X.wing, gx = ox + w.x0 * S, gy = oy - w.d * S; g += rect(ox, gy, w.x0 * S, w.d * S, "#eef3ee", INK, 0.25) + text(ox + 3 * S, oy - 3.1 * S, "Patio", 2.8, "middle", { b: 1 }) + text(ox + 3 * S, oy - 3.1 * S + 3.6, "N ±0,00", 2.2) + rect(gx, gy, 6 * S, w.d * S, "#eef1ee", INK, 0.4) + text(gx + 3 * S, oy - 3.4 * S, "Placa de atrás", 2.6, "middle", { b: 1 }) + text(gx + 3 * S, oy - 3.4 * S + 3.6, "N +" + n2(X.top), 2.2) + text(gx + 3 * S, oy - 3.4 * S + 7.4, "Espacio para paneles solares", 2.1) + arrow(gx + 1 * S, oy - 5.6 * S, 0, 3 * S, "2%") + bj(11.65, -0.4);
+      const w = X.wing, gx = ox + w.x0 * S, gy = oy - w.d * S; g += rect(ox, gy, w.x0 * S, w.d * S, "#eef3ee", INK, 0.25) + text(ox + 3 * S, oy - 3.1 * S, "Patio", 2.8, "middle", { b: 1 }) + text(ox + 3 * S, oy - 3.1 * S + 3.6, "N ±0,00", 2.2) + rect(gx, gy, 6 * S, w.d * S, "#eef1ee", INK, 0.4) + text(gx + 3 * S, oy - 3.4 * S, "Placa de atrás", 2.6, "middle", { b: 1 }) + text(gx + 3 * S, oy - 3.4 * S + 3.6, "N +" + n2(X.top), 2.2) + text(gx + 3 * S, oy - 3.4 * S + 7.4, "Espacio para paneles solares", 2.1) + rect(gx + 0.15 * S, gy + 0.15 * S, 5.7 * S, 0.85 * S, "#dfeef1", GLASS, 0.3) + text(gx + 3 * S, gy + 0.68 * S, "Techo de vidrio del jardín", 2.1) + arrow(gx + 1 * S, oy - 4.9 * S, 0, 2.6 * S, "2%") + bj(11.65, -0.4);
       g += rect(ox, oy, W * S, 6.9 * S, "#eef1ee", INK, 0.4) + rect(ox, oy + 6.9 * S, 2.6 * S, 4.3 * S, "#eef1ee", INK, 0.4) + text(ox + 1.3 * S, oy + 9.2 * S, "Techo de la barra", 2, "middle", { b: 1 }) + rect(ox, oy, 4.3 * S, 4.85 * S, "#dde1dd", INK, 0.3) + text(ox + 2.15 * S, oy + 2.4 * S, "Escalera y ascensor", 2.4, "middle", { b: 1 }) + text(ox + 2.15 * S, oy + 2.4 * S + 3.4, "N +" + n2(X.over), 2.2);
       for (let i = 0; i < 11; i++) g += line(ox + 2.75 * S, oy + (7.1 + i * 0.36) * S, ox + 7.3 * S, oy + (7.1 + i * 0.36) * S, 0.35, "#8a8f8b"); g += rect(ox + 2.7 * S, oy + 7 * S, 4.65 * S, 3.95 * S, "none", INK, 0.35) + text(ox + 5 * S, oy + 9.1 * S, "Pérgola desmontable", 2.5, "middle", { b: 1, halo: 1 }) + text(ox + 9.6 * S, oy + 9 * S, "Terraza descubierta", 2.5, "middle", { b: 1 }) + text(ox + 9.6 * S, oy + 9 * S + 3.6, "N +12,80", 2.2) + rect(ox + 7.35 * S, oy + 10.6 * S, 5.15 * S, 1.1 * S, "#e3e6e4", INK, 0.3) + rect(ox + 11.4 * S, oy + 6.9 * S, 1.1 * S, 3.7 * S, "#e3e6e4", INK, 0.3) + text(ox + 9.4 * S, oy + 11.28 * S, "Marco de la terraza", 2.1, "middle", { b: 1 });
       g += rect(ox + 5.2 * S, oy + 0.7 * S, 3.4 * S, 1.6 * S, "#fff", GRY, 0.2, "1.2 0.8") + text(ox + 6.9 * S, oy + 1.6 * S, "Tanque de agua y equipos", 2.1) + rect(ox + 9.25 * S, oy + 0.1 * S, 2.65 * S, 4.75 * S, "none", GRN, 0.5, "2 1.2") + text(ox + 10.6 * S, oy + 1.5 * S, "Espacio de la", 2, "middle", { c: GRN }) + text(ox + 10.6 * S, oy + 1.5 * S + 3, "segunda escalera", 2, "middle", { c: GRN }) + arrow(ox + 8.9 * S, oy + 3 * S, 0, 2.8 * S, "2%") + arrow(ox + 3.4 * S, oy + 5.2 * S, 0, 1.3 * S, "2%") + arrow(ox + 8.2 * S, oy + 10.2 * S, 2.6 * S, 0, "1,5%") + bj(0.35, 6.4) + bj(11.65, 6.4) + bj(11.65, 10.5) + bj(2.9, 10.8);

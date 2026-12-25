@@ -36,7 +36,7 @@ window.PROYECTOS = {
       ["Pisos, usos y bar", "Según el predio", "5 pisos hoy, hasta 8 niveles después", "Confirmar"],
       ["Antejardín", "Según el mapa CU-5.5, sobre las dos vías", "1,50 m en la calle; ninguno en la carrera", "Confirmar"]
     ],
-    roof: ["Placa con pendiente del 2% e impermeabilización, calculada como el piso 6 que podría venir.", "La pérgola y el marco son de acero atornillado y se pueden desmontar.", "El tanque y los equipos van atrás, donde no se ven desde la esquina.", "La línea verde punteada marca el espacio de la segunda escalera."],
+    roof: ["Placa con pendiente del 2% e impermeabilización, calculada como el piso 6 que podría venir.", "La pérgola y el marco son de acero atornillado y se pueden desmontar.", "El tanque y los equipos van atrás, donde no se ven desde la esquina.", "Al fondo del salón, una franja de vidrio laminado de 1,00 m da luz al jardín.", "La línea verde punteada marca el espacio de la segunda escalera."],
     heights: ["Entre pisos: 3,20 m.", "Libre bajo placa: 2,92 m.", "Escalera de 18 contrahuellas de 17,8 cm por piso.", "Altura al techo del piso 5: 15,80 m.", "Remate del ascensor: 17,20 m."],
     materials: ["Muros de los extremos: ladrillo terracota con relieve, cada ladrillo un poco girado.", "Hacia el patio, ladrillo del mismo color, liso.", "Vidrio claro laminado de seguridad, de piso a techo, con perfiles delgados color grafito.", "Consultorios: vidrio esmerilado hasta 2 m.", "Aleros de 50 cm, gris perla en el borde y roble claro por debajo.", "Primer piso en piedra gris clara. Portones metálicos del mismo color.", "Terraza: jardinera de piedra, vidrio de 1,80 m y marco delgado."],
     grow: [["Hoy", "Cinco niveles con el rooftop arriba."], ["Cuando esté lleno", "Un año con 80% o más de ocupación y lista de espera."], ["El piso 5 se cierra", "La pérgola y el marco se desmontan. Quedan unos 100 m² de gastrobar por dentro y la barra no se mueve."], ["Suben los pisos nuevos", "Oficinas o coworking, según lo que más pidan. Arriba queda una terraza nueva para miembros y eventos."]],
@@ -67,7 +67,7 @@ window.PROYECTOS = {
     labels: {}
   },
   bar: {
-    name: "Bar La Guarida", use: "Adecuación de un local existente", scale: 75, levels: { 1: "Planta del local" },
+    name: "Bar Casa Tardeo", use: "Adecuación de un local existente", scale: 75, levels: { 1: "Planta del local" },
     lotText: "Por definir. Local de 10 × 14 m en el primer piso de un edificio existente.",
     where: "Local en primer piso, en una zona donde se permita bar con venta de licor. La localización se dibuja cuando se escoja el local.",
     axes: [[0, 3.5, 6.5, 10], [0, 2.5, 11.2, 14]], niche: [["Nichos de las tres puertas", "4,8"]], cut: { x: 5, y: 6 }, foot: ["Local en primer piso", "Altura libre 3,60 m"],

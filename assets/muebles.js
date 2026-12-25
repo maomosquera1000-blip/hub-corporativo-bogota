@@ -76,13 +76,15 @@ function mueblesOficinas(id, x, y, w, h, m) {
     case "e4-sala": { let g = R(1.5, 0.95, 1.25, 2.7, 1, 26) + R(0.07, 1.4, 0.08, 1.9, 1); for (let i = 0; i < 4; i++) g += C(1.22, 1.4 + i * 0.6, 0.21) + C(3.03, 1.4 + i * 0.6, 0.21); return g + C(2.12, 0.68, 0.21) + C(2.12, 3.92, 0.21); }
     case "e4-corr": return pasillo(0.3, 1.0, 8.2, 1.0) + R(8.6, 0.3, 0.6, 0.6, 0, 4) + R(8.6, 1.15, 0.6, 0.6, 0, 4);
     case "e4-ante": return pasillo(0.5, 1.8, 0.5, 0.35);
-    case "e5-salon": {     // banca corrida al fondo con cuatro mesas para dos y dos mesas de cuatro a los lados de la puerta
-      let g = R(0.15, 0.15, 5.7, 0.5, 1, 4); [0.95, 2.32, 3.68, 5.05].forEach(a => g += R(a - 0.35, 0.66, 0.7, 0.7, 1) + R(a - 0.21, 1.4, 0.42, 0.42, 0, 4));
+    case "e5-salon": {     // banca bajo el letrero con dos mesas para dos, dos mesas para dos junto al patio y dos mesas de cuatro
+      let g = R(5.28, 0.12, 0.55, 1.95, 1, 4); [0.22, 1.28].forEach(b => g += R(4.57, b, 0.68, 0.68, 1) + R(4.1, b + 0.13, 0.42, 0.42, 0, 4));
+      [0.6, 2.55].forEach(b => g += R(0.28, b, 0.68, 0.7, 1) + R(0.41, b - 0.46, 0.42, 0.42, 0, 4) + R(0.41, b + 0.74, 0.42, 0.42, 0, 4));
       const mesa = (a, b) => R(a, b, 0.75, 0.75, 1) + R(a - 0.46, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.79, b + 0.16, 0.42, 0.42, 0, 4) + R(a + 0.16, b - 0.46, 0.42, 0.42, 0, 4) + R(a + 0.16, b + 0.79, 0.42, 0.42, 0, 4);
-      return g + mesa(0.7, 3.05) + mesa(4.55, 3.05); }
+      return g + mesa(2.2, 0.7) + mesa(4.57, 2.68); }
+    case "e5-jar": { let g = ""; [0.42, 1.3, 2.15, 3.85, 4.7, 5.58].forEach((a, i) => g += `<circle cx="${x + a*m}" cy="${y + 0.52*m}" r="${0.23 * m}" fill="#1f5a43" fill-opacity="0.16" stroke="#1f5a43" stroke-opacity="0.55" />`); return g; }
     case "e5-hall": { let g = pasillo(0.3, 0.75, 6.2, 0.75); [5.75, 8.25].forEach(a => g += silla4(a, 1.5)); return g; }
     case "e5-bar": { let g = R(0.15, 0.15, 0.55, 3.9, 1) + R(1.75, 0.25, 0.65, 3.8, 1); return g; }
-    case "e5-perg": { let g = ""; [0, 1, 2, 3, 4].forEach(i => g += C(0.28, 0.4 + i * 0.68, 0.19)); g += R(1.2, 0.25, 2.5, 0.75, 1, 6) + R(1.2, 2.5, 2.5, 0.75, 1, 6) + R(3.9, 1.1, 0.7, 1.3, 1, 6) + R(1.75, 1.4, 1.3, 0.7); g += `<circle cx="${x + 2.4*m}" cy="${y + 1.75*m}" r="${0.26*m}" stroke="#9a3f25" stroke-width="1.3" fill="#9a3f25" fill-opacity="0.12" />`; return g + green(0.05, 3.7, 4.75, 0.45) + N(0, 4.24, 4.8, 4.24, "#5f9aa8", 3) + N(2.7, 0, 4.8, 0, "#5f9aa8", 3); }
+    case "e5-perg": { let g = ""; [0, 1, 2, 3, 4].forEach(i => g += C(0.28, 0.4 + i * 0.68, 0.19)); g += R(1.95, 1.0, 1.9, 0.68, 1, 6) + R(1.95, 3.0, 1.9, 0.68, 1, 6) + R(4.05, 1.99, 0.65, 0.7, 1, 6) + R(2.2, 2.06, 1.3, 0.56) + N(1.05, 0.15, 1.05, 3.6, "#1f5a43", 1.3, "5 4") + N(1.05, 0.5, 4.3, 0.5, "#1f5a43", 1.3, "5 4"); g += `<circle cx="${x + 2.85*m}" cy="${y + 2.34*m}" r="${0.22*m}" stroke="#9a3f25" stroke-width="1.3" fill="#9a3f25" fill-opacity="0.12" />`; return g + green(0.05, 3.7, 4.75, 0.45) + N(0, 4.24, 4.8, 4.24, "#5f9aa8", 3) + N(2.7, 0, 4.8, 0, "#5f9aa8", 3); }
     case "e5-mir": {       // banca contra la jardinera con tres mesas para dos y otras dos mesas para dos junto al vidrio
       let g = R(0.12, 3.14, 3.72, 0.52, 1, 4); [0.72, 1.98, 3.24].forEach(a => g += R(a - 0.35, 2.4, 0.7, 0.7, 1) + R(a - 0.21, 1.94, 0.42, 0.42, 0, 4));
       [0.58, 2.66].forEach(a => g += R(a, 0.2, 0.7, 0.7, 1) + R(a - 0.46, 0.34, 0.42, 0.42, 0, 4) + R(a + 0.74, 0.34, 0.42, 0.42, 0, 4));
