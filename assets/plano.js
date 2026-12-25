@@ -3,6 +3,7 @@
 function Plano(key) {
   const D = window.BIM_DATA[key], X = window.PLAN_EXTRA[key], I = window.PROYECTOS[key];
   const W = D.wM, lvls = Object.keys(D.levels).map(Number), H = D.levels[1].hM || D.hM;
+  const LOC = key === "bar" || key === "rop";   // locales arrendados en el primer piso de un edificio
   const INK = "#18201c", RED = "#9a3f25", GRY = "#6d7872", GLASS = "#5f9aa8", GRN = "#1f5a43";
   const n2 = v => (Math.round(v * 100) / 100).toFixed(2).replace(".", ",");
   const n1 = v => (Math.round(v * 10) / 10).toFixed(1).replace(".", ",");
@@ -227,6 +228,13 @@ function Plano(key) {
       (A[1] || []).forEach(a => g += openEl(a, x, gy, S, st));
       if (!mir) g += text(x(10.5), Y(3.17), "FUNDACIÓN PASOS FUTUROS", 2.7, "middle", { b: 1, c: GRN });
     }
+    if (key === "rop") {
+      g += rect(ox, Y(6.6), W * S, 3.2 * S, "#eceeec", "#9aa39d", 0.2, "1.6 1") + text(ox + W * S / 2, Y(5), "Pisos de arriba del edificio existente (no se tocan)", 2.4, "middle", { c: GRY });
+      g += rect(ox, Y(3.4), W * S, 3.4 * S, "#eae5db", INK, 0.25) + rect(ox, Y(0.12), W * S, 0.12 * S, "#b9b4aa", "none", 0);
+      A[1].forEach(a => g += openEl(a, x, gy, S, { lit: "#f4f6f5", clean: 1, pane: 2 }));
+      g += rect(x(2.4), Y(2.7), 3.2 * S, 2.7 * S, "#f4f6f5", INK, 0.35) + rect(x(2.4), Y(2.7), 3.2 * S, 0.3 * S, "#9aa09d", INK, 0.2) + line(x(2.4), Y(2.6), x(5.6), Y(2.6), 0.12) + line(x(2.4), Y(2.5), x(5.6), Y(2.5), 0.12);   // cortina metálica recogida
+      g += rect(x(0.3), Y(3.3), 7.4 * S, 0.5 * S, "#24282a", "none", 0) + text(x(4), Y(2.93), "URBAN STYLE", 5.6, "middle", { b: 1, c: "#fff" });
+    }
     if (key === "bar") {
       const st = { lit: "#f3dfb8", gate: "#39403c", door: "#4a4e51" };
       g += rect(ox, Y(7.4), W * S, 3.8 * S, "#eceeec", "#9aa39d", 0.2, "1.6 1") + text(ox + W * S / 2, Y(5.6), "Pisos de arriba del edificio existente (no se tocan)", 2.4, "middle", { c: GRY });
@@ -240,7 +248,7 @@ function Plano(key) {
     if (!mir) rec(1).forEach(r => g += `<rect x="${x(r[0])}" y="${Y(2.7)}" width="${(r[1] - r[0]) * S}" height="${0.3 * S}" fill="#18201c" fill-opacity="0.38"/>` + line(x(r[0]), Y(2.7), x(r[0]), gy, 0.35) + line(x(r[1]), Y(2.7), x(r[1]), gy, 0.35));
     g += line(ox - 26, gy, ox + W * S + 20, gy, 0.6);
     if (!o.bare) {
-      const hs = uniq([0, ...F, top, ...(X.over > top && key !== "fund" && key !== "bar" ? [X.over] : [])]).reverse(), xd = ox + W * S + 24;
+      const hs = uniq([0, ...F, top, ...(X.over > top && key !== "fund" && !LOC ? [X.over] : [])]).reverse(), xd = ox + W * S + 24;
       g += dimV(gy, S, xd, hs.map(v => -v), xd - 3);
       F.forEach(f => g += tri(xd + 3.5, Y(f), "N " + (f ? "+" : "±") + n2(f)));
       I.axes[0].forEach((a, i) => { g += line(x(a), gy + 1, x(a), gy + 4.5, 0.12, GRY) + bubble(x(a), gy + 7.2, String.fromCharCode(65 + i)); });
@@ -298,14 +306,14 @@ function Plano(key) {
     const Ft = F[F.length - 1];
     if (key === "edif" || key === "res") { if (axis === "x") g += rect(P(0), Y(X.over), (key === "edif" ? 4.85 : 4.6) * S, (X.over - X.top) * S, "#e9ece9", INK, 0.22) + text(P(2.3), Y(X.top + 0.35), "Remate de escalera y ascensor", 1.8); else { const cc = D.levels[1].zones.find(z => /-core$/.test(z.id)); g += rect(P(cc.x), Y(X.over), cc.w * S, (X.over - X.top) * S, "none", GRY, 0.2, "1.2 0.8"); } }
     if (key === "fund") { const c = X.domes.filter(d => Math.abs((axis === "x" ? d[0] : d[1]) - at) < 1.2); uniq(c.map(d => axis === "x" ? d[1] : d[0])).forEach(m => { g += rect(P(m) - 0.35 * S, Y(3.6), 0.7 * S, 0.3 * S, "#fff", INK, 0.18) + `<path d="M${P(m) - 0.4 * S} ${Y(3.6)} a${0.4 * S} ${0.22 * S} 0 0 1 ${0.8 * S} 0" fill="#dfeef1" stroke="${INK}" stroke-width="0.2"/>`; }); [0, len].forEach(m => g += rect(P(m) - (m ? 0.15 * S : 0), Y(4.2), 0.15 * S, 0.6 * S, INK, "none", 0)); }
-    if (key === "bar") g += rect(P(0), Y(3.9) - 6, len * S, 6, "none", "#9aa39d", 0.2, "1.6 1") + text(P(len / 2), Y(3.9) - 2, "Edificio existente", 2.2, "middle", { c: GRY });
+    if (LOC) g += rect(P(0), Y(X.over) - 6, len * S, 6, "none", "#9aa39d", 0.2, "1.6 1") + text(P(len / 2), Y(X.over) - 2, "Edificio existente", 2.2, "middle", { c: GRY });
     if (key === "res" && axis === "y") g += rect(P(6.65), gy, 5.2 * S, 2.0 * S, "#fff", INK, 0.9) + text(P(9.25), gy + 1.2 * S, "Foso de las plataformas, 2,00 m", 2.2) + [6.8, 9.4].map(m => rect(P(m + 0.3), Y(0.05) - 1.55 * S, 1.85 * S, 1.45 * S, "#e4e7e4", GRY, 0.2) + rect(P(m + 0.3), gy + 0.35 * S, 1.85 * S, 1.45 * S, "none", GRY, 0.2, "1 0.7")).join("");
-    if (key !== "bar") { const zs = axis === "x" ? I.axes[1] : I.axes[0]; (X.wing && axis === "x" && at > X.wing.x0 ? [-X.wing.d, ...zs] : zs).forEach(a => { if (key === "res" && axis === "y" && a > 6.6 && a < 11.9) return; g += rect(P(Math.min(len - 0.6, Math.max(a < 0 ? a : 0, a - 0.3))), gy + 1.2 * S, 0.6 * S, 0.35 * S, "none", GRY, 0.2, "1 0.7"); }); g += text(P(ext0), gy + 1.85 * S + (key === "res" && axis === "y" ? 5 : 0), "Cimentación según el estudio de suelos y el diseño estructural", 2, "start", { c: GRY }); }
+    if (!LOC) { const zs = axis === "x" ? I.axes[1] : I.axes[0]; (X.wing && axis === "x" && at > X.wing.x0 ? [-X.wing.d, ...zs] : zs).forEach(a => { if (key === "res" && axis === "y" && a > 6.6 && a < 11.9) return; g += rect(P(Math.min(len - 0.6, Math.max(a < 0 ? a : 0, a - 0.3))), gy + 1.2 * S, 0.6 * S, 0.35 * S, "none", GRY, 0.2, "1 0.7"); }); g += text(P(ext0), gy + 1.85 * S + (key === "res" && axis === "y" ? 5 : 0), "Cimentación según el estudio de suelos y el diseño estructural", 2, "start", { c: GRY }); }
     if (axis === "x") {
       if (X.lot.rear) g += dimH(ox, S, gy + 2.4 * S + 3, [-X.lot.rear, 0, H, ...(X.lot.front ? [H + X.lot.front] : [])], gy + 2.0 * S) + (X.wing ? "" : text(P(-X.lot.rear / 2), Y(0.5), "Patio", 2.4)) + (X.lot.front > 2 ? text(P(H + X.lot.front / 2), Y(0.5), "Antejardín", 2.2) : "") + line(P(-X.lot.rear), gy, P(-X.lot.rear), Y(3), 0.6);
       else g += dimH(ox, S, gy + 8, [0, H], gy + 4);
       g += text(P(H + X.lot.front + (X.lot.front > 2 ? 0.8 : 1.5)), Y(0.35), "Andén", 2.2);
-    } else g += dimH(ox, S, gy + (key === "bar" ? 8 : 2.4 * S + 3), I.axes[0], gy + (key === "bar" ? 4 : 2.0 * S));
+    } else g += dimH(ox, S, gy + (LOC ? 8 : 2.4 * S + 3), I.axes[0], gy + (LOC ? 4 : 2.0 * S));
     const xd = P(ext1) + 3, hs = uniq([0, ...F, X.top, ...(key === "edif" || key === "res" ? [X.over] : [])]).reverse(); g += dimV(gy, S, xd, hs.map(v => -v), xd - 2.5);
     return g;
   }

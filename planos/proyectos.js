@@ -88,6 +88,28 @@ window.PROYECTOS = {
     todo: ["Escoger el local y medirlo.", "Pedir el concepto de uso del suelo antes de firmar.", "Pedir los planos aprobados del edificio.", "Autorización de la copropiedad, si la hay.", "Estudio de ruido y diseño del extractor.", "Confirmar con Bomberos el máximo de 85 personas."],
     labels: {}
   },
+  rop: {
+    name: "Tienda Urban Style", use: "Adecuación de un local arrendado", scale: 75, levels: { 1: "Planta del local" },
+    lotText: "Por definir. Local de 8 × 16 m en el primer piso de un edificio existente.",
+    where: "Bogotá, Bosa La Libertad, sobre la avenida principal. La localización se dibuja cuando se escoja el local.",
+    axes: [[0, 4.9, 6.1, 8], [0, 3, 16]], cut: { x: 5.5, y: 7 }, foot: ["Local en primer piso", "Altura libre 3,40 m"],
+    entries: [[4, "Entrada"]],
+    areas: [["Ropa, bolsos y jeans", "72,1"], ["Vestidores", "12,7"], ["Caja", "7,2"], ["Entrada", "4,8"], ["Dos vitrinas", "7,2"], ["Bodega y paso", "18,3"], ["Baño accesible y aseo", "5,7"], ["Total del local", "128,0", 1]],
+    norm: [
+      ["Uso del suelo", "Que el predio permita comercio de ropa", "Se revisa antes de firmar arriendo", "Confirmar"],
+      ["Salidas", "Una hasta 100 personas", "Una de 3,20 m, para unas 35", "Cumple"],
+      ["Entrada", "Sin escalones", "A nivel del andén", "Cumple"],
+      ["Pasillos", "Paso para silla de ruedas, 0,90 m", "Un metro o más entre percheros", "Cumple"],
+      ["Baño accesible", "Giro de 1,50 m", "Uno, de 1,90 × 3,00 m", "Cumple"],
+      ["Vestidor accesible", "Que quepa una silla de ruedas", "Uno, de 1,60 × 1,60 m", "Cumple"],
+      ["Aviso", "Uno por fachada, hasta el 30% de su área", "3,7 de 27,2 m², el 14%", "Confirmar"],
+      ["Concepto de Bomberos", "Vigente cada año", "Extintores, luces de emergencia y salida libre", "Confirmar"]
+    ],
+    roof: [], heights: ["Libre: 3,40 m.", "Techo blanco con lámparas LED de luz blanca.", "Percheros del centro: máximo 1,40 m.", "Ropa en las paredes: hasta 3,00 m.", "Los pisos de arriba no se tocan."],
+    materials: ["Muro liso, pintado de claro.", "Aviso negro con letras blancas iluminadas.", "Dos vitrinas en vidrio de seguridad con marco negro.", "Cortina metálica enrollable en la entrada."],
+    todo: ["Escoger el local y medirlo.", "Pedir el concepto de uso del suelo antes de firmar.", "Pedir permiso escrito del dueño para las obras y el aviso.", "Revisar con un electricista la carga para las luces.", "Consultar el nombre Urban Style en la SIC."],
+    labels: {}
+  },
   res: {
     name: "Casa y renta", use: "Café, tres apartaestudios, dos apartamentos y una casa en Bogotá", scale: 75,
     lotText: "Por definir. Se dibujó para uno de 12 × 21,50 m, entre vecinos.",

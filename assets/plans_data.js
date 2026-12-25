@@ -4544,5 +4544,289 @@ window.BIM_DATA = {
     ]
    }
   }
+ },
+ "rop": {
+  "wM": 8,
+  "hM": 16,
+  "levels": {
+   "1": {
+    "topLabel": "Muro del fondo",
+    "botLabel": "Avenida, 8 m de frente",
+    "title": "El local",
+    "sub": "Entrada abierta, promociones por el centro, paredes llenas de ropa y vestidores al fondo.",
+    "walls": [
+     [
+      0,
+      3,
+      8,
+      3
+     ],
+     [
+      4.9,
+      0,
+      4.9,
+      3
+     ],
+     [
+      6.1,
+      0,
+      6.1,
+      3
+     ]
+    ],
+    "doors": [
+     [
+      4,
+      16,
+      "h"
+     ],
+     [
+      5.5,
+      3,
+      "h"
+     ],
+     [
+      4.9,
+      1.5,
+      "v"
+     ],
+     [
+      6.1,
+      2.1,
+      "v"
+     ]
+    ],
+    "zones": [
+     {
+      "id": "t-nue",
+      "x": 0,
+      "y": 11.5,
+      "w": 5.6,
+      "h": 3,
+      "kind": "shop",
+      "name": "Lo nuevo",
+      "short": "Lo nuevo",
+      "area": "16,8 m²",
+      "dims": "5,60 × 3,00 m",
+      "yes": "Lo primero que se ve al entrar: dos mesas de 1,30 × 0,70 m con lo que llegó esa semana y la pared llena, con 2,80 m de percheros en dos alturas y conjuntos armados arriba, hasta los 3 m.",
+      "no": "Ropa en cajas o en el piso.",
+      "ops": "Se cambia cada lunes. Lo que no se vende en tres semanas pasa a promociones."
+     },
+     {
+      "id": "t-caja",
+      "x": 5.6,
+      "y": 11.5,
+      "w": 2.4,
+      "h": 3,
+      "kind": "shop",
+      "name": "Caja",
+      "short": "Caja",
+      "area": "7,2 m²",
+      "dims": "2,40 × 3,00 m",
+      "yes": "Mostrador de vidrio de 1,90 m con gorras, correas y billeteras a la vista, y una parte a 80 cm de alto para quien va en silla de ruedas. Detrás, los bolsos más caros. Desde aquí se ven la entrada y el pasillo.",
+      "no": "La caja al fondo, donde no se ve quién sale.",
+      "ops": "Se recibe efectivo, tarjeta, Nequi y Daviplata. Todo queda registrado en el sistema."
+     },
+     {
+      "id": "t-dama",
+      "x": 0,
+      "y": 8,
+      "w": 2.7,
+      "h": 3.5,
+      "kind": "shop",
+      "name": "Ropa de mujer",
+      "short": "Mujer",
+      "area": "9,5 m²",
+      "dims": "2,70 × 3,50 m",
+      "yes": "Pared de 3,30 m con dos alturas de percheros y conjuntos armados arriba. Al frente, un perchero de 2,60 m que se usa por los dos lados. Blusas, conjuntos, jeans, vestidos y chaquetas.",
+      "no": "Percheros del centro de más de 1,40 m de alto: tapan la vista.",
+      "ops": "Queda al lado de lo nuevo, que casi siempre es de mujer."
+     },
+     {
+      "id": "t-prom",
+      "x": 2.7,
+      "y": 5.6,
+      "w": 2.6,
+      "h": 5.9,
+      "kind": "shop",
+      "name": "Promociones",
+      "short": "Promociones",
+      "area": "15,3 m²",
+      "dims": "2,60 × 5,90 m",
+      "yes": "Fila de percheros de 5,00 m por el centro de la tienda, de 1,40 m de alto y con carteles grandes de precio. A cada lado queda un metro libre para caminar.",
+      "no": "Carteles sin precio.",
+      "ops": "Una promoción distinta cada semana: dos por un precio, últimas tallas y ropa del mes pasado."
+     },
+     {
+      "id": "t-nin",
+      "x": 0,
+      "y": 5.6,
+      "w": 2.7,
+      "h": 2.4,
+      "kind": "shop",
+      "name": "Ropa de niños",
+      "short": "Niños",
+      "area": "6,5 m²",
+      "dims": "2,70 × 2,40 m",
+      "yes": "Pared de 2,00 m con percheros en dos alturas y un perchero bajo de 1,60 m. Conjuntos, sudaderas y chaquetas. Queda frente a los vestidores.",
+      "no": "Ganchos metálicos con punta a la altura de los niños.",
+      "ops": "En enero crece por el colegio y en diciembre por la Navidad."
+     },
+     {
+      "id": "t-hom",
+      "x": 5.3,
+      "y": 5.6,
+      "w": 2.7,
+      "h": 3.6,
+      "kind": "shop",
+      "name": "Ropa de hombre",
+      "short": "Hombre",
+      "area": "9,7 m²",
+      "dims": "2,70 × 3,60 m",
+      "yes": "Pared de 3,35 m con dos alturas de percheros y conjuntos armados arriba. Al frente, un perchero de 2,70 m por los dos lados. Camisetas, busos, chaquetas y joggers.",
+      "no": "",
+      "ops": "Tallas marcadas de la S a la XXL. Lo que más se vende se repone todos los días."
+     },
+     {
+      "id": "t-bol",
+      "x": 5.3,
+      "y": 9.2,
+      "w": 2.7,
+      "h": 2.3,
+      "kind": "shop",
+      "name": "Bolsos y gorras",
+      "short": "Bolsos",
+      "area": "6,2 m²",
+      "dims": "2,70 × 2,30 m",
+      "yes": "Pared de 2,10 m con bolsos, morrales y gorras colgados en malla metálica hasta arriba, y una mesa de 0,85 × 1,40 m.",
+      "no": "",
+      "ops": "Va al lado de la caja, para tenerlos a la vista."
+     },
+     {
+      "id": "t-jean",
+      "x": 4.9,
+      "y": 3,
+      "w": 3.1,
+      "h": 2.6,
+      "kind": "shop",
+      "name": "Pared de jeans",
+      "short": "Jeans",
+      "area": "8,1 m²",
+      "dims": "3,10 × 2,60 m",
+      "yes": "Estantería en L hasta 2,40 m con los jeans doblados por talla, unos colgados al frente para ver el corte y un espejo grande.",
+      "no": "",
+      "ops": "Está al lado de los vestidores porque el jean es lo que más se mide la gente."
+     },
+     {
+      "id": "t-prob",
+      "x": 0,
+      "y": 3,
+      "w": 4.9,
+      "h": 2.6,
+      "kind": "shop",
+      "name": "Vestidores",
+      "short": "Vestidores",
+      "area": "12,7 m²",
+      "dims": "4,90 × 2,60 m",
+      "yes": "Cuatro vestidores con cortina: tres de 1,00 × 1,20 m y uno de 1,60 × 1,60 m para silla de ruedas o para entrar con niños. Espejo, banca y ganchos. Afuera, una banca para quien espera.",
+      "no": "Cámaras o espejos que dejen ver hacia adentro.",
+      "ops": "Se entra máximo con cinco prendas y quien atiende las cuenta."
+     },
+     {
+      "id": "t-ent",
+      "x": 2.4,
+      "y": 14.5,
+      "w": 3.2,
+      "h": 1.5,
+      "kind": "shop",
+      "name": "Entrada",
+      "short": "Entrada",
+      "area": "4,8 m²",
+      "dims": "3,20 × 1,50 m",
+      "yes": "Abierta a la avenida, de 3,20 m de ancho y sin escalón. No tiene puerta de vidrio: de noche baja una cortina metálica.",
+      "no": "Percheros o maniquíes en el andén, que es espacio público.",
+      "ops": "En fines de semana y temporada, una persona recibe en la entrada."
+     },
+     {
+      "id": "t-vi",
+      "x": 0,
+      "y": 14.5,
+      "w": 2.4,
+      "h": 1.5,
+      "kind": "shop",
+      "name": "Vitrina de mujer",
+      "short": "Vitrina",
+      "area": "3,6 m²",
+      "dims": "2,40 × 1,50 m",
+      "yes": "Dos maniquíes con conjuntos completos y el precio grande. Arriba cuelgan más prendas.",
+      "no": "Vidrio tapado con avisos viejos.",
+      "ops": "Se cambia cada semana."
+     },
+     {
+      "id": "t-vd",
+      "x": 5.6,
+      "y": 14.5,
+      "w": 2.4,
+      "h": 1.5,
+      "kind": "shop",
+      "name": "Vitrina de hombre y niños",
+      "short": "Vitrina",
+      "area": "3,6 m²",
+      "dims": "2,40 × 1,50 m",
+      "yes": "Dos maniquíes, uno de hombre y uno de niño, con el precio grande. Arriba cuelgan más prendas.",
+      "no": "Vidrio tapado con avisos viejos.",
+      "ops": "Se cambia el mismo día que la otra."
+     },
+     {
+      "id": "t-bod",
+      "x": 0,
+      "y": 0,
+      "w": 4.9,
+      "h": 3,
+      "kind": "shop",
+      "name": "Bodega",
+      "short": "Bodega",
+      "area": "14,7 m²",
+      "dims": "4,90 × 3,00 m",
+      "yes": "Estantería de 50 cm de fondo en dos paredes, hasta 2,40 m, para unas 500 prendas. Mesa para marcar precios y casilleros para quienes trabajan.",
+      "no": "Mercancía a menos de 50 cm del techo o tapando la puerta.",
+      "ops": "Lo que llega se cuenta contra la factura, se marca y sale a la tienda el mismo día.",
+      "tone": "core"
+     },
+     {
+      "id": "t-paso",
+      "x": 4.9,
+      "y": 0,
+      "w": 1.2,
+      "h": 3,
+      "kind": "shop",
+      "name": "Paso a la bodega y al baño",
+      "short": "Paso",
+      "area": "3,6 m²",
+      "dims": "1,20 × 3,00 m",
+      "yes": "1,20 m de ancho, con puerta a la tienda. Aquí va el tablero eléctrico.",
+      "no": "Cajas guardadas en el paso.",
+      "ops": "La puerta permanece cerrada, con llave.",
+      "tone": "core"
+     },
+     {
+      "id": "t-bano",
+      "x": 6.1,
+      "y": 0,
+      "w": 1.9,
+      "h": 3,
+      "kind": "shop",
+      "name": "Baño accesible y aseo",
+      "short": "Baño",
+      "area": "5,7 m²",
+      "dims": "1,90 × 3,00 m",
+      "yes": "Inodoro, lavamanos, barras de apoyo y espacio para girar una silla de ruedas. La poceta de aseo queda en la esquina. Puerta corrediza de 0,95 m.",
+      "no": "",
+      "ops": "Lo usan quienes trabajan y se les presta a los clientes.",
+      "tone": "core"
+     }
+    ]
+   }
+  }
  }
 };

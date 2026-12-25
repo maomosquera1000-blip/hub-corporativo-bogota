@@ -588,6 +588,7 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     return g;
   }
 
+  if (id[0] === "t") return mueblesTienda(id, x, y, w / wM);
   if (/^b-(barra|fut|bancas|dj|acc|lounge-izq|lounge-der|coc|paso|bod)$/.test(id)) {
     const pm = w / wM, R = (rx, ry, rw, rh, kind, r) => `<rect x="${x + rx*pm}" y="${y + ry*pm}" width="${rw*pm}" height="${rh*pm}" rx="${r || 2}" ${kind === "f" ? fl : kind === "v" ? 'fill="#1f5a43" fill-opacity="0.30" stroke="#1f5a43" stroke-opacity="0.8" stroke-width="1.05"' : kind === "d" ? 'fill="#9a3f25" fill-opacity="0.16" stroke="#9a3f25" stroke-width="1.2"' : st} />`;
     const C = (cx, cy, r, kind) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${kind === "f" ? fl : st} />`;
@@ -847,3 +848,32 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
 }
 
 // Crisp Monochrome Enlarged 1:25 Architectural Detail CAD Blueprint for EVERY SINGLE ROOM & BATHROOM
+
+// Tienda de ropa Urban Style, local de 8 × 16 m
+function mueblesTienda(id, x, y, m) {
+  const st = 'stroke="#18201c" stroke-opacity="0.50" fill="none" stroke-width="1.1"', fl = 'fill="#18201c" fill-opacity="0.09" stroke="#18201c" stroke-opacity="0.46" stroke-width="1.05"';
+  const R = (a, b, c, d, f, r) => `<rect x="${x + a*m}" y="${y + b*m}" width="${c*m}" height="${d*m}" rx="${r || 2}" ${f ? fl : st} />`;
+  const C = (a, b, r, f) => `<circle cx="${x + a*m}" cy="${y + b*m}" r="${r*m}" ${f ? fl : st} />`;
+  const L = (a, b, c, d, w) => `<path d="M${x + a*m} ${y + b*m} L${x + c*m} ${y + d*m}" stroke="#18201c" stroke-opacity="0.5" stroke-width="${w || 0.8}" fill="none" />`;
+  // perchero: el mueble y las prendas colgadas
+  const P = (a, b, c, d) => { let g = R(a, b, c, d, 1); for (let k = 0.12; k < d - 0.05; k += 0.14) g += L(a + 0.07, b + k, a + c - 0.07, b + k); return g; };
+  const isla = (a, b, c, d) => P(a, b, c / 2 - 0.03, d) + P(a + c / 2 + 0.03, b, c / 2 - 0.03, d);
+  const mani = xs => xs.map(a => C(a, 0.75, 0.2, 1) + L(a - 0.26, 0.75, a + 0.26, 0.75, 1.6)).join("");
+  switch (id) {
+    case "t-nue": return P(0.16, 0.1, 0.5, 2.8) + R(1.7, 0.4, 1.3, 0.7, 1) + R(1.7, 1.95, 1.3, 0.7, 1) + [1.85, 2.25, 2.65].map(a => R(a, 0.52, 0.28, 0.44) + R(a, 2.07, 0.28, 0.44)).join("");
+    case "t-caja": return R(0.3, 1.0, 0.6, 1.9, 1) + L(0.3, 2.1, 0.9, 2.1) + R(1.89, 0.2, 0.35, 2.6, 1) + C(1.4, 1.7, 0.2);
+    case "t-dama": return P(0.16, 0.1, 0.5, 3.3) + isla(1.7, 0.6, 0.85, 2.6);
+    case "t-prom": return isla(0.85, 0.4, 0.9, 2.45) + isla(0.85, 2.95, 0.9, 2.55);
+    case "t-nin": return P(0.16, 0.25, 0.5, 2.0) + isla(1.7, 0.4, 0.85, 1.6);
+    case "t-hom": return P(2.04, 0.12, 0.5, 3.35) + isla(0.15, 0.4, 0.85, 2.7);
+    case "t-bol": return R(2.2, 0.1, 0.34, 2.1, 1) + R(0.15, 0.45, 0.85, 1.4, 1) + [[0.38, 0.8], [0.78, 0.8], [0.38, 1.5], [0.78, 1.5]].map(c => C(c[0], c[1], 0.14)).join("");
+    case "t-jean": return R(2.54, 0.1, 0.4, 2.4, 1) + R(1.35, 0.1, 1.19, 0.4, 1) + [0.5, 0.9, 1.3, 1.7, 2.1].map(b => L(2.54, b, 2.94, b)).join("") + [1.75, 2.15].map(a => L(a, 0.1, a, 0.5)).join("");
+    case "t-prob": { let g = L(1.6, 0.06, 1.6, 1.6, 2.2) + L(0.15, 1.6, 0.5, 1.6, 2.2); [2.6, 3.6, 4.6].forEach(a => g += L(a, 0.06, a, 1.2, 2.2)); g += `<path d="M${x + 0.5*m} ${y + 1.6*m} H${x + 1.6*m} M${x + 1.6*m} ${y + 1.2*m} H${x + 4.6*m}" stroke="#9a3f25" stroke-width="1.4" stroke-dasharray="3 2" fill="none" />`; [1.7, 2.7, 3.7].forEach(a => g += R(a, 0.1, 0.8, 0.3)); return g + R(0.2, 0.1, 0.9, 0.35) + R(1.95, 2.1, 1.4, 0.42, 1, 4); }
+    case "t-ent": return `<path d="M${x + 0.1*m} ${y + 1.36*m} H${x + 3.1*m}" stroke="#9a3f25" stroke-width="1.6" stroke-dasharray="6 3" fill="none" />`;
+    case "t-vi": case "t-vd": return R(0.2, 0.3, 2.0, 0.95) + mani([0.65, 1.75]);
+    case "t-bod": return R(0.16, 0.16, 4.3, 0.5, 1) + R(0.16, 0.66, 0.5, 2.2, 1) + R(1.5, 2.2, 1.3, 0.65) + R(3.1, 2.4, 0.9, 0.45, 1) + [3.4, 3.7].map(a => L(a, 2.4, a, 2.85)).join("") + [1.2, 2.2, 3.2].map(a => L(a, 0.16, a, 0.66)).join("") + C(2.15, 1.95, 0.18);
+    case "t-paso": return R(0.3, 0.16, 0.6, 0.15, 1);
+    case "t-bano": return R(0.35, 0.16, 0.42, 0.2, 1) + R(0.38, 0.36, 0.36, 0.45, 1, 7) + R(1.25, 0.16, 0.49, 0.45) + R(1.34, 1.0, 0.4, 0.45) + C(1.54, 1.22, 0.12) + `<circle cx="${x + 0.86*m}" cy="${y + 2.05*m}" r="${0.75*m}" fill="#9a3f25" fill-opacity="0.05" stroke="#9a3f25" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3" />`;
+  }
+  return "";
+}

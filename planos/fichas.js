@@ -38,5 +38,14 @@ window.FICHAS = {
       ["Cada mes", [["Tres apartaestudios", "$4,9M"], ["Apartamento 301", "$2,6M"], ["Apartamento 302", "$2,8M"], ["Gastos del edificio", "−$5,3M"], ["Queda libre, sin contar el café", "$5,0M", 1], ["Arriendo que se ahorra quien vive en el piso 4", "$6,0M"]]]],
     why: ["Se vive arriba y los arriendos pagan los gastos del edificio.", "Cada apartamento se puede vender por separado, con su parqueadero.", "Entra sin portero: citófono con pantalla, llavero y cámaras.", "Vale como casa propia con renta. Como inversión pura rinde poco: cerca de 1,5% anual, o 3,4% contando el arriendo ahorrado."],
     pending: ["Escoger el lote: 12 m de frente y 21,5 m de fondo.", "Cotizar las plataformas de los carros.", "Confirmar altura y uso del café en SINUPOT."]
+  },
+  rop: {
+    photo: "p5_01_fachada.jpg", pos: "50% 55%", name: "Tienda Urban Style", line: "Ropa nacional y económica para toda la familia, en un local más grande.",
+    facts: [["Dónde", "Bosa La Libertad, Bogotá, sobre la avenida"], ["Local", "8 × 16 m, 128 m², en arriendo"], ["Surtido", "2.000 prendas a la vista y 500 en bodega"], ["Para abrir", "$74 a $123 millones"]],
+    photos: [["p5_02_interior.jpg", "La tienda desde la entrada"], ["p5_03_caja.jpg", "Caja con mostrador de vidrio"], ["p5_17_promociones.jpg", "Promociones por el centro"], ["p5_10_vestidores.jpg", "Cuatro vestidores"]],
+    floors: ["Entrada abierta y dos vitrinas, caja adelante, promociones por el centro, paredes llenas de ropa y cuatro vestidores al fondo. Bodega y baño atrás."],
+    tables: [["Para abrir, en millones", [["Pintura, paredes livianas, vestidores y baño", "$9", 0, "$16"], ["Luz y tablero eléctrico", "$4", 0, "$7"], ["Cortina metálica, vitrinas y aviso", "$6", 0, "$10"], ["Malla, percheros, mesas y mostrador", "$7", 0, "$13"], ["Caja, sistema, cámaras y alarma", "$4", 0, "$7"], ["Maniquíes, bolsas y carteles", "$2", 0, "$5"], ["Mercancía", "$24", 0, "$40"], ["Primeros arriendos y tres meses de caja", "$18", 0, "$25"], ["Total", "$74", 1, "$123"]], ["Con lo básico", "Como en las fotos"]]],
+    why: ["Está sobre la avenida, por donde pasa la gente todo el día.", "Una sola tienda viste a toda la familia, con precios entre $25.000 y $50.000.", "No se compra local: la plata va a mercancía y muebles, que se pueden trastear.", "Con unas 35 prendas al día se cubren los gastos, con un arriendo de $5 millones."],
+    pending: ["Escoger el local, medirlo y revisar el uso del suelo antes de firmar.", "Confirmar el arriendo: las cuentas suponen $5 millones al mes.", "Buscar el nombre Urban Style en la SIC."]
   }
 };
