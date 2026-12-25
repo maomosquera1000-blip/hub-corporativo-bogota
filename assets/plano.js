@@ -109,6 +109,7 @@ function Plano(key) {
     ((X.side || {})[l] || []).forEach(a => { g += sideSym(a, ox, oy, S, T); });
     ((X.patio || {})[l] || []).forEach(a => { g += sideSym(a, ox, oy, S, T, X.wing.x0 * S + T / 2); });
     ((X.inner || {})[l] || []).forEach(a => { g += winSym(a, oy + 10.6 * S, ox, S, t * 1.15); });
+    ((X.glass || {})[l] || []).forEach(a => { g += winSym([a[0], a[2]], oy + a[1] * S, ox, S, t * 1.02); });
     L.doors.forEach(d => { const dd = d[1] >= H - 0.01 && d[2] === "h" ? [d[0], d[1] - 0.075, "h"] : d[1] <= 0.01 && d[2] === "h" ? [d[0], d[1] < 0 ? d[1] : 0.075, "h"] : d[2] === "v" && d[0] >= W - 0.01 ? [W - 0.075, d[1], "v"] : d; const k = window.planDoor(key, l, d); const keep = window.planDoor; window.planDoor = () => k; g += doorSym(l, dd, ox, oy, S); window.planDoor = keep; });
     if (X.reserve && !o.noLabels) { const r = X.reserve; g += rect(ox + (r.x + 0.1) * S, oy + (r.y + 0.19) * S, (r.w - 0.29) * S, (r.h - 0.29) * S, "none", GRN, 0.5, "2 1.2"); }
     // nombres, en el lugar más despejado de cada espacio

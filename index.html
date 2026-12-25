@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/" />
   <meta property="og:title" content="Proyectos Bogotá y Neiva" />
   <meta property="og:description" content="Planos, imágenes y costos de cuatro proyectos." />
-  <meta property="og:image" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/assets/p1_01_fachada.jpg?v=36" />
+  <meta property="og:image" content="https://maomosquera1000-blip.github.io/hub-corporativo-bogota/assets/p1_01_fachada.jpg?v=37" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&amp;display=swap" />
@@ -141,12 +141,19 @@
     .bajar { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 28px; }
     .bajar a { font-weight: 600; color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; padding: 6px 0; }
     @media (max-width: 700px) { .laminas { grid-template-columns: 1fr; } }
-    .floor-photo:not(:empty) { margin-top: 24px; }
     .cad-zone { cursor: pointer; transition: fill-opacity 0.15s; }
     .cad-zone:hover { fill-opacity: 0.22 !important; }
     .room h3 { font-size: 26px; }
     .room .size { margin: 6px 0 18px; color: var(--ink-2); }
+    .roof { position: relative; overflow: hidden; aspect-ratio: 1080 / 400; margin-bottom: 14px; }
+    .roof img { position: absolute; width: 166.67%; max-width: none; left: -38.9%; top: -12.5%; }
+    .roof button { position: absolute; transform: translate(-50%, -50%); border: 0; background: #fff; color: var(--ink); font: inherit; font-size: 14px; line-height: 1.1; padding: 5px 9px; white-space: nowrap; cursor: pointer; }
+    .roof button b { color: var(--accent); margin-right: 6px; }
+    .roof button.on, .roof button:hover { background: var(--accent); color: #fff; }
+    .roof button.on b, .roof button:hover b { color: #fff; }
+    .roof-list { display: none; }
     .room-media { margin-bottom: 22px; }
+    .room-media .figure-img { aspect-ratio: 16 / 9; background: var(--stone, #eef0ed); }
     .detail-box { background: #fff; padding: 12px 16px; margin-top: 22px; }
     .detail-box svg { display: block; width: 100%; height: auto; }
 
@@ -158,6 +165,7 @@
 
     .room-index { margin-top: 14px; }
     .room-link { width: 100%; background: none; border: 0; border-top: 1px solid var(--rule); padding: 9px 0; display: flex; justify-content: space-between; gap: 16px; font-size: 16px; color: var(--ink-2); text-align: left; cursor: pointer; }
+    [id$=room-media] figure + figure { margin-top: 20px; }
     .room-link:hover { color: var(--accent); }
     .room-link.active { color: var(--accent); font-weight: 600; }
     .room-link span:last-child { white-space: nowrap; }
@@ -258,6 +266,10 @@
       .gallery { margin-right: -18px; padding-right: 18px; }
       .facade button span { left: 0; font-size: 13px; padding: 4px 7px; }
       .facade button b { min-width: 12px; }
+      .roof button span { display: none; }
+      .roof button { padding: 5px 9px; }
+      .roof button b { margin: 0; }
+      .roof-list { display: block; columns: 2; margin: 0 0 14px; padding-left: 20px; font-size: 15px; }
       body { font-size: 16px; }
       .wrap { padding: 0 18px; }
       .page-head .lead { font-size: 18px; }
@@ -293,10 +305,10 @@
     <section class="home">
       <div class="home-list">
         <h1>Cuatro proyectos entre Bogotá y Neiva</h1>
-        <button class="home-row on" data-i="0" onclick="switchTab('edificio')"><img src="assets/p1_01_fachada.jpg?v=36" alt="" style="object-position:84% 50%" /><span class="t"><b>Edificio de oficinas</b><span>Bogotá</span></span><span class="d">Café en la esquina, consultorios, coworking, oficinas y un bar en la terraza.</span><span class="c">$5.090M a $5.850M en obra nueva</span></button><button class="home-row" data-i="1" onclick="switchTab('fundacion')"><img src="assets/p2_01_fachada_neiva.jpg?v=36" alt="" style="object-position:72% 50%" /><span class="t"><b>Fundación Pasos Futuros</b><span>Neiva</span></span><span class="d">Rehabilitación y cursos en una casa de un piso.</span><span class="c">$895M</span></button><button class="home-row" data-i="2" onclick="switchTab('bares')"><img src="assets/p3_01_bar_interior.jpg?v=36" alt="" style="object-position:40% 50%" /><span class="t"><b>Bares La Guarida</b><span>Neiva y Bogotá</span></span><span class="d">Tapas y fútbol de día. Pista de jueves a sábado.</span><span class="c">Desde $290M en Neiva y $433M en Bogotá</span></button><button class="home-row" data-i="3" onclick="switchTab('residencial')"><img src="assets/p4_01_torre.jpg?v=36" alt="" style="object-position:60% 50%" /><span class="t"><b>Casa y renta</b><span>Bogotá</span></span><span class="d">Tu casa arriba, cinco arriendos en medio y el café abajo.</span><span class="c">$3.440M a $3.880M con lote</span></button>
+        <button class="home-row on" data-i="0" onclick="switchTab('edificio')"><img src="assets/p1_01_fachada.jpg?v=37" alt="" style="object-position:84% 50%" /><span class="t"><b>Edificio de oficinas</b><span>Bogotá</span></span><span class="d">Café en la esquina, consultorios, coworking, oficinas y un bar en la terraza.</span><span class="c">$5.090M a $5.850M en obra nueva</span></button><button class="home-row" data-i="1" onclick="switchTab('fundacion')"><img src="assets/p2_01_fachada_neiva.jpg?v=37" alt="" style="object-position:72% 50%" /><span class="t"><b>Fundación Pasos Futuros</b><span>Neiva</span></span><span class="d">Rehabilitación y cursos en una casa de un piso.</span><span class="c">$895M</span></button><button class="home-row" data-i="2" onclick="switchTab('bares')"><img src="assets/p3_01_bar_interior.jpg?v=37" alt="" style="object-position:40% 50%" /><span class="t"><b>Bares La Guarida</b><span>Neiva y Bogotá</span></span><span class="d">Tapas y fútbol de día. Pista de jueves a sábado.</span><span class="c">Desde $290M en Neiva y $433M en Bogotá</span></button><button class="home-row" data-i="3" onclick="switchTab('residencial')"><img src="assets/p4_01_torre.jpg?v=37" alt="" style="object-position:60% 50%" /><span class="t"><b>Casa y renta</b><span>Bogotá</span></span><span class="d">Tu casa arriba, cinco arriendos en medio y el café abajo.</span><span class="c">$3.440M a $3.880M con lote</span></button>
       </div>
       <div class="home-photo" aria-hidden="true">
-        <img src="assets/p1_01_fachada.jpg?v=36" alt="" class="on" style="object-position:57% 50%" /><img src="assets/p2_01_fachada_neiva.jpg?v=36" alt="" class="" style="object-position:72% 50%" /><img src="assets/p3_01_bar_interior.jpg?v=36" alt="" class="" style="object-position:40% 50%" /><img src="assets/p4_01_torre.jpg?v=36" alt="" class="" style="object-position:60% 50%" />
+        <img src="assets/p1_01_fachada.jpg?v=37" alt="" class="on" style="object-position:57% 50%" /><img src="assets/p2_01_fachada_neiva.jpg?v=37" alt="" class="" style="object-position:72% 50%" /><img src="assets/p3_01_bar_interior.jpg?v=37" alt="" class="" style="object-position:40% 50%" /><img src="assets/p4_01_torre.jpg?v=37" alt="" class="" style="object-position:60% 50%" />
       </div>
     </section>
 
@@ -312,14 +324,14 @@
       <div class="wrap">
         <div class="sec-head"><h2>Recorrido en video</h2><p>Poco más de un minuto por los cuatro proyectos.</p></div>
         <div class="cinema">
-          <video id="master-video" controls playsinline preload="none" poster="assets/p1_01_fachada.jpg?v=36">
-            <source src="assets/recorrido_arquitectonico.mp4?v=36" type="video/mp4" />
+          <video id="master-video" controls playsinline preload="none" poster="assets/p1_01_fachada.jpg?v=37">
+            <source src="assets/recorrido_arquitectonico.mp4?v=37" type="video/mp4" />
           </video>
           <div>
             <div id="video-chapters">
               <button class="chap-row active" data-t="0.0"><span>Oficinas: fachada</span><span class="num">0:00</span></button><button class="chap-row" data-t="2.6"><span>Oficinas: entrada y café</span><span class="num">0:03</span></button><button class="chap-row" data-t="7.0"><span>Oficinas: garaje</span><span class="num">0:07</span></button><button class="chap-row" data-t="9.2"><span>Oficinas: consultorios</span><span class="num">0:09</span></button><button class="chap-row" data-t="15.8"><span>Oficinas: coworking</span><span class="num">0:16</span></button><button class="chap-row" data-t="20.2"><span>Oficinas: piso 4</span><span class="num">0:20</span></button><button class="chap-row" data-t="26.9"><span>Oficinas: rooftop</span><span class="num">0:27</span></button><button class="chap-row" data-t="31.3"><span>Fundación: fachada y recepción</span><span class="num">0:31</span></button><button class="chap-row" data-t="35.7"><span>Fundación: rehabilitación</span><span class="num">0:36</span></button><button class="chap-row" data-t="40.1"><span>Fundación: aulas y patio</span><span class="num">0:40</span></button><button class="chap-row" data-t="46.8"><span>Bar La Guarida</span><span class="num">0:47</span></button><button class="chap-row" data-t="55.6"><span>Casa y renta: fachada y garaje</span><span class="num">0:56</span></button><button class="chap-row" data-t="60.0"><span>Casa y renta: apartamentos</span><span class="num">1:00</span></button><button class="chap-row" data-t="66.6"><span>Casa y renta: piso 4</span><span class="num">1:07</span></button>
             </div>
-            <p style="margin-top:20px;"><a href="assets/recorrido_arquitectonico.mp4?v=36" download="recorrido.mp4">Descargar el video</a></p>
+            <p style="margin-top:20px;"><a href="assets/recorrido_arquitectonico.mp4?v=37" download="recorrido.mp4">Descargar el video</a></p>
           </div>
         </div>
       </div>
@@ -327,8 +339,8 @@
   </main>
   <main id="view-edificio" class="view-panel">
     <section class="page-head"><div class="wrap"><h1>Edificio de oficinas</h1><p class="lead">Vidrio, piedra clara y ladrillo terracota en una esquina comercial de Bogotá. Cada piso tiene su negocio y La Guarida Café ocupa la esquina. Empieza con cinco niveles y queda preparado para subir hasta ocho.</p><dl class="facts"><div><dt>Dónde</dt><dd>Galerías, San Felipe, Barrios Unidos o Cedritos</dd></div><div><dt>Lote</dt><dd>En esquina, 12 × 19 m, 228 m²</dd></div><div><dt>Área</dt><dd>821 m² en 5 pisos y 40 m² de terraza abierta</dd></div><div><dt>Costo</dt><dd>$5.090M a $5.850M construido de cero</dd></div></dl></div></section>
-    <div class="wrap"><div class="facade corner"><img src="assets/p1_01_fachada.jpg?v=36" alt="El edificio de oficinas visto desde la esquina, al anochecer" /><button style="--y:26.9%; clip-path:polygon(0.0% 17.3%, 23.7% 17.3%, 29.1% 21.4%, 52.8% 7.3%, 78.2% 26.6%, 82.8% 22.7%, 82.8% 42.0%, 80.3% 40.8%, 51.4% 23.9%, 26.2% 35.6%, 23.7% 36.4%, 0.0% 36.4%);" onclick="openEdif(5)" aria-label="Ver el plano del piso 5: Rooftop"><span><b>5</b> Rooftop</span></button><button style="--y:43.5%; clip-path:polygon(0.0% 36.4%, 23.7% 36.4%, 26.2% 35.6%, 51.4% 23.9%, 80.3% 40.8%, 82.8% 42.0%, 82.8% 54.5%, 80.3% 53.5%, 51.4% 41.6%, 26.2% 49.8%, 23.7% 50.6%, 0.0% 50.6%);" onclick="openEdif(4)" aria-label="Ver el plano del piso 4: Oficinas"><span><b>4</b> Oficinas</span></button><button style="--y:57.5%; clip-path:polygon(0.0% 50.6%, 23.7% 50.6%, 26.2% 49.8%, 51.4% 41.6%, 80.3% 53.5%, 82.8% 54.5%, 82.8% 66.5%, 80.3% 65.9%, 51.4% 59.0%, 26.0% 63.8%, 23.7% 64.4%, 0.0% 64.4%);" onclick="openEdif(3)" aria-label="Ver el plano del piso 3: Coworking"><span><b>3</b> Coworking</span></button><button style="--y:70.9%; clip-path:polygon(0.0% 64.4%, 23.7% 64.4%, 26.0% 63.8%, 51.4% 59.0%, 80.3% 65.9%, 82.8% 66.5%, 82.8% 78.2%, 51.4% 75.5%, 23.7% 77.4%, 0.0% 77.4%);" onclick="openEdif(2)" aria-label="Ver el plano del piso 2: Consultorios"><span><b>2</b> Consultorios</span></button><button style="--y:85.1%; clip-path:polygon(0.0% 77.4%, 23.7% 77.4%, 51.4% 75.5%, 82.8% 78.2%, 82.8% 91.9%, 51.4% 95.0%, 38.4% 94.8%, 23.7% 92.8%, 0.0% 92.8%);" onclick="openEdif(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
-    <section class="band"><div class="wrap"><div class="gallery" data-rows="11;37,2;1,3;4,35;5,8;6;7,9;10,36;38"></div></div></section>
+    <div class="wrap"><div class="facade corner"><img src="assets/p1_01_fachada.jpg?v=37" alt="El edificio de oficinas visto desde la esquina, al anochecer" /><button style="--y:26.9%; clip-path:polygon(0.0% 17.3%, 23.7% 17.3%, 29.1% 21.4%, 52.8% 7.3%, 78.2% 26.6%, 82.8% 22.7%, 82.8% 42.0%, 80.3% 40.8%, 51.4% 23.9%, 26.2% 35.6%, 23.7% 36.4%, 0.0% 36.4%);" onclick="openEdif(5)" aria-label="Ver el plano del piso 5: Rooftop"><span><b>5</b> Rooftop</span></button><button style="--y:43.5%; clip-path:polygon(0.0% 36.4%, 23.7% 36.4%, 26.2% 35.6%, 51.4% 23.9%, 80.3% 40.8%, 82.8% 42.0%, 82.8% 54.5%, 80.3% 53.5%, 51.4% 41.6%, 26.2% 49.8%, 23.7% 50.6%, 0.0% 50.6%);" onclick="openEdif(4)" aria-label="Ver el plano del piso 4: Oficinas"><span><b>4</b> Oficinas</span></button><button style="--y:57.5%; clip-path:polygon(0.0% 50.6%, 23.7% 50.6%, 26.2% 49.8%, 51.4% 41.6%, 80.3% 53.5%, 82.8% 54.5%, 82.8% 66.5%, 80.3% 65.9%, 51.4% 59.0%, 26.0% 63.8%, 23.7% 64.4%, 0.0% 64.4%);" onclick="openEdif(3)" aria-label="Ver el plano del piso 3: Coworking"><span><b>3</b> Coworking</span></button><button style="--y:70.9%; clip-path:polygon(0.0% 64.4%, 23.7% 64.4%, 26.0% 63.8%, 51.4% 59.0%, 80.3% 65.9%, 82.8% 66.5%, 82.8% 78.2%, 51.4% 75.5%, 23.7% 77.4%, 0.0% 77.4%);" onclick="openEdif(2)" aria-label="Ver el plano del piso 2: Consultorios"><span><b>2</b> Consultorios</span></button><button style="--y:85.1%; clip-path:polygon(0.0% 77.4%, 23.7% 77.4%, 51.4% 75.5%, 82.8% 78.2%, 82.8% 91.9%, 51.4% 95.0%, 38.4% 94.8%, 23.7% 92.8%, 0.0% 92.8%);" onclick="openEdif(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
+    <section class="band"><div class="wrap"><div class="gallery" data-rows="11;147,37;2;1,3;4,35;5,81;6;7,9;10,36;38"></div></div></section>
     
     <section class="band band-stone" id="edif-planos">
       <div class="wrap">
@@ -338,8 +350,8 @@
           <div class="sheet">
             <h3 id="edif-lvl-title"></h3>
             <p class="sub" id="edif-lvl-sub"></p>
+            <div id="edif-roof"></div>
             <div style="overflow-x:auto;"><svg id="edif-svg" viewBox="0 0 660 640" style="min-width:470px;"></svg></div>
-            <div class="floor-photo" id="edif-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="edif-room-media"></div>
@@ -357,21 +369,21 @@
     <section class="band">
       <div class="wrap">
         <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>El juego sigue lo que pide una curaduría: implantación, plantas, cubierta, cortes, fachadas, puertas y ventanas, y cuadro de áreas. Es un anteproyecto. Para radicarlo falta el predio y la firma de arquitecto, ingeniero estructural e ingeniero de suelos.</p></div>
-        <div class="laminas"><a class="figure" href="planos/planos-oficinas.pdf?v=36" target="_blank" rel="noopener"><img src="planos/oficinas-1.jpg?v=36" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-oficinas.pdf?v=36" target="_blank" rel="noopener"><img src="planos/oficinas-2.jpg?v=36" alt="Fachada a la carrera" loading="lazy" /><span>Fachada a la carrera</span></a><a class="figure" href="planos/planos-oficinas.pdf?v=36" target="_blank" rel="noopener"><img src="planos/oficinas-3.jpg?v=36" alt="Cómo crece después" loading="lazy" /><span>Cómo crece después</span></a></div>
-        <div class="bajar"><a href="planos/planos-oficinas.pdf?v=36" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-oficinas.pdf?v=36" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
+        <div class="laminas"><a class="figure" href="planos/planos-oficinas.pdf?v=37" target="_blank" rel="noopener"><img src="planos/oficinas-1.jpg?v=37" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-oficinas.pdf?v=37" target="_blank" rel="noopener"><img src="planos/oficinas-2.jpg?v=37" alt="Fachada a la carrera" loading="lazy" /><span>Fachada a la carrera</span></a><a class="figure" href="planos/planos-oficinas.pdf?v=37" target="_blank" rel="noopener"><img src="planos/oficinas-3.jpg?v=37" alt="Cómo crece después" loading="lazy" /><span>Cómo crece después</span></a></div>
+        <div class="bajar"><a href="planos/planos-oficinas.pdf?v=37" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-oficinas.pdf?v=37" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
       </div>
     </section>
     <section class="band">
       <div class="wrap">
         <div class="sec-head"><h2>Cómo funciona cada negocio</h2></div>
-        <details class="more" open><summary>Cómo crece después</summary><div class="more-in"><p>Primero se llena lo que hay. Cuando el edificio lleve un año con 80% o más de ocupación y tenga lista de espera, puede subir hasta ocho niveles, si la norma del predio lo permite.</p><dl class="notes"><div><dt>El rooftop se cierra</dt><dd>La pérgola se desmonta y el piso 5 queda como gastrobar interno, de unos 100 m² entre barra, sala y salón. La barra no se mueve.</dd></div><div><dt>Encima</dt><dd>Hasta tres pisos más, dos de oficinas o coworking y arriba una terraza nueva. Cada piso cuesta entre $790M y $950M, sin muebles.</dd></div><div><dt>Lo que se deja listo</dt><dd>Bases y columnas para tres pisos más, escalera a prueba de humo, ascensor que puede seguir subiendo y un patio de 6,30 m. Prepararlo suma unos $180M a la obra de hoy.</dd></div><div><dt>La segunda escalera</dt><dd>Tiene su espacio en todos los pisos, uno encima del otro y con salida a la carrera. Mientras tanto son las motos, el consultorio 204, la sala 1, la oficina 402 y la cocineta del rooftop. Construirla costaría unos $150M y se perderían esos espacios.</dd></div><div><dt>Durante la obra</dt><dd>El rooftop cierra varios meses y se necesita una licencia de ampliación.</dd></div></dl></div></details>
-        <details class="more"><summary>La Guarida Café</summary><div class="more-in"><p>Un local de 36 m² en la esquina, con vidrio hacia las dos vías, puerta propia a la calle y otra interna para quienes trabajan en el edificio. Montarlo cuesta cerca de $115M.</p><dl class="notes"><div><dt>Qué lleva</dt><dd>Máquina de espresso de dos grupos, molino, vitrina, horno eléctrico para panadería, barra de 3,30 m en travertino, con repisas de nogal, banca, seis mesas, barra en la ventana (15 puestos en total) y baño accesible. Las mesas afuera dependen del permiso.</dd></div><div><dt>Qué no lleva</dt><dd>Estufa de gas, freidora ni campana. Así no sube el olor a los consultorios y se ahorra el ducto hasta la cubierta.</dd></div><div><dt>Control</dt><dd>Caja con inventario por receta, cámara sobre la caja y cierre a las 8 p.m.</dd></div></dl></div></details>
-        <details class="more"><summary>Consultorios</summary><div class="more-in"><p>El bótox y el ácido hialurónico son actos médicos, y la sueroterapia solo procede con indicación médica. El piso se diseñó desde el comienzo para cumplir la Resolución 3100 de 2019, que sigue vigente.</p><dl class="notes"><div><dt>Los consultorios</dt><dd>Seis, de 13,3 a 16,1 m². Tres miran a la calle, dos a la carrera y uno al patio, que es el más silencioso. El 203 queda en la esquina y tiene luz por dos lados.</dd></div><div><dt>Acabados</dt><dd>Travertino, nogal, latón y luz indirecta, con superficies lisas y lavables. Un asesor de habilitación aprueba los materiales antes de comprarlos.</dd></div><div><dt>Agua y baños</dt><dd>Lavamanos manos libres dentro de cada consultorio y dos baños accesibles, uno para mujeres y otro para hombres. Es obligatorio cuando hay más de dos consultorios.</dd></div><div><dt>Residuos y urgencias</dt><dd>Cuarto de aseo y de residuos, nevera con control de temperatura y carro de paro básico (Resolución 591 de 2024).</dd></div><div><dt>Por definir</dt><dd>Si se inscribe una sola IPS o cada especialista por su cuenta. Lo resuelve un asesor de habilitación.</dd></div></dl></div></details>
+        <details class="more" open><summary>Cómo crece después</summary><div class="more-in"><p>Primero se llena lo que hay. Cuando el edificio lleve un año con 80% o más de ocupación y tenga lista de espera, puede subir hasta ocho niveles, si la norma del predio lo permite.</p><dl class="notes"><div><dt>El rooftop se cierra</dt><dd>La pérgola se desmonta y el piso 5 queda como gastrobar interno, de unos 100 m² entre barra, sala y salón. La barra no se mueve.</dd></div><div><dt>Encima</dt><dd>Hasta tres pisos más, dos de oficinas o coworking y arriba una terraza nueva. Cada piso cuesta entre $790M y $950M, sin muebles.</dd></div><div><dt>Lo que se deja listo</dt><dd>Bases y columnas para tres pisos más, escalera a prueba de humo, ascensor que puede seguir subiendo y un patio de 6,30 m. Prepararlo suma unos $180M a la obra de hoy.</dd></div><div><dt>La segunda escalera</dt><dd>Tiene su espacio en todos los pisos, uno encima del otro y con salida a la carrera. Mientras tanto son las motos, el consultorio 204, la sala 1, el coworking del piso 4 y la cocineta del rooftop. Construirla costaría unos $150M y se perderían esos espacios.</dd></div><div><dt>Durante la obra</dt><dd>El rooftop cierra varios meses y se necesita una licencia de ampliación.</dd></div></dl></div></details>
+        <details class="more"><summary>La Guarida Café</summary><div class="more-in"><p>Un local de 36 m² en la esquina, con vidrio hacia las dos vías, puerta propia a la calle y otra interna para quienes trabajan en el edificio. Montarlo cuesta cerca de $115M.</p><dl class="notes"><div><dt>Qué lleva</dt><dd>Máquina de espresso de dos grupos, molino, vitrina, horno eléctrico para panadería, barra de 3,30 m en travertino, con repisas de roble claro, banca, seis mesas, barra en la ventana (15 puestos en total) y baño accesible. Las mesas afuera dependen del permiso.</dd></div><div><dt>Qué no lleva</dt><dd>Estufa de gas, freidora ni campana. Así no sube el olor a los consultorios y se ahorra el ducto hasta la cubierta.</dd></div><div><dt>Control</dt><dd>Caja con inventario por receta, cámara sobre la caja y cierre a las 8 p.m.</dd></div></dl></div></details>
+        <details class="more"><summary>Consultorios</summary><div class="more-in"><p>El bótox y el ácido hialurónico son actos médicos, y la sueroterapia solo procede con indicación médica. El piso se diseñó desde el comienzo para cumplir la Resolución 3100 de 2019, que sigue vigente.</p><dl class="notes"><div><dt>Los consultorios</dt><dd>Seis, de 13,3 a 16,1 m². Tres miran a la calle, dos a la carrera y uno al patio, que es el más silencioso. El 203 queda en la esquina y tiene luz por dos lados.</dd></div><div><dt>Acabados</dt><dd>Travertino, roble claro, latón y luz indirecta, con superficies lisas y lavables. Un asesor de habilitación aprueba los materiales antes de comprarlos.</dd></div><div><dt>Agua y baños</dt><dd>Lavamanos manos libres dentro de cada consultorio y dos baños accesibles, uno para mujeres y otro para hombres. Es obligatorio cuando hay más de dos consultorios.</dd></div><div><dt>Residuos y urgencias</dt><dd>Cuarto de aseo y de residuos, nevera con control de temperatura y carro de paro básico (Resolución 591 de 2024).</dd></div><div><dt>Por definir</dt><dd>Si se inscribe una sola IPS o cada especialista por su cuenta. Lo resuelve un asesor de habilitación.</dd></div></dl></div></details>
         <details class="more"><summary>Coworking y oficinas</summary><div class="more-in"><p>Nadie tiene mesa fija, así que 24 puestos alcanzan para 45 a 55 personas que van y vienen. Precios al mes, sin IVA.</p><div class="tbl-wrap"><table class="wide-table">
           <thead><tr><th>Plan</th><th>Para quién</th><th>Qué incluye</th><th class="r">Al mes</th></tr></thead><tbody>
           <tr><td>Independiente</td><td>Una persona</td><td>Puesto libre en el piso 3, cabinas de videollamada, 6 horas de cabina con computador, 2 horas de sala, la terraza de día y 10% en el café.</td><td class="r">$490.000 a $580.000<small>Un día: $55.000</small></td></tr>
           <tr><td>Empresa Ágil</td><td>4 a 8 personas sin oficina</td><td>Lo mismo para el equipo, con 16 horas de cabina, 6 de sala, dirección comercial, correspondencia y mejor precio para eventos en la terraza.</td><td class="r">$1,85M (4 personas)<br>$2,65M (6)<br>$3,40M (8)</td></tr>
-          <tr><td>Empresa Suite</td><td>5 a 10 personas</td><td>Oficina privada de 13 a 18 m² en el piso 4, acceso al piso 3 para todos, 28 horas de cabina, 12 de sala y un evento cada semestre en la terraza, con comida y barra de la casa.</td><td class="r">$5,2M (6 personas)<br>$6,8M (10)<small>Persona extra: $380.000</small></td></tr>
+          <tr><td>Empresa Suite</td><td>5 a 10 personas</td><td>Oficina de 14,5 a 18,5 m² en el piso 4, de gerencia o para un equipo de seis, acceso al piso 3 para todos, 28 horas de cabina, 12 de sala y un evento cada semestre en la terraza, con comida y barra de la casa.</td><td class="r">$5,2M (6 personas)<br>$6,8M (10)<small>Persona extra: $380.000</small></td></tr>
           </tbody></table></div><div style="height:24px"></div><dl class="notes"><div><dt>Reservas</dt><dd>Las salas y las cabinas con computador se abren con un código que llega al reservar. Si nadie llega en 15 minutos, se liberan. Hay 16 casilleros para no dejar cosas en las mesas.</dd></div><div><dt>Salas del piso 3</dt><dd>Tres, de 13,3 a 16 m². Cada una con mesa para seis, ventana y televisor de 65 pulgadas.</dd></div><div><dt>Sala del piso 4</dt><dd>17,6 m² en la esquina, mesa para 10, pantalla de 85 pulgadas y cámara que sigue la voz.</dd></div></dl></div></details>
         <details class="more"><summary>La Guarida Rooftop</summary><div class="more-in"><p>Abre de jueves a sábado, de 4:30 a 11:30 p.m., para máximo 60 personas. Tiene terraza, zona cubierta y un salón cerrado de 30 m² para las noches de lluvia.</p><dl class="notes"><div><dt>Quién entra</dt><dd>Personas con carnet de empresa o universidad, o tarjeta profesional, con hasta tres acompañantes. Quien no tenga carnet se registra gratis con un código QR. Los del edificio entran con su llavero y tienen 10% de descuento.</dd></div><div><dt>De día</dt><dd>Lunes a miércoles de 8 a.m. a 6 p.m., y jueves y viernes hasta las 3 p.m., es sala de descanso para los miembros.</dd></div><div><dt>Eventos</dt><dd>Lunes a miércoles en la noche y domingos, con comida y barra de la casa. Consumo mínimo de $1,8M a $2,5M.</dd></div><div><dt>Empresas vecinas</dt><dd>Convenios con empresas a menos de cinco cuadras para llenar las tardes de jueves y viernes.</dd></div><div><dt>El borde</dt><dd>Una jardinera de ladrillo mantiene a la gente lejos del borde y detrás va un vidrio laminado de 1,80 m, lo máximo que permite la norma, que también corta el viento.</dd></div><div><dt>Salida</dt><dd>La escalera cerrada llega hasta la terraza y mide 1,20 m libres, igual que sus descansos. En cada piso pasa primero por un vestíbulo cerrado que detiene el humo. Para 60 personas la norma pide una salida, pero en los pisos de oficinas puede exigir dos. Por eso está guardado el espacio de la segunda escalera; un ingeniero debe definirlo antes de construir.</dd></div><div><dt>Baños</dt><dd>Cuatro sanitarios, uno de ellos accesible, y dos orinales.</dd></div></dl><div style="overflow-x:auto; margin-top:28px;"><svg viewBox="0 0 880 250" style="width:100%; min-width:560px; height:auto; display:block;" role="img" aria-label="Corte del borde de la terraza: mesas, pasillo, jardinera y vidrio">
               <rect x="40" y="210" width="620" height="22" fill="#18201c" /><text x="52" y="225" font-size="12" fill="#fff">Piso de la terraza</text>
@@ -396,10 +408,10 @@
   </main>
   <main id="view-fundacion" class="view-panel">
     <section class="page-head"><div class="wrap"><h1>Fundación Pasos Futuros</h1><p class="lead">Rehabilitación para niños, jóvenes y adultos, y formación para el trabajo, en una casa de un piso en Neiva. Es la primera sede: cuando dé resultados, se repite en otra ciudad.</p><dl class="facts"><div><dt>Dónde</dt><dd>Neiva, Huila</dd></div><div><dt>Lote</dt><dd>18 × 28,5 m, 513 m²</dd></div><div><dt>Área</dt><dd>Casa de 423 m² y patio de 90 m²</dd></div><div><dt>Costo</dt><dd>$895M, con tope de $900M</dd></div></dl></div></section>
-    <div class="wrap"><figure class="figure wide"><img src="assets/p2_01_fachada_neiva.jpg?v=36" alt="Fachada de la fundación en Neiva" class="figure-img" loading="lazy" onclick="openLB(12)" /><figcaption>La casa vista desde la calle: garaje, entrada a nivel en el centro y reja para motos y bicicletas.</figcaption></figure></div>
+    <div class="wrap"><figure class="figure wide"><img src="assets/p2_01_fachada_neiva.jpg?v=37" alt="Fachada de la fundación en Neiva" class="figure-img" loading="lazy" onclick="openLB(12)" /><figcaption>La casa vista desde la calle: garaje, entrada a nivel en el centro y reja para motos y bicicletas.</figcaption></figure></div>
     <section class="band">
       <div class="wrap">
-        <div class="gallery" data-rows="13,15;14,16,17;34"></div>
+        <div class="gallery" data-rows="98,153;15;14,16,17;34"></div>
       </div>
     </section>
     
@@ -412,7 +424,6 @@
             <h3 id="fund-lvl-title"></h3>
             <p class="sub" id="fund-lvl-sub"></p>
             <div style="overflow-x:auto;"><svg id="fund-svg" viewBox="0 0 660 660" style="min-width:470px;"></svg></div>
-            <div class="floor-photo" id="fund-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="fund-room-media"></div>
@@ -430,8 +441,8 @@
     <section class="band">
       <div class="wrap">
         <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>El juego sigue lo que pide una curaduría: implantación, planta, cubierta, cortes, fachadas y cuadro de áreas. Es un anteproyecto. Para radicarlo falta escoger la casa y la firma de arquitecto e ingeniero estructural.</p></div>
-        <div class="laminas"><a class="figure" href="planos/planos-fundacion.pdf?v=36" target="_blank" rel="noopener"><img src="planos/fundacion-1.jpg?v=36" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-fundacion.pdf?v=36" target="_blank" rel="noopener"><img src="planos/fundacion-2.jpg?v=36" alt="Cortes de la casa" loading="lazy" /><span>Cortes de la casa</span></a><a class="figure" href="planos/planos-fundacion.pdf?v=36" target="_blank" rel="noopener"><img src="planos/fundacion-3.jpg?v=36" alt="Fachadas con medidas" loading="lazy" /><span>Fachadas con medidas</span></a></div>
-        <div class="bajar"><a href="planos/planos-fundacion.pdf?v=36" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-fundacion.pdf?v=36" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
+        <div class="laminas"><a class="figure" href="planos/planos-fundacion.pdf?v=37" target="_blank" rel="noopener"><img src="planos/fundacion-1.jpg?v=37" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-fundacion.pdf?v=37" target="_blank" rel="noopener"><img src="planos/fundacion-2.jpg?v=37" alt="Cortes de la casa" loading="lazy" /><span>Cortes de la casa</span></a><a class="figure" href="planos/planos-fundacion.pdf?v=37" target="_blank" rel="noopener"><img src="planos/fundacion-3.jpg?v=37" alt="Fachadas con medidas" loading="lazy" /><span>Fachadas con medidas</span></a></div>
+        <div class="bajar"><a href="planos/planos-fundacion.pdf?v=37" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-fundacion.pdf?v=37" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
       </div>
     </section>
     <section class="band">
@@ -455,7 +466,7 @@
   </main>
   <main id="view-bares" class="view-panel">
     <section class="page-head"><div class="wrap"><h1>Bares La Guarida</h1><p class="lead">Un bar donde la gente se queda tres horas sin que le duela la espalda. De domingo a miércoles es un sitio tranquilo para tapear. De jueves a sábado también, hasta las nueve, cuando se abre la pista.</p><dl class="facts"><div><dt>Dónde</dt><dd>Neiva primero, después Bogotá</dd></div><div><dt>Local</dt><dd>10 × 14 m, 140 m²</dd></div><div><dt>Cabida</dt><dd>47 sentados, máximo 85 personas</dd></div><div><dt>Costo</dt><dd>$290M a $320M en Neiva, $433M a $498M en Bogotá</dd></div></dl></div></section>
-    <div class="wrap"><figure class="figure wide"><img src="assets/p3_01_bar_interior.jpg?v=36" alt="Interior del bar con barra, mesas y reservados" class="figure-img" loading="lazy" onclick="openLB(18)" /><figcaption>La barra de piedra y nogal, las dos mesas del centro y los reservados contra el muro.</figcaption></figure></div>
+    <div class="wrap"><figure class="figure wide"><img src="assets/p3_01_bar_interior.jpg?v=37" alt="Interior del bar con barra, mesas y reservados" class="figure-img" loading="lazy" onclick="openLB(18)" /><figcaption>La barra de piedra y roble claro, las dos mesas del centro y los reservados contra el muro.</figcaption></figure></div>
     <section class="band"><div class="wrap"><div class="gallery" data-rows="33,32;19,20"></div></div></section>
     
     <section class="band band-stone" id="bar-planos">
@@ -467,7 +478,6 @@
             <h3 id="bar-lvl-title"></h3>
             <p class="sub" id="bar-lvl-sub"></p>
             <div style="overflow-x:auto;"><svg id="bar-svg" viewBox="0 0 600 660" style="min-width:470px;"></svg></div>
-            <div class="floor-photo" id="bar-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="bar-room-media"></div>
@@ -485,8 +495,8 @@
     <section class="band">
       <div class="wrap">
         <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>Planta, cortes, fachada, puertas y cuadro de áreas de un local de 10 × 14 m. Es un anteproyecto: cuando haya local se ajusta a sus medidas y lo firma un arquitecto.</p></div>
-        <div class="laminas"><a class="figure" href="planos/planos-bares.pdf?v=36" target="_blank" rel="noopener"><img src="planos/bares-1.jpg?v=36" alt="Ubicación y áreas" loading="lazy" /><span>Ubicación y áreas</span></a><a class="figure" href="planos/planos-bares.pdf?v=36" target="_blank" rel="noopener"><img src="planos/bares-2.jpg?v=36" alt="Cortes del local" loading="lazy" /><span>Cortes del local</span></a><a class="figure" href="planos/planos-bares.pdf?v=36" target="_blank" rel="noopener"><img src="planos/bares-3.jpg?v=36" alt="Fachada con medidas" loading="lazy" /><span>Fachada con medidas</span></a></div>
-        <div class="bajar"><a href="planos/planos-bares.pdf?v=36" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-bares.pdf?v=36" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
+        <div class="laminas"><a class="figure" href="planos/planos-bares.pdf?v=37" target="_blank" rel="noopener"><img src="planos/bares-1.jpg?v=37" alt="Ubicación y áreas" loading="lazy" /><span>Ubicación y áreas</span></a><a class="figure" href="planos/planos-bares.pdf?v=37" target="_blank" rel="noopener"><img src="planos/bares-2.jpg?v=37" alt="Cortes del local" loading="lazy" /><span>Cortes del local</span></a><a class="figure" href="planos/planos-bares.pdf?v=37" target="_blank" rel="noopener"><img src="planos/bares-3.jpg?v=37" alt="Fachada con medidas" loading="lazy" /><span>Fachada con medidas</span></a></div>
+        <div class="bajar"><a href="planos/planos-bares.pdf?v=37" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-bares.pdf?v=37" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
       </div>
     </section>
     <section class="band">
@@ -509,11 +519,11 @@
           <tr><td>Depósito del arriendo y tres meses de caja</td><td class="r">$20M a $30M</td><td class="r">$40M a $75M</td></tr>
           <tr class="sum"><td>Lo que hay que tener para abrir</td><td class="r">$290M a $320M</td><td class="r">$433M a $498M</td></tr>
           </tbody></table></div>
-          <p>Estas cifras son un estimado. La madera de nogal, la piedra de la barra y el ladrillo con relieve hay que cotizarlos: pueden subir la obra.</p>
+          <p>Estas cifras son un estimado. La madera de roble, la piedra de la barra y el ladrillo con relieve hay que cotizarlos: pueden subir la obra.</p>
           <div class="note"><h4>Dónde buscar local</h4><p>En Neiva, El Altico o la avenida La Toma. En Bogotá, la parte comercial de Chapinero, Galerías, Modelia o Restrepo, mejor sin vivienda encima. El Parkway es zona residencial y patrimonial. Antes de firmar, revisar el predio en <a href="https://sinu.sdp.gov.co/visor/" target="_blank" rel="noopener">SINUPOT</a> y buscar el nombre en la SIC: ya hay un negocio llamado La Guarida en Galerías.</p></div></div></details>
         <details class="more"><summary>Colores y materiales</summary><div class="more-in"><div class="swatches">
           <div><i style="background:#B5654A"></i><b>Terracota</b><span>Muros de ladrillo con relieve. #B5654A</span></div>
-          <div><i style="background:#6E472E"></i><b>Nogal</b><span>Muro del fondo, barra, puertas y mesas. #6E472E</span></div>
+          <div><i style="background:#C8A982"></i><b>Roble claro</b><span>Muro del fondo, barra, puertas y mesas. #C8A982</span></div>
           <div><i style="background:#CFCBC2"></i><b>Piedra clara</b><span>Tapa de la barra, piso y baños. #CFCBC2</span></div>
           <div><i style="background:#233B2E"></i><b>Verde botella</b><span>Bancas y sillas. #233B2E</span></div>
           <div><i style="background:#B08D4C"></i><b>Latón</b><span>Letrero, lámparas, grifos y manijas. #B08D4C</span></div>
@@ -523,7 +533,7 @@
   </main>
   <main id="view-residencial" class="view-panel">
     <section class="page-head"><div class="wrap"><h1>Casa y renta</h1><p class="lead">Tu propio edificio. Abajo La Guarida Café y los parqueaderos, en el segundo tres apartaestudios, en el tercero dos apartamentos y arriba tu casa con terraza.</p><dl class="facts"><div><dt>Dónde</dt><dd>Santa Margarita, Cedritos o Galerías, en Bogotá</dd></div><div><dt>Lote</dt><dd>12 × 21,5 m, 258 m²</dd></div><div><dt>Área</dt><dd>606 m² en 4 pisos y 17,5 m² de terraza</dd></div><div><dt>Costo</dt><dd>$3.440M a $3.880M con lote</dd></div></dl></div></section>
-    <div class="wrap"><div class="facade" style="--left:19.8%; --right:87.1%;"><img src="assets/p4_01_torre.jpg?v=36" alt="El edificio completo visto desde la calle" /><button style="top:9.6%; height:19%;" onclick="openRes(4)" aria-label="Ver el plano del piso 4: Tu casa"><span><b>4</b> Tu casa</span></button><button style="top:31.4%; height:15.4%;" onclick="openRes(3)" aria-label="Ver el plano del piso 3: Apartamentos"><span><b>3</b> Apartamentos</span></button><button style="top:49.4%; height:15.4%;" onclick="openRes(2)" aria-label="Ver el plano del piso 2: Apartaestudios"><span><b>2</b> Apartaestudios</span></button><button style="top:67.4%; height:20.6%;" onclick="openRes(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
+    <div class="wrap"><div class="facade" style="--left:19.8%; --right:87.1%;"><img src="assets/p4_01_torre.jpg?v=37" alt="El edificio completo visto desde la calle" /><button style="top:9.6%; height:19%;" onclick="openRes(4)" aria-label="Ver el plano del piso 4: Tu casa"><span><b>4</b> Tu casa</span></button><button style="top:31.4%; height:15.4%;" onclick="openRes(3)" aria-label="Ver el plano del piso 3: Apartamentos"><span><b>3</b> Apartamentos</span></button><button style="top:49.4%; height:15.4%;" onclick="openRes(2)" aria-label="Ver el plano del piso 2: Apartaestudios"><span><b>2</b> Apartaestudios</span></button><button style="top:67.4%; height:20.6%;" onclick="openRes(1)" aria-label="Ver el plano del piso 1: Café y garaje"><span><b>1</b> Café y garaje</span></button></div><p class="cap">Toca un piso para ver su plano.</p></div>
     <section class="band"><div class="wrap"><div class="gallery" data-rows="25;70,66;27,71;29,24;30,31,26;22,39;28,44;41,42;23"></div></div></section>
     
     <section class="band band-stone" id="res-planos">
@@ -535,7 +545,6 @@
             <h3 id="res-lvl-title"></h3>
             <p class="sub" id="res-lvl-sub"></p>
             <div style="overflow-x:auto;"><svg id="res-svg" viewBox="0 0 660 690" style="min-width:470px;"></svg></div>
-            <div class="floor-photo" id="res-floor-3d"></div>
           </div>
           <div class="room">
             <div class="room-media" id="res-room-media"></div>
@@ -553,8 +562,8 @@
     <section class="band">
       <div class="wrap">
         <div class="sec-head"><h2>Planos y ficha para descargar</h2><p>El juego sigue lo que pide una curaduría: implantación, plantas, cubierta, cortes, fachadas, puertas y ventanas, y cuadro de áreas. Es un anteproyecto. Para radicarlo falta el lote y la firma de arquitecto, ingeniero estructural e ingeniero de suelos.</p></div>
-        <div class="laminas"><a class="figure" href="planos/planos-casa-y-renta.pdf?v=36" target="_blank" rel="noopener"><img src="planos/casa-y-renta-1.jpg?v=36" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-casa-y-renta.pdf?v=36" target="_blank" rel="noopener"><img src="planos/casa-y-renta-2.jpg?v=36" alt="Corte del edificio" loading="lazy" /><span>Corte del edificio</span></a><a class="figure" href="planos/planos-casa-y-renta.pdf?v=36" target="_blank" rel="noopener"><img src="planos/casa-y-renta-3.jpg?v=36" alt="Fachada con medidas" loading="lazy" /><span>Fachada con medidas</span></a></div>
-        <div class="bajar"><a href="planos/planos-casa-y-renta.pdf?v=36" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-casa-y-renta.pdf?v=36" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
+        <div class="laminas"><a class="figure" href="planos/planos-casa-y-renta.pdf?v=37" target="_blank" rel="noopener"><img src="planos/casa-y-renta-1.jpg?v=37" alt="Implantación en el lote" loading="lazy" /><span>Implantación en el lote</span></a><a class="figure" href="planos/planos-casa-y-renta.pdf?v=37" target="_blank" rel="noopener"><img src="planos/casa-y-renta-2.jpg?v=37" alt="Corte del edificio" loading="lazy" /><span>Corte del edificio</span></a><a class="figure" href="planos/planos-casa-y-renta.pdf?v=37" target="_blank" rel="noopener"><img src="planos/casa-y-renta-3.jpg?v=37" alt="Fachada con medidas" loading="lazy" /><span>Fachada con medidas</span></a></div>
+        <div class="bajar"><a href="planos/planos-casa-y-renta.pdf?v=37" target="_blank" rel="noopener">Planos con medidas (PDF)</a><a href="planos/ficha-casa-y-renta.pdf?v=37" target="_blank" rel="noopener">Ficha para presentar (PDF)</a></div>
       </div>
     </section>
     <section class="band">
@@ -580,7 +589,7 @@
           <tr><td>El arriendo que no pagas<small>Una casa de 119 m² con tres alcobas, terraza de 17,5 m² y dos parqueaderos.</small></td><td class="r">$6,0M</td></tr>
           <tr><td>La Guarida Café<small>La utilidad si lo manejas tú, o unos $2,5M si lo arriendas.</small></td><td class="r">Variable</td></tr></tbody></table></div>
           <div class="note"><h4>Vale la pena como casa, no como inversión</h4><p>Lo que queda libre equivale al 1,5% anual de lo invertido, o al 3,4% si se cuenta el arriendo que no pagas. Un CDT a un año da cerca del 12,5% (diciembre de 2026). A cambio tienes tu casa, una renta y un lote que se valoriza. Los arriendos se calcularon con precios de Galerías y Pasadena en 2026, entre $40.000 y $55.000 por m².</p></div></div></details>
-        <details class="more"><summary>El lote y las puertas</summary><div class="more-in"><dl class="notes"><div><dt>Frente</dt><dd>12 m repartidos en café (3,50), entrada de personas (1,90), motos y bicis (1,10) y garaje (5,50).</dd></div><div><dt>Fondo</dt><dd>3,5 m de antejardín, 13 m de edificio y 5 m de patio. El antejardín y el patio los exige la norma.</dd></div><div><dt>Si el lote es distinto</dt><dd>El diseño se puede ajustar a uno de 10 × 24,5 m. Conviene medirlo antes de ofrecer.</dd></div><div><dt>Vender por partes</dt><dd>Queda en propiedad horizontal: cada apartamento, con su parqueadero, se puede vender por separado.</dd></div><div><dt>Lo que es de todos</dt><dd>El patio de atrás, un cuarto comunal de 10,5 m² y el cuarto de bicicletas. Con eso se cumplen los 46 m² de áreas comunes que pide la norma.</dd></div><div><dt>Escalera</dt><dd>Tramos y descansos de 0,93 m. La norma acepta desde 0,90 m, y una sola escalera, en un edificio de vivienda de este tamaño.</dd></div></dl></div></details>
+        <details class="more"><summary>El lote y las puertas</summary><div class="more-in"><dl class="notes"><div><dt>Frente</dt><dd>12 m repartidos en café (3,50), entrada de personas (1,90), motos y bicis (1,10) y garaje (5,50).</dd></div><div><dt>Fondo</dt><dd>3,5 m de antejardín, 13 m de edificio y 5 m de patio. El antejardín y el patio los exige la norma.</dd></div><div><dt>Si el lote es distinto</dt><dd>El diseño se puede ajustar a uno de 10 × 24,5 m. Conviene medirlo antes de ofrecer.</dd></div><div><dt>Vender por partes</dt><dd>Queda en propiedad horizontal: cada apartamento, con su parqueadero, se puede vender por separado.</dd></div><div><dt>Lo que es de todos</dt><dd>El patio de atrás, de 60 m², y el cuarto de bicicletas, de 17 m². La norma pide 46 m² de áreas comunes. Falta confirmar en la curaduría que el cuarto de bicicletas cuenta como la parte cubierta.</dd></div><div><dt>Escalera</dt><dd>Tramos y descansos de 0,93 m. La norma acepta desde 0,90 m, y una sola escalera, en un edificio de vivienda de este tamaño.</dd></div></dl></div></details>
         <details class="more"><summary>Entrar sin portero</summary><div class="more-in"><dl class="notes"><div><dt>Visitas</dt><dd>Tocan en la pantalla de la entrada y les abren desde el apartamento o el celular.</dd></div><div><dt>Residentes</dt><dd>Una segunda puerta se abre solo con llavero, y el ascensor marca únicamente el piso de cada uno.</dd></div><div><dt>Correspondencia</dt><dd>Buzones y casilleros para paquetes entre las dos puertas.</dd></div><div><dt>El café</dt><dd>No tiene ninguna conexión por dentro con el edificio.</dd></div></dl></div></details>
         <details class="more"><summary>Carros, motos y bicicletas</summary><div class="more-in"><dl class="notes"><div><dt>Cuatro carros</dt><dd>Dos plataformas, cada una con un carro a nivel de la calle y otro abajo. Para sacar el de abajo la plataforma sube con los dos: nadie tiene que mover el carro de otro.</dd></div><div><dt>De quién es cada cupo</dt><dd>Uno del 301, uno del 302 y dos tuyos.</dd></div><div><dt>Motos y bicis</dt><dd>Entran por su propia reja y un pasillo separado por un muro. Al fondo caben dos motos y ocho bicicletas. Por ahí también sale la basura.</dd></div></dl></div></details>
         <details class="more"><summary>Arriendo y permisos</summary><div class="more-in"><dl class="notes"><div><dt>Arriendo tradicional</dt><dd>Contratos de un año con póliza. Sin IVA, sin registro de turismo y sin huéspedes rotando.</dd></div><div><dt>Antes de comprar</dt><dd>Revisar uso del suelo y altura en <a href="https://sinu.sdp.gov.co/visor/" target="_blank" rel="noopener">SINUPOT</a>, las distancias exactas de antejardín y patio, el estudio de suelos, el diseño estructural y la licencia.</dd></div></dl></div></details>
@@ -667,159 +676,171 @@
     </div>
   </div>
 
-  <script src="assets/plans_data.js?v=36"></script>
-  <script src="assets/aberturas.js?v=36"></script>
-  <script src="assets/muebles.js?v=36"></script>
-  <script src="planos/proyectos.js?v=36"></script>
-  <script src="assets/plano.js?v=36"></script>
+  <script src="assets/plans_data.js?v=37"></script>
+  <script src="assets/aberturas.js?v=37"></script>
+  <script src="assets/muebles.js?v=37"></script>
+  <script src="planos/proyectos.js?v=37"></script>
+  <script src="assets/plano.js?v=37"></script>
   <script>
     const IMAGES = [
-      { src: "assets/p1_01_fachada.jpg?v=36", title: "La esquina al anochecer", desc: "Café abajo, consultorios con vidrio esmerilado, coworking, oficinas y la terraza." },
-      { src: "assets/p1_03_recepcion_parqueo.jpg?v=36", title: "Entrada a las oficinas", desc: "Mesón de piedra gris, torniquetes y un directorio en latón con lo que hay en cada piso. Al fondo, la escalera y el ascensor." },
-      { src: "assets/p1_02_cafeto.jpg?v=36", title: "La Guarida Café", desc: "Local de 36 m² en la esquina, con barra de travertino, repisas de nogal, banca verde y vidrio hacia las dos vías." },
-      { src: "assets/p1_00_planta3d_nivel1.jpg?v=36", title: "Garaje del edificio", desc: "Dos cupos que no se tapan. La franja amarilla lleva a la puerta del edificio y al fondo se ve el patio." },
-      { src: "assets/p1_04_nivel2_consultorios.jpg?v=36", title: "Sala de espera de los consultorios", desc: "Todo en blanco: mostrador de mármol, puertas y poltronas claras, y vidrio esmerilado hacia la carrera." },
-      { src: "assets/p1_l2_planta3d.jpg?v=36", title: "Consultorio 201", desc: "16 m² con sillón de examen eléctrico, lavamanos de pedal y escritorio de travertino. Vidrio esmerilado hacia la calle." },
-      { src: "assets/p1_05_nivel3_coworking.jpg?v=36", title: "Coworking", desc: "24 puestos sin dueño en tres mesas largas, con luz por dos lados y las cabinas contra el muro del vecino." },
-      { src: "assets/p1_06_nivel3_cabinas_pc.jpg?v=36", title: "Sala de juntas del piso 3", desc: "Una de las tres: mesa para seis, tablero, televisor y ventana a la carrera." },
-      { src: "assets/p1_l3_planta3d.jpg?v=36", title: "Baño accesible", desc: "Barras de apoyo y espacio para girar una silla de ruedas. Así son los del edificio y la fundación." },
-      { src: "assets/p1_07_nivel4_oficinas_sala.jpg?v=36", title: "Sala grande del piso 4", desc: "17,6 m² para 10 personas, con pantalla de 85 pulgadas y ventanales a las dos vías." },
-      { src: "assets/p1_07b_hq_oficina.jpg?v=36", title: "Nuestra oficina", desc: "15,5 m² en el piso 4, con ventanal a la calle y al lado de la sala grande." },
-      { src: "assets/p1_08_nivel5_rooftop.jpg?v=36", title: "La Guarida Rooftop", desc: "Pérgola desmontable, fogata, barra contra el muro y vidrio de 1,80 m detrás de la jardinera." },
-      { src: "assets/p2_01_fachada_neiva.jpg?v=36", title: "Fachada de la fundación", desc: "De izquierda a derecha: garaje, celosía de la sala de espera, entrada, celosía y reja de motos." },
-      { src: "assets/p2_p1_espera_neiva.jpg?v=36", title: "Recepción y sala de espera", desc: "Un solo mesón atiende toda la casa. Al fondo, los dos torniquetes y el café interno." },
-      { src: "assets/p2_p1_planta3d.jpg?v=36", title: "Corredor de rehabilitación", desc: "1,50 m de ancho, pasamanos a los dos lados y puertas con visor. Termina en el patio." },
-      { src: "assets/p2_03_rehabilitacion_gym.jpg?v=36", title: "Sala de rehabilitación", desc: "Barras paralelas, colchonetas y espejo, con espacio para el acompañante." },
-      { src: "assets/p2_02_jardin_icbf.jpg?v=36", title: "Aula de cursos", desc: "31,5 m² con 12 computadores contra los muros y una mesa central para talleres." },
-      { src: "assets/p2_p2_aula_neiva.jpg?v=36", title: "Aula SENA", desc: "35 m² para 20 personas: diez mesas dobles, tablero y pantalla." },
-      { src: "assets/p3_01_bar_interior.jpg?v=36", title: "El bar por dentro", desc: "Barra con ocho butacos, dos mesas en el centro y reservados contra el muro. Al fondo, la bodega y los tres baños." },
-      { src: "assets/p3_03_bar_banos.jpg?v=36", title: "Baño de mujeres del bar", desc: "Dos cabinas con puerta de nogal, mesón de piedra con dos lavamanos y espejo de cuerpo entero." },
-      { src: "assets/p3_02_bar_fachada.jpg?v=36", title: "Fachada del bar", desc: "Ladrillo con relieve, alero delgado con luz y entrada en el centro. Los ventanales son fijos para aislar el ruido y hay una salida de emergencia en cada esquina." },
-      { src: "assets/p4_01_torre.jpg?v=36", title: "El edificio completo", desc: "Café, entrada de personas, reja de motos y garaje. Arriba, apartaestudios, apartamentos y tu casa con terraza." },
-      { src: "assets/p4_05_vestibulo.jpg?v=36", title: "Entrada de los apartamentos", desc: "Citófono con pantalla, buzones, casilleros para paquetes y una segunda puerta con llavero." },
-      { src: "assets/p4_04_garaje.jpg?v=36", title: "Garaje para cuatro carros", desc: "Dos plataformas, con un carro arriba y otro abajo en cada una. Ninguno bloquea al otro." },
-      { src: "assets/p4_02_apto_2hab.jpg?v=36", title: "Apartamento 302", desc: "Cocina con barra, y sala y comedor con ventanal al patio." },
-      { src: "assets/p4_03_tu_casa.jpg?v=36", title: "Tu casa, en el piso 4", desc: "Cocina con isla, comedor y sala abiertos a la terraza." },
-      { src: "assets/p4_06_apartaestudio.jpg?v=36", title: "Apartaestudio 202", desc: "Unos 40 m² con cocineta, cama doble, sala, mesa para dos y escritorio." },
-      { src: "assets/p4_07_suite.jpg?v=36", title: "Tu habitación", desc: "Cama king hacia el patio, vestier y baño con doble lavamanos." },
-      { src: "assets/p4_08_cafe.jpg?v=36", title: "La Guarida Café de tu edificio", desc: "Salón de 16,1 m² visto desde el fondo: barra de roble y piedra gris, repisa con cuatro butacos y un metro libre de paso." },
-      { src: "assets/p4_09_apto301.jpg?v=36", title: "Apartamento 301", desc: "Cocina con barra, comedor para cuatro y un estudio que se abre a la sala con puerta corrediza de vidrio." },
-      { src: "assets/p4_10_apto301_alcoba.jpg?v=36", title: "Alcoba principal del 301", desc: "Cabecero tapizado, clóset de nogal y ventanal a la calle." },
-      { src: "assets/p4_11_apto301_bano.jpg?v=36", title: "Baño del 301", desc: "Ducha a ras de piso, barra de apoyo y mueble flotante de nogal." },
-      { src: "assets/p3_04_bar_rumba.jpg?v=36", title: "El bar con la pista abierta", desc: "Un sábado a las once: se guardan dos mesas y quedan unos 13 m² para bailar. Siguen 39 puestos para sentarse." },
-      { src: "assets/p3_05_tapas_tardeo.jpg?v=36", title: "Tapas de la tarde", desc: "Quesos, embutidos, nachos y pan con tomate, con cerveza, limonada de coco o cóctel sin alcohol." },
-      { src: "assets/p2_04_patio_neiva.jpg?v=36", title: "El patio de la fundación", desc: "18 × 5 m con pérgola, dos árboles, bancas y agua fría." },
-      { src: "assets/p1_10_consultorio203.jpg?v=36", title: "Consultorio 203", desc: "15,4 m² en la esquina, con vidrio esmerilado hasta los 2 m para que desde afuera no se vea nada." },
-      { src: "assets/p1_11_oficina401.jpg?v=36", title: "Oficina 401, para arrendar", desc: "18,5 m² con ventanal a la calle, dos escritorios y archivo." },
-      { src: "assets/p1_12_salon_cubierto.jpg?v=36", title: "Salón cubierto del piso 5", desc: "30 m² con seis mesas para cuatro, techo que absorbe el ruido y vidrio hacia el patio y la carrera." },
-      { src: "assets/p1_13_fachada_dia.jpg?v=36", title: "La esquina de día", desc: "Muros de ladrillo en relieve a los lados, vidrio de piso a techo en el centro y piedra gris clara abajo. Los carros y las motos entran por la carrera." },
-      { src: "assets/p4_12_recibidor.jpg?v=36", title: "Recibidor de los apartamentos", desc: "1,90 m de ancho, con banca, espejo y cámara. La puerta del fondo lleva al ascensor." },
-      { src: "assets/p4_13_hall.jpg?v=36", title: "Hall del primer piso", desc: "A la derecha, el ascensor y la puerta cortafuego de la escalera." },
-      { src: "assets/p4_14_escalera.jpg?v=36", title: "Escalera de la casa", desc: "Tramos de 0,93 m, escalones de piedra gris, pasamanos de roble y ventana en el descanso. En el piso 4 la escalera solo baja." },
-      { src: "assets/p4_15_ascensor.jpg?v=36", title: "Ascensor de la casa", desc: "Cabina de 1,10 × 1,40 m para seis personas, donde cabe una silla de ruedas." },
-      { src: "assets/p4_16_trastienda.jpg?v=36", title: "Trastienda del café", desc: "Poceta, estantes de insumos y nevera vertical, detrás de la barra." },
-      { src: "assets/p4_17_bano_cafe.jpg?v=36", title: "Baño accesible del café", desc: "Azulejo verde brillante, mesón de piedra y barras de latón. Cabe el giro de una silla de ruedas." },
-      { src: "assets/p4_18_depositos.jpg?v=36", title: "Seis depósitos", desc: "Un depósito con llave para cada vivienda." },
-      { src: "assets/p4_19_basuras.jpg?v=36", title: "Basuras y medidores", desc: "Muros lavables, canecas con tapa y los medidores encima." },
-      { src: "assets/p4_20_comunal.jpg?v=36", title: "Cuarto comunal", desc: "Mesa para seis y mesón con lavaplatos." },
-      { src: "assets/p4_21_motos.jpg?v=36", title: "Dos motos y ocho bicicletas", desc: "Las bicicletas cuelgan del muro del patio y las motos van al fondo." },
-      { src: "assets/p4_22_paso.jpg?v=36", title: "Paso de motos y bicicletas", desc: "1,10 m de ancho, con reja propia a la calle." },
-      { src: "assets/p4_23_hall_piso2.jpg?v=36", title: "Hall del piso", desc: "Tres puertas, una por apartaestudio, con cerradura digital." },
-      { src: "assets/p4_24_hall_piso3.jpg?v=36", title: "Hall del piso", desc: "Solo dos puertas: la del 301 y la del 302." },
-      { src: "assets/p4_25_201.jpg?v=36", title: "201, sala y cama", desc: "Cama de un lado; sala, mesa y escritorio del otro, con dos ventanas a la calle." },
-      { src: "assets/p4_26_201_cocineta.jpg?v=36", title: "201, entrada y cocineta", desc: "Mármol con veta en el mesón y la pared, nogal oscuro arriba y laca color arena abajo." },
-      { src: "assets/p4_27_201_bano.jpg?v=36", title: "201, baño", desc: "Ducha con división de vidrio, muros tipo travertino y grifería de latón." },
-      { src: "assets/p4_28_202_cocineta.jpg?v=36", title: "202, entrada y cocineta", desc: "Mármol con veta, nogal oscuro arriba y laca color arena abajo, con una vuelta en L." },
-      { src: "assets/p4_29_202_bano.jpg?v=36", title: "202, baño", desc: "Igual al del 201, visto desde el otro lado." },
-      { src: "assets/p4_30_203.jpg?v=36", title: "203, sala y cama", desc: "Mira al patio por dos ventanas grandes. Es el más silencioso." },
-      { src: "assets/p4_31_203_cocineta.jpg?v=36", title: "203, entrada y cocineta", desc: "Los mismos acabados del 201: mármol con veta, nogal oscuro y laca color arena." },
-      { src: "assets/p4_32_203_bano.jpg?v=36", title: "203, baño", desc: "Ducha, sanitario y lavamanos junto a la puerta." },
-      { src: "assets/p4_33_301_estudio.jpg?v=36", title: "301, estudio o segunda alcoba", desc: "Sofá cama, escritorio frente a la ventana y puerta corrediza de vidrio hacia la sala." },
-      { src: "assets/p4_34_301_pasillo.jpg?v=36", title: "301, pasillo y ropas", desc: "Clóset de ropas en nogal y puertas a la alcoba, el baño y el estudio." },
-      { src: "assets/p4_35_302_recibidor.jpg?v=36", title: "302, recibidor y pasillo", desc: "Clóset de abrigos y ropas de piso a techo." },
-      { src: "assets/p4_36_302_alcoba_patio.jpg?v=36", title: "302, alcoba al patio", desc: "Cama doble, clóset de roble y ventana al patio." },
-      { src: "assets/p4_37_302_alcoba_calle.jpg?v=36", title: "302, alcoba a la calle", desc: "Clóset, cama y escritorio junto a la ventana de la calle." },
-      { src: "assets/p4_38_302_bano.jpg?v=36", title: "302, baño", desc: "Ducha en piedra gris con banca y división de vidrio." },
-      { src: "assets/p4_39_cocina_casa.jpg?v=36", title: "Cocina con isla", desc: "Isla de cuarzo con tres butacos y muebles de nogal. A la derecha, el ascensor y la escalera." },
-      { src: "assets/p4_40_recibidor_casa.jpg?v=36", title: "Recibidor", desc: "El ascensor abre directo en tu casa." },
-      { src: "assets/p4_41_hall_alcobas.jpg?v=36", title: "Hall de las alcobas", desc: "Separa la zona social de las alcobas." },
-      { src: "assets/p4_42_pasillo_alcobas.jpg?v=36", title: "Pasillo de las alcobas", desc: "Puertas de nogal y luz indirecta en el cielo." },
-      { src: "assets/p4_43_terraza.jpg?v=36", title: "Terraza", desc: "Pérgola, comedor de exterior, sala y jardinera con baranda de vidrio." },
-      { src: "assets/p4_44_vestier.jpg?v=36", title: "Vestier", desc: "Clósets abiertos de nogal a los dos lados, con luz en cada entrepaño." },
-      { src: "assets/p4_45_bano_principal.jpg?v=36", title: "Baño principal", desc: "Ducha en piedra con nicho iluminado y mueble de doble lavamanos." },
-      { src: "assets/p4_46_alcoba2.jpg?v=36", title: "Alcoba 2", desc: "Cama queen, clóset de nogal y ventana a la calle." },
-      { src: "assets/p4_47_alcoba3.jpg?v=36", title: "Alcoba 3 o estudio", desc: "Clóset de nogal y escritorio junto a la ventana del patio." },
-      { src: "assets/p4_48_bano_alcobas.jpg?v=36", title: "Baño de las alcobas", desc: "Lavamanos de piedra, sanitario y ducha con división de vidrio." },
-      { src: "assets/p1_14_bano_cafe.jpg?v=36", title: "Baño accesible del café", desc: "Azulejo artesanal color ladrillo, mesón de piedra y grifería de latón." },
-      { src: "assets/p1_15_paso_garaje.jpg?v=36", title: "Paso del garaje al ascensor", desc: "Piedra gris y travertino. La puerta del fondo lleva a la llegada del ascensor." },
-      { src: "assets/p1_16_llegada.jpg?v=36", title: "Llegada de la escalera y el ascensor", desc: "A la izquierda, la escalera y el ascensor. A la derecha, la salida a la recepción." },
-      { src: "assets/p1_17_bicicletas.jpg?v=36", title: "Bicicletas y paso al garaje", desc: "Seis bicicletas contra el muro y una franja libre para pasar." },
-      { src: "assets/p1_19_consultorio202.jpg?v=36", title: "Consultorio 202, especialistas", desc: "Zona de examen junto al ventanal, separada del escritorio por un vidrio." },
-      { src: "assets/p1_34_bano_mujeres3.jpg?v=36", title: "Baño de mujeres", desc: "Mesón de piedra con tres lavamanos y cabinas de nogal, como los de un centro comercial." },
-      { src: "assets/p1_35_bano_hombres3.jpg?v=36", title: "Baño de hombres", desc: "Mesón de piedra, grifería de latón y cabinas de nogal." },
-      { src: "assets/p1_36_bano_accesible3.jpg?v=36", title: "Baño accesible", desc: "Con barra de apoyo y espacio para girar una silla de ruedas." },
-      { src: "assets/p1_20_consultorio204.jpg?v=36", title: "Consultorio 204, nutrición o psicología", desc: "Sillón de examen junto a la ventana; al fondo, el escritorio y la pantalla contra el muro de nogal." },
-      { src: "assets/p1_21_consultorio205.jpg?v=36", title: "Consultorio 205, al patio", desc: "Escritorio adelante y zona de examen al fondo, separados por un vidrio." },
-      { src: "assets/p1_22_consultorio206.jpg?v=36", title: "Consultorio 206, a la carrera", desc: "El mismo consultorio del 205, al revés." },
-      { src: "assets/p1_23_bano_consultorios.jpg?v=36", title: "Baño accesible de mujeres", desc: "Travertino, piedra gris y mueble de nogal, con barra de apoyo." },
-      { src: "assets/p1_24_pasillo_consultorios.jpg?v=36", title: "Paso a la parte de atrás", desc: "1,35 m de ancho, todo en blanco, con luz escondida en el cielo." },
-      { src: "assets/p1_25_hall_banos.jpg?v=36", title: "Llegada a la parte de atrás", desc: "Puertas blancas con manija de latón." },
-      { src: "assets/p1_26_vestibulo2.jpg?v=36", title: "Vestíbulo de la escalera", desc: "La puerta gris da a la escalera." },
-      { src: "assets/p1_27_sala2.jpg?v=36", title: "Sala de juntas 2, 6 personas", desc: "Mesa de nogal para seis, pantalla y ventana al patio." },
-      { src: "assets/p1_28_sala3.jpg?v=36", title: "Sala de juntas 3, 6 personas", desc: "Mesa para seis y pantalla, más privada: casi no tiene vidrio." },
-      { src: "assets/p1_29_lobby3.jpg?v=36", title: "Llegada, café y casilleros", desc: "Mueble de café y paso a las mesas de trabajo." },
-      { src: "assets/p1_30_cabinas.jpg?v=36", title: "Cuatro cabinas", desc: "Una persona por cabina, con puerta de vidrio." },
-      { src: "assets/p1_31_oficina402.jpg?v=36", title: "Oficina 402", desc: "Escritorio, dos sillas de visita, sofá y clóset de nogal." },
-      { src: "assets/p1_32_oficina403.jpg?v=36", title: "Oficina 403", desc: "Escritorio, dos sillas de visita, sofá y mueble bajo junto a la ventana." },
-      { src: "assets/p1_33_oficina404.jpg?v=36", title: "Oficina 404", desc: "Escritorio, dos sillas de visita, sofá, mesa baja y clóset." },
-      { src: "assets/p2_05_espera.jpg?v=36", title: "Recepción y sala de espera", desc: "Seis sillas y una mesa baja para los niños, con luz por la celosía." },
-      { src: "assets/p2_06_adultos.jpg?v=36", title: "Rehabilitación de jóvenes y adultos", desc: "Barras paralelas, espaldera, dos camillas, bicicleta y mesa de terapia." },
-      { src: "assets/p2_07_consultorio1.jpg?v=36", title: "Consultorio de valoración", desc: "Escritorio, dos sillas, camilla y lavamanos." },
-      { src: "assets/p2_08_consultorio2.jpg?v=36", title: "Consultorio de psicología y fonoaudiología", desc: "Mesa redonda para trabajar con los niños y espejo a su altura." },
-      { src: "assets/p2_09_deposito.jpg?v=36", title: "Depósito de equipos y ayudas", desc: "Sillas de ruedas y estantes para muletas y equipos." },
-      { src: "assets/p2_10_bano_mujeres.jpg?v=36", title: "Baño accesible de mujeres, con cambiador", desc: "Con barras de apoyo y cambiador." },
-      { src: "assets/p2_11_bano_hombres.jpg?v=36", title: "Baño accesible de hombres", desc: "Con barras de apoyo y espacio para la silla de ruedas." },
-      { src: "assets/p2_12_bano_estudiantes.jpg?v=36", title: "Baño accesible para acompañantes", desc: "Con barras de apoyo." },
-      { src: "assets/p2_13_bano_formacion_m.jpg?v=36", title: "Baño de mujeres", desc: "Cabina en madera y mueble con lavamanos." },
-      { src: "assets/p2_14_bano_formacion_h.jpg?v=36", title: "Baño de hombres", desc: "Orinal, cabina en madera y lavamanos." },
-      { src: "assets/p2_15_archivo.jpg?v=36", title: "Archivo de historias clínicas", desc: "Archivadores con llave y armario." },
-      { src: "assets/p2_16_paso_patio.jpg?v=36", title: "Pasillo de las oficinas", desc: "Sale al patio." },
-      { src: "assets/p2_17_coordinacion.jpg?v=36", title: "Oficina de la dirección", desc: "Escritorio y mesa redonda, con dos ventanas al patio." },
-      { src: "assets/p2_18_psicologia.jpg?v=36", title: "Coordinación y empleo", desc: "Dos escritorios con sillas de visita." },
-      { src: "assets/p2_19_corredor_formacion.jpg?v=36", title: "Corredor de formación", desc: "Un solo corredor lleva a las aulas y las oficinas." },
-      { src: "assets/p2_20_biblioteca.jpg?v=36", title: "Sala de estudio", desc: "Estantería, mesas y una barra larga para estudiar." },
-      { src: "assets/p2_21_garaje.jpg?v=36", title: "Garaje para dos carros", desc: "Dos carros, con puerta directa a la casa." },
-      { src: "assets/p2_22_aseo.jpg?v=36", title: "Cuarto de aseo", desc: "Estante de insumos y carro de aseo." },
-      { src: "assets/p2_23_residuos.jpg?v=36", title: "Cuarto de residuos", desc: "Canecas separadas por color y muros lavables." },
-      { src: "assets/p2_24_aseo_formacion.jpg?v=36", title: "Aseo y papelería", desc: "Estante y poceta." },
-      { src: "assets/p3_06_cocina.jpg?v=36", title: "Cocineta de tapas", desc: "Mesón de acero, lavaplatos doble, lavamanos y horno pequeño. No lleva estufa." },
-      { src: "assets/p3_07_paso.jpg?v=36", title: "Paso a la salida de emergencia", desc: "Siempre despejado, para salir rápido." },
-      { src: "assets/p3_08_bodega.jpg?v=36", title: "Cuarto de barriles y bodega", desc: "Barriles, repisas y nevera." },
-      { src: "assets/p3_09_dj.jpg?v=36", title: "Cabina del DJ", desc: "Cabina de nogal contra el muro de ladrillo." },
-      { src: "assets/p3_10_salon_izquierdo.jpg?v=36", title: "Bancas del ventanal izquierdo", desc: "Banca verde y mesas junto al ventanal." },
-      { src: "assets/p3_11_salon_derecho.jpg?v=36", title: "Bancas del ventanal derecho", desc: "Igual al del otro lado de la entrada." },
-      { src: "assets/p3_12_bano_hombres.jpg?v=36", title: "Baño de hombres", desc: "Ladrillo, piedra gris y latón." },
-      { src: "assets/p3_13_bano_accesible.jpg?v=36", title: "Baño accesible y aseo", desc: "Ladrillo y piedra, con barras de apoyo." },
-      { src: "assets/p3_14_entrada.jpg?v=36", title: "Entrada de doble puerta", desc: "Puerta doble de vidrio." },
-      { src: "assets/p1_37_cocineta4.jpg?v=36", title: "Cocineta", desc: "Nogal, piedra clara y nevera, para todo el piso." },
-      { src: "assets/p1_38_bano_ducha4.jpg?v=36", title: "Baño accesible con ducha", desc: "Ducha a ras de piso, barra de apoyo y ventana al patio." },
-      { src: "assets/p1_39_bano_visitas4.jpg?v=36", title: "Baño de visitas", desc: "Travertino, espejo con luz y mueble de nogal." },
-      { src: "assets/p1_40_patio.jpg?v=36", title: "Patio de la esquina de adentro", desc: "Un árbol, jardineras contra los muros de ladrillo y piso de piedra." },
-      { src: "assets/p1_41_escalera.jpg?v=36", title: "Escalera y ascensor", desc: "Concreto claro, pasamanos negro y ventana al patio. En el piso 5, por ahora, la escalera solo baja." },
-      { src: "assets/p1_42_pasillo4.jpg?v=36", title: "Pasillo y sala de espera", desc: "2,05 m de ancho, con dos butacas junto a la ventana." },
-      { src: "assets/p1_43_cocineta_rooftop.jpg?v=36", title: "Cocineta de tapas frías y bodega", desc: "Mesón de acero, nevera y estantería con llave. Solo tapas frías." },
-      { src: "assets/p1_44_motos.jpg?v=36", title: "Puesto de dos motos", desc: "Dos motos, con portón propio a la calle." },
-      { src: "assets/p1_45_cuarto_tecnico.jpg?v=36", title: "Cuarto técnico", desc: "Tablero eléctrico y bomba de agua." },
-      { src: "assets/p1_46_basuras.jpg?v=36", title: "Basuras del edificio y residuos de los consultorios", desc: "El contenedor rojo es solo para los residuos de los consultorios." },
-      { src: "assets/p1_47_aseo_cafe.jpg?v=36", title: "Aseo y bodega del café", desc: "Poceta, estantes y muro lavable." },
-      { src: "assets/p1_48_aseo_pisos.jpg?v=36", title: "Aseo y residuos", desc: "Uno igual en cada piso, del 2 al 5." },
-      { src: "assets/p1_49_deposito_pisos.jpg?v=36", title: "Depósito de insumos", desc: "Estantes iguales en los pisos 2 a 5; cambia lo que se guarda." },
-      { src: "assets/p1_50_vestibulo_escalera.jpg?v=36", title: "Vestíbulo de la escalera", desc: "Igual en los pisos 3, 4 y 5. La puerta gris da a la escalera." },
-      { src: "assets/p1_51_pasillo3.jpg?v=36", title: "Paso a la parte de atrás", desc: "1,35 m de ancho, con la entrada abierta del baño de hombres." },
-      { src: "assets/p1_52_pasillo_oficinas.jpg?v=36", title: "Paso a la parte de atrás", desc: "1,35 m de ancho, igual en los pisos 4 y 5." },
-      { src: "assets/p1_53_hall_atras.jpg?v=36", title: "Llegada a la parte de atrás", desc: "Igual en los pisos 3 y 4." },
-      { src: "assets/p1_54_hall_atras5.jpg?v=36", title: "Llegada a la parte de atrás", desc: "La puerta del frente da al salón cubierto." },
-      { src: "assets/p2_25_motos.jpg?v=36", title: "Motos y bicicletas de empleados", desc: "Dos motos y cuatro bicicletas." }
+      { src: "assets/p1_01_fachada.jpg?v=37", title: "La esquina al anochecer", desc: "Café abajo, consultorios con vidrio esmerilado, coworking, oficinas y la terraza." },
+      { src: "assets/p1_03_recepcion_parqueo.jpg?v=37", title: "Entrada a las oficinas", desc: "Mesón curvo de travertino, torniquetes y un directorio en latón con lo que hay en cada piso. Al fondo, la escalera y el ascensor." },
+      { src: "assets/p1_02_cafeto.jpg?v=37", title: "La Guarida Café", desc: "Local de 36 m² en la esquina, con barra de travertino, repisas de roble claro, banca verde y vidrio hacia las dos vías." },
+      { src: "assets/p1_00_planta3d_nivel1.jpg?v=37", title: "Garaje del edificio", desc: "Dos cupos que no se tapan. La franja amarilla lleva a la puerta del edificio y al fondo se ve el patio." },
+      { src: "assets/p1_04_nivel2_consultorios.jpg?v=37", title: "Sala de espera de los consultorios", desc: "Todo en blanco: mostrador y muro de mármol, puertas y poltronas claras, y vidrio esmerilado hacia la carrera." },
+      { src: "assets/p1_l2_planta3d.jpg?v=37", title: "Consultorio 201", desc: "16 m² con sillón de examen eléctrico, lavamanos de pedal y escritorio de travertino. Vidrio esmerilado hacia la calle." },
+      { src: "assets/p1_05_nivel3_coworking.jpg?v=37", title: "Coworking", desc: "24 puestos sin dueño en tres mesas largas, con luz por dos lados y las cabinas contra el muro del vecino." },
+      { src: "assets/p1_06_nivel3_cabinas_pc.jpg?v=37", title: "Sala de juntas del piso 3", desc: "Una de las tres: mesa para seis, tablero, televisor y ventana a la carrera." },
+      { src: "assets/p1_l3_planta3d.jpg?v=37", title: "Baño accesible", desc: "Barras de apoyo y espacio para girar una silla de ruedas. Así son los del edificio y la fundación." },
+      { src: "assets/p1_07_nivel4_oficinas_sala.jpg?v=37", title: "Sala grande del piso 4", desc: "17,6 m² para 10 personas, con pantalla de 85 pulgadas y ventanales a las dos vías." },
+      { src: "assets/p1_07b_hq_oficina.jpg?v=37", title: "Nuestra oficina", desc: "15,5 m² con un solo escritorio de 2 m y ventanal a la calle, al lado de la sala grande." },
+      { src: "assets/p1_08_rooftop_sala.jpg?v=37", title: "Pérgola con fogata", desc: "Dos sofás, un sillón y mesa con fuego de bioetanol, a un paso de la barra." },
+      { src: "assets/p2_01_fachada_neiva.jpg?v=37", title: "Fachada de la fundación", desc: "De izquierda a derecha: garaje, celosía de barro de la sala de espera, entrada, celosía y reja de motos." },
+      { src: "assets/p2_p1_espera_neiva.jpg?v=37", title: "Recepción y sala de espera", desc: "Un solo mesón atiende toda la casa. Al fondo, los dos torniquetes y el café interno." },
+      { src: "assets/p2_p1_planta3d.jpg?v=37", title: "Corredor de rehabilitación", desc: "1,50 m de ancho, pasamanos a los dos lados y puertas con visor. Termina en el patio." },
+      { src: "assets/p2_03_rehabilitacion_gym.jpg?v=37", title: "Sala de rehabilitación", desc: "Barras paralelas, colchonetas y espejo, con espacio para el acompañante." },
+      { src: "assets/p2_02_jardin_icbf.jpg?v=37", title: "Aula de cursos", desc: "31,5 m² con 12 computadores contra los muros y una mesa central para talleres." },
+      { src: "assets/p2_p2_aula_neiva.jpg?v=37", title: "Aula SENA", desc: "35 m² para 20 personas: diez mesas dobles, tablero y pantalla." },
+      { src: "assets/p3_01_bar_interior.jpg?v=37", title: "El bar por dentro", desc: "Barra con ocho butacos, dos mesas en el centro y reservados contra el muro. Al fondo, la bodega y los tres baños." },
+      { src: "assets/p3_03_bar_banos.jpg?v=37", title: "Baño de mujeres del bar", desc: "Dos cabinas con puerta de roble claro, mesón de piedra con dos lavamanos y espejo de cuerpo entero." },
+      { src: "assets/p3_02_bar_fachada.jpg?v=37", title: "Fachada del bar", desc: "Ladrillo con relieve, alero delgado con luz y entrada en el centro. Los ventanales son fijos para aislar el ruido y hay una salida de emergencia en cada esquina." },
+      { src: "assets/p4_01_torre.jpg?v=37", title: "El edificio completo", desc: "Café, entrada de personas, reja de motos y garaje. Arriba, apartaestudios, apartamentos y tu casa con terraza." },
+      { src: "assets/p4_05_vestibulo.jpg?v=37", title: "Entrada de los apartamentos", desc: "Citófono con pantalla, buzones, casilleros para paquetes y una segunda puerta con llavero." },
+      { src: "assets/p4_04_garaje.jpg?v=37", title: "Garaje para cuatro carros", desc: "Dos plataformas, con un carro arriba y otro abajo en cada una. Ninguno bloquea al otro." },
+      { src: "assets/p4_36_302_sala.jpg?v=37", title: "302, sala y comedor", desc: "Sala, comedor y cocina en un solo espacio, con dos ventanales al patio." },
+      { src: "assets/p4_03_tu_casa.jpg?v=37", title: "Tu casa, en el piso 4", desc: "Cocina con isla, comedor y sala abiertos a la terraza." },
+      { src: "assets/p4_06_apartaestudio.jpg?v=37", title: "Apartaestudio 202", desc: "Unos 40 m² con cocineta, cama doble, sala, mesa para dos y escritorio." },
+      { src: "assets/p4_07_suite.jpg?v=37", title: "Tu habitación", desc: "Cama king hacia el patio, vestier y baño con doble lavamanos." },
+      { src: "assets/p4_08_cafe.jpg?v=37", title: "La Guarida Café de tu edificio", desc: "Salón de 16,1 m² visto desde el fondo: barra de roble claro y piedra, repisa con cuatro butacos (en la foto se ven tres) y un metro libre de paso." },
+      { src: "assets/p4_09_301_sala.jpg?v=37", title: "301, sala y comedor", desc: "Comedor redondo para cuatro, sofá y ventanal a la calle. El estudio se abre con una corrediza de vidrio." },
+      { src: "assets/p4_10_apto301_alcoba.jpg?v=37", title: "Alcoba principal del 301", desc: "Cabecero tapizado, clóset de roble claro y ventanal a la calle." },
+      { src: "assets/p4_11_apto301_bano.jpg?v=37", title: "Baño del 301", desc: "Ducha a ras de piso, barra de apoyo y mueble flotante de roble claro." },
+      { src: "assets/p3_04_bar_rumba.jpg?v=37", title: "El bar con la pista abierta", desc: "Un sábado a las once: se guardan dos mesas y quedan unos 13 m² para bailar. Siguen 39 puestos para sentarse." },
+      { src: "assets/p3_05_tapas_tardeo.jpg?v=37", title: "Tapas de la tarde", desc: "Quesos, embutidos, nachos y pan con tomate, con cerveza, limonada de coco o cóctel sin alcohol." },
+      { src: "assets/p2_04_patio_neiva.jpg?v=37", title: "El patio de la fundación", desc: "18 × 5 m con pérgola, dos árboles, bancas y agua fría." },
+      { src: "assets/p1_10_consultorio203.jpg?v=37", title: "Consultorio 203", desc: "15,4 m² en la esquina, con vidrio esmerilado hasta los 2 m para que desde afuera no se vea nada." },
+      { src: "assets/p1_11_oficina401.jpg?v=37", title: "Oficina de gerencia 401", desc: "18,5 m² con ventanal a la calle y un solo escritorio de 2 m." },
+      { src: "assets/p1_12_salon_cubierto.jpg?v=37", title: "Salón cubierto del piso 5", desc: "30 m² y 16 puestos: banca corrida con mesas para dos, dos mesas de cuatro y vidrio hacia el patio y la carrera." },
+      { src: "assets/p1_13_fachada_dia.jpg?v=37", title: "La esquina de día", desc: "Muros de ladrillo en relieve a los lados, vidrio de piso a techo en el centro y piedra gris clara abajo. Los carros y las motos entran por la carrera." },
+      { src: "assets/p4_12_recibidor.jpg?v=37", title: "Recibidor de los apartamentos", desc: "1,90 m de ancho, con banca, espejo y cámara. La puerta del fondo lleva al ascensor." },
+      { src: "assets/p4_13_hall.jpg?v=37", title: "Hall del primer piso", desc: "A la derecha, el ascensor y la puerta cortafuego de la escalera." },
+      { src: "assets/p4_14_escalera.jpg?v=37", title: "Escalera de la casa", desc: "Tramos de 0,93 m, escalones de piedra clara, pasamanos de roble y ventana en el descanso. En el piso 4 la escalera solo baja." },
+      { src: "assets/p4_15_ascensor.jpg?v=37", title: "Ascensor de la casa", desc: "Cabina de 1,10 × 1,40 m para seis personas, donde cabe una silla de ruedas." },
+      { src: "assets/p4_16_trastienda.jpg?v=37", title: "Trastienda del café", desc: "Poceta, estantes de insumos y nevera vertical, detrás de la barra." },
+      { src: "assets/p4_17_bano_cafe.jpg?v=37", title: "Baño accesible del café", desc: "Azulejo verde brillante, mesón de piedra y barras de latón. Cabe el giro de una silla de ruedas." },
+      { src: "assets/p4_18_depositos.jpg?v=37", title: "Seis depósitos grandes", desc: "Un cuarto con llave para cada vivienda, de 2,2 a 2,6 m², con pasillo de 1,10 m." },
+      { src: "assets/p4_19_basuras.jpg?v=37", title: "Basuras y medidores", desc: "Muros lavables, canecas con tapa y los medidores encima." },
+      { src: "assets/p4_35_302_cocina.jpg?v=37", title: "302, entrada y cocina", desc: "Se entra directo a la zona social: cocina contra el muro e isla con tres butacos." },
+      { src: "assets/p4_21_motos.jpg?v=37", title: "Dos motos y ocho bicicletas", desc: "Las bicicletas cuelgan del muro del patio y las motos van al fondo." },
+      { src: "assets/p4_22_paso.jpg?v=37", title: "Paso de motos y bicicletas", desc: "1,10 m de ancho, con reja propia a la calle." },
+      { src: "assets/p4_23_hall_piso2.jpg?v=37", title: "Hall del piso", desc: "Tres puertas, una por apartaestudio, con cerradura digital." },
+      { src: "assets/p4_24_hall_piso3.jpg?v=37", title: "Hall del piso", desc: "Solo dos puertas: la del 301 y la del 302." },
+      { src: "assets/p4_25_201.jpg?v=37", title: "201, sala y cama", desc: "Cama de un lado; sala, mesa y escritorio del otro, con dos ventanas a la calle." },
+      { src: "assets/p4_26_201_cocineta.jpg?v=37", title: "201, entrada y cocineta", desc: "Mármol con veta en el mesón y la pared, roble claro arriba y laca color arena abajo." },
+      { src: "assets/p4_27_201_bano.jpg?v=37", title: "201, baño", desc: "Ducha con división de vidrio, muros tipo travertino y grifería de latón." },
+      { src: "assets/p4_28_202_cocineta.jpg?v=37", title: "202, entrada y cocineta", desc: "Mármol con veta, roble claro arriba y laca color arena abajo, con una vuelta en L." },
+      { src: "assets/p4_29_202_bano.jpg?v=37", title: "202, baño", desc: "Igual al del 201, visto desde el otro lado." },
+      { src: "assets/p4_30_203.jpg?v=37", title: "203, sala y cama", desc: "Mira al patio por tres ventanas; en la foto se ven dos. Es el más silencioso." },
+      { src: "assets/p4_31_203_cocineta.jpg?v=37", title: "203, entrada y cocineta", desc: "Los mismos acabados del 201: mármol con veta, roble claro y laca color arena." },
+      { src: "assets/p4_32_203_bano.jpg?v=37", title: "203, baño", desc: "Ducha, sanitario y lavamanos junto a la puerta." },
+      { src: "assets/p4_33_301_estudio.jpg?v=37", title: "301, estudio o segunda alcoba", desc: "Sofá cama, escritorio frente a la ventana y puerta corrediza de vidrio hacia la sala." },
+      { src: "assets/p4_34_301_pasillo.jpg?v=37", title: "301, pasillo y ropas", desc: "Clóset de ropas en roble claro y puertas a la alcoba, el baño y el estudio." },
+      { src: "assets/p4_35_302_paso.jpg?v=37", title: "302, paso a las alcobas", desc: "Las dos alcobas y el baño quedan juntos, lejos de la entrada." },
+      { src: "assets/p4_36_302_alcoba_patio.jpg?v=37", title: "302, alcoba al patio", desc: "Cama doble, clóset de roble y ventana al patio." },
+      { src: "assets/p4_37_302_alcoba_calle.jpg?v=37", title: "302, alcoba a la calle", desc: "Clóset, cama y escritorio junto a la ventana de la calle." },
+      { src: "assets/p4_38_302_bano.jpg?v=37", title: "302, baño", desc: "Ducha en piedra clara con banca y división de vidrio." },
+      { src: "assets/p4_39_cocina_casa.jpg?v=37", title: "Cocina con isla", desc: "Isla de cuarzo con tres butacos y muebles de roble claro. A la derecha, el ascensor y la escalera." },
+      { src: "assets/p4_40_recibidor_casa.jpg?v=37", title: "Recibidor", desc: "El ascensor abre directo en tu casa." },
+      { src: "assets/p4_41_hall_alcobas.jpg?v=37", title: "Hall de las alcobas", desc: "Separa la zona social de las alcobas." },
+      { src: "assets/p4_42_pasillo_alcobas.jpg?v=37", title: "Pasillo de las alcobas", desc: "Puertas claras de piso a techo y luz indirecta en el cielo." },
+      { src: "assets/p4_43_terraza.jpg?v=37", title: "Terraza", desc: "Pérgola, comedor de exterior, sala y jardinera con baranda de vidrio." },
+      { src: "assets/p4_44_vestier.jpg?v=37", title: "Vestier", desc: "Clósets abiertos de roble claro a los dos lados, con luz en cada entrepaño." },
+      { src: "assets/p4_45_bano_principal.jpg?v=37", title: "Baño principal", desc: "Ducha en piedra con nicho iluminado y mueble de doble lavamanos." },
+      { src: "assets/p4_46_alcoba2.jpg?v=37", title: "Alcoba 2", desc: "Cama queen, clóset de roble claro y ventana a la calle." },
+      { src: "assets/p4_47_alcoba3.jpg?v=37", title: "Alcoba 3 o estudio", desc: "Clóset de roble claro y escritorio junto a la ventana del patio." },
+      { src: "assets/p4_48_bano_alcobas.jpg?v=37", title: "Baño de las alcobas", desc: "Lavamanos de piedra, sanitario y ducha con división de vidrio." },
+      { src: "assets/p1_14_bano_cafe.jpg?v=37", title: "Baño accesible del café", desc: "Azulejo artesanal color ladrillo, mesón de piedra y grifería de latón." },
+      { src: "assets/p1_15_paso_garaje.jpg?v=37", title: "Paso del garaje al ascensor", desc: "Mármol claro a un lado y roble claro al otro. La puerta del fondo lleva a la llegada del ascensor." },
+      { src: "assets/p1_16_llegada.jpg?v=37", title: "Llegada de la escalera y el ascensor", desc: "A la izquierda, la escalera y el ascensor. A la derecha, la salida a la recepción." },
+      { src: "assets/p1_17_bicicletas.jpg?v=37", title: "Bicicletas y paso al garaje", desc: "Seis bicicletas contra el muro y una franja libre para pasar." },
+      { src: "assets/p1_19_consultorio202.jpg?v=37", title: "Consultorio 202, especialistas", desc: "Zona de examen junto al ventanal, separada del escritorio por un vidrio." },
+      { src: "assets/p1_34_bano_mujeres3.jpg?v=37", title: "Baño de mujeres", desc: "Mesón de piedra con tres lavamanos y cabinas de roble claro, como los de un centro comercial." },
+      { src: "assets/p1_35_bano_hombres3.jpg?v=37", title: "Baño de hombres", desc: "Mesón de piedra, grifería de latón y cabinas de roble claro." },
+      { src: "assets/p1_36_bano_accesible3.jpg?v=37", title: "Baño accesible", desc: "Con barra de apoyo y espacio para girar una silla de ruedas." },
+      { src: "assets/p1_20_consultorio204.jpg?v=37", title: "Consultorio 204, nutrición o psicología", desc: "Sillón de examen junto a la ventana; al fondo, el escritorio y la pantalla contra el muro de roble claro." },
+      { src: "assets/p1_21_consultorio205.jpg?v=37", title: "Consultorio 205, al patio", desc: "Escritorio adelante y zona de examen al fondo, separados por un vidrio." },
+      { src: "assets/p1_22_consultorio206.jpg?v=37", title: "Consultorio 206, a la carrera", desc: "El mismo consultorio del 205, al revés." },
+      { src: "assets/p1_23_bano_consultorios.jpg?v=37", title: "Baño accesible de mujeres", desc: "Travertino, piedra clara y mueble de roble claro, con barra de apoyo." },
+      { src: "assets/p1_24_pasillo_consultorios.jpg?v=37", title: "Paso a la parte de atrás", desc: "1,35 m de ancho, todo en blanco, con luz escondida en el cielo." },
+      { src: "assets/p1_25_hall_banos.jpg?v=37", title: "Llegada a la parte de atrás", desc: "Puertas blancas con manija de latón." },
+      { src: "assets/p1_26_vestibulo2.jpg?v=37", title: "Vestíbulo de la escalera", desc: "La puerta cortafuego da a la escalera." },
+      { src: "assets/p1_27_sala2.jpg?v=37", title: "Sala de juntas 2, 6 personas", desc: "Mesa de roble claro para seis, pantalla y ventana ancha al patio." },
+      { src: "assets/p1_28_sala3.jpg?v=37", title: "Sala de juntas 3, 6 personas", desc: "Mesa para seis, pantalla y ventana de piso a techo a la carrera." },
+      { src: "assets/p1_29_lobby3.jpg?v=37", title: "Llegada, café y casilleros", desc: "Mueble de café y paso a las mesas de trabajo." },
+      { src: "assets/p1_30_cabinas.jpg?v=37", title: "Cuatro cabinas", desc: "Una persona por cabina, con puerta de vidrio." },
+      { src: "assets/p1_31_coworking4.jpg?v=37", title: "Coworking del piso 4", desc: "Una mesa para seis personas, abierta al pasillo y con ventana a la carrera." },
+      { src: "assets/p1_32_oficina403.jpg?v=37", title: "Oficina de tecnología 403", desc: "Seis escritorios en dos filas y ventana al patio. Aquí no se recibe gente." },
+      { src: "assets/p1_33_oficina404.jpg?v=37", title: "Oficina de finanzas 404", desc: "Seis escritorios en dos filas, con luz de la carrera." },
+      { src: "assets/p2_05_espera.jpg?v=37", title: "Recepción y sala de espera", desc: "Seis sillas y una mesa baja para los niños, con luz por la celosía." },
+      { src: "assets/p2_06_adultos.jpg?v=37", title: "Rehabilitación de jóvenes y adultos", desc: "Barras paralelas, espaldera, dos camillas, bicicleta y mesa de terapia." },
+      { src: "assets/p2_07_consultorio1.jpg?v=37", title: "Consultorio de valoración", desc: "Escritorio, dos sillas, camilla y lavamanos." },
+      { src: "assets/p2_08_consultorio2.jpg?v=37", title: "Consultorio de psicología y fonoaudiología", desc: "Mesa redonda para trabajar con los niños y espejo a su altura." },
+      { src: "assets/p2_09_deposito.jpg?v=37", title: "Depósito de equipos y ayudas", desc: "Sillas de ruedas y estantes para muletas y equipos." },
+      { src: "assets/p2_10_bano_mujeres.jpg?v=37", title: "Baño accesible de mujeres, con cambiador", desc: "Con barras de apoyo y cambiador." },
+      { src: "assets/p2_11_bano_hombres.jpg?v=37", title: "Baño accesible de hombres", desc: "Con barras de apoyo y espacio para la silla de ruedas." },
+      { src: "assets/p2_12_bano_estudiantes.jpg?v=37", title: "Baño accesible para acompañantes", desc: "Con barras de apoyo." },
+      { src: "assets/p2_13_bano_formacion_m.jpg?v=37", title: "Baño de mujeres", desc: "Cabina en madera y mueble con lavamanos." },
+      { src: "assets/p2_14_bano_formacion_h.jpg?v=37", title: "Baño de hombres", desc: "Orinal, cabina en madera y lavamanos." },
+      { src: "assets/p2_15_archivo.jpg?v=37", title: "Archivo de historias clínicas", desc: "Archivadores con llave y armario." },
+      { src: "assets/p2_16_paso_patio.jpg?v=37", title: "Pasillo de las oficinas", desc: "Sale al patio." },
+      { src: "assets/p2_17_coordinacion.jpg?v=37", title: "Oficina de la dirección", desc: "Escritorio y mesa redonda, con dos ventanas al patio." },
+      { src: "assets/p2_18_psicologia.jpg?v=37", title: "Coordinación y empleo", desc: "Dos escritorios con sillas de visita." },
+      { src: "assets/p2_19_corredor_formacion.jpg?v=37", title: "Corredor de formación", desc: "Un solo corredor lleva a las aulas y las oficinas." },
+      { src: "assets/p2_20_biblioteca.jpg?v=37", title: "Sala de estudio", desc: "Estantería, mesas y una barra larga para estudiar." },
+      { src: "assets/p2_21_garaje.jpg?v=37", title: "Garaje para dos carros", desc: "Dos carros, con puerta directa a la casa." },
+      { src: "assets/p2_22_aseo.jpg?v=37", title: "Cuarto de aseo", desc: "Estante de insumos y carro de aseo." },
+      { src: "assets/p2_23_residuos.jpg?v=37", title: "Cuarto de residuos", desc: "Canecas separadas por color y muros lavables." },
+      { src: "assets/p2_24_aseo_formacion.jpg?v=37", title: "Aseo y papelería", desc: "Estante y poceta." },
+      { src: "assets/p3_06_cocina.jpg?v=37", title: "Cocineta de tapas", desc: "Mesón de acero, lavaplatos doble, lavamanos y horno pequeño. No lleva estufa." },
+      { src: "assets/p3_07_paso.jpg?v=37", title: "Paso a la salida de emergencia", desc: "Siempre despejado, para salir rápido." },
+      { src: "assets/p3_08_bodega.jpg?v=37", title: "Cuarto de barriles y bodega", desc: "Barriles, repisas y nevera." },
+      { src: "assets/p3_09_dj.jpg?v=37", title: "Cabina del DJ", desc: "Cabina de roble claro contra el muro de ladrillo." },
+      { src: "assets/p3_10_salon_izquierdo.jpg?v=37", title: "Bancas del ventanal izquierdo", desc: "Banca verde y mesas junto al ventanal." },
+      { src: "assets/p3_11_salon_derecho.jpg?v=37", title: "Bancas del ventanal derecho", desc: "Igual al del otro lado de la entrada." },
+      { src: "assets/p3_12_bano_hombres.jpg?v=37", title: "Baño de hombres", desc: "Ladrillo, piedra gris y latón." },
+      { src: "assets/p3_13_bano_accesible.jpg?v=37", title: "Baño accesible y aseo", desc: "Ladrillo y piedra, con barras de apoyo." },
+      { src: "assets/p3_14_entrada.jpg?v=37", title: "Entrada de doble puerta", desc: "Puerta doble de vidrio." },
+      { src: "assets/p1_37_cocineta4.jpg?v=37", title: "Cocineta", desc: "Roble claro, piedra clara y nevera, para todo el piso." },
+      { src: "assets/p1_38_bano_ducha4.jpg?v=37", title: "Baño accesible con ducha", desc: "Ducha a ras de piso, barra de apoyo y ventana al patio." },
+      { src: "assets/p1_39_bano_visitas4.jpg?v=37", title: "Baño de visitas", desc: "Travertino, espejo con luz y mueble de roble claro." },
+      { src: "assets/p1_40_patio.jpg?v=37", title: "Patio de la esquina de adentro", desc: "Un árbol, jardineras contra los muros de ladrillo y piso de piedra." },
+      { src: "assets/p1_41_escalera.jpg?v=37", title: "Escalera y ascensor", desc: "Piedra clara, muro de travertino, pasamanos de roble y ventana al patio. En el piso 5, por ahora, la escalera solo baja." },
+      { src: "assets/p1_42_pasillo4.jpg?v=37", title: "Pasillo y sala de espera", desc: "2,05 m de ancho, con dos butacas junto a la ventana." },
+      { src: "assets/p1_43_cocineta_rooftop.jpg?v=37", title: "Cocineta de tapas frías y bodega", desc: "Mesón de acero, nevera y estantería con llave. Solo tapas frías." },
+      { src: "assets/p1_44_motos.jpg?v=37", title: "Puesto de dos motos", desc: "Dos motos, con portón propio a la calle." },
+      { src: "assets/p1_45_cuarto_tecnico.jpg?v=37", title: "Cuarto técnico", desc: "Tablero eléctrico y bomba de agua." },
+      { src: "assets/p1_46_basuras.jpg?v=37", title: "Basuras del edificio y residuos de los consultorios", desc: "El contenedor rojo es solo para los residuos de los consultorios." },
+      { src: "assets/p1_47_aseo_cafe.jpg?v=37", title: "Aseo y bodega del café", desc: "Poceta, estantes y muro lavable." },
+      { src: "assets/p1_48_aseo_pisos.jpg?v=37", title: "Aseo y residuos", desc: "Uno igual en cada piso, del 2 al 5." },
+      { src: "assets/p1_49_deposito_pisos.jpg?v=37", title: "Depósito de insumos", desc: "Estantes iguales en los pisos 2 a 5; cambia lo que se guarda." },
+      { src: "assets/p1_50_vestibulo_escalera.jpg?v=37", title: "Vestíbulo de la escalera", desc: "Igual en los pisos 3, 4 y 5. La puerta cortafuego da a la escalera." },
+      { src: "assets/p1_51_pasillo3.jpg?v=37", title: "Paso a la parte de atrás", desc: "1,35 m de ancho, con la entrada abierta del baño de hombres." },
+      { src: "assets/p1_52_pasillo_oficinas.jpg?v=37", title: "Paso a la parte de atrás", desc: "1,35 m de ancho. Al fondo, el salón cubierto." },
+      { src: "assets/p1_53_hall_atras.jpg?v=37", title: "Llegada a la parte de atrás", desc: "Las dos salas de juntas, con frente de vidrio." },
+      { src: "assets/p1_54_hall_atras5.jpg?v=37", title: "Llegada a la parte de atrás", desc: "La puerta del frente da al salón cubierto." },
+      { src: "assets/p2_25_motos.jpg?v=37", title: "Motos y bicicletas de empleados", desc: "Dos motos y cuatro bicicletas." },
+      { src: "assets/p1_08_rooftop_barra.jpg?v=37", title: "Barra del rooftop", desc: "Barra de 3,80 m con cinco butacos, bajo techo y contra el muro del vecino." },
+      { src: "assets/p1_08_rooftop_mirador.jpg?v=37", title: "Terraza de la esquina", desc: "Banca, mesas para dos, vista a las dos calles, jardinera y vidrio de 1,80 m." },
+      { src: "assets/p1_08_rooftop_llegada.jpg?v=37", title: "Zona cubierta", desc: "Dos mesas bajo techo al lado de la terraza, para los días de lluvia." },
+      { src: "assets/p1_52_pasillo4_atras.jpg?v=37", title: "Paso a la parte de atrás", desc: "1,35 m de ancho: la cocineta a un lado y las oficinas de equipo al fondo." },
+      { src: "assets/p1_53_hall_atras4.jpg?v=37", title: "Llegada a las oficinas de equipo", desc: "Tecnología y finanzas, cada una con su frente de vidrio." },
+      { src: "assets/p1_24b_bano_hombres2.jpg?v=37", title: "Baño accesible de hombres", desc: "Piedra clara, barra de apoyo y lavamanos con sensor." },
+      { src: "assets/p4_09_301_cocina.jpg?v=37", title: "301, entrada y cocina", desc: "Cocina en L con península y dos butacos, abierta al comedor." },
+      { src: "assets/p2_27_cafe_interno.jpg?v=37", title: "La Guarida Café, interno", desc: "Barra con cuatro butacos, cafeteras, vitrina de pan y el punto de copias." },
+      { src: "assets/p2_28_torniquetes.jpg?v=37", title: "Paso de los torniquetes", desc: "El izquierdo va a rehabilitación y el derecho a las aulas. La puerta del centro es el archivo." },
+      { src: "assets/p3_15_futbol.jpg?v=37", title: "Salón y pista", desc: "Mesas de cuatro en el centro, reservados contra el ladrillo y pantallas a la vista." },
+      { src: "assets/p3_16_barra.jpg?v=37", title: "Barra con ocho butacos", desc: "Seis metros de barra, con butacos tapizados y espaldar." },
+      { src: "assets/p3_17_reservado.jpg?v=37", title: "Reservado grande para siete", desc: "Banca en U con espaldar alto y una sola mesa." }
     ];
 
     const figure = (i, cls = "", name = "", note = "") => `
@@ -928,63 +949,53 @@
         + P.dimH(x, S, y - m - 2.6, [0, z.w], y - m - 0.6, 2.8) + P.dimV(y, S, x - m - 2.6, [0, z.h], x - m - 0.6, 2.8);
     }
 
-    const FLOOR_3D_MAP = {
-      "edif-1": 3, "edif-2": 4, "edif-3": 6, "edif-4": 9, "edif-5": 11,
-      "fund-1": 34, "bar-1": 18
-    };
     const HERO_EYE_LEVEL = {
       // Oficinas
       "e1-cafe": 2, "e1-aseo": 137, "e1-bano": 76, "e1-rec": 1, "e1-vest": 78, "e1-core": 131, "e1-garaje": 3, "e1-paso": 77, "e1-bici": 79, "e1-moto": 134, "e1-resid": 136, "e1-tec": 135, "e1-patio": 130,
-      "e2-rec": 4, "e2-c1": 5, "e2-c2": 80, "e2-c3": 35, "e2-c4": 84, "e2-c5": 85, "e2-c6": 86, "e2-bpmr": 87, "e2-bh": 87, "e2-aseo": 138, "e2-dep": 139, "e2-pas": 88, "e2-hall2": 89, "e2-vest": 90, "e2-core": 131,
+      "e2-rec": 4, "e2-c1": 5, "e2-c2": 80, "e2-c3": 35, "e2-c4": 84, "e2-c5": 85, "e2-c6": 86, "e2-bpmr": 87, "e2-bh": 151, "e2-aseo": 138, "e2-dep": 139, "e2-pas": 88, "e2-hall2": 89, "e2-vest": 90, "e2-core": 131,
       "e3-open": 6, "e3-lob": 93, "e3-sala": 7, "e3-sala2": 91, "e3-sala3": 92, "e3-pods": 94, "e3-bpmr": 83, "e3-bh": 82, "e3-bm": 81, "e3-aseo": 138, "e3-dep": 139, "e3-pas": 141, "e3-hall2": 143, "e3-vest": 140, "e3-core": 131,
-      "e4-of1": 36, "e4-of2": 95, "e4-of3": 96, "e4-of4": 97, "e4-hq": 10, "e4-sala": 9, "e4-corr": 132, "e4-bh": 128, "e4-bm": 129, "e4-coc": 127, "e4-aseo": 138, "e4-dep": 139, "e4-pas": 142, "e4-hall2": 143, "e4-vest": 140, "e4-core": 131,
-      "e5-perg": 11, "e5-mir": 11, "e5-hall": 11, "e5-bar": 11, "e5-bod": 133, "e5-salon": 37, "e5-bano": 83, "e5-bh": 82, "e5-bm": 81, "e5-aseo": 138, "e5-dep": 139, "e5-pas": 142, "e5-hall2": 144, "e5-vest": 140, "e5-core": 131,
+      "e4-of1": 36, "e4-of2": 95, "e4-of3": 96, "e4-of4": 97, "e4-hq": 10, "e4-sala": 9, "e4-corr": 132, "e4-bh": 128, "e4-bm": 129, "e4-coc": 127, "e4-aseo": 138, "e4-dep": 139, "e4-pas": 149, "e4-hall2": 150, "e4-vest": 140, "e4-core": 131,
+      "e5-perg": 11, "e5-mir": 147, "e5-hall": 148, "e5-bar": 146, "e5-bod": 133, "e5-salon": 37, "e5-bano": 83, "e5-bh": 82, "e5-bm": 81, "e5-aseo": 138, "e5-dep": 139, "e5-pas": 142, "e5-hall2": 144, "e5-vest": 140, "e5-core": 131,
       // Fundación Neiva: ala de rehabilitación y frente
       "f1-corr": 14, "f1-rehab": 15, "f1-c1": 100, "f1-c2": 101, "f1-bpmr": 103,
       "f1-aseo": 115, "f1-res": 116, "f1-rehab-adult": 99, "f1-dep": 102, "f1-bano-h": 104,
-      "f1-cafe": 13, "f1-arch": 108, "f1-espera": [13, 98], "f1-acceso": 13, "f1-moto": 145, "f1-gar": 114,
+      "f1-cafe": 153, "f1-arch": 108, "f1-espera": 98, "f1-acceso": 154, "f1-moto": 145, "f1-gar": 114,
       // Fundación Neiva: ala de formación y oficinas
       "f2-corr": 112, "f2-tall": 17, "f2-lab": 16, "f2-bib": 113, "f2-aseo": 117, "f2-priv": 109,
       "f2-coord": 110, "f2-psico": 111,
       "f2-bpmr": 105, "f2-wcm": 106, "f2-wch": 107,
       // Bar La Guarida (11)
-      "b-barra": [18, 32], "b-bod": 120, "b-fut": 18, "b-bancas": [18, 33], "b-dj": 121, "b-coc": 118, "b-paso": 119,
+      "b-barra": 156, "b-bod": 120, "b-fut": 155, "b-bancas": 157, "b-dj": 121, "b-coc": 118, "b-paso": 119,
       "b-lounge-izq": 122, "b-acc": 126, "b-lounge-der": 123,
       "b-bh": 124, "b-bm": 19, "b-bpmr": 125,
 
       "r1-cafe": 28, "r1-cafe-b": 44, "r1-cafe-t": 43, "r1-calle": 22, "r1-lobby": 39, "r1-vest": 40, "r1-core": [41, 42], "r2-core": [41, 42], "r3-core": [41, 42], "r4-core": [41, 42], "r1-garaje": 23, "r1-paso": 49, "r1-bici": 48,
-      "r2-a-coc": 53, "r2-a-estar": 52, "r2-b-coc": 55, "r2-b-estar": 26, "r2-c-coc": 58, "r2-c-estar": 57, "r3-a-coc": 29, "r3-a-sala": 29, "r3-a-alc1": 60, "r3-a-alc2": 30, "r3-a-bano": 31, "r3-a-pas": 61, "r3-b-coc": 24, "r3-b-sala": 24,
-      "r4-sala": 25, "r4-terr": 70, "r4-hall": 67, "r4-coc": 66, "r4-ppal": 27, "r4-vest": 71, "r4-bano": 72, "r1-dep": 45, "r1-bas": 46, "r1-com": 47, "r2-hall": 50, "r3-hall": 51, "r2-a-bano": 54, "r2-b-bano": 56, "r2-c-bano": 59, "r3-b-pas": 62, "r3-b-alc1": 63, "r3-b-alc2": 64, "r3-b-bano": 65, "r4-pas": 68, "r4-pasi": 69, "r4-alc2": 73, "r4-alc3": 74, "r4-bano2": 75
+      "r2-a-coc": 53, "r2-a-estar": 52, "r2-b-coc": 55, "r2-b-estar": 26, "r2-c-coc": 58, "r2-c-estar": 57, "r3-a-coc": 152, "r3-a-sala": 29, "r3-a-alc1": 60, "r3-a-alc2": 30, "r3-a-bano": 31, "r3-a-pas": 61, "r3-b-coc": 47, "r3-b-sala": 24,
+      "r4-sala": 25, "r4-terr": 70, "r4-hall": 67, "r4-coc": 66, "r4-ppal": 27, "r4-vest": 71, "r4-bano": 72, "r1-dep": 45, "r1-bas": 46, "r2-hall": 50, "r3-hall": 51, "r2-a-bano": 54, "r2-b-bano": 56, "r2-c-bano": 59, "r3-b-pas": 62, "r3-b-alc1": 63, "r3-b-alc2": 64, "r3-b-bano": 65, "r4-pas": 68, "r4-pasi": 69, "r4-alc2": 73, "r4-alc3": 74, "r4-bano2": 75
     };
 
-    const roomImage = (z, floorKey) => HERO_EYE_LEVEL[z.id] !== undefined ? HERO_EYE_LEVEL[z.id] : FLOOR_3D_MAP[floorKey];
+    const roomImage = z => HERO_EYE_LEVEL[z.id];
 
-    // Foto general del piso; no se repite si ya es la del espacio elegido
-    function renderFloor3D(containerId, floorKey, z) {
-      const i = FLOOR_3D_MAP[floorKey];
-      document.getElementById(containerId).innerHTML = i === undefined || i === roomImage(z, floorKey) ? "" : figure(i);
-    }
-
-    // Espacios que sí salen en una foto compartida; los demás llevan un aviso hasta tener la suya
-    const IN_PHOTO = new Set("e1-core e2-core e3-core e4-core e5-core e2-aseo e3-aseo e4-aseo e5-aseo e2-dep e3-dep e4-dep e5-dep e3-vest e4-vest e5-vest e4-pas e5-pas e3-hall2 e4-hall2 e2-bh e3-bm e5-bm e3-bh e5-bh e3-bpmr e5-bano e1-rec e1-cafe e1-garaje e2-rec e3-open e3-sala e2-bpmr e4-sala e5-perg e5-mir e5-bar e5-hall e5-salon e2-c3 e4-of1 f1-espera f1-acceso f1-cafe f1-rehab f2-lab f2-tall b-barra b-fut b-bancas b-bm r3-a-coc r3-a-sala r3-b-coc r3-b-sala r1-core r2-core r3-core r4-core".split(" "));
-    const IMG_USES = Object.values(HERO_EYE_LEVEL).flat().reduce((m, i) => (m[i] = (m[i] || 0) + 1, m), {});
-    const BORROWED = {};
-    const photoNote = (z, i) => (IMG_USES[i] > 1 && !IN_PHOTO.has(z.id)) || BORROWED[z.id] === i ? ". La foto de este espacio está en camino." : "";
-
-    function renderRoomMedia(containerId, z, floorKey) {
-      const i = roomImage(z, floorKey);
-      document.getElementById(containerId).innerHTML = i === undefined ? "" : [].concat(i).map(k => figure(k, "", z.name, photoNote(z, k))).join("");
+    // Nombre, foto y medidas del espacio elegido, en ese orden
+    function renderRoomMedia(containerId, z, picked) {
+      const box = document.getElementById(containerId), i = roomImage(z);
+      box.innerHTML = `<h3>${z.name}</h3><p class="size">${z.area}, ${z.dims}</p>` + (i === undefined ? "" : [].concat(i).map(k => figure(k, "", z.name)).join("").replace(/ loading="lazy"/g, ""));
+      // en el celular el plano ocupa la pantalla: al tocar un espacio se baja hasta su foto
+      if (picked && window.innerWidth <= 900) {
+        const y = box.getBoundingClientRect().top + window.scrollY - (document.querySelector("header")?.offsetHeight || 0) - 12;
+        window.scrollTo({ top: y, behavior: "smooth" });
+      }
     }
 
     function renderSpecSheet(targetId, z) {
       const rows = [["Qué lleva", z.yes], ["Qué no va", z.no], ["Cómo funciona", z.ops]].filter(r => r[1]);
       document.getElementById(targetId).innerHTML = `
-        <h3>${z.name}</h3>
-        <p class="size">${z.area}, ${z.dims}</p>
         <dl class="notes">${rows.map(r => `<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join("")}</dl>`;
     }
+    // Zonas del piso 5 sobre la fachada: su lugar sale de proyectar el plano en la foto
+    const ROOF = [["e5-bar", "Barra", 8.5, 59], ["e5-perg", "Pérgola", 20, 45], ["e5-mir", "Terraza", 47, 34], ["e5-hall", "Zona cubierta", 67.4, 45], ["e5-bod", "Cocineta", 78, 60], ["e5-salon", "Salón", 90, 75]];
     let curEdifLvl = 1, curEdifRoom = "e1-cafe";
-    function updateEdifPlan(lvl, roomId) {
+    function updateEdifPlan(lvl, roomId, picked) {
       curEdifLvl = lvl;
       const proj = window.BIM_DATA.edif;
       const d = proj.levels[lvl];
@@ -993,12 +1004,13 @@
       document.getElementById("edif-lvl-title").textContent = d.title;
       document.getElementById("edif-lvl-sub").textContent = d.sub;
 
-      drawPlan("edif-svg", "edif", lvl, curEdifRoom, id => updateEdifPlan(lvl, id));
+      drawPlan("edif-svg", "edif", lvl, curEdifRoom, id => updateEdifPlan(lvl, id, true));
 
       const z = d.zones.find(x => x.id === curEdifRoom);
       drawRoomDetail("edif-detail-svg", "edif", lvl, z);
-      renderFloor3D("edif-floor-3d", "edif-" + lvl, z);
-      renderRoomMedia("edif-room-media", z, "edif-" + lvl);
+      renderRoomMedia("edif-room-media", z, picked);
+      document.getElementById("edif-roof").innerHTML = lvl !== 5 ? "" : `<div class="roof"><img src="assets/p1_01_fachada.jpg?v=37" alt="El piso 5 en la fachada" />${ROOF.map(([id, name, x, y], k) => `<button class="${id === curEdifRoom ? "on" : ""}" style="left:${x}%;top:${y}%" data-r="${id}" aria-label="${name}"><b>${k + 1}</b><span>${name}</span></button>`).join("")}</div><ol class="roof-list">${ROOF.map(([id, name]) => `<li>${name}</li>`).join("")}</ol>`;
+      document.querySelectorAll("#edif-roof button").forEach(b => b.addEventListener("click", () => updateEdifPlan(5, b.dataset.r, true)));
       renderSpecSheet("edif-spec-sheet", z);
 
       document.getElementById("edif-room-list").innerHTML = d.zones.map(item => `
@@ -1006,12 +1018,12 @@
           <span>${item.name}</span><span class="num">${item.area}</span>
         </button>
       `).join("");
-      document.querySelectorAll("#edif-room-list .room-link").forEach(b => b.addEventListener("click", () => updateEdifPlan(lvl, b.dataset.r)));
+      document.querySelectorAll("#edif-room-list .room-link").forEach(b => b.addEventListener("click", () => updateEdifPlan(lvl, b.dataset.r, true)));
     }
     document.querySelectorAll("#edif-level-bar .lvl-btn").forEach(b => b.addEventListener("click", () => updateEdifPlan(Number(b.dataset.lvl), null)));
 
     let curFundLvl = 1, curFundRoom = "f1-rehab";
-    function updateFundPlan(lvl, roomId) {
+    function updateFundPlan(lvl, roomId, picked) {
       curFundLvl = lvl;
       const proj = window.BIM_DATA.fund;
       const d = proj.levels[lvl];
@@ -1020,12 +1032,11 @@
       document.getElementById("fund-lvl-title").textContent = d.title;
       document.getElementById("fund-lvl-sub").textContent = d.sub;
 
-      drawPlan("fund-svg", "fund", lvl, curFundRoom, id => updateFundPlan(lvl, id));
+      drawPlan("fund-svg", "fund", lvl, curFundRoom, id => updateFundPlan(lvl, id, true));
 
       const z = d.zones.find(x => x.id === curFundRoom);
       drawRoomDetail("fund-detail-svg", "fund", lvl, z);
-      renderFloor3D("fund-floor-3d", "fund-" + lvl, z);
-      renderRoomMedia("fund-room-media", z, "fund-" + lvl);
+      renderRoomMedia("fund-room-media", z, picked);
       renderSpecSheet("fund-spec-sheet", z);
 
       document.getElementById("fund-room-list").innerHTML = d.zones.map(item => `
@@ -1033,34 +1044,33 @@
           <span>${item.name}</span><span class="num">${item.area}</span>
         </button>
       `).join("");
-      document.querySelectorAll("#fund-room-list .room-link").forEach(b => b.addEventListener("click", () => updateFundPlan(lvl, b.dataset.r)));
+      document.querySelectorAll("#fund-room-list .room-link").forEach(b => b.addEventListener("click", () => updateFundPlan(lvl, b.dataset.r, true)));
     }
     document.querySelectorAll("#fund-level-bar .lvl-btn").forEach(b => b.addEventListener("click", () => updateFundPlan(Number(b.dataset.flvl), null)));
 
     let curBarRoom = "b-barra";
-    function updateBarPlan(roomId) {
+    function updateBarPlan(roomId, picked) {
       const proj = window.BIM_DATA.bar;
       const d = proj.levels[1];
       curBarRoom = (roomId && d.zones.some(z => z.id === roomId)) ? roomId : d.zones[0].id;
-      drawPlan("bar-svg", "bar", 1, curBarRoom, id => updateBarPlan(id));
+      drawPlan("bar-svg", "bar", 1, curBarRoom, id => updateBarPlan(id, true));
 
       document.getElementById("bar-lvl-title").textContent = d.title;
       document.getElementById("bar-lvl-sub").textContent = d.sub;
       const z = d.zones.find(x => x.id === curBarRoom);
       drawRoomDetail("bar-detail-svg", "bar", 1, z);
-      renderFloor3D("bar-floor-3d", "bar-1", z);
-      renderRoomMedia("bar-room-media", z, "bar-1");
+      renderRoomMedia("bar-room-media", z, picked);
       renderSpecSheet("bar-spec-sheet", z);
       document.getElementById("bar-room-list").innerHTML = d.zones.map(item => `
         <button class="room-link ${item.id === curBarRoom ? 'active' : ''}" data-r="${item.id}">
           <span>${item.name}</span><span class="num">${item.area}</span>
         </button>
       `).join("");
-      document.querySelectorAll("#bar-room-list .room-link").forEach(b => b.addEventListener("click", () => updateBarPlan(b.dataset.r)));
+      document.querySelectorAll("#bar-room-list .room-link").forEach(b => b.addEventListener("click", () => updateBarPlan(b.dataset.r, true)));
     }
 
     let curResLvl = 1, curResRoom = "r1-cafe";
-    function updateResPlan(lvl, roomId) {
+    function updateResPlan(lvl, roomId, picked) {
       curResLvl = lvl;
       const proj = window.BIM_DATA.res;
       const d = proj.levels[lvl];
@@ -1069,11 +1079,11 @@
       document.getElementById("res-lvl-title").textContent = d.title;
       document.getElementById("res-lvl-sub").textContent = d.sub;
 
-      drawPlan("res-svg", "res", lvl, curResRoom, id => updateResPlan(lvl, id));
+      drawPlan("res-svg", "res", lvl, curResRoom, id => updateResPlan(lvl, id, true));
 
       const z = d.zones.find(x => x.id === curResRoom);
       drawRoomDetail("res-detail-svg", "res", lvl, z);
-      renderRoomMedia("res-room-media", z, "res-" + lvl);
+      renderRoomMedia("res-room-media", z, picked);
       renderSpecSheet("res-spec-sheet", z);
 
       document.getElementById("res-room-list").innerHTML = d.zones.map(item => `
@@ -1081,7 +1091,7 @@
           <span>${item.name}</span><span class="num">${item.area}</span>
         </button>
       `).join("");
-      document.querySelectorAll("#res-room-list .room-link").forEach(b => b.addEventListener("click", () => updateResPlan(lvl, b.dataset.r)));
+      document.querySelectorAll("#res-room-list .room-link").forEach(b => b.addEventListener("click", () => updateResPlan(lvl, b.dataset.r, true)));
     }
     document.querySelectorAll("#res-level-bar .lvl-btn").forEach(b => b.addEventListener("click", () => updateResPlan(Number(b.dataset.rlvl), null)));
     const TRM = 3445.69;
@@ -1198,7 +1208,7 @@
         const nuevo = lastSimMode !== "remodel_full";   // los planos en esquina tienen más consultorios, salas y oficinas
         const clinica = +((nuevo ? 5 : 3) * 3.0 * r + 3.2).toFixed(2);
         const cowork = +(16 * 0.52 * r + 2 * 2.35 * r).toFixed(2);
-        const ofis3 = lastSimMode === "new_prog" ? +(2.8 * r).toFixed(2) : +((nuevo ? 4 : 3) * 6.0 * r + (nuevo ? 3.4 : 2.2) * r).toFixed(2);
+        const ofis3 = lastSimMode === "new_prog" ? +(2.8 * r).toFixed(2) : +(3 * 6.0 * r + (nuevo ? 6 * 0.52 + 3.4 : 2.2) * r).toFixed(2);
         const grossRents = local2 + clinica + cowork + ofis3;
 
         // Negocios operados propios: entran ya NETOS de COGS y su personal directo (baristas/bartenders/host)
@@ -1244,7 +1254,7 @@
         + (lastSimPark === "loc2" ? row("Segundo local", "Unos 35 m² en lugar del garaje, por ejemplo una droguería o una óptica.", f(y2.local2)) : "")
         + row("Consultorios", `El 201 a $3,2M fijos y otros ${lastSimMode === "remodel_full" ? "tres" : "cinco"} al ${occ}%.`, f(y2.clinica))
         + row("Coworking", `16 independientes y dos equipos, al ${occ}%.`, f(y2.cowork))
-        + (lastSimMode === "new_prog" ? row("Horas extra de salas", "El piso de oficinas todavía no está construido.", f(y2.ofis3)) : row("Oficinas y horas extra de salas", `${lastSimMode === "remodel_full" ? "Tres" : "Cuatro"} oficinas, al ${occ}%.`, f(y2.ofis3)))
+        + (lastSimMode === "new_prog" ? row("Horas extra de salas", "El piso de oficinas todavía no está construido.", f(y2.ofis3)) : row("Oficinas y horas extra de salas", `Tres oficinas${lastSimMode === "remodel_full" ? "" : " y los seis puestos del piso 4"}, al ${occ}%.`, f(y2.ofis3)))
         + group("Negocios propios, descontando insumos y personal")
         + row("La Guarida Café", "Arrendado a otro daría unos $3,5M.", f(y2.cafeNet))
         + row("Rooftop y eventos", "Jueves a sábado, más eventos los otros días.", f(y2.roofNet))

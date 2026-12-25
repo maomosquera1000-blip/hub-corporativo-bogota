@@ -105,7 +105,7 @@ window.PROYECTOS = {
       ["Ancho de escalera y descansos", "0,90 m con menos de 50 personas", "0,93 m", "Cumple"],
       ["Salidas", "Una, si mide menos de 15 m de alto y 400 m² por piso", "Una escalera; 12,50 m y 156 m²", "Cumple"],
       ["Puertas seguidas", "2,10 m libres entre las dos", "2,14 m en la entrada", "Cumple"],
-      ["Áreas comunes", "10 m² por cada 80 m² de vivienda: 46 m²", "Patio 60, cuarto comunal 10 y bicicletas 17 m²", "Cumple"],
+      ["Áreas comunes", "10 m² por cada 80 m² de vivienda: 46 m²", "Patio 60 y bicicletas 17 m²", "Confirmar parte cubierta"],
       ["Antejardín", "Según el mapa CU-5.5; no se puede cerrar", "3,50 m, abierto", "Confirmar"],
       ["Pisos y uso del café", "Según el predio", "4 pisos con café", "Confirmar"]
     ],

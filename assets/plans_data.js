@@ -1,4 +1,3 @@
-// Medidas, muros, puertas y textos de cada espacio.
 window.BIM_DATA = {
  "edif": {
   "wM": 12,
@@ -23,7 +22,7 @@ window.BIM_DATA = {
       "short": "La Guarida Café",
       "area": "36,1 m²",
       "dims": "8,40 × 4,30 m",
-      "yes": "Ocupa la esquina, con vidrio de piso a techo hacia la calle y hacia la carrera. Barra de 3,30 m en travertino, con repisas de nogal, máquina de espresso, vitrina, horno eléctrico, banca verde, seis mesas y una barra en la ventana: 15 puestos.",
+      "yes": "Ocupa la esquina, con vidrio de piso a techo hacia la calle y hacia la carrera. Barra de 3,30 m en travertino, con repisas de roble claro, máquina de espresso, vitrina, horno eléctrico, banca verde, seis mesas y una barra en la ventana: 15 puestos.",
       "no": "Cocina de gas, freidora ni campana, para que no suba el olor a los consultorios.",
       "ops": "Quienes trabajan en el edificio entran por una puerta interna con llavero y tienen 10% de descuento."
      },
@@ -70,7 +69,7 @@ window.BIM_DATA = {
       "short": "Recepción",
       "area": "15,5 m²",
       "dims": "3,60 × 4,30 m",
-      "yes": "Puerta de vidrio de piso a techo, piso de piedra clara, muro de travertino con el directorio de los cinco pisos en latón, mesón curvo de piedra gris y torniquetes que se abren solos si suena la alarma.",
+      "yes": "Puerta de vidrio de piso a techo, piso de piedra clara, muro de travertino con el directorio de los cinco pisos en latón, mesón curvo de travertino y torniquetes que se abren solos si suena la alarma.",
       "no": "Motos, bicicletas ni clientes del café.",
       "ops": "Una recepcionista de día y una persona más en la puerta cuando abre el rooftop."
      },
@@ -413,7 +412,7 @@ window.BIM_DATA = {
       "short": "Consultorio 202",
       "area": "13,5 m²",
       "dims": "3,60 × 3,75 m",
-      "yes": "Vidrio a la calle de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
+      "yes": "Vidrio a la calle de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y roble claro con pantalla y dos poltronas.",
       "no": "Procedimientos menores: exigen habilitar una sala aparte.",
       "ops": "Se arrienda por mes, por mañanas o por tardes."
      },
@@ -428,7 +427,7 @@ window.BIM_DATA = {
       "short": "Consultorio 203",
       "area": "15,4 m²",
       "dims": "4,10 × 3,75 m",
-      "yes": "Esquina de vidrio hacia la calle y la carrera, esmerilada hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas. Internet propio.",
+      "yes": "Esquina de vidrio hacia la calle y la carrera, esmerilada hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y roble claro con pantalla y dos poltronas. Internet propio.",
       "no": "",
       "ops": "Queda listo para que un médico llegue y empiece a atender."
      },
@@ -443,7 +442,7 @@ window.BIM_DATA = {
       "short": "Consultorio 204",
       "area": "13,3 m²",
       "dims": "2,75 × 4,85 m",
-      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
+      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y roble claro con pantalla y dos poltronas.",
       "no": "Esterilización adentro: se usa material desechable o se contrata afuera.",
       "ops": "Es el espacio guardado para la segunda escalera."
      },
@@ -490,7 +489,7 @@ window.BIM_DATA = {
       "short": "Consultorio 205",
       "area": "14,0 m²",
       "dims": "2,80 × 5,00 m",
-      "yes": "El más silencioso, con ventana al patio. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
+      "yes": "El más silencioso, con ventana al patio. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y roble claro con pantalla y dos poltronas.",
       "no": "",
       "ops": "Queda encima del garaje. Sirve para psicología o terapia, que necesitan silencio."
      },
@@ -505,7 +504,7 @@ window.BIM_DATA = {
       "short": "Consultorio 206",
       "area": "16,0 m²",
       "dims": "3,20 × 5,00 m",
-      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y nogal con pantalla y dos poltronas.",
+      "yes": "Vidrio a la carrera de piso a techo, esmerilado hasta los 2 m. Sillón de examen eléctrico con lámpara de techo, lavamanos de pedal, carro auxiliar y mueble cerrado para insumos. Aparte, escritorio de travertino y roble claro con pantalla y dos poltronas.",
       "no": "",
       "ops": "Queda encima del garaje. Se arrienda por mes, por mañanas o por tardes."
      },
@@ -891,7 +890,7 @@ window.BIM_DATA = {
       "short": "Llegada",
       "area": "3,1 m²",
       "dims": "2,40 × 1,30 m",
-      "yes": "Reparte a los espacios que quedan encima del garaje.",
+      "yes": "Reparte a las salas 2 y 3, que tienen frente de vidrio y dejan pasar la luz.",
       "no": "",
       "ops": ""
      },
@@ -1183,7 +1182,7 @@ window.BIM_DATA = {
    },
    "4": {
     "title": "Piso 4",
-    "sub": "Cuatro oficinas para arrendar, la nuestra y la sala grande en la esquina.",
+    "sub": "Dos oficinas de gerencia, dos oficinas de equipo, un coworking pequeño y la sala grande en la esquina.",
     "zones": [
      {
       "id": "e4-of1",
@@ -1191,14 +1190,14 @@ window.BIM_DATA = {
       "y": 6.9,
       "w": 4.3,
       "h": 4.3,
-      "kind": "office_unit",
-      "name": "Oficina 401",
-      "short": "Oficina 401",
+      "kind": "hq_office",
+      "name": "Oficina de gerencia 401",
+      "short": "Gerencia 401",
       "area": "18,5 m²",
       "dims": "4,30 × 4,30 m",
-      "yes": "Ventanal a la calle, puerta con código, dos escritorios con sillas de visita, mueble con llave y red propia. Caben hasta seis personas.",
-      "no": "",
-      "ops": "Se arrienda con todo incluido."
+      "yes": "Un solo escritorio de 2 m, silla ejecutiva y dos sillas al frente. Ventanal a la calle, frente de vidrio hacia el pasillo, puerta con código y red propia.",
+      "no": "Bibliotecas, archivadores ni muebles de más.",
+      "ops": "Es igual a la nuestra. Se arrienda con todo incluido o la usa quien dirija una de las empresas."
      },
      {
       "id": "e4-sala",
@@ -1227,7 +1226,7 @@ window.BIM_DATA = {
       "short": "Pasillo",
       "area": "19,3 m²",
       "dims": "9,40 × 2,05 m",
-      "yes": "Hall de 2 m con dos sillones, agua y ventana a la carrera. Reparte a las oficinas, la sala, los baños y la escalera.",
+      "yes": "Hall de 2 m con dos sillones, agua y ventana a la carrera. Las oficinas del frente y la sala grande tienen vidrio de piso a techo y el coworking queda abierto, así que entra luz por los dos lados.",
       "no": "",
       "ops": "Nadie cruza una oficina para llegar a otra."
      },
@@ -1242,8 +1241,8 @@ window.BIM_DATA = {
       "short": "Nuestra oficina",
       "area": "15,5 m²",
       "dims": "3,60 × 4,30 m",
-      "yes": "Ventanal a la calle, puerta con huella, escritorio de madera clara, dos sillas para visitas, biblioteca y archivo con caja fuerte. Queda al lado de la sala grande.",
-      "no": "Entrada de inquilinos ni visitantes sin autorización.",
+      "yes": "Un solo escritorio de 2 m, silla ejecutiva y dos sillas al frente. Ventanal a la calle, frente de vidrio, puerta con huella y la sala grande al lado.",
+      "no": "Archivadores ni bibliotecas: los papeles y la caja fuerte van en el archivo del piso.",
       "ops": "Desde aquí se manejan el café, los consultorios, la fundación y los bares."
      },
      {
@@ -1252,44 +1251,44 @@ window.BIM_DATA = {
       "y": 0,
       "w": 2.75,
       "h": 4.85,
-      "kind": "office_unit",
-      "name": "Oficina 402",
-      "short": "Oficina 402",
+      "kind": "coworking",
+      "name": "Coworking del piso 4",
+      "short": "Coworking",
       "area": "13,3 m²",
       "dims": "2,75 × 4,85 m",
-      "yes": "Ventana a la carrera, puerta con código, escritorio con dos sillas de visita, sofá, mueble con llave y red propia.",
-      "no": "",
-      "ops": "Se arrienda con contrato flexible, porque es el espacio guardado para la segunda escalera."
+      "yes": "Una mesa larga para seis personas, abierta al pasillo y con ventana a la carrera. Sirve para tener cerca a la gente que se necesite arriba.",
+      "no": "Puertas ni muros hacia el pasillo.",
+      "ops": "Es el espacio guardado para la segunda escalera. Por eso solo lleva una mesa, que se mueve en un día."
      },
      {
       "id": "e4-of3",
       "x": 6,
       "y": -6.3,
-      "w": 2.8,
+      "w": 2.9,
       "h": 5,
       "kind": "office_unit",
-      "name": "Oficina 403",
-      "short": "Oficina 403",
-      "area": "14,0 m²",
-      "dims": "2,80 × 5,00 m",
-      "yes": "Ventana al patio, puerta con código, escritorio con dos sillas de visita, sofá, mueble con llave y red propia.",
-      "no": "",
-      "ops": "Se arrienda con todo incluido. El muro con la 404 se puede quitar para unirlas."
+      "name": "Oficina de tecnología 403",
+      "short": "Tecnología",
+      "area": "14,5 m²",
+      "dims": "2,90 × 5,00 m",
+      "yes": "Seis escritorios de 1,20 m en dos filas, contra los muros, con pantalla y silla de trabajo. Ventana al patio, frente de vidrio y puerta con código.",
+      "no": "Sofás, archivadores ni sillas de visita: aquí se trabaja y no se recibe gente.",
+      "ops": "Para un equipo de hasta seis personas. El muro con la 404 se puede quitar para tener doce puestos juntos."
      },
      {
       "id": "e4-of4",
-      "x": 8.8,
+      "x": 8.9,
       "y": -6.3,
-      "w": 3.2,
+      "w": 3.1,
       "h": 5,
       "kind": "office_unit",
-      "name": "Oficina 404",
-      "short": "Oficina 404",
-      "area": "16,0 m²",
-      "dims": "3,20 × 5,00 m",
-      "yes": "Ventana a la carrera, puerta con código, escritorio con dos sillas de visita, sofá, mueble con llave y red propia.",
-      "no": "",
-      "ops": "Se arrienda con todo incluido. El muro con la 403 se puede quitar para unirlas."
+      "name": "Oficina de finanzas 404",
+      "short": "Finanzas",
+      "area": "15,5 m²",
+      "dims": "3,10 × 5,00 m",
+      "yes": "Seis escritorios de 1,20 m en dos filas, con pantalla y silla de trabajo. Ventana a la carrera, frente de vidrio y puerta con código.",
+      "no": "Sofás, archivadores ni sillas de visita: aquí se trabaja y no se recibe gente.",
+      "ops": "Para un equipo de hasta seis personas. El muro con la 403 se puede quitar para tener doce puestos juntos."
      },
      {
       "id": "e4-pas",
@@ -1303,7 +1302,7 @@ window.BIM_DATA = {
       "short": "Paso",
       "area": "6,5 m²",
       "dims": "1,35 × 4,85 m",
-      "yes": "Lleva a las oficinas 403 y 404 y a la cocineta. Mide 1,23 m libres.",
+      "yes": "Lleva a tecnología y finanzas, con la cocineta abierta a un lado. Mide 1,23 m libres.",
       "no": "",
       "ops": ""
      },
@@ -1319,7 +1318,7 @@ window.BIM_DATA = {
       "short": "Llegada",
       "area": "3,1 m²",
       "dims": "2,40 × 1,30 m",
-      "yes": "Reparte a los espacios que quedan encima del garaje.",
+      "yes": "Reparte a tecnología y finanzas, que tienen frente de vidrio y dejan pasar la luz.",
       "no": "",
       "ops": ""
      },
@@ -1350,7 +1349,7 @@ window.BIM_DATA = {
       "short": "Archivo",
       "area": "2,6 m²",
       "dims": "2,00 × 1,30 m",
-      "yes": "Estantes con llave para las oficinas.",
+      "yes": "Estantes con llave y caja fuerte para las oficinas.",
       "no": "",
       "ops": ""
      },
@@ -1397,9 +1396,9 @@ window.BIM_DATA = {
       "short": "Cocineta",
       "area": "4,4 m²",
       "dims": "1,80 × 2,45 m",
-      "yes": "Mesón con lavaplatos, nevera, cafetera y microondas.",
+      "yes": "Abierta al paso, sin puerta. Mesón con lavaplatos, nevera, cafetera y microondas.",
       "no": "Estufa.",
-      "ops": "La comparten las oficinas del piso."
+      "ops": "La comparten las oficinas y el coworking del piso."
      },
      {
       "id": "e4-vest",
@@ -1460,9 +1459,9 @@ window.BIM_DATA = {
       0
      ],
      [
-      8.8,
+      8.9,
       -6.3,
-      8.8,
+      8.9,
       -1.3
      ],
      [
@@ -1485,7 +1484,7 @@ window.BIM_DATA = {
      ],
      [
       7.9,
-      0,
+      2.45,
       7.9,
       4.85
      ],
@@ -1498,7 +1497,7 @@ window.BIM_DATA = {
      [
       0,
       4.85,
-      12,
+      9.25,
       4.85
      ],
      [
@@ -1524,6 +1523,12 @@ window.BIM_DATA = {
       6.9,
       7.9,
       11.2
+     ],
+     [
+      7.9,
+      0,
+      7.9,
+      0.15
      ]
     ],
     "doors": [
@@ -1553,16 +1558,6 @@ window.BIM_DATA = {
       "h"
      ],
      [
-      7.9,
-      1.7,
-      "v"
-     ],
-     [
-      10.6,
-      4.85,
-      "h"
-     ],
-     [
       8.575,
       4.85,
       "h"
@@ -1588,7 +1583,7 @@ window.BIM_DATA = {
       "h"
      ],
      [
-      9.35,
+      9.45,
       -1.3,
       "h"
      ],
@@ -1624,7 +1619,7 @@ window.BIM_DATA = {
       "short": "Pérgola",
       "area": "20,6 m²",
       "dims": "4,80 × 4,30 m",
-      "yes": "Pérgola de acero atornillada, que se puede desmontar, con techo transparente. Sofás de exterior, fogata de bioetanol, calentadores y mantas. En Bogotá hace entre 8 y 12 grados de noche y sin calor la gente se va temprano.",
+      "yes": "Pérgola de acero atornillada, que se puede desmontar, con vigas de madera clara y vidrio encima. Sofás de exterior, fogata de bioetanol, calentadores y mantas. En Bogotá hace entre 8 y 12 grados de noche y sin calor la gente se va temprano.",
       "no": "Gas ni llama bajo la pérgola sin visto bueno de Bomberos. Tampoco sillas altas junto al borde.",
       "ops": "De día es para los miembros. De jueves a sábado, de 4:30 a 11:30 p.m., es La Guarida Rooftop. Las otras noches y los domingos se alquila para eventos."
      },
@@ -1639,7 +1634,7 @@ window.BIM_DATA = {
       "short": "Terraza",
       "area": "19,8 m²",
       "dims": "4,60 × 4,30 m",
-      "yes": "Mesas de 75 cm y sillas con brazos y cojín, con vista a las dos calles. En el borde, jardinera de piedra gris y vidrio laminado de 1,80 m que corta el viento.",
+      "yes": "Banca con cojines contra la jardinera y cinco mesas para dos, con vista a las dos calles. En el borde, jardinera de piedra clara y vidrio laminado de 1,80 m que corta el viento.",
       "no": "Butacos altos junto al borde ni parlantes hacia los vecinos.",
       "ops": "Máximo 60 personas en todo el piso, contando el salón."
      },
@@ -1669,7 +1664,7 @@ window.BIM_DATA = {
       "short": "Zona cubierta",
       "area": "19,3 m²",
       "dims": "9,40 × 2,05 m",
-      "yes": "Bajo techo firme: llegan la escalera y el ascensor, y hay mesas detrás de un vidrio que da a la terraza, para los días de lluvia.",
+      "yes": "Bajo techo firme: llegan la escalera y el ascensor, y hay dos mesas para dos detrás de un vidrio que da a la terraza, para los días de lluvia.",
       "no": "Cajas frente a la escalera.",
       "ops": "Aquí se cuenta cuánta gente hay."
      },
@@ -1699,7 +1694,7 @@ window.BIM_DATA = {
       "short": "Salón",
       "area": "30,0 m²",
       "dims": "6,00 × 5,00 m",
-      "yes": "Seis mesas para 24 personas, ventanas a la carrera y al patio, puerta doble y techo que absorbe el ruido. Para noches de lluvia, almuerzos y eventos pequeños.",
+      "yes": "Banca corrida al fondo con cuatro mesas para dos, y dos mesas de cuatro. Son 16 puestos con paso cómodo entre sillas. Ventanas a la carrera y al patio, puerta doble y techo que absorbe el ruido. Para noches de lluvia, almuerzos y eventos pequeños.",
       "no": "Música alta: es un sitio para conversar.",
       "ops": "De día sirve para reuniones y talleres. Se alquila solo, sin cerrar la terraza."
      },
@@ -1731,7 +1726,7 @@ window.BIM_DATA = {
       "short": "Llegada",
       "area": "3,1 m²",
       "dims": "2,40 × 1,30 m",
-      "yes": "Reparte a los espacios que quedan encima del garaje.",
+      "yes": "Puerta doble de vidrio al salón cubierto.",
       "no": "",
       "ops": ""
      },
@@ -2882,7 +2877,7 @@ window.BIM_DATA = {
       "name": "Recepción y sala de espera",
       "short": "Recepción y espera",
       "yes": "Puerta de vidrio a nivel del andén, metida 95 cm: abre hacia afuera sin estorbarle a quien pasa. Un solo mesón de recepción para toda la sede, con una parte baja. Diez sillas, rincón para niños y aire acondicionado.",
-      "no": "Vitrina a la calle: el vidrio va esmerilado, detrás de una celosía de madera.",
+      "no": "Vitrina a la calle: el vidrio va esmerilado, detrás de una celosía de barro.",
       "ops": "En recepción se entrega el carné y se abre el torniquete que corresponde.",
       "area": "27,4 m²",
       "dims": "10,00 × 3,00 m, menos el nicho de la puerta"
@@ -2986,7 +2981,7 @@ window.BIM_DATA = {
       "h"
      ],
      [
-      3.95,
+      4.05,
       10.7,
       "h"
      ],
@@ -3021,7 +3016,7 @@ window.BIM_DATA = {
       "h"
      ],
      [
-      1.15,
+      1.25,
       9.3,
       "h"
      ]
@@ -3038,7 +3033,7 @@ window.BIM_DATA = {
       "short": "Barra",
       "area": "21,8 m²",
       "dims": "3,20 × 6,80 m",
-      "yes": "Barra de 6 m de largo y 1,05 m de alto, con tapa de piedra gris clara, frente de nogal acanalado y luz cálida por debajo. Ocho butacos tapizados en verde, con espaldar y apoyo para los pies. Debajo hay ganchos para el bolso y tomas USB.",
+      "yes": "Barra de 6 m de largo y 1,05 m de alto, con tapa de piedra gris clara, frente de roble claro liso y luz cálida por debajo. Ocho butacos tapizados en verde, con espaldar y apoyo para los pies. Debajo hay ganchos para el bolso y tomas USB.",
       "no": "Butacos sin espaldar o de metal sin cojín.",
       "ops": "Las botellas se pesan cada día, se sirve con medidor y las anulaciones piden clave. El agua en jarra es gratis."
      },
@@ -3193,7 +3188,7 @@ window.BIM_DATA = {
       "short": "Mujeres",
       "area": "7,3 m²",
       "dims": "2,90 × 2,50 m",
-      "yes": "Dos cabinas al fondo con puerta de nogal y gancho para el bolso, mesón de piedra con dos lavamanos a la derecha y espejo de cuerpo entero a la izquierda.",
+      "yes": "Dos cabinas al fondo con puerta de roble claro y gancho para el bolso, mesón de piedra con dos lavamanos a la derecha y espejo de cuerpo entero a la izquierda.",
       "no": "Dispensadores de plástico.",
       "ops": "Con el baño accesible, las mujeres tienen tres sanitarios y la fila es más corta."
      },
@@ -3309,12 +3304,6 @@ window.BIM_DATA = {
       10.65,
       5.4,
       10.65
-     ],
-     [
-      6.5,
-      5.1,
-      12,
-      5.1
      ]
     ],
     "doors": [
@@ -3380,17 +3369,12 @@ window.BIM_DATA = {
      ],
      [
       6.5,
-      4.6,
+      4.75,
       "v"
      ],
      [
       6.5,
       12.55,
-      "v"
-     ],
-     [
-      6.5,
-      6.05,
       "v"
      ],
      [
@@ -3489,7 +3473,7 @@ window.BIM_DATA = {
       "short": "Hall",
       "area": "7,6 m²",
       "dims": "5,40 × 1,40 m",
-      "yes": "Une la entrada con el ascensor, la escalera, las basuras y el paso hacia el garaje, los depósitos, el cuarto comunal y el patio.",
+      "yes": "Une la entrada con el ascensor, la escalera, las basuras y el paso hacia el garaje, los depósitos y el patio.",
       "no": "Conexión con el café.",
       "ops": "La puerta al paso de servicio abre solo con llavero."
      },
@@ -3561,31 +3545,16 @@ window.BIM_DATA = {
       "x": 6.5,
       "y": 2.6,
       "w": 5.5,
-      "h": 2.5,
+      "h": 4.4,
       "kind": "storage",
       "tone": "core",
-      "name": "Seis depósitos",
+      "name": "Seis depósitos grandes",
       "short": "Depósitos",
-      "area": "13,8 m²",
-      "dims": "5,50 × 2,50 m",
-      "yes": "Un depósito con llave por vivienda, de 0,90 × 1,50 m cada uno, con pasillo de 0,90 m al frente.",
-      "no": "",
-      "ops": ""
-     },
-     {
-      "id": "r1-com",
-      "x": 6.5,
-      "y": 5.1,
-      "w": 5.5,
-      "h": 1.9,
-      "kind": "storage",
-      "name": "Cuarto comunal",
-      "short": "Cuarto comunal",
-      "area": "10,5 m²",
-      "dims": "5,50 × 1,90 m",
-      "yes": "Mesa para seis, mesón con lavaplatos y mueble de aseo. Al fondo, detrás de una puerta, van las bombas de agua.",
-      "no": "Cosas guardadas de un solo apartamento.",
-      "ops": "Es de todos. La norma pide 46 m² de áreas comunes para esta vivienda, y se cumplen con este cuarto, el patio de atrás y el cuarto de bicicletas."
+      "area": "24,2 m²",
+      "dims": "5,50 × 4,40 m",
+      "yes": "Un cuarto con llave por vivienda, de 2,2 a 2,6 m², donde caben maletas, herramienta, un coche de bebé o una bicicleta. Van en dos filas con pasillo de 1,10 m al centro. Al fondo, en su propio cuarto, las bombas de agua.",
+      "no": "Líquidos inflamables ni conexiones de gas.",
+      "ops": "Cada depósito se vende o se arrienda con su apartamento y sube su valor."
      },
      {
       "id": "r1-bici",
@@ -3612,6 +3581,12 @@ window.BIM_DATA = {
     "walls": [
      [
       0,
+      4.6,
+      7,
+      4.6
+     ],
+     [
+      10,
       4.6,
       12,
       4.6
@@ -3709,11 +3684,6 @@ window.BIM_DATA = {
      ],
      [
       11,
-      4.6,
-      "h"
-     ],
-     [
-      8.5,
       4.6,
       "h"
      ]
@@ -3854,7 +3824,7 @@ window.BIM_DATA = {
       "short": "Cocineta",
       "area": "5,4 m²",
       "dims": "3,00 × 1,80 m",
-      "yes": "Se entra por aquí. Mesón de 2,0 m contra el muro con lavaplatos, 2 puestos de inducción, nevera bajo mesón y lavadora-secadora.",
+      "yes": "Se entra a un solo espacio: cocineta y sala abiertas, con las ventanas al frente. Mesón de 2,0 m con lavaplatos, 2 puestos de inducción, nevera bajo mesón y lavadora-secadora. La cama queda al otro lado y no se ve desde la puerta.",
       "no": "Gas.",
       "ops": "Arriendo unos $1,7M al mes, sin parqueadero (es el más silencioso)."
      },
@@ -3870,7 +3840,7 @@ window.BIM_DATA = {
       "short": "Baño",
       "area": "3,6 m²",
       "dims": "2,00 × 1,80 m",
-      "yes": "Ducha, sanitario y lavamanos; extractor de aire. Se entra desde el estar-dormir.",
+      "yes": "Ducha, sanitario y lavamanos; extractor de aire. Se entra desde la sala.",
       "no": "",
       "ops": ""
      },
@@ -3885,7 +3855,7 @@ window.BIM_DATA = {
       "short": "Estudio 203",
       "area": "35,4 m²",
       "dims": "7,70 × 4,60 m",
-      "yes": "Cama doble, clóset, sofá, mesa para 2 y escritorio, con dos ventanas grandes al patio verde: el más silencioso del edificio.",
+      "yes": "Cama doble, clóset, sofá, mesa para 2 y escritorio, con tres ventanas grandes al patio verde: el más silencioso del edificio.",
       "no": "",
       "ops": ""
      }
@@ -3899,6 +3869,12 @@ window.BIM_DATA = {
      [
       0,
       4.6,
+      4.3,
+      4.6
+     ],
+     [
+      9,
+      4.6,
       12,
       4.6
      ],
@@ -3909,9 +3885,9 @@ window.BIM_DATA = {
       6.4
      ],
      [
-      7.3,
+      9,
       0,
-      7.3,
+      9,
       4.6
      ],
      [
@@ -4005,12 +3981,7 @@ window.BIM_DATA = {
       "v"
      ],
      [
-      5.8,
-      4.6,
-      "h"
-     ],
-     [
-      7.75,
+      9.5,
       4.6,
       "h"
      ],
@@ -4069,7 +4040,7 @@ window.BIM_DATA = {
       "short": "Cocina",
       "area": "7,0 m²",
       "dims": "3,20 × 2,20 m",
-      "yes": "Se entra al apartamento por aquí. Cocina en L con muebles blanco mate sin manijas y torre de nogal, mesón y salpicadero de cuarzo blanco veteado, luz LED bajo las alacenas, estufa de inducción, horno empotrado, nevera panelada y alacenas hasta el techo. El mesón sigue como barra de desayuno para 2 con butacos tapizados en verde salvia, abierta a la sala.",
+      "yes": "Se entra al apartamento por aquí. Cocina en L con muebles blanco mate sin manijas y torre de roble claro, mesón y salpicadero de cuarzo blanco veteado, luz LED bajo las alacenas, estufa de inducción, horno empotrado, nevera panelada y alacenas hasta el techo. El mesón sigue como barra de desayuno para 2 con butacos tapizados en verde salvia, abierta a la sala.",
       "no": "",
       "ops": "Sin gas pesado; extractor con ducto a cubierta. Arriendo del apartamento completo unos $2,6M al mes con su parqueadero."
      },
@@ -4100,7 +4071,7 @@ window.BIM_DATA = {
       "short": "Pasillo",
       "area": "7,6 m²",
       "dims": "3,80 × 2,00 m",
-      "yes": "Une la sala con el estudio, la alcoba principal y el baño. Clóset de lavadora-secadora apilada con puertas de nogal, piso de roble en espiga y luz de piso con sensor para la noche.",
+      "yes": "Une la sala con el estudio, la alcoba principal y el baño. Clóset de lavadora-secadora apilada con puertas de roble claro, piso de roble en espiga y luz de piso con sensor para la noche.",
       "no": "",
       "ops": ""
      },
@@ -4116,7 +4087,7 @@ window.BIM_DATA = {
       "short": "Baño",
       "area": "4,0 m²",
       "dims": "2,00 × 2,00 m",
-      "yes": "Ducha a ras de piso sin escalón al fondo, con vidrio fijo de perfil negro, rejilla lineal, ducha de techo y de mano, nicho iluminado y barra de apoyo. Mueble de lavamanos flotante de nogal con espejo redondo iluminado y sanitario suspendido. Porcelanato antideslizante tipo piedra y una pared en azulejo verde salvia.",
+      "yes": "Ducha a ras de piso sin escalón al fondo, con vidrio fijo de perfil negro, rejilla lineal, ducha de techo y de mano, nicho iluminado y barra de apoyo. Mueble de lavamanos flotante de roble claro con espejo redondo iluminado y sanitario suspendido. Porcelanato antideslizante tipo piedra y una pared en azulejo verde salvia.",
       "no": "Escalón ni puerta batiente en la ducha, para entrar sin tropezar.",
       "ops": "Extractor con sensor de humedad."
      },
@@ -4131,7 +4102,7 @@ window.BIM_DATA = {
       "short": "Estudio",
       "area": "13,3 m²",
       "dims": "2,90 × 4,60 m",
-      "yes": "Sofá cama tapizado, escritorio de nogal contra la ventana con repisas flotantes y clóset. Hacia la sala tiene una puerta corrediza de vidrio de 2,40 m con perfil negro y cortina: abierta amplía la sala, cerrada es una alcoba con su puerta al pasillo y su ventana a la calle.",
+      "yes": "Sofá cama tapizado, escritorio de roble claro contra la ventana con repisas flotantes y clóset. Hacia la sala tiene una puerta corrediza de vidrio de 2,40 m con perfil negro y cortina: abierta amplía la sala, cerrada es una alcoba con su puerta al pasillo y su ventana a la calle.",
       "no": "",
       "ops": "Sigue siendo una alcoba con ventana: el apartamento conserva sus 2 habitaciones para la venta."
      },
@@ -4146,23 +4117,23 @@ window.BIM_DATA = {
       "short": "Alcoba",
       "area": "13,3 m²",
       "dims": "2,90 × 4,60 m",
-      "yes": "Cama queen con cabecero alto tapizado en lino contra el muro izquierdo y luz LED cálida detrás; mesas de noche flotantes de nogal con lámparas colgantes de vidrio ámbar. Clóset de piso a techo de 1,60 m en nogal sin manijas, a la derecha al entrar. Butaca de lectura junto al ventanal de piso a techo con cortinas gruesas y visillo; vidrio acústico. Queda un paso libre de 0,90 m al lado de la cama.",
+      "yes": "Cama queen con cabecero alto tapizado en lino contra el muro izquierdo y luz LED cálida detrás; mesas de noche flotantes de roble claro con lámparas colgantes de vidrio ámbar. Clóset de piso a techo de 1,60 m en roble claro sin manijas, a la derecha al entrar. Butaca de lectura junto al ventanal de piso a techo con cortinas gruesas y visillo; vidrio acústico. Quedan 0,78 m libres al pie de la cama.",
       "no": "",
       "ops": "Sin mesas de noche de esquinas filosas ni tapetes que se doblen: tapete grande de lana bajo la cama."
      },
      {
       "id": "r3-b-pas",
-      "x": 4.3,
+      "x": 9,
       "y": 4.6,
-      "w": 5.7,
+      "w": 1,
       "h": 1.8,
       "kind": "corridor",
       "tone": "core",
-      "name": "302, recibidor y pasillo",
-      "short": "Recibidor",
-      "area": "10,3 m²",
-      "dims": "5,70 × 1,80 m",
-      "yes": "Entrada del apartamento desde el hall; reparte a la sala, las 2 alcobas y el baño. Clóset de abrigos y de lavadora-secadora.",
+      "name": "302, paso a las alcobas",
+      "short": "Paso",
+      "area": "1,8 m²",
+      "dims": "1,00 × 1,80 m",
+      "yes": "Las dos alcobas y el baño quedan juntos, al fondo y lejos de la entrada.",
       "no": "",
       "ops": ""
      },
@@ -4184,7 +4155,7 @@ window.BIM_DATA = {
      },
      {
       "id": "r3-b-alc1",
-      "x": 4.3,
+      "x": 9,
       "y": 0,
       "w": 3,
       "h": 4.6,
@@ -4193,37 +4164,37 @@ window.BIM_DATA = {
       "short": "Alcoba",
       "area": "13,8 m²",
       "dims": "3,00 × 4,60 m",
-      "yes": "Cama doble, clóset y ventana al patio: la alcoba más silenciosa del piso.",
+      "yes": "Cama doble, clóset de 1,80 m y ventana al patio: la alcoba más silenciosa del piso.",
       "no": "",
       "ops": ""
      },
      {
       "id": "r3-b-coc",
-      "x": 7.3,
-      "y": 2.6,
+      "x": 4.3,
+      "y": 4.6,
       "w": 4.7,
-      "h": 2,
+      "h": 1.8,
       "kind": "kitchen_home",
-      "name": "302, cocina con barra",
+      "name": "302, entrada y cocina",
       "short": "Cocina",
-      "area": "9,4 m²",
-      "dims": "4,70 × 2,00 m",
-      "yes": "Se entra desde el recibidor. Cocina en U: estufa de inducción junto a la entrada, lavaplatos contra el muro, barra hacia la sala y nevera al final.",
+      "area": "8,5 m²",
+      "dims": "4,70 × 1,80 m",
+      "yes": "Se entra a la zona social. Cocina de 3,35 m contra el muro, con lavaplatos, inducción, lavadora-secadora y nevera panelada, y una isla de 2,20 m con tres butacos que mira a la sala.",
       "no": "",
       "ops": "Sin gas pesado; extractor con ducto a cubierta. Arriendo del apartamento completo unos $2,8M al mes con su parqueadero."
      },
      {
       "id": "r3-b-sala",
-      "x": 7.3,
+      "x": 4.3,
       "y": 0,
       "w": 4.7,
-      "h": 2.6,
+      "h": 4.6,
       "kind": "apt_social",
       "name": "302, sala y comedor",
       "short": "Sala 302",
-      "area": "12,2 m²",
-      "dims": "4,70 × 2,60 m",
-      "yes": "Sala y comedor para 4 con ventanal de 3,60 m al patio verde: el lado más silencioso.",
+      "area": "21,6 m²",
+      "dims": "4,70 × 4,60 m",
+      "yes": "Comedor redondo para 4 y sala con dos ventanales al patio verde. Con la cocina suma 30 m² sin muros.",
       "no": "",
       "ops": ""
      },
@@ -4238,7 +4209,7 @@ window.BIM_DATA = {
       "short": "Alcoba",
       "area": "19,8 m²",
       "dims": "3,00 × 6,60 m",
-      "yes": "Alcoba amplia a la calle con clóset y escritorio; se llega por el pasillo del 302.",
+      "yes": "Alcoba amplia a la calle con clóset y escritorio. Queda frente al baño.",
       "no": "",
       "ops": ""
      }
@@ -4281,7 +4252,7 @@ window.BIM_DATA = {
      ],
      [
       7.3,
-      4.6,
+      6.2,
       7.3,
       13
      ],
@@ -4336,11 +4307,6 @@ window.BIM_DATA = {
       5.8,
       4.6,
       "h"
-     ],
-     [
-      7.3,
-      5.4,
-      "v"
      ],
      [
       7.9,
@@ -4463,7 +4429,7 @@ window.BIM_DATA = {
       "short": "Hall",
       "area": "4,8 m²",
       "dims": "3,00 × 1,60 m",
-      "yes": "Una puerta separa la zona social del ala de alcobas; da a la alcoba 3 y al pasillo de la suite.",
+      "yes": "Una sola puerta separa la sala de las alcobas. Pasada esa puerta, el hall y el pasillo son un mismo espacio.",
       "no": "",
       "ops": ""
      },
@@ -4540,7 +4506,7 @@ window.BIM_DATA = {
       "short": "Baño",
       "area": "7,0 m²",
       "dims": "3,50 × 2,00 m",
-      "yes": "Mueble de doble lavamanos de 1,40 m con espejo iluminado, ducha de piso a techo de 1,20 × 0,90 m con división de vidrio y sanitario aparte.",
+      "yes": "Mueble de doble lavamanos de 1,40 m con espejo iluminado, ducha de piso a techo de 1,84 × 0,98 m con división de vidrio y sanitario aparte.",
       "no": "",
       "ops": "Extracción mecánica a cubierta."
      },
