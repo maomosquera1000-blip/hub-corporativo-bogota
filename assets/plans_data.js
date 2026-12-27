@@ -770,7 +770,7 @@ window.BIM_DATA = {
    },
    "3": {
     "title": "Piso 3",
-    "sub": "Coworking con luz por dos lados, tres salas de juntas y cuatro cabinas.",
+    "sub": "Coworking abierto de 48 puestos, de la calle hasta el fondo, con una sala de juntas y cuatro cabinas.",
     "zones": [
      {
       "id": "e3-open",
@@ -779,13 +779,13 @@ window.BIM_DATA = {
       "w": 9.8,
       "h": 4.3,
       "kind": "cowork_open",
-      "name": "Casa Tardeo Coworking, 24 puestos",
-      "short": "Coworking",
+      "name": "Coworking, mesas del frente, 30 puestos",
+      "short": "Coworking, frente",
       "area": "42,1 m²",
       "dims": "9,80 × 4,30 m",
-      "yes": "Tres mesas largas de ocho puestos con tomas y red, 24 sillas ergonómicas y vidrio de piso a techo hacia la calle y la carrera.",
+      "yes": "Tres mesas largas de diez puestos con tomas y red, sillas ergonómicas y vidrio de piso a techo hacia la calle y la carrera. Cada persona tiene 80 cm de mesa.",
       "no": "Mesas con dueño. Al final del día no se deja nada encima.",
-      "ops": "Atiende entre 45 y 55 personas que van y vienen. No conviene pasar de 24 puestos."
+      "ops": "Entre las sillas de una mesa y otra queda 1 m libre. No conviene meter una cuarta mesa."
      },
      {
       "id": "e3-lob",
@@ -794,28 +794,28 @@ window.BIM_DATA = {
       "w": 9.4,
       "h": 2.05,
       "kind": "corridor",
-      "name": "Llegada, café y casilleros",
-      "short": "Café y casilleros",
+      "name": "Llegada y café",
+      "short": "Llegada y café",
       "area": "19,3 m²",
       "dims": "9,40 × 2,05 m",
-      "yes": "Se abre al coworking sin muro. Mesón de café, 16 casilleros y pantalla de reservas.",
+      "yes": "Se abre al coworking sin ningún muro. Mesón de café y pantalla para ver las reservas.",
       "no": "Cajas frente a la escalera.",
       "ops": ""
      },
      {
-      "id": "e3-sala",
+      "id": "e3-cen",
       "x": 9.25,
       "y": 0,
       "w": 2.75,
       "h": 4.85,
-      "kind": "boardroom_p3",
-      "name": "Sala de juntas 1, 6 personas",
-      "short": "Sala 1",
+      "kind": "cowork_open",
+      "name": "Coworking, mesa del centro, 8 puestos",
+      "short": "Coworking, centro",
       "area": "13,3 m²",
       "dims": "2,75 × 4,85 m",
-      "yes": "Mesa para seis, ventana a la carrera, televisor de 65 pulgadas, tablero y buen aislamiento de ruido.",
-      "no": "Doble pantalla.",
-      "ops": "Se reserva por una o dos horas y se abre con código. Es el espacio guardado para la segunda escalera."
+      "yes": "Mesa de ocho puestos junto a la ventana de la carrera, sin muros alrededor.",
+      "no": "Una mesa más grande: aquí se necesita aire para pasar.",
+      "ops": "Es el espacio guardado para la segunda escalera. Por eso solo lleva una mesa, que se mueve en un día."
      },
      {
       "id": "e3-pods",
@@ -839,28 +839,28 @@ window.BIM_DATA = {
       "w": 2.8,
       "h": 5,
       "kind": "boardroom_p3",
-      "name": "Sala de juntas 2, 6 personas",
-      "short": "Sala 2",
+      "name": "Sala de juntas, 6 personas",
+      "short": "Sala",
       "area": "14,0 m²",
       "dims": "2,80 × 5,00 m",
-      "yes": "Mesa para seis, ventana al patio, televisor de 65 pulgadas y buen aislamiento de ruido.",
+      "yes": "Mesa para seis, ventana al patio, televisor de 65 pulgadas y un muro de vidrio hacia el coworking, que deja pasar la luz.",
       "no": "",
-      "ops": "Se reserva por una o dos horas y se abre con código."
+      "ops": "Es la única sala del piso. Se reserva por una o dos horas y se abre con código. La otra es la sala grande del piso 4."
      },
      {
-      "id": "e3-sala3",
+      "id": "e3-fon",
       "x": 8.8,
       "y": -6.3,
       "w": 3.2,
-      "h": 5,
-      "kind": "boardroom_p3",
-      "name": "Sala de juntas 3, 6 personas",
-      "short": "Sala 3",
-      "area": "16,0 m²",
-      "dims": "3,20 × 5,00 m",
-      "yes": "Mesa para seis, ventana a la carrera, televisor de 65 pulgadas y tablero.",
-      "no": "",
-      "ops": "Se reserva por una o dos horas y se abre con código."
+      "h": 6.3,
+      "kind": "cowork_open",
+      "name": "Coworking, mesa del fondo, 10 puestos",
+      "short": "Coworking, fondo",
+      "area": "20,2 m²",
+      "dims": "3,20 × 6,30 m",
+      "yes": "Mesa de diez puestos con ventana a la carrera, doce armarios para guardar equipos de las empresas e impresora.",
+      "no": "Llamadas: es la zona callada del piso.",
+      "ops": "Para llamar están las cabinas y la sala."
      },
      {
       "id": "e3-pas",
@@ -869,28 +869,27 @@ window.BIM_DATA = {
       "w": 1.35,
       "h": 4.85,
       "kind": "corridor",
-      "tone": "core",
-      "name": "Paso a la parte de atrás",
-      "short": "Paso",
+      "name": "Paso y casilleros",
+      "short": "Casilleros",
       "area": "6,5 m²",
       "dims": "1,35 × 4,85 m",
-      "yes": "Lleva a las salas 2 y 3 y al baño de mujeres. Mide 1,23 m libres.",
+      "yes": "Treinta casilleros de 40 cm contra el muro del baño accesible, cerca de la llegada. Frente a ellos quedan 1,24 m libres.",
       "no": "",
-      "ops": ""
+      "ops": "Lleva a la mesa del fondo, a la sala y al baño de hombres."
      },
      {
       "id": "e3-hall2",
       "x": 7.6,
       "y": -1.3,
-      "w": 2.4,
+      "w": 1.2,
       "h": 1.3,
       "kind": "corridor",
       "tone": "core",
-      "name": "Llegada a la parte de atrás",
+      "name": "Llegada a la sala",
       "short": "Llegada",
-      "area": "3,1 m²",
-      "dims": "2,40 × 1,30 m",
-      "yes": "Reparte a las salas 2 y 3, que tienen frente de vidrio y dejan pasar la luz.",
+      "area": "1,6 m²",
+      "dims": "1,20 × 1,30 m",
+      "yes": "Da a la sala de juntas y al cuarto de aseo, y queda abierta al coworking.",
       "no": "",
       "ops": ""
      },
@@ -911,21 +910,6 @@ window.BIM_DATA = {
       "ops": ""
      },
      {
-      "id": "e3-dep",
-      "x": 10,
-      "y": -1.3,
-      "w": 2,
-      "h": 1.3,
-      "kind": "storage",
-      "name": "Impresión y papelería",
-      "short": "Impresión",
-      "area": "2,6 m²",
-      "dims": "2,00 × 1,30 m",
-      "yes": "Impresora, papel y paquetes que llegan para los miembros.",
-      "no": "",
-      "ops": ""
-     },
-     {
       "id": "e3-bh",
       "x": 6.1,
       "y": 0,
@@ -937,7 +921,7 @@ window.BIM_DATA = {
       "short": "Hombres",
       "area": "5,0 m²",
       "dims": "1,80 × 2,75 m",
-      "yes": "Dos cabinas cerradas de piso a techo y mesón de piedra de pared a pared con dos lavamanos, espejo iluminado y extractor al ducto. Se entra por el pasillo, sin puerta.",
+      "yes": "Dos cabinas cerradas de piso a techo y mesón de piedra de pared a pared con dos lavamanos, espejo iluminado y extractor al ducto. Tiene puerta corrediza para que no se vea desde las mesas.",
       "no": "",
       "ops": ""
      },
@@ -971,7 +955,7 @@ window.BIM_DATA = {
       "dims": "1,80 × 4,85 m",
       "yes": "Dos cabinas cerradas de piso a techo, mesón de piedra de 2,40 m con tres lavamanos, espejo iluminado de lado a lado y ventana al patio.",
       "no": "",
-      "ops": "Con el de hombres y el accesible hay cinco sanitarios para unas 50 personas. La norma pide uno por cada 15."
+      "ops": "Con el de hombres y el accesible hay cinco sanitarios para unas 60 personas. La norma pide uno por cada 15."
      },
      {
       "id": "e3-vest",
@@ -1010,25 +994,19 @@ window.BIM_DATA = {
      [
       6,
       0.06,
-      12,
+      7.9,
       0.06
      ],
      [
       6,
       -1.3,
-      12,
+      8.8,
       -1.3
      ],
      [
       7.6,
       -1.3,
       7.6,
-      0
-     ],
-     [
-      10,
-      -1.3,
-      10,
       0
      ],
      [
@@ -1062,15 +1040,9 @@ window.BIM_DATA = {
       4.85
      ],
      [
-      9.25,
-      0,
-      9.25,
-      4.85
-     ],
-     [
       0,
       4.85,
-      12,
+      7.9,
       4.85
      ],
      [
@@ -1124,37 +1096,12 @@ window.BIM_DATA = {
       "v"
      ],
      [
-      10.6,
-      4.85,
-      "h"
-     ],
-     [
-      8.575,
-      4.85,
-      "h"
-     ],
-     [
-      8.575,
-      0.06,
-      "h"
-     ],
-     [
       7.6,
       -0.65,
       "v"
      ],
      [
-      10,
-      -0.65,
-      "v"
-     ],
-     [
       8.2,
-      -1.3,
-      "h"
-     ],
-     [
-      9.35,
       -1.3,
       "h"
      ],
@@ -1182,7 +1129,7 @@ window.BIM_DATA = {
    },
    "4": {
     "title": "Piso 4",
-    "sub": "Dos oficinas de gerencia, dos oficinas de equipo, un coworking pequeño y la sala grande en la esquina.",
+    "sub": "Dos oficinas de gerencia, dos oficinas de equipo, un coworking de ocho puestos y la sala grande en la esquina.",
     "zones": [
      {
       "id": "e4-of1",
@@ -1252,13 +1199,13 @@ window.BIM_DATA = {
       "w": 2.75,
       "h": 4.85,
       "kind": "coworking",
-      "name": "Coworking del piso 4",
+      "name": "Coworking del piso 4, 8 puestos",
       "short": "Coworking",
       "area": "13,3 m²",
       "dims": "2,75 × 4,85 m",
-      "yes": "Una mesa larga para seis personas, abierta al pasillo y con ventana a la carrera. Sirve para tener cerca a la gente que se necesite arriba.",
-      "no": "Puertas ni muros hacia el pasillo.",
-      "ops": "Es el espacio guardado para la segunda escalera. Por eso solo lleva una mesa, que se mueve en un día."
+      "yes": "Una mesa larga para ocho personas, abierta al pasillo y al paso, con ventana a la carrera y la cocineta al frente.",
+      "no": "Puertas ni muros.",
+      "ops": "Suma con los 48 puestos del piso 3. Es el espacio guardado para la segunda escalera: por eso solo lleva una mesa, que se mueve en un día."
      },
      {
       "id": "e4-of3",
@@ -1297,12 +1244,11 @@ window.BIM_DATA = {
       "w": 1.35,
       "h": 4.85,
       "kind": "corridor",
-      "tone": "core",
       "name": "Paso a la parte de atrás",
       "short": "Paso",
       "area": "6,5 m²",
       "dims": "1,35 × 4,85 m",
-      "yes": "Lleva a tecnología y finanzas, con la cocineta abierta a un lado. Mide 1,23 m libres.",
+      "yes": "Lleva a tecnología y finanzas, con la cocineta y el coworking abiertos a los lados y 18 casilleros a la entrada. Frente a ellos quedan 1,24 m libres.",
       "no": "",
       "ops": ""
      },
@@ -1489,15 +1435,9 @@ window.BIM_DATA = {
       4.85
      ],
      [
-      9.25,
-      0,
-      9.25,
-      4.85
-     ],
-     [
       0,
       4.85,
-      9.25,
+      7.9,
       4.85
      ],
      [
@@ -1554,11 +1494,6 @@ window.BIM_DATA = {
      ],
      [
       7,
-      4.85,
-      "h"
-     ],
-     [
-      8.575,
       4.85,
       "h"
      ],

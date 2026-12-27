@@ -41,7 +41,7 @@ function Plano(key) {
   function zoneAt(l, x, y) { return D.levels[l].zones.find(z => x > z.x && x < z.x + z.w && y > z.y && y < z.y + z.h); }
   const soft = z => /corridor|lobby|reception|clinic_rec|core/.test(z.kind) || z.tone === "core" && /corridor/.test(z.kind);
   function doorSym(l, d, ox, oy, S) {
-    const [t, w, force] = window.planDoor(key, l, d), h = d[2] === "h", x = ox + d[0] * S, y = oy + d[1] * S, r = w * S, T = 0.2 * S;
+    const [t, w, force, lado] = window.planDoor(key, l, d), h = d[2] === "h", x = ox + d[0] * S, y = oy + d[1] * S, r = w * S, T = 0.2 * S;
     if (t === "x") return "";
     let g = h ? rect(x - r / 2, y - T / 2, r, T, "#fff", "none", 0) : rect(x - T / 2, y - r / 2, T, r, "#fff", "none", 0);
     if (t === "o") return g;
@@ -54,7 +54,7 @@ function Plano(key) {
     let dir = !za ? 1 : !zb ? -1 : soft(za) && !soft(zb) ? 1 : soft(zb) && !soft(za) ? -1 : za.w * za.h <= zb.w * zb.h ? -1 : 1;
     if (force) dir = force;
     const zt = (dir < 0 ? za : zb) || za || zb, lo = h ? d[0] - zt.x : d[1] - zt.y, hi = h ? zt.x + zt.w - d[0] : zt.y + zt.h - d[1];
-    if (t === "c") { const off = dir * 0.13 * S, sg = lo <= hi ? 1 : -1, a0 = -r / 2 + sg * r * 0.45, b0 = r / 2 + sg * r * 0.45; return g + (h ? line(x + a0, y + off, x + b0, y + off, 0.5, RED) : line(x + off, y + a0, x + off, y + b0, 0.5, RED)); }
+    if (t === "c") { const off = dir * 0.13 * S, sg = lado || (lo <= hi ? 1 : -1), a0 = -r / 2 + sg * r * 0.45, b0 = r / 2 + sg * r * 0.45; return g + (h ? line(x + a0, y + off, x + b0, y + off, 0.5, RED) : line(x + off, y + a0, x + off, y + b0, 0.5, RED)); }
     const leaf = (hinge, sgn, len) => h
       ? line(x + hinge, y, x + hinge, y + dir * len, 0.35, RED) + `<path d="M${x + hinge} ${y + dir * len} A${len} ${len} 0 0 ${(sgn * dir > 0) ? 0 : 1} ${x + hinge + sgn * len} ${y}" fill="none" stroke="${RED}" stroke-width="0.14"/>`
       : line(x, y + hinge, x + dir * len, y + hinge, 0.35, RED) + `<path d="M${x + dir * len} ${y + hinge} A${len} ${len} 0 0 ${(sgn * dir > 0) ? 1 : 0} ${x} ${y + hinge + sgn * len}" fill="none" stroke="${RED}" stroke-width="0.14"/>`;
@@ -110,7 +110,7 @@ function Plano(key) {
     ((X.side || {})[l] || []).forEach(a => { g += sideSym(a, ox, oy, S, T); });
     ((X.patio || {})[l] || []).forEach(a => { g += sideSym(a, ox, oy, S, T, X.wing.x0 * S + T / 2); });
     ((X.inner || {})[l] || []).forEach(a => { g += winSym(a, oy + 10.6 * S, ox, S, t * 1.15); });
-    ((X.glass || {})[l] || []).forEach(a => { g += winSym([a[0], a[2]], oy + a[1] * S, ox, S, t * 1.02); });
+    ((X.glass || {})[l] || []).forEach(a => { g += a[0] === a[2] ? sideSym([a[1], a[3]], ox, oy, S, t * 0.95, a[0] * S) : winSym([a[0], a[2]], oy + a[1] * S, ox, S, t * 1.02); });
     L.doors.forEach(d => { const dd = d[1] >= H - 0.01 && d[2] === "h" ? [d[0], d[1] - 0.075, "h"] : d[1] <= 0.01 && d[2] === "h" ? [d[0], d[1] < 0 ? d[1] : 0.075, "h"] : d[2] === "v" && d[0] >= W - 0.01 ? [W - 0.075, d[1], "v"] : d; const k = window.planDoor(key, l, d); const keep = window.planDoor; window.planDoor = () => k; g += doorSym(l, dd, ox, oy, S); window.planDoor = keep; });
     if (X.reserve && !o.noLabels) { const r = X.reserve; g += rect(ox + (r.x + 0.1) * S, oy + (r.y + 0.19) * S, (r.w - 0.29) * S, (r.h - 0.29) * S, "none", GRN, 0.5, "2 1.2"); }
     // nombres, en el lugar más despejado de cada espacio
