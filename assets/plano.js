@@ -217,7 +217,7 @@ function Plano(key) {
         [[3.35, 4.0], [5.68, 6.35], [8.1, 8.75]].forEach(c => { for (let i = 0; i < (c[1] - c[0]) * S / 0.9; i++) g += line(x(c[0]) + i * 0.9 + 0.4, Y(F[2] + 0.28), x(c[0]) + i * 0.9 + 0.4, Y(F[2] + 2.5), 0.5, "#8a5a3c"); });
       }
       lvls.forEach(l => (A[l] || []).forEach(a => g += openEl(a, x, Y(F[l - 1]), S, st)));
-      if (!mir) { g += `<path d="M${x(0.1)} ${Y(3.15)} H${x(3.45)} L${x(3.6)} ${Y(2.75)} H${x(-0.05)} Z" fill="#24292a"/>` + text(x(1.75), Y(2.88), "Casa Tardeo Café", Math.min(3.2, 0.24 * S), "middle", { b: 1, c: "#fff" }); [[0.2, 2.1], [10, 11.9]].forEach(b => { for (let i = 0; i < 14; i++) g += `<circle cx="${x(b[0] + 0.1 + i * (b[1] - b[0] - 0.2) / 13)}" cy="${Y(F[1] + 0.32)}" r="1.3" fill="#5d8264"/>`; }); }
+      if (!mir) { g += `<path d="M${x(0.1)} ${Y(3.15)} H${x(3.45)} L${x(3.6)} ${Y(2.75)} H${x(-0.05)} Z" fill="#24292a"/>` + text(x(1.66), Y(3.64), "CASA TARDEO CAFÉ", Math.min(2.9, 0.215 * S), "middle", { b: 1, c: "#7d4f12" }); [[0.2, 2.1], [10, 11.9]].forEach(b => { for (let i = 0; i < 14; i++) g += `<circle cx="${x(b[0] + 0.1 + i * (b[1] - b[0] - 0.2) / 13)}" cy="${Y(F[1] + 0.32)}" r="1.3" fill="#5d8264"/>`; }); }
     }
     if (key === "fund") {
       const st = { lit: "#dfeaea", gate: "#1f5a43" };
@@ -233,7 +233,7 @@ function Plano(key) {
       g += rect(ox, Y(3.4), W * S, 3.4 * S, "#eae5db", INK, 0.25) + rect(ox, Y(0.12), W * S, 0.12 * S, "#b9b4aa", "none", 0);
       A[1].forEach(a => g += openEl(a, x, gy, S, { lit: "#f4f6f5", clean: 1, pane: 2 }));
       g += rect(x(2.4), Y(2.7), 3.2 * S, 2.7 * S, "#f4f6f5", INK, 0.35) + rect(x(2.4), Y(2.7), 3.2 * S, 0.3 * S, "#9aa09d", INK, 0.2) + line(x(2.4), Y(2.6), x(5.6), Y(2.6), 0.12) + line(x(2.4), Y(2.5), x(5.6), Y(2.5), 0.12);   // cortina metálica recogida
-      g += rect(x(0.3), Y(3.3), 7.4 * S, 0.5 * S, "#24282a", "none", 0) + text(x(4), Y(2.93), "URBAN STYLE", 5.6, "middle", { b: 1, c: "#fff" });
+      g += rect(x(0.3), Y(3.3), 7.4 * S, 0.5 * S, "#24282a", "none", 0) + text(x(4), Y(2.94), "URBAN STYLE", 4.1, "middle", { b: 1, c: "#fff" });
     }
     if (key === "bar") {
       const st = { lit: "#f3dfb8", gate: "#39403c", door: "#4a4e51" };
@@ -285,7 +285,8 @@ function Plano(key) {
         });
         if (axis === "x") {
           const fo = ((X.front || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]), re = ((X.rear || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]);
-          g += seg(b0 + 0.075, 0.15, b0 ? [] : re); if (cov[1] === H) g += seg(H - inRec(l, at) - 0.075, 0.15, fo);
+          g += seg(b0 + 0.075, 0.15, b0 ? [] : re); if (key === "rop" && at > 2.4 && at < 5.6) fo.push([0, 2.7]);   // cortina de la entrada
+          if (cov[1] === H) g += seg(H - inRec(l, at) - 0.075, 0.15, fo);
         } else g += (cov[0] === 0 ? seg(0.075, 0.15, []) : "") + (key === "edif" && cov[1] < W ? "" : seg(W - 0.075, 0.15, cov[1] === W ? ((X.side || {})[l] || []).filter(a => at >= a[0] && at <= a[1]).map(a => [a[2], a[3]]) : [])); if (axis === "y" && cov[1] < W) g += seg(cov[1], 0.12, [[1.05, 2.6]]);
       }
       if (key === "edif" && l === 5 && axis === "x" && at > X.wing.x0) g += seg5(P, Y, S, f, at);   // vidrio del salón, techo de vidrio del jardín y vidrio hacia la terraza

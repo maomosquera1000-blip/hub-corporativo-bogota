@@ -6,7 +6,7 @@ https://maomosquera1000-blip.github.io/hub-corporativo-bogota/
 
 | Proyecto | Ciudad | Planos |
 |---|---|---|
-| Edificio de oficinas | Bogotá | 5 pisos, 75 espacios |
+| Edificio Casa Tardeo | Bogotá | 5 pisos, 75 espacios |
 | Fundación Pasos Futuros | Neiva | 1 piso, 27 espacios |
 | Bares Casa Tardeo | Neiva y Bogotá | 1 piso, 13 espacios |
 | Casa y renta | Bogotá | 4 pisos, 51 espacios |

@@ -779,7 +779,7 @@ window.BIM_DATA = {
       "w": 9.8,
       "h": 4.3,
       "kind": "cowork_open",
-      "name": "Coworking, 24 puestos",
+      "name": "Casa Tardeo Coworking, 24 puestos",
       "short": "Coworking",
       "area": "42,1 m²",
       "dims": "9,80 × 4,30 m",

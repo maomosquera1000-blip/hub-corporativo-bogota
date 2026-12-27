@@ -14,7 +14,7 @@ window.RADICAR = [
 ];
 window.PROYECTOS = {
   edif: {
-    name: "Edificio de oficinas", use: "Café, consultorios, coworking, oficinas y terraza en Bogotá. Cinco niveles, preparado para crecer.", scale: 75,
+    name: "Edificio Casa Tardeo", use: "Oficinas, café, consultorios, coworking y terraza en Bogotá. Cinco niveles, preparado para crecer.", scale: 75,
     lotText: "Por definir. Se dibujó para un lote esquinero de 12 × 19 m, con un solo vecino al lado.",
     where: "Bogotá: Galerías, San Felipe, Barrios Unidos o Cedritos, en esquina. El plano de localización con manzana, dirección y norte real se hace cuando se escoja el predio.",
     axes: [[0, 4.3, 7.9, 12], [0, 4.85, 11.2]], cut: { x: 1.9, y: 9, x2: 7 }, foot: ["Edificio de 5 pisos", "Altura 15,80 m"],
@@ -107,7 +107,7 @@ window.PROYECTOS = {
     ],
     roof: [], heights: ["Libre: 3,40 m.", "Techo blanco con lámparas LED de luz blanca.", "Percheros del centro: máximo 1,40 m.", "Ropa en las paredes: hasta 3,00 m.", "Los pisos de arriba no se tocan."],
     materials: ["Muro liso, pintado de claro.", "Aviso negro con letras blancas iluminadas.", "Dos vitrinas en vidrio de seguridad con marco negro.", "Cortina metálica enrollable en la entrada."],
-    todo: ["Escoger el local y medirlo.", "Pedir el concepto de uso del suelo antes de firmar.", "Pedir permiso escrito del dueño para las obras y el aviso.", "Revisar con un electricista la carga para las luces.", "Consultar el nombre Urban Style en la SIC."],
+    todo: ["Escoger el local y medirlo.", "Pedir el concepto de uso del suelo antes de firmar.", "Pedir permiso escrito del dueño para las obras y el aviso.", "Revisar con un electricista la carga para las luces.", "Consultar el nombre con un abogado: ya hay una marca Urban Style registrada para ropa."],
     labels: {}
   },
   res: {

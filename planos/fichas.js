@@ -1,9 +1,9 @@
 // Contenido de la ficha de presentación de cada proyecto (4 páginas).
 window.FICHAS = {
   edif: {
-    photo: "p1_01_fachada.jpg", pos: "50% 60%", name: "Edificio de oficinas", line: "En esquina, con un negocio en cada piso y preparado para crecer.",
+    photo: "p1_01_fachada.jpg", pos: "50% 60%", name: "Edificio Casa Tardeo", line: "Oficinas en esquina, con un negocio en cada piso y preparado para crecer.",
     facts: [["Dónde", "Esquina comercial de Bogotá"], ["Área", "821 m² en 5 pisos y 40 m² de terraza abierta"], ["Inversión", "$5.090 a $5.850 millones con lote"], ["Deja al mes", "$32,4 millones desde el segundo año"]],
-    photos: [["p1_08_rooftop_sala.jpg", "Terraza con pérgola y bar, piso 5", "79% 50%"], ["p1_02_cafeto.jpg", "Casa Tardeo Café, en la esquina", "4% 50%"], ["p1_05_nivel3_coworking.jpg", "Coworking de 24 puestos"], ["p1_10_consultorio203.jpg", "Consultorio 203, en la esquina"], ["p1_07_nivel4_oficinas_sala.jpg", "Sala para 10 personas"]],
+    photos: [["p1_08_rooftop_sala.jpg", "Terraza con pérgola y bar, piso 5", "79% 50%"], ["p1_02_cafeto.jpg", "Casa Tardeo Café, en la esquina", "4% 50%"], ["p1_05_nivel3_coworking.jpg", "Casa Tardeo Coworking, 24 puestos"], ["p1_10_consultorio203.jpg", "Consultorio 203, en la esquina"], ["p1_07_nivel4_oficinas_sala.jpg", "Sala para 10 personas"]],
     floors: ["Café de 36 m² en la esquina, recepción, dos carros, motos y bicicletas", "Seis consultorios y sala de espera", "Coworking, tres salas de juntas y cabinas", "Dos oficinas de gerencia, dos de equipo, coworking pequeño y sala grande", "Terraza con pérgola, barra y salón cubierto"],
     tables: [["Inversión, en millones", [["Lote esquinero de 228 m², con escrituras", "$1.254"], ["Obra de 783 m², con acabados normales", "$2.662"], ["Bases, columnas y escalera listas para crecer", "$180"], ["Terraza y garaje", "$198"], ["Ascensor", "$185"], ["Muebles y equipos", "$235"], ["Diseños, licencias y administración", "$545"], ["Imprevistos, intereses y predial", "$588"], ["Total", "$5.847", 1], ["Con acabados austeros", "$5.093"]]],
       ["Cada mes, al 75% de ocupación", [["Consultorios", "$14,4M"], ["Coworking", "$9,8M"], ["Oficinas y salas", "$18,4M"], ["Café y terraza, ya sin insumos ni personal", "$11,0M"], ["Gastos del edificio", "−$21,3M"], ["Queda libre", "$32,4M", 1]]]],
@@ -27,7 +27,7 @@ window.FICHAS = {
     floors: ["Barra de 6 m con ocho butacos, mesas con sillas tapizadas y reservados. Al guardar dos mesas quedan unos 13 m² de pista."],
     tables: [["Para abrir, en millones", [["Obra, pisos, baños y fachada", "$86", 0, "$138"], ["Barra, barriles y cocineta", "$35", 0, "$48"], ["Sonido, luces, televisores y cámaras", "$50", 0, "$64"], ["Muebles, aviso y caja", "$40", 0, "$56"], ["Primer inventario y licencias", "$19", 0, "$32"], ["Aislamiento de ruido", "$40 a $60", 0, "$55 a $85"], ["Arriendo y tres meses de caja", "$20 a $30", 0, "$40 a $75"], ["Total", "$290 a $320", 1, "$433 a $498"]], ["Neiva", "Bogotá"]]],
     why: ["De día vende a familias y oficinas; de noche, a la rumba. El mismo local trabaja dos veces.", "Cocineta sin estufa ni campana: montaje y operación más sencillos.", "Un acuerdo con una cervecera puede ahorrar entre $25 y $35 millones en equipos.", "El plano sirve para cualquier local de 10 × 14 m."],
-    pending: ["Escoger el local y revisar el uso del suelo antes de firmar.", "Definir con abogado y alcaldía cómo se registra: familias de día y discoteca de noche.", "Buscar el nombre Casa Tardeo en la SIC antes de mandar a hacer los avisos."]
+    pending: ["Escoger el local y revisar el uso del suelo antes de firmar.", "Definir con abogado y alcaldía cómo se registra: familias de día y discoteca de noche.", "Pedir el registro de la marca Casa Tardeo antes de mandar a hacer los avisos."]
   },
   res: {
     photo: "p4_01_torre.jpg", pos: "50% 62%", name: "Casa y renta", line: "Un café, tres apartaestudios, dos apartamentos y una casa con terraza.",
@@ -46,6 +46,6 @@ window.FICHAS = {
     floors: ["Entrada abierta y dos vitrinas, caja adelante, promociones por el centro, paredes llenas de ropa y cuatro vestidores al fondo. Bodega y baño atrás."],
     tables: [["Para abrir, en millones", [["Pintura, paredes livianas, vestidores y baño", "$9", 0, "$16"], ["Luz y tablero eléctrico", "$4", 0, "$7"], ["Cortina metálica, vitrinas y aviso", "$6", 0, "$10"], ["Malla, percheros, mesas y mostrador", "$7", 0, "$13"], ["Caja, sistema, cámaras y alarma", "$4", 0, "$7"], ["Maniquíes, bolsas y carteles", "$2", 0, "$5"], ["Mercancía", "$24", 0, "$40"], ["Primeros arriendos y tres meses de caja", "$18", 0, "$25"], ["Total", "$74", 1, "$123"]], ["Con lo básico", "Como en las fotos"]]],
     why: ["Está sobre la avenida, por donde pasa la gente todo el día.", "Una sola tienda viste a toda la familia, con precios entre $25.000 y $50.000.", "No se compra local: la plata va a mercancía y muebles, que se pueden trastear.", "Con unas 35 prendas al día se cubren los gastos, con un arriendo de $5 millones."],
-    pending: ["Escoger el local, medirlo y revisar el uso del suelo antes de firmar.", "Confirmar el arriendo: las cuentas suponen $5 millones al mes.", "Buscar el nombre Urban Style en la SIC."]
+    pending: ["Escoger el local, medirlo y revisar el uso del suelo antes de firmar.", "Confirmar el arriendo: las cuentas suponen $5 millones al mes.", "Consultar el nombre con un abogado: ya hay una marca Urban Style de ropa."]
   }
 };
