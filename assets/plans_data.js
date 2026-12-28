@@ -828,7 +828,7 @@ window.BIM_DATA = {
       "short": "Cabinas",
       "area": "9,5 m²",
       "dims": "2,20 × 4,30 m",
-      "yes": "Dos para videollamadas y dos con computador, monitor de 27 pulgadas y silla ergonómica. Vidrio doble, luz de frente y extractor silencioso. Van contra el muro del vecino, donde no quitan luz.",
+      "yes": "Dos para videollamadas y dos con computador, monitor de 27 pulgadas y silla ergonómica. Vidrio doble, luz de frente, extractor silencioso y puerta corrediza, para que no estorbe a las sillas del frente. Van contra el muro del vecino, donde no quitan luz.",
       "no": "Usuarios fijos.",
       "ops": "Se abren con el código de la reserva. Fabricarlas aquí cuesta entre $22M y $28M; importadas pasan de $75M."
      },
@@ -1584,7 +1584,7 @@ window.BIM_DATA = {
       "short": "Barra",
       "area": "11,2 m²",
       "dims": "2,60 × 4,30 m",
-      "yes": "Barra de 3,80 m contra el muro del vecino, con techo propio, torre de cerveza, enfriadores, cámara sobre la caja y persiana de cierre.",
+      "yes": "Barra de 3 m contra el muro del vecino, con la entrada del barman por el lado de la calle, con techo propio, torre de cerveza, enfriadores, cámara sobre la caja y persiana de cierre.",
       "no": "Clientes detrás de la barra. De domingo a miércoles no quedan botellas a la vista.",
       "ops": "Queda en el mismo sitio cuando el piso se cierre y se vuelva gastrobar."
      },
@@ -2983,7 +2983,7 @@ window.BIM_DATA = {
       "short": "Barra",
       "area": "21,8 m²",
       "dims": "3,20 × 6,80 m",
-      "yes": "Barra de 6 m de largo y 1,05 m de alto, con tapa de piedra gris clara, frente de roble claro liso y luz cálida por debajo. Ocho butacos tapizados en verde, con espaldar y apoyo para los pies. Debajo hay ganchos para el bolso y tomas USB.",
+      "yes": "Barra de 5,7 m de largo y 1,05 m de alto, con tapa de piedra gris clara, frente de roble claro liso y luz cálida por debajo. Ocho butacos tapizados en verde, con espaldar y apoyo para los pies. Debajo hay ganchos para el bolso y tomas USB.",
       "no": "Butacos sin espaldar o de metal sin cojín.",
       "ops": "Las botellas se pesan cada día, se sirve con medidor y las anulaciones piden clave. El agua en jarra es gratis."
      },

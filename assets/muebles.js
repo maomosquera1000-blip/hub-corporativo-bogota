@@ -65,7 +65,7 @@ function mueblesOficinas(id, x, y, w, h, m) {
       let g = wc(0.27, 0.16) + wc(1.11, 0.16) + N(0.9, 0.12, 0.9, 1.55) + R(0.06, 2.0, 0.48, 2.4) + [2.4, 3.2, 4.0].map(b => C(0.3, b, 0.14)).join("") + N(0.08, 2.05, 0.08, 4.35, "#5f9aa8", 2.4);
       [[0.06, 0.18], [0.78, 1.02], [1.62, 1.74]].forEach(q => g += N(q[0], 1.55, q[1], 1.55)); return g; }
     case "e2-vest": case "e3-vest": case "e4-vest": case "e5-vest": { const b = h / m; return `<rect x="${x + 0.15*m}" y="${y + (b - 0.95)*m}" width="${1.2*m}" height="${0.8*m}" fill="#1f5a43" fill-opacity="0.08" stroke="#1f5a43" stroke-opacity="0.6" stroke-dasharray="3 2" />` + pasillo(2.4, b - 1.0, 1.3, 0.4); }
-    case "e3-open": { let g = ""; [0.95, 4.05, 7.15].forEach(a => { g += R(a + 0.45, 0.1, 1.2, 4.0, 1); for (let i = 0; i < 5; i++) g += C(a + 0.2, 0.5 + i * 0.8, 0.2) + C(a + 1.9, 0.5 + i * 0.8, 0.2); }); return g; }
+    case "e3-open": { let g = ""; [1.05, 4.15, 7.25].forEach(a => { g += R(a + 0.45, 0.1, 1.2, 4.0, 1); for (let i = 0; i < 5; i++) g += C(a + 0.2, 0.5 + i * 0.8, 0.2) + C(a + 1.9, 0.5 + i * 0.8, 0.2); }); return g; }
     case "e3-lob": return R(3.12, 0.1, 0.72, 0.5, 1) + pasillo(0.3, 1.25, 8.9, 1.25);
     case "e3-cen": case "e4-of2": { let g = R(0.75, 0.6, 1.0, 3.2, 1); for (let i = 0; i < 4; i++) g += C(0.5, 1.0 + i * 0.8, 0.2) + C(2.0, 1.0 + i * 0.8, 0.2); return g; }   // mesa de 3,20 × 1,00 m para ocho
     case "e3-sala2": { const c = 1.4; let g = R(c - 0.5, 1.0, 1.0, 2.2, 1, 4) + R(c - 0.55, 0.17, 1.1, 0.08, 1); for (let i = 0; i < 3; i++) g += C(c - 0.75, 1.4 + i * 0.7) + C(c + 0.75, 1.4 + i * 0.7); return g; }
@@ -86,8 +86,8 @@ function mueblesOficinas(id, x, y, w, h, m) {
       return g + mesa(2.2, 0.7) + mesa(4.57, 2.68); }
     case "e5-jar": { let g = ""; [0.42, 1.3, 2.15, 3.85, 4.7, 5.58].forEach((a, i) => g += `<circle cx="${x + a*m}" cy="${y + 0.52*m}" r="${0.23 * m}" fill="#1f5a43" fill-opacity="0.16" stroke="#1f5a43" stroke-opacity="0.55" />`); return g; }
     case "e5-hall": { let g = pasillo(0.3, 0.75, 6.2, 0.75); [5.75, 8.25].forEach(a => g += silla4(a, 1.5)); return g; }
-    case "e5-bar": { let g = R(0.15, 0.15, 0.55, 3.9, 1) + R(1.75, 0.25, 0.65, 3.8, 1); return g; }
-    case "e5-perg": { let g = ""; [0, 1, 2, 3, 4].forEach(i => g += C(0.28, 0.4 + i * 0.68, 0.19)); g += R(1.95, 1.0, 1.9, 0.68, 1, 6) + R(1.95, 3.0, 1.9, 0.68, 1, 6) + R(4.05, 1.99, 0.65, 0.7, 1, 6) + R(2.2, 2.06, 1.3, 0.56) + N(1.05, 0.15, 1.05, 3.6, "#1f5a43", 1.3, "5 4") + N(1.05, 0.5, 4.3, 0.5, "#1f5a43", 1.3, "5 4"); g += `<circle cx="${x + 2.85*m}" cy="${y + 2.34*m}" r="${0.22*m}" stroke="#9a3f25" stroke-width="1.3" fill="#9a3f25" fill-opacity="0.12" />`; return g + green(0.05, 3.7, 4.75, 0.45) + N(0, 4.24, 4.8, 4.24, "#5f9aa8", 3) + N(2.7, 0, 4.8, 0, "#5f9aa8", 3); }
+    case "e5-bar": { let g = R(0.15, 0.15, 0.55, 3.9, 1) + R(1.75, 0.15, 0.65, 3.05, 1); return g; }
+    case "e5-perg": { let g = ""; [0, 1, 2, 3, 4].forEach(i => g += C(0.28, 0.45 + i * 0.6, 0.19)); g += R(1.95, 1.0, 1.9, 0.68, 1, 6) + R(1.95, 3.0, 1.9, 0.68, 1, 6) + R(4.05, 1.99, 0.65, 0.7, 1, 6) + R(2.2, 2.06, 1.3, 0.56) + N(1.05, 0.15, 1.05, 3.6, "#1f5a43", 1.3, "5 4") + N(1.05, 0.5, 4.3, 0.5, "#1f5a43", 1.3, "5 4"); g += `<circle cx="${x + 2.85*m}" cy="${y + 2.34*m}" r="${0.22*m}" stroke="#9a3f25" stroke-width="1.3" fill="#9a3f25" fill-opacity="0.12" />`; return g + green(1.05, 3.7, 3.75, 0.45) + N(0, 4.24, 4.8, 4.24, "#5f9aa8", 3) + N(2.7, 0, 4.8, 0, "#5f9aa8", 3); }
     case "e5-mir": {       // banca contra la jardinera con tres mesas para dos y otras dos mesas para dos junto al vidrio
       let g = R(0.12, 3.14, 3.72, 0.52, 1, 4); [0.72, 1.98, 3.24].forEach(a => g += R(a - 0.35, 2.4, 0.7, 0.7, 1) + R(a - 0.21, 1.94, 0.42, 0.42, 0, 4));
       [0.58, 2.66].forEach(a => g += R(a, 0.2, 0.7, 0.7, 1) + R(a - 0.46, 0.34, 0.42, 0.42, 0, 4) + R(a + 0.74, 0.34, 0.42, 0.42, 0, 4));
@@ -149,7 +149,6 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     } else if (id === "r4-vest") {
       g += R(0.05, 0.1, 0.6, 1.8, "f") + R(2.74, 0.1, 0.6, 1.8, "f");          // clósets a los dos lados
       for (let i = 0; i < 6; i++) { g += `<line x1="${x + 0.12*pm}" y1="${y + (0.25 + i*0.28)*pm}" x2="${x + 0.58*pm}" y2="${y + (0.25 + i*0.28)*pm}" stroke="#18201c" stroke-opacity="0.3" />`; g += `<line x1="${x + 2.81*pm}" y1="${y + (0.25 + i*0.28)*pm}" x2="${x + 3.27*pm}" y2="${y + (0.25 + i*0.28)*pm}" stroke="#18201c" stroke-opacity="0.3" />`; }
-      g += C(1.75, 0.8, 0.22);                                     // puf central
     } else if (id === "r4-bano") {
       g += R(0.08, 1.45, 1.4, 0.5, "f") + C(0.45, 1.7, 0.15) + C(1.1, 1.7, 0.15);   // doble lavamanos
       g += R(0.1, 0.1, 0.42, 0.65, "s", 6);                       // sanitario
@@ -591,10 +590,10 @@ function drawRoomFurniture(id, x, y, w, h, wM, hM) {
     const C = (cx, cy, r, kind) => `<circle cx="${x + cx*pm}" cy="${y + cy*pm}" r="${r*pm}" ${kind === "f" ? fl : st} />`;
     const T = (tx, ty, t) => `<text x="${x + tx*pm}" y="${y + ty*pm}" text-anchor="middle" font-size="5.8" font-family="Archivo, Helvetica, Arial, sans-serif" fill="#6d7872">${t}</text>`;
     const chair = (cx, cy) => R(cx - 0.22, cy - 0.22, 0.44, 0.44, "s", 4);
-    if (id === "b-barra") {            // 3,20 × 6,80 m: contrabarra, paso del bartender 1,0 m, barra de 6,0 m a 1,05 m, 8 butacos a 0,75 m
-      g += R(0.15, 0.42, 0.5, 6.3, "f") + R(1.6, 0.74, 0.7, 6.0, "f");
-      for (let i = 0; i < 8; i++) { const cy = 1.115 + i * 0.75; g += C(2.65, cy, 0.21) + `<path d="M ${x + 2.88*pm} ${y + (cy - 0.17)*pm} Q ${x + 3*pm} ${y + cy*pm} ${x + 2.88*pm} ${y + (cy + 0.17)*pm}" stroke="#18201c" stroke-opacity="0.6" stroke-width="1.6" fill="none" />`; }
-      g += T(1.12, 5.4, "Barra 6,0 m");
+    if (id === "b-barra") {            // 3,20 × 6,80 m: contrabarra, paso del bartender 1,0 m, barra de 5,7 m a 1,05 m, 8 butacos a 0,71 m
+      g += R(0.15, 0.42, 0.5, 6.3, "f") + R(1.6, 1.04, 0.7, 5.7, "f");
+      for (let i = 0; i < 8; i++) { const cy = 1.4 + i * 0.71; g += C(2.65, cy, 0.21) + `<path d="M ${x + 2.88*pm} ${y + (cy - 0.17)*pm} Q ${x + 3*pm} ${y + cy*pm} ${x + 2.88*pm} ${y + (cy + 0.17)*pm}" stroke="#18201c" stroke-opacity="0.6" stroke-width="1.6" fill="none" />`; }
+      g += T(1.12, 5.4, "Barra 5,7 m");
     } else if (id === "b-coc") {        // 2,20 × 1,90 m: mesón inox en L, nevera bajo mesón, hornito, lavaplatos 2 pozos, lavamanos
       g += R(0.15, 0.06, 0.6, 1.78, "f") + R(0.75, 1.24, 1.39, 0.6, "f") + R(0.23, 0.2, 0.44, 0.5) + R(1.46, 1.32, 0.62, 0.44) + C(0.45, 1.0, 0.12);
       g += T(1.4, 0.8, "Tapas frías");

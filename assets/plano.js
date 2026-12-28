@@ -167,11 +167,11 @@ function Plano(key) {
     if (!o.bare) { const nb = (px, w, t) => rect(px, Y(6.6), w, 6.6 * S, "#eceeec", "#c4ccc6", 0.15) + text(px + w / 2, Y(1.4), t, 2.3, "middle", { c: GRY }); if (side === "front") g += nb(ox - 26, 26, "Vecino") + text(ox + W * S + 11, gy - 1.4, "Carrera", 2.4, "middle", { c: GRY }); if (side === "side") g += nb(x(-6.3), 14, "Vecino") + text(ox - 11, gy - 1.4, "Calle", 2.4, "middle", { c: GRY }); if (side === "rear") g += nb(ox + W * S, 20, "Vecino") + text(ox - 11, gy - 1.4, "Carrera", 2.4, "middle", { c: GRY }); }
     g += side === "side" ? box(0, 4.85, t, over - t, STN) : box(0, 4.3, t, over - t, STN);
     // terraza: atrás lo cubierto; adelante barra, pérgola, jardinera de piedra y vidrio
-    const rail = (a, b) => { let r = box(a, b, t, 1.8, "#cfe3e8", 0.2).replace('fill="#cfe3e8"', 'fill="#cfe3e8" fill-opacity="0.45"') + line(x(a), Y(t + 1.8), x(b), Y(t + 1.8), 0.35, GLASS); const k = Math.round((b - a) * 2); for (let i = 0; i < k; i++) r += `<circle cx="${x(a + (i + 0.5) * (b - a) / k)}" cy="${Y(t + 0.98)}" r="${0.12 * S}" fill="#5d8264"/>`; return r + box(a, b, t, 0.9, STN); };
+    const rail = (a, b, p = a) => { let r = box(a, b, t, 1.8, "#cfe3e8", 0.2).replace('fill="#cfe3e8"', 'fill="#cfe3e8" fill-opacity="0.45"') + line(x(a), Y(t + 1.8), x(b), Y(t + 1.8), 0.35, GLASS); const k = Math.round((b - a) * 2); for (let i = 0; i < k; i++) if (a + (i + 0.5) * (b - a) / k > p) r += `<circle cx="${x(a + (i + 0.5) * (b - a) / k)}" cy="${Y(t + 0.98)}" r="${0.12 * S}" fill="#5d8264"/>`; return r + box(a, b, t, 0.9, STN); };
     if (side === "front") {
       g += box(2.6, 12, t, top - t, "#f0f2f0", 0.15) + openEl([5.3, 11.6, 0.05, 2.6, "vp"], x, Y(t), S, st);
       [2.75, 7.3].forEach(m => g += line(x(m), Y(t), x(m), Y(top - 0.2), 0.7)); for (let i = 0; i < 9; i++) g += line(x(2.9 + i * 0.54), Y(top - 0.2), x(2.9 + i * 0.54), Y(top - 0.34), 0.5, OAK);
-      g += rail(2.6, 12) + eave(E0, E1, top - 0.2) + br(0, 2.1, t, top + 0.45 - t) + box(2.1, 2.6, t, 1.05, STN);
+      g += rail(2.6, 12, 3.6) + eave(E0, E1, top - 0.2) + br(0, 2.1, t, top + 0.45 - t) + box(2.1, 2.6, t, 1.05, STN);
     } else if (side === "side") {
       g += rail(6.9, 11.2) + box(B1, 6.9, t, top - t, STN) + (X.side[5] || []).map(a => openEl(a, x, Y(t), S, st)).join("") + eave(E0, E1, top - 0.2) + br(B0, B1, t, top + 0.45 - t);
     } else g += br(0, 12, t, top - t) + box(0, 12, top - 0.2, 0.35, GR) + X.rear[5].map(a => openEl(a, x, Y(t), S, st)).join("");
